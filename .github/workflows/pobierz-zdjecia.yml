@@ -3,6 +3,10 @@
 name: Pobierz zdjęcia
 on:
   workflow_dispatch:
+  # uruchamia się też sam, gdy zmienimy listę zdjęć w tym pliku
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pobierz-zdjecia.yml']
 permissions:
   contents: write
 jobs:
@@ -23,8 +27,12 @@ jobs:
             mandaty:photo-1603638725730-233a04d9dca4:1600 \
             atlas:photo-1521706887145-1c0edacadb25:1600 \
             filmy:photo-1568605117036-5fe5e7bab0b7:1600 \
-            opony:photo-1578844251758-2f71da64c96f:1600; do
+            opony:photo-1578844251758-2f71da64c96f:1600 \
+            kandydat-chr:photo-1503557005890-77d2e6b24234:2000 \
+            kandydat-rav4:photo-1632137923943-c41af86682f5:2000; do
             IFS=':' read -r klucz id szer <<< "$wpis"
+            # plik już jest – nie pobieramy drugi raz
+            if [ -f "public/zdjecia/${klucz}.webp" ]; then echo "$klucz: już jest"; continue; fi
             curl -fsSL "https://images.unsplash.com/${id}?fm=webp&fit=crop&w=${szer}&q=72" -o "public/zdjecia/${klucz}.webp"
             curl -fsSL "https://images.unsplash.com/${id}?fm=webp&fit=crop&w=800&q=70" -o "public/zdjecia/${klucz}-800.webp"
             echo "$klucz: $(du -h public/zdjecia/${klucz}.webp | cut -f1) / $(du -h public/zdjecia/${klucz}-800.webp | cut -f1)"
