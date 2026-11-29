@@ -9,7 +9,7 @@ import IkonaMenu from '@/components/IkonaMenu';
 import { menuGlowne } from '@/lib/menu';
 import { udzialPaliw, najpopularniejsze, rocznikiDekadami, przykladZawyzenia, udzialSprowadzonych } from '@/lib/infografiki';
 import { PasekUdzialow, SlupkiPoziome, SlupkiPionowe } from '@/components/Infografiki';
-import type { KluczZdjecia } from '@/config/zdjecia';
+import { ZDJECIA, type KluczZdjecia } from '@/config/zdjecia';
 import { rankingi, listaWojewodztw } from '@/lib/dane';
 import Link from 'next/link';
 import { site } from '@/config/site';
@@ -24,7 +24,7 @@ import SekcjaPoradnikowGlowna from '@/components/SekcjaPoradnikowGlowna';
 import SekcjaOcGlowna from '@/components/SekcjaOcGlowna';
 import SekcjaNajnowszyPoradnik from '@/components/SekcjaNajnowszyPoradnik';
 import SekcjaAktualnosciGlowna from '@/components/SekcjaAktualnosciGlowna';
-import HeroPoradniki from '@/components/HeroPoradniki';
+import SekcjaNewsowGlowna from '@/components/SekcjaNewsowGlowna';
 import { PORADNIKI } from '@/lib/poradniki';
 import SekcjaNiezbednikaGlowna from '@/components/sklep/SekcjaNiezbednikaGlowna';
 import { NAZWY_KATEGORII } from '@/lib/wpisy';
@@ -127,15 +127,22 @@ export default function HomePage() {
 
   return (
     <div className="space-y-16 pb-4">
-      {/* Nagłówek ze zdjęciem: po lewej hasło i przyciski, po prawej kafelki z najważniejszymi poradnikami */}
+      {/* Nagłówek: prawdziwe zdjęcie auta (na komputerze po prawej, na telefonie u góry), po lewej hasło i przyciski */}
       <section className="relative overflow-hidden bg-slate-950 text-white">
-        <ZdjecieTla klucz="glowne" priorytet className="opacity-30" />
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-950/80 to-slate-900/50" aria-hidden="true" />
-        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-slate-950 to-transparent" aria-hidden="true" />
-        <div className="absolute -top-32 -left-24 w-[32rem] h-[32rem] rounded-full bg-rust-600/25 blur-3xl" aria-hidden="true" />
-        <div className="absolute -bottom-40 right-0 w-[36rem] h-[28rem] rounded-full bg-sky-500/15 blur-3xl" aria-hidden="true" />
-        <div className="relative max-w-6xl mx-auto px-4 pt-12 pb-24 sm:pt-16 sm:pb-28 lg:pt-20 lg:pb-32 grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-14 items-center">
-          <div className="space-y-6">
+        {/* zdjęcie – komputer: prawa część nagłówka, lewa krawędź płynnie przechodzi w tło */}
+        <div className="absolute inset-y-0 right-0 hidden lg:block w-[58%]">
+          <ZdjecieTla klucz="toyota" priorytet className="object-[50%_70%]" />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/30 to-transparent" aria-hidden="true" />
+          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-slate-950 to-transparent" aria-hidden="true" />
+        </div>
+        {/* zdjęcie – telefon i tablet: pas u góry */}
+        <div className="relative h-56 sm:h-80 lg:hidden">
+          <ZdjecieTla klucz="toyota" priorytet className="object-[50%_75%]" />
+          <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-slate-950 to-transparent" aria-hidden="true" />
+        </div>
+        <p className="absolute right-3 top-2 z-10 text-[10px] text-white/50">Fot. {ZDJECIA.toyota.autor}</p>
+        <div className="relative max-w-6xl mx-auto px-4 -mt-10 pb-24 sm:-mt-14 sm:pb-28 lg:mt-0 lg:pt-24 lg:pb-36 lg:min-h-[36rem] flex items-center">
+          <div className="space-y-6 lg:max-w-[34rem]">
             <div className="inline-flex items-center gap-2 pl-1.5 pr-3 py-1 rounded-full bg-white/[0.07] ring-1 ring-white/15 text-xs font-semibold text-white/90">
               <span className="w-6 h-6 rounded-full bg-rust-600 flex items-center justify-center">
                 <Database className="w-3.5 h-3.5" aria-hidden="true" />
@@ -144,7 +151,7 @@ export default function HomePage() {
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.04] text-balance">
               Poradniki, raporty i&nbsp;wiedza o&nbsp;autach{' '}
-              <span className="bg-gradient-to-r from-rust-400 to-amber-300 bg-clip-text text-transparent">w&nbsp;jednym miejscu</span>
+              <span className="text-rust-400">w&nbsp;jednym miejscu</span>
             </h1>
             <p className="text-lg text-slate-300 leading-relaxed max-w-xl">
               Na co uważać przy zakupie, ile jeździ danego modelu, ile kosztuje trasa i&nbsp;co zrobić po kolizji – bez szukania po dziesięciu stronach.
@@ -172,7 +179,6 @@ export default function HomePage() {
               </div>
             </dl>
           </div>
-          <HeroPoradniki />
         </div>
       </section>
 
@@ -184,6 +190,9 @@ export default function HomePage() {
       )}
 
       <div className="max-w-6xl mx-auto px-4 space-y-16">
+        {/* Newsy motoryzacyjne – najnowsze wiadomości, akcje serwisowe, komunikaty i premiery */}
+        <SekcjaNewsowGlowna />
+
         {/* Co chcesz zrobić? – duże kafelki ze zdjęciami */}
         <section className="space-y-5">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Co chcesz dziś zrobić?</h2>

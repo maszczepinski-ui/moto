@@ -17,6 +17,8 @@ const lokalne = (klucz: string) => ({ src: `/zdjecia/${klucz}.webp`, srcMaly: `/
 
 export const ZDJECIA = {
   glowne: { ...lokalne('glowne'), alt: 'Samochód na pustej drodze', autor: 'Raivis Razgals / Unsplash' },
+  // nagłówek strony głównej – przycięte zdjęcie z Unsplash (unsplash.com/photos/28Lmg9YaTFY), bez tablicy rejestracyjnej
+  toyota: { ...lokalne('toyota'), alt: 'Niebieska Toyota RAV4 zaparkowana przed domem', autor: 'Stephen Andrews / Unsplash' },
   kupujesz: { ...lokalne('kupujesz'), alt: 'Rząd zaparkowanych samochodów', autor: 'Erik Mclean / Unsplash' },
   trasa: { ...lokalne('trasa'), alt: 'Autostrada nocą – smugi świateł samochodów', autor: 'Florian Steciuk / Unsplash' },
   elektryki: { ...lokalne('elektryki'), alt: 'Ładowanie samochodu elektrycznego', autor: 'CHUTTERSNAP / Unsplash' },
