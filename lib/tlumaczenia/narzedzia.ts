@@ -196,8 +196,8 @@ export const NARZEDZIA: Record<JezykObcy, TekstyNarzedzi> = {
   },
   en: {
     mandaty: {
-      seoTytul: 'Traffic fines in Poland 2026 – calculator',
-      seoOpis: 'How much speeding costs in Poland and how many penalty points you get. Fine and points calculator, table of fines and rules for foreign drivers.',
+      seoTytul: 'Poland traffic fines 2026 – speeding fines, points',
+      seoOpis: 'How much speeding and other offences cost in Poland in 2026, penalty points for foreign licences and paying a fine on the spot. Free fines calculator.',
       nazwa: 'Fines and points',
       nadtytul: 'Traffic rules',
       tytul: 'Traffic fines and penalty points in Poland',

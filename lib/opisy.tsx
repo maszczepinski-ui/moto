@@ -16,6 +16,10 @@ export interface OpisModelu {
   wstep?: string;
   /** źródła faktów z opisu – pokazywane pod kartą jako linki */
   zrodla?: { nazwa: string; url: string }[];
+  /** własny tytuł do Google (bez „ | MotoRaport”) – zastępuje tytuł z szablonu, gdy opis jest zatwierdzony */
+  seoTytul?: string;
+  /** własny opis do Google (120–160 znaków) */
+  seoOpis?: string;
 }
 
 const KATALOG = path.join(process.cwd(), 'data/opisy');

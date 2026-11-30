@@ -75,6 +75,15 @@ export function metadaneKarty(m: CarModel): Metadata {
       rokTeraz ? ` (${fmt(rokTeraz.liczba)} w ${rokTeraz.rok} r.)` : ''
     }${pal ? `, najczęściej ${pal.nazwa.toLowerCase()}` : ''}${pojemnosc ? ` ${pojemnosc.nazwa}` : ''}. Rejestracje miesiąc po miesiącu i województwa.`;
   }
+  // Stare auta bez tabeli silników – ludzie szukają, ile ich jeszcze zostało (np. Opel Ascona)
+  const ostatniRok = Number((m.lataProdukcji || '').slice(-4)) || 0;
+  if (wersjeSilnikow === 0 && ostatniRok > 0 && ostatniRok < 2000) {
+    title = `${name} – ile zostało w Polsce, roczniki, województwa`;
+  }
+  // Ręcznie dopracowany tytuł i opis z zatwierdzonego opisu modelu (data/opisy/<slug>.json) mają pierwszeństwo
+  const opis = opisZatwierdzony(m.slug);
+  if (opis?.seoTytul) title = opis.seoTytul;
+  if (opis?.seoOpis) description = opis.seoOpis;
   return {
     title,
     description,
