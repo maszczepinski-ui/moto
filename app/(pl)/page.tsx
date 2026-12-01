@@ -182,17 +182,19 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Newsy motoryzacyjne – zaraz pod nagłówkiem, jak na portalach (najnowsze wiadomości, akcje serwisowe, komunikaty, premiery) */}
+      <div className="max-w-6xl mx-auto px-4 w-full !-mt-6 sm:!-mt-8 empty:hidden">
+        <SekcjaNewsowGlowna />
+      </div>
+
       {/* Raport VIN (carVertical) – widoczny, gdy w panelu jest link partnerski */}
       {vin && (
-        <div className="!-mt-16">
+        <div>
           <SekcjaVinGlowna sprowadzone={sprowadzone} />
         </div>
       )}
 
       <div className="max-w-6xl mx-auto px-4 space-y-16">
-        {/* Newsy motoryzacyjne – najnowsze wiadomości, akcje serwisowe, komunikaty i premiery */}
-        <SekcjaNewsowGlowna />
-
         {/* Co chcesz zrobić? – duże kafelki ze zdjęciami */}
         <section className="space-y-5">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Co chcesz dziś zrobić?</h2>

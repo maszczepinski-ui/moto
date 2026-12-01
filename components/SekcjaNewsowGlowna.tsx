@@ -13,7 +13,7 @@ import { formatDate } from "@/lib/format";
 
 // Strona główna, zaraz pod nagłówkiem: dział „Newsy motoryzacyjne”.
 // Pokazuje tylko wiadomości (z rynku, akcje serwisowe, komunikaty, premiery) – bez poradników zakupowych „jakie auto do X zł”,
-// które mają własny blok niżej. Pierwszy (najnowszy) wpis jest duży, kolejne 4 obok w formie listy.
+// które mają własny blok niżej. Pierwszy (najnowszy) wpis jest duży, kolejne 4 obok w formie listy, a następne 4 w rzędzie kafelków pod spodem.
 // Gdy wpis nie ma własnego zdjęcia, dostaje zdjęcie zastępcze pasujące do działu.
 // Bez opublikowanych wiadomości dział się nie pokazuje.
 
@@ -38,11 +38,14 @@ function zdjecieWpisu(a: Aktualnosc, nr: number, duze = false) {
 export default function SekcjaNewsowGlowna() {
   const lista = opublikowaneAktualnosci()
     .filter((a) => DZIALY_NEWSOW.includes(a.typ))
-    .slice(0, 5);
+    .slice(0, 9);
   if (!lista.length) return null;
   // Mało wpisów (do 3) – równe kafle ze zdjęciami obok siebie. Więcej – duży kafel + lista z miniaturami.
   const malo = lista.length < 4;
-  const [glowny, ...reszta] = lista;
+  const [glowny, ...pozostale] = lista;
+  // jak na portalach: duży news + 4 obok, a pod spodem rząd kolejnych (do 4)
+  const reszta = pozostale.slice(0, 4);
+  const dalsze = pozostale.slice(4);
 
   return (
     <section aria-labelledby="newsy-glowna" className="space-y-5">
@@ -119,6 +122,33 @@ export default function SekcjaNewsowGlowna() {
             </ul>
           }
         </div>
+      )}
+
+      {/* kolejne newsy – rząd kafelków ze zdjęciem u góry */}
+      {!malo && dalsze.length > 0 && (
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {dalsze.map((a, i) => {
+            const z = zdjecieWpisu(a, i + 5);
+            return (
+              <li key={a.slug} className="flex">
+                <Link
+                  href={`/aktualnosci/${a.slug}/`}
+                  className="group flex w-full flex-row sm:flex-col items-center sm:items-stretch overflow-hidden rounded-3xl bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 hover:ring-slate-400 dark:hover:ring-slate-600 shadow-[0_12px_32px_-22px_rgba(15,23,42,0.35)]"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={z.src} alt={z.alt} loading="lazy" decoding="async" width={400} height={225} className="w-28 h-24 sm:w-full sm:h-auto shrink-0 sm:aspect-[16/9] object-cover" />
+                  <span className="flex min-w-0 flex-1 flex-col gap-2 p-4">
+                    <span className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+                      <ChipTypu typ={a.typ} />
+                      <time dateTime={a.data}>{formatDate(a.data)}</time>
+                    </span>
+                    <span className="font-bold leading-snug text-slate-900 dark:text-white group-hover:underline line-clamp-3">{bezLamania(a.tytul)}</span>
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
       )}
 
       {/* szybkie przejście do działów */}
