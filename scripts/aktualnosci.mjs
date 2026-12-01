@@ -22,6 +22,13 @@
 import fs from 'fs';
 import path from 'path';
 
+// „1 pozycja”, „2 pozycje”, „5 pozycji” – poprawna polska odmiana
+function odmianaPozycji(n) {
+  if (n === 1) return 'pozycja';
+  const d = n % 10, s = n % 100;
+  return d >= 2 && d <= 4 && (s < 12 || s > 14) ? 'pozycje' : 'pozycji';
+}
+
 const ROOT = path.dirname(path.dirname(new URL(import.meta.url).pathname));
 const KATALOG = process.env.KATALOG_AKTUALNOSCI || path.join(ROOT, 'data', 'aktualnosci');
 const MODELE = path.join(ROOT, 'data', 'models');
@@ -290,9 +297,9 @@ Tłumacz wiernie sens, ale prostym językiem. Nie dopisuj niczego, czego nie ma 
         slug: wolnySlug(`akcje-serwisowe-${t.rok}-tydzien-${t.tydzien}`),
         typ: 'akcje-serwisowe',
         tytul: przytnij(wynik?.tytul, 90) || `Akcje serwisowe aut w UE – tydzień ${t.tydzien}/${t.rok}: ${marki.slice(0, 4).join(', ')}`,
-        lead: przytnij(wynik?.lead, 260) || `Wezwania samochodów do serwisu zgłoszone w unijnym systemie Safety Gate w ${t.tydzien}. tygodniu ${t.rok} r. – ${pozycje.length} pozycji.`,
+        lead: przytnij(wynik?.lead, 260) || `Wezwania samochodów do serwisu zgłoszone w unijnym systemie Safety Gate w ${t.tydzien}. tygodniu ${t.rok} r. – ${pozycje.length} ${odmianaPozycji(pozycje.length)}.`,
         data: t.iso || dzis(),
-        tresc: wynik?.tresc || '## Do uzupełnienia\n\nSzkic bez tekstu – brak klucza modelu językowego. Opisy usterek poniżej są po angielsku: przetłumacz je w panelu przed publikacją.',
+        tresc: wynik?.tresc || '## Do uzupełnienia\n\nSzkic bez tekstu – opisy usterek są po angielsku. Codzienne zadanie Claude przetłumaczy je na polski (zwykle tego samego dnia rano).',
         zrodla: [
           { nazwa: `Safety Gate – raport tygodniowy ${t.ref} (Komisja Europejska)`, url: 'https://ec.europa.eu/safety-gate-alerts/screen/webReport' },
           ...pozycje.slice(0, 1).map((p) => ({ nazwa: 'Przykładowe zgłoszenie w Safety Gate', url: p.link }))
