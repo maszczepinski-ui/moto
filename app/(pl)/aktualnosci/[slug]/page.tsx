@@ -171,7 +171,7 @@ function Wpis({ a }: { a: Aktualnosc }) {
     author: { '@type': 'Person', name: site.author, url: site.youtubeChannelUrl },
     publisher: { '@type': 'Organization', name: site.name, url: site.url, logo: { '@type': 'ImageObject', url: `${site.url}/apple-icon.png` } },
     isBasedOn: a.zrodla.map((z) => z.url),
-    image: [a.zdjecie ? `${site.url}${a.zdjecie.duze}` : `${adres}opengraph-image`]
+    image: [a.zdjecie ? `${site.url}${a.zdjecie.duze}` : `${adres}miniatura/`]
   };
   return (
     <article className="max-w-3xl mx-auto px-4 py-8 space-y-8">

@@ -105,6 +105,8 @@ export interface Aktualnosc {
   pozycje?: PozycjaAkcji[];
   /** własne zdjęcie (wgrane w panelu) – pliki w public/aktualnosci/ */
   zdjecie?: ZdjecieAktualnosci;
+  /** zdjęcie na licencji, które automat GitHub dopiero pobierze i zamieni na pole „zdjecie” (.github/workflows/zdjecia-newsow.yml) */
+  zdjecieDoPobrania?: { url: string; alt: string; podpis: string; zrodlo: string };
   status: 'szkic' | 'opublikowany';
   /** krótszy tytuł do Google (ok. 48 znaków) – gdy pełny tytuł jest dłuższy */
   seoTytul?: string;
@@ -174,6 +176,11 @@ export const opublikowaneAktualnosci = () => wszystkieAktualnosci().filter((a) =
 export const aktualnoscPoSlugu = (s: string) => opublikowaneAktualnosci().find((a) => a.slug === s);
 export const aktualnosciTypu = (t: TypAktualnosci) => opublikowaneAktualnosci().filter((a) => a.typ === t);
 export const najnowszeAktualnosci = (ile = 3) => opublikowaneAktualnosci().slice(0, ile);
+/** Newsy o danym modelu (pole „modele” we wpisie) – do sekcji na karcie modelu */
+export const aktualnosciModelu = (slug: string, ile = 4) =>
+  opublikowaneAktualnosci().filter((a) => a.typ !== 'jakie-auto' && a.modele?.includes(slug)).slice(0, ile);
+/** Działy z bieżącymi newsami – one dostają miniaturkę-grafikę, gdy nie mają zdjęcia, i trafiają do mapy newsów */
+export const TYPY_NEWSOW: TypAktualnosci[] = ['wiadomosci', 'premiery', 'komunikaty', 'akcje-serwisowe'];
 
 /** Liczby i jednostki nie łamią się na końcu linii (79 900 zł, 150 km) */
 export const bezLamania = (t: string) => t.replace(/(\d) (?=\d{3}\b)/g, '$1\u00a0').replace(/(\d) (zł|km|KM|kWh|l|r\.)/g, '$1\u00a0$2');

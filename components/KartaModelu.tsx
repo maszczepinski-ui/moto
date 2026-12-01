@@ -28,13 +28,14 @@ import { kodyDlaKarty } from '@/lib/kody-bledow';
 import KalkulatorTCO, { RodzajNapedu } from '@/components/KalkulatorTCO';
 import RaportySpalania from '@/components/RaportySpalania';
 import KalkulatorTrasy from '@/components/KalkulatorTrasy';
-import { Calendar, Film, FlaskConical, MapPin, Gauge, Ruler, Info, Wrench, Users, HelpCircle, ArrowLeft, ArrowRight, Swords, Cog, Layers } from 'lucide-react';
+import { Calendar, Film, FlaskConical, MapPin, Gauge, Ruler, Info, Wrench, Users, HelpCircle, ArrowLeft, ArrowRight, Swords, Cog, Layers, Newspaper } from 'lucide-react';
 import { bezpiecznyJson } from '@/lib/bezpieczenstwo';
 import SctModelu, { PlakietkaSct } from '@/components/SctModelu';
 import BoksNiezbednika from '@/components/sklep/BoksNiezbednika';
 import KalkulatoryKarty from '@/components/narzedzia/KalkulatoryKarty';
 import { WSkrocie, SpisKarty, type Fakt, type PozycjaSpisu } from '@/components/KartaNawigacja';
 import { sctModelu } from '@/lib/sct-modelu';
+import { aktualnosciModelu } from '@/lib/aktualnosci';
 
 const PALIWO_SCHEMA: Record<string, string> = {
   Benzyna: 'Gasoline',
@@ -167,6 +168,8 @@ export default function KartaModelu({ m }: { m: CarModel }) {
   const zajawka = zajawkaRynkowa(m);
   const profil = profilKierowcy(m);
   const sct = sctModelu(m);
+  // newsy o modelu (na karcie generacji – także newsy o całej rodzinie)
+  const newsyModelu = aktualnosciModelu(m.slug).length ? aktualnosciModelu(m.slug) : m.rodzic ? aktualnosciModelu(m.rodzic) : [];
   // pytanie o strefy czystego transportu – liczone automatycznie dla każdego modelu
   // tabela silników z biblioteki technicznej (tylko silniki zatwierdzone w panelu) + pytanie o LPG
   const wierszeSilnikow = silnikiKarty(m);
@@ -612,6 +615,23 @@ export default function KartaModelu({ m }: { m: CarModel }) {
         <PolandMap dane={c.wojewodztwa} nazwaModelu={name} />
       </section>
       </div>
+
+      {/* Newsy o tym modelu – linki z karty pomagają Google szybciej znaleźć nowe wpisy */}
+      {newsyModelu.length > 0 && (
+        <section id="newsy" className="space-y-4 scroll-mt-32">
+          <Naglowek ikona={<Newspaper className="w-6 h-6 text-steel-600 dark:text-steel-400" aria-hidden="true" />}>Newsy o tym modelu</Naglowek>
+          <ul className="divide-y divide-slate-200 dark:divide-slate-800 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl">
+            {newsyModelu.map((a) => (
+              <li key={a.slug}>
+                <a href={`/aktualnosci/${a.slug}/`} className="flex flex-col gap-1 p-4 hover:bg-slate-50 dark:hover:bg-slate-800/60">
+                  <span className="text-xs text-slate-500">{formatDate(a.data)}</span>
+                  <span className="font-semibold text-slate-900 dark:text-white">{a.tytul}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* FAQ */}
       <section id="pytania" className="space-y-4 scroll-mt-32">

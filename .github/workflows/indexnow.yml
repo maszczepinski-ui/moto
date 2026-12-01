@@ -1,0 +1,65 @@
+# Po opublikowaniu newsa albo poradnika powiadamia wyszukiwarki (Bing, Seznam, Yandex i inne z IndexNow),
+# że jest nowa strona. Google nie korzysta z IndexNow – on dowiaduje się z mapy strony (sitemap) i linków.
+# Klucz IndexNow to plik public/a25eafaba406acdb84f1599a262c3e93.txt – nie usuwaj go.
+name: Powiadom wyszukiwarki (IndexNow)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data/aktualnosci/**', 'data/publikacja.json']
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+jobs:
+  powiadom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Zbierz nowe adresy
+        id: adresy
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, pathlib
+          zmienione = subprocess.run(["git", "diff", "--name-only", "HEAD~1", "HEAD"], capture_output=True, text=True).stdout.split()
+          adresy = []
+          for f in zmienione:
+              p = pathlib.Path(f)
+              if p.parent.as_posix() == "data/aktualnosci" and p.suffix == ".json" and not p.name.startswith("_") and p.exists():
+                  w = json.loads(p.read_text(encoding="utf-8"))
+                  if w.get("status") == "opublikowany":
+                      adresy.append(f"https://moto-raport.pl/aktualnosci/{w['slug']}/")
+          if adresy:
+              adresy += ["https://moto-raport.pl/aktualnosci/", "https://moto-raport.pl/"]
+          if "data/publikacja.json" in zmienione:
+              adresy += ["https://moto-raport.pl/poradniki/"]
+          pathlib.Path("adresy.json").write_text(json.dumps(sorted(set(adresy))))
+          print("Adresy:", adresy)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as o:
+              o.write(f"ile={len(adresy)}\n")
+          PY
+      - name: Poczekaj, aż nowa wersja strony będzie na żywo
+        if: steps.adresy.outputs.ile != '0'
+        run: |
+          pierwszy=$(python3 -c "import json;print(json.load(open('adresy.json'))[0])")
+          for i in $(seq 1 40); do
+            kod=$(curl -s -o /dev/null -w "%{http_code}" "$pierwszy")
+            [ "$kod" = "200" ] && { echo "Strona działa ($pierwszy)"; sleep 30; exit 0; }
+            echo "Czekam na wdrożenie… ($kod)"; sleep 30
+          done
+          echo "Strona nie odpowiada 200 – i tak wysyłam powiadomienie"
+      - name: Wyślij do IndexNow
+        if: steps.adresy.outputs.ile != '0'
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          adresy = json.load(open("adresy.json"))
+          dane = json.dumps({"host": "moto-raport.pl", "key": "a25eafaba406acdb84f1599a262c3e93", "keyLocation": "https://moto-raport.pl/a25eafaba406acdb84f1599a262c3e93.txt", "urlList": adresy}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=dane, headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              r = urllib.request.urlopen(req, timeout=30)
+              print("IndexNow odpowiedział:", r.status, "– wysłano", len(adresy), "adresów")
+          except urllib.error.HTTPError as e:
+              print("IndexNow odpowiedział błędem:", e.code, e.read()[:300])
+          PY

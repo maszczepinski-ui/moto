@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { ArrowRight, Wrench, Landmark, Sparkles, CarFront, Newspaper } from 'lucide-react';
-import { TYPY, bezLamania, type Aktualnosc, type TypAktualnosci } from '@/lib/aktualnosci';
+import { TYPY, bezLamania, type Aktualnosc, type TypAktualnosci, TYPY_NEWSOW } from '@/lib/aktualnosci';
 import { formatDate } from '@/lib/format';
 
 export const STYL_TYPU: Record<TypAktualnosci, { ikona: typeof Wrench; chip: string; pasek: string }> = {
@@ -27,9 +27,15 @@ export function KartaAktualnosci({ a }: { a: Aktualnosc }) {
       href={`/aktualnosci/${a.slug}/`}
       className="group h-full flex flex-col gap-3 overflow-hidden rounded-3xl bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 hover:ring-slate-400 dark:hover:ring-slate-600 p-5 transition shadow-[0_12px_32px_-22px_rgba(15,23,42,0.35)]"
     >
-      {a.zdjecie && (
+      {a.zdjecie ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={a.zdjecie.male} alt={a.zdjecie.alt} width={800} height={Math.round((800 * a.zdjecie.wysokosc) / a.zdjecie.szerokosc)} loading="lazy" className="-mx-5 -mt-5 mb-1 w-[calc(100%+2.5rem)] max-w-none aspect-[16/9] object-cover" />
+      ) : (
+        TYPY_NEWSOW.includes(a.typ) && (
+          // Bez zdjęcia: miniaturka-grafika w kolorze działu (ten sam obrazek, który widzi Facebook i Google Discover)
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={`/aktualnosci/${a.slug}/miniatura/`} alt="" width={1200} height={630} loading="lazy" className="-mx-5 -mt-5 mb-1 w-[calc(100%+2.5rem)] max-w-none aspect-[1200/630] object-cover" />
+        )
       )}
       <span className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
         <ChipTypu typ={a.typ} />

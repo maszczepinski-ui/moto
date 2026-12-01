@@ -1,7 +1,7 @@
 import { DZIALY, STRONY_PRODUKTOW } from '@/lib/akcesoria';
 import { MIN_OFERT_GOOGLE, indeksOpon, liczbaOfert, wszystkieRozmiary } from '@/lib/opony-dobor';
 import { PORADNIKI, dataAktualizacji } from '@/lib/poradniki';
-import { opublikowaneAktualnosci, aktualnosciTypu, TYPY, type TypAktualnosci } from '@/lib/aktualnosci';
+import { opublikowaneAktualnosci, aktualnosciTypu, TYPY, TYPY_NEWSOW, type TypAktualnosci } from '@/lib/aktualnosci';
 // Mapy strony dla Google: indeks (/sitemap.xml) + mapy tematyczne (/sitemaps/*.xml), max 5000 adresów w pliku
 import { getAllModels } from '@/lib/models';
 import { listaWojewodztw, rankingi, marki } from '@/lib/dane';
@@ -120,13 +120,34 @@ function grupy(): Record<string, Adres[]> {
   return out;
 }
 
-export function plikiMap(): string[] {
-  return Object.entries(grupy())
-    .filter(([, v]) => v.length > 0)
-    .map(([k]) => `${k}.xml`);
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/**
+ * Mapa newsów w formacie Google News: tylko wpisy z ostatnich 2 dni (tak każe Google).
+ * Strona przebudowuje się codziennie i po każdej publikacji, więc lista jest zawsze świeża.
+ */
+function newsyZOstatnichDni() {
+  const granica = new Date(Date.now() - 2 * 24 * 3600 * 1000).toISOString().slice(0, 10);
+  return opublikowaneAktualnosci().filter((a) => TYPY_NEWSOW.includes(a.typ) && a.data >= granica);
 }
 
-const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+function newsyXml(): string {
+  const wpisy = newsyZOstatnichDni()
+    .map(
+      (a) =>
+        `<url><loc>${esc(`${site.url}/aktualnosci/${a.slug}/`)}</loc><news:news><news:publication><news:name>${esc(site.name)}</news:name><news:language>pl</news:language></news:publication><news:publication_date>${a.data}</news:publication_date><news:title>${esc(a.tytul)}</news:title></news:news></url>`
+    )
+    .join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${wpisy}\n</urlset>\n`;
+}
+
+export function plikiMap(): string[] {
+  const pliki = Object.entries(grupy())
+    .filter(([, v]) => v.length > 0)
+    .map(([k]) => `${k}.xml`);
+  return newsyZOstatnichDni().length ? [...pliki, 'newsy.xml'] : pliki;
+}
+
 
 /** Wersje językowe adresu (hreflang) – Google odczytuje je także z mapy strony */
 function alternatywy(loc: string): string {
@@ -138,6 +159,7 @@ function alternatywy(loc: string): string {
 }
 
 export function mapaXml(plik: string): string | null {
+  if (plik === 'newsy.xml') return newsyXml();
   const lista = grupy()[plik.replace(/\.xml$/, '')];
   if (!lista) return null;
   const wpisy = lista

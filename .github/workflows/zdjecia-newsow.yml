@@ -1,0 +1,36 @@
+# Gdy w newsie pojawi się pole „zdjecieDoPobrania” (zdjęcie na wolnej licencji), GitHub pobiera je,
+# zmniejsza i zapisuje w public/aktualnosci/. Uruchamia się sam po każdej zmianie w data/aktualnosci.
+name: Zdjęcia newsów
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data/aktualnosci/**']
+permissions:
+  contents: write
+concurrency:
+  group: zdjecia-newsow
+  cancel-in-progress: false
+jobs:
+  pobierz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Czy jest coś do pobrania?
+        id: sprawdz
+        run: |
+          if grep -l '"zdjecieDoPobrania"' data/aktualnosci/*.json >/dev/null 2>&1; then echo "jest=tak" >> "$GITHUB_OUTPUT"; else echo "Brak zdjęć do pobrania"; fi
+      - name: Pobierz i zmniejsz zdjęcia
+        if: steps.sprawdz.outputs.jest == 'tak'
+        run: |
+          pip install --quiet pillow
+          python scripts/zdjecia-newsow.py
+      - name: Zapisz w repozytorium
+        if: steps.sprawdz.outputs.jest == 'tak'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/aktualnosci public/aktualnosci
+          git diff --cached --quiet && { echo "Bez zmian"; exit 0; }
+          git commit -m "Zdjęcia newsów"
+          for i in 1 2 3; do git pull --rebase --quiet && git push && break; sleep 5; done
