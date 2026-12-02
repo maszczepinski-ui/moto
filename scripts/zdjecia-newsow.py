@@ -24,7 +24,7 @@ for plik in sorted(KATALOG.glob("*.json")):
         print(f"{plik.name}: adres spoza listy dozwolonych – pomijam ({url})")
         continue
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "MotoRaportBot/1.0 (https://moto-raport.pl; kontakt przez stronę)"})
+        req = urllib.request.Request(url, headers={"User-Agent": "MotoRaportBot/1.0 (https://moto-raport.pl)"})
         dane = urllib.request.urlopen(req, timeout=60).read()
         obraz = Image.open(io.BytesIO(dane)).convert("RGB")
     except Exception as e:
