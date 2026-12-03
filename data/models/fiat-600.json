@@ -10,38 +10,38 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat 600 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 960 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 600, 600 D).",
-  "liczbaWPolsce": 3951,
-  "aktywne": 2974,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat 600 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 059 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 600, 600 D).",
+  "liczbaWPolsce": 4050,
+  "aktywne": 3073,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 196
+    "liczba": 198
    },
    {
     "teryt": "04",
-    "liczba": 157
+    "liczba": 158
    },
    {
     "teryt": "06",
-    "liczba": 107
+    "liczba": 108
    },
    {
     "teryt": "08",
-    "liczba": 140
+    "liczba": 141
    },
    {
     "teryt": "10",
-    "liczba": 204
+    "liczba": 211
    },
    {
     "teryt": "12",
-    "liczba": 405
+    "liczba": 414
    },
    {
     "teryt": "14",
-    "liczba": 627
+    "liczba": 645
    },
    {
     "teryt": "16",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 174
+    "liczba": 176
    },
    {
     "teryt": "20",
@@ -57,27 +57,27 @@
    },
    {
     "teryt": "22",
-    "liczba": 289
+    "liczba": 294
    },
    {
     "teryt": "24",
-    "liczba": 767
+    "liczba": 812
    },
    {
     "teryt": "26",
-    "liczba": 52
+    "liczba": 53
    },
    {
     "teryt": "28",
-    "liczba": 91
+    "liczba": 93
    },
    {
     "teryt": "30",
-    "liczba": 481
+    "liczba": 485
    },
    {
     "teryt": "32",
-    "liczba": 140
+    "liczba": 141
    }
   ],
   "bezWojewodztwa": 9,
@@ -360,25 +360,25 @@
    },
    {
     "rok": 2025,
-    "liczba": 1116
+    "liczba": 1117
    },
    {
     "rok": 2026,
-    "liczba": 753
+    "liczba": 851
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1856
+    "liczba": 1922
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 978
+    "liczba": 1010
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 253
+    "liczba": 254
    },
    {
     "nazwa": "Diesel",
@@ -392,7 +392,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 2676
+    "liczba": 2774
    },
    {
     "nazwa": "0,6 l",
@@ -404,13 +404,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 313
+    "liczba": 314
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2878
+    "liczba": 2977
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -432,7 +432,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 2927
+    "liczba": 3026
    },
    {
     "nazwa": "Sedan",
@@ -447,9 +447,9 @@
     "liczba": 877
    }
   ],
-  "noweOdPaczki": 2960,
-  "hybrydy": 978,
-  "elektryczne": 253,
+  "noweOdPaczki": 3059,
+  "hybrydy": 1010,
+  "elektryczne": 254,
   "pierwszeRejestracje": [
    {
     "rok": 2020,
@@ -477,7 +477,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1085
+    "liczba": 1184
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -814,10 +814,10 @@
     "liczba": 151
    }
   ],
-  "miejsce": 489,
+  "miejsce": 488,
   "miejsceWMarce": 28,
   "modeliWMarce": 61,
-  "sredniRocznik": 2008.9
+  "sredniRocznik": 2009.3
  },
  "youtubeId": "",
  "zrodla": [
@@ -835,11 +835,6 @@
    "adres": "/marki/kia/picanto/"
   },
   {
-   "slug": "peugeot-107",
-   "nazwa": "Peugeot 107",
-   "adres": "/marki/peugeot/107/"
-  },
-  {
    "slug": "citroen-c1",
    "nazwa": "Citroen C1",
    "adres": "/marki/citroen/c1/"
@@ -850,9 +845,14 @@
    "adres": "/marki/suzuki/splash/"
   },
   {
-   "slug": "renault-clio",
-   "nazwa": "Renault Clio",
-   "adres": "/marki/renault/clio/"
+   "slug": "toyota-iq",
+   "nazwa": "Toyota IQ",
+   "adres": "/marki/toyota/iq/"
+  },
+  {
+   "slug": "peugeot-107",
+   "nazwa": "Peugeot 107",
+   "adres": "/marki/peugeot/107/"
   }
  ]
 }

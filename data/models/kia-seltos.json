@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia Seltos – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 418 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SELTOS).",
-  "liczbaWPolsce": 418,
-  "aktywne": 418,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia Seltos – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 450 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SELTOS).",
+  "liczbaWPolsce": 450,
+  "aktywne": 450,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 37
+    "liczba": 40
    },
    {
     "teryt": "04",
-    "liczba": 18
+    "liczba": 19
    },
    {
     "teryt": "06",
@@ -30,23 +30,23 @@
    },
    {
     "teryt": "08",
-    "liczba": 8
+    "liczba": 9
    },
    {
     "teryt": "10",
-    "liczba": 38
+    "liczba": 40
    },
    {
     "teryt": "12",
-    "liczba": 35
+    "liczba": 36
    },
    {
     "teryt": "14",
-    "liczba": 71
+    "liczba": 74
    },
    {
     "teryt": "16",
-    "liczba": 12
+    "liczba": 14
    },
    {
     "teryt": "18",
@@ -54,31 +54,31 @@
    },
    {
     "teryt": "20",
-    "liczba": 9
+    "liczba": 12
    },
    {
     "teryt": "22",
-    "liczba": 26
+    "liczba": 27
    },
    {
     "teryt": "24",
-    "liczba": 53
+    "liczba": 59
    },
    {
     "teryt": "26",
-    "liczba": 4
+    "liczba": 5
    },
    {
     "teryt": "28",
-    "liczba": 16
+    "liczba": 18
    },
    {
     "teryt": "30",
-    "liczba": 43
+    "liczba": 48
    },
    {
     "teryt": "32",
-    "liczba": 13
+    "liczba": 14
    }
   ],
   "bezWojewodztwa": 0,
@@ -113,13 +113,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 376
+    "liczba": 408
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 416
+    "liczba": 448
    },
    {
     "nazwa": "Inne / brak danych",
@@ -129,7 +129,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 389
+    "liczba": 421
    },
    {
     "nazwa": "2,0 l",
@@ -143,7 +143,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 368
+    "liczba": 400
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
@@ -161,7 +161,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 387
+    "liczba": 419
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -176,7 +176,7 @@
     "liczba": 4
    }
   ],
-  "noweOdPaczki": 418,
+  "noweOdPaczki": 450,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -202,7 +202,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 390
+    "liczba": 422
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -539,7 +539,7 @@
     "liczba": 89
    }
   ],
-  "miejsce": 1039,
+  "miejsce": 1014,
   "miejsceWMarce": 27,
   "modeliWMarce": 33,
   "sredniRocznik": 2025.6
@@ -555,6 +555,11 @@
  "adres": "/marki/kia/seltos/",
  "konkurenci": [
   {
+   "slug": "baic-beijing-3",
+   "nazwa": "BAIC Beijing 3",
+   "adres": "/marki/baic/beijing-3/"
+  },
+  {
    "slug": "baic-x55",
    "nazwa": "BAIC X55",
    "adres": "/marki/baic/x55/"
@@ -563,11 +568,6 @@
    "slug": "cupra-leon",
    "nazwa": "Cupra Leon",
    "adres": "/marki/cupra/leon/"
-  },
-  {
-   "slug": "baic-beijing-3",
-   "nazwa": "BAIC Beijing 3",
-   "adres": "/marki/baic/beijing-3/"
   },
   {
    "slug": "cupra-formentor",

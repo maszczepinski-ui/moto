@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Cascada – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 392 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CASCADA).",
-  "liczbaWPolsce": 392,
-  "aktywne": 392,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Cascada – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 394 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CASCADA).",
+  "liczbaWPolsce": 394,
+  "aktywne": 394,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -21,7 +21,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 14
+    "liczba": 15
    },
    {
     "teryt": "06",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 39
+    "liczba": 40
    },
    {
     "teryt": "12",
@@ -88,7 +88,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 94
+    "liczba": 96
    },
    {
     "rok": 2015,
@@ -114,7 +114,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 237
+    "liczba": 239
    },
    {
     "nazwa": "Diesel",
@@ -136,7 +136,7 @@
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 102
+    "liczba": 104
    },
    {
     "nazwa": "Inne / brak danych",
@@ -146,7 +146,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 230
+    "liczba": 232
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -156,14 +156,14 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 386
+    "liczba": 387
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 6
+    "liczba": 7
    }
   ],
-  "noweOdPaczki": 392,
+  "noweOdPaczki": 394,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -197,7 +197,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 102
+    "liczba": 104
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -565,14 +565,14 @@
    "adres": "/marki/toyota/corolla/"
   },
   {
-   "slug": "kia-ceed",
-   "nazwa": "Kia Ceed",
-   "adres": "/marki/kia/ceed/"
-  },
-  {
    "slug": "skoda-octavia",
    "nazwa": "Skoda Octavia",
    "adres": "/marki/skoda/octavia/"
+  },
+  {
+   "slug": "kia-ceed",
+   "nazwa": "Kia Ceed",
+   "adres": "/marki/kia/ceed/"
   }
  ]
 }

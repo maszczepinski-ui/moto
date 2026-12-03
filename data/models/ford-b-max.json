@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford B-Max – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 602 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: B-MAX).",
-  "liczbaWPolsce": 9426,
-  "aktywne": 6951,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford B-Max – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 614 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: B-MAX).",
+  "liczbaWPolsce": 9438,
+  "aktywne": 6963,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 698
+    "liczba": 699
    },
    {
     "teryt": "04",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 364
+    "liczba": 365
    },
    {
     "teryt": "08",
@@ -51,11 +51,11 @@
    },
    {
     "teryt": "18",
-    "liczba": 408
+    "liczba": 409
    },
    {
     "teryt": "20",
-    "liczba": 195
+    "liczba": 196
    },
    {
     "teryt": "22",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 1607
+    "liczba": 1611
    },
    {
     "teryt": "26",
@@ -71,15 +71,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 214
+    "liczba": 215
    },
    {
     "teryt": "30",
-    "liczba": 1396
+    "liczba": 1398
    },
    {
     "teryt": "32",
-    "liczba": 358
+    "liczba": 359
    }
   ],
   "bezWojewodztwa": 24,
@@ -90,11 +90,11 @@
    },
    {
     "rok": 2013,
-    "liczba": 2822
+    "liczba": 2829
    },
    {
     "rok": 2014,
-    "liczba": 1757
+    "liczba": 1760
    },
    {
     "rok": 2015,
@@ -102,21 +102,21 @@
    },
    {
     "rok": 2016,
-    "liczba": 1355
+    "liczba": 1356
    },
    {
     "rok": 2017,
-    "liczba": 875
+    "liczba": 876
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 7421
+    "liczba": 7431
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1792
+    "liczba": 1794
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -130,19 +130,19 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 6052
+    "liczba": 6060
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 1683
+    "liczba": 1685
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 942
+    "liczba": 943
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 737
+    "liczba": 738
    },
    {
     "nazwa": "Inne / brak danych",
@@ -152,7 +152,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4821
+    "liczba": 4833
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -170,26 +170,26 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 7118
+    "liczba": 7127
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1456
+    "liczba": 1457
    },
    {
     "nazwa": "Kombi",
-    "liczba": 442
+    "liczba": 443
    },
    {
     "nazwa": "Van",
-    "liczba": 365
+    "liczba": 366
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 45
    }
   ],
-  "noweOdPaczki": 5602,
+  "noweOdPaczki": 5614,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -223,7 +223,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 793
+    "liczba": 805
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -560,7 +560,7 @@
     "liczba": 89
    }
   ],
-  "miejsce": 332,
+  "miejsce": 333,
   "miejsceWMarce": 23,
   "modeliWMarce": 47,
   "sredniRocznik": 2014.2
@@ -591,14 +591,14 @@
    "adres": "/marki/fiat/500l/"
   },
   {
-   "slug": "nissan-juke",
-   "nazwa": "Nissan Juke",
-   "adres": "/marki/nissan/juke/"
-  },
-  {
    "slug": "fiat-qubo",
    "nazwa": "Fiat Qubo",
    "adres": "/marki/fiat/qubo/"
+  },
+  {
+   "slug": "nissan-juke",
+   "nazwa": "Nissan Juke",
+   "adres": "/marki/nissan/juke/"
   }
  ]
 }

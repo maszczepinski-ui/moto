@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW iX3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 918 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX3, IX3 50 XDRIVE, IX3 40).",
-  "liczbaWPolsce": 918,
-  "aktywne": 918,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW iX3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 933 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX3, IX3 50 XDRIVE, IX3 40).",
+  "liczbaWPolsce": 933,
+  "aktywne": 933,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -21,11 +21,11 @@
    },
    {
     "teryt": "04",
-    "liczba": 33
+    "liczba": 34
    },
    {
     "teryt": "06",
-    "liczba": 24
+    "liczba": 25
    },
    {
     "teryt": "08",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 72
+    "liczba": 73
    },
    {
     "teryt": "14",
-    "liczba": 296
+    "liczba": 302
    },
    {
     "teryt": "16",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 92
+    "liczba": 93
    },
    {
     "teryt": "26",
@@ -69,15 +69,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 12
+    "liczba": 13
    },
    {
     "teryt": "30",
-    "liczba": 93
+    "liczba": 96
    },
    {
     "teryt": "32",
-    "liczba": 37
+    "liczba": 38
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,7 +88,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 215
+    "liczba": 216
    },
    {
     "rok": 2022,
@@ -96,7 +96,7 @@
    },
    {
     "rok": 2023,
-    "liczba": 157
+    "liczba": 158
    },
    {
     "rok": 2024,
@@ -108,25 +108,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 292
+    "liczba": 305
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 918
+    "liczba": 933
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 918
+    "liczba": 933
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 614
+    "liczba": 627
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -134,7 +134,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 46
+    "liczba": 48
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -144,16 +144,16 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 907
+    "liczba": 922
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 11
    }
   ],
-  "noweOdPaczki": 918,
+  "noweOdPaczki": 933,
   "hybrydy": 0,
-  "elektryczne": 918,
+  "elektryczne": 933,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -177,7 +177,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 315
+    "liczba": 330
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -514,10 +514,10 @@
     "liczba": 37
    }
   ],
-  "miejsce": 812,
+  "miejsce": 811,
   "miejsceWMarce": 31,
   "modeliWMarce": 43,
-  "sredniRocznik": 2023.3
+  "sredniRocznik": 2023.4
  },
  "youtubeId": "",
  "zrodla": [
@@ -540,11 +540,6 @@
    "adres": "/marki/skoda/enyaq/"
   },
   {
-   "slug": "volkswagen-id-3",
-   "nazwa": "Volkswagen ID.3",
-   "adres": "/marki/volkswagen/id-3/"
-  },
-  {
    "slug": "audi-q4",
    "nazwa": "Audi Q4",
    "adres": "/marki/audi/q4/"
@@ -553,6 +548,11 @@
    "slug": "mercedes-benz-eqb",
    "nazwa": "Mercedes-Benz EQB",
    "adres": "/marki/mercedes-benz/eqb/"
+  },
+  {
+   "slug": "volkswagen-id-3",
+   "nazwa": "Volkswagen ID.3",
+   "adres": "/marki/volkswagen/id-3/"
   }
  ]
 }

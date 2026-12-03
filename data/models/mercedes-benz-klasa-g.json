@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa G – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 207 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: G 500, G 450 D, G 400 D, G 63 AMG, G 580).",
-  "liczbaWPolsce": 2999,
-  "aktywne": 2553,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa G – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 219 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: G 500, G 450 D, G 400 D, G 63 AMG, G 580).",
+  "liczbaWPolsce": 3011,
+  "aktywne": 2565,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 244
+    "liczba": 245
    },
    {
     "teryt": "04",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 661
+    "liczba": 665
    },
    {
     "teryt": "16",
@@ -51,7 +51,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 100
+    "liczba": 101
    },
    {
     "teryt": "20",
@@ -59,7 +59,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 241
+    "liczba": 243
    },
    {
     "teryt": "24",
@@ -67,7 +67,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 50
+    "liczba": 51
    },
    {
     "teryt": "28",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 472
+    "liczba": 475
    },
    {
     "teryt": "32",
@@ -114,7 +114,7 @@
    },
    {
     "rok": 1987,
-    "liczba": 22
+    "liczba": 23
    },
    {
     "rok": 1988,
@@ -174,7 +174,7 @@
    },
    {
     "rok": 2002,
-    "liczba": 110
+    "liczba": 112
    },
    {
     "rok": 2003,
@@ -234,7 +234,7 @@
    },
    {
     "rok": 2017,
-    "liczba": 86
+    "liczba": 87
    },
    {
     "rok": 2018,
@@ -250,7 +250,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 136
+    "liczba": 137
    },
    {
     "rok": 2022,
@@ -262,33 +262,33 @@
    },
    {
     "rok": 2024,
-    "liczba": 144
+    "liczba": 145
    },
    {
     "rok": 2025,
-    "liczba": 266
+    "liczba": 267
    },
    {
     "rok": 2026,
-    "liczba": 164
+    "liczba": 169
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1339
+    "liczba": 1344
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1214
+    "liczba": 1215
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 213
+    "liczba": 218
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 147
+    "liczba": 148
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -302,15 +302,15 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 847
+    "liczba": 853
    },
    {
     "nazwa": "4,0 l",
-    "liczba": 454
+    "liczba": 455
    },
    {
     "nazwa": "5,5 l",
-    "liczba": 381
+    "liczba": 382
    },
    {
     "nazwa": "2,9 l",
@@ -318,7 +318,7 @@
    },
    {
     "nazwa": "5,0 l",
-    "liczba": 288
+    "liczba": 289
    },
    {
     "nazwa": "5,4 l",
@@ -330,17 +330,17 @@
    },
    {
     "nazwa": "3,2 l",
-    "liczba": 62
+    "liczba": 63
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 365
+    "liczba": 367
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1166
+    "liczba": 1173
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -348,7 +348,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 786
+    "liczba": 791
    },
    {
     "nazwa": "Inne / brak danych",
@@ -358,7 +358,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 1901
+    "liczba": 1909
    },
    {
     "nazwa": "Terenowy",
@@ -366,7 +366,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 322
+    "liczba": 325
    },
    {
     "nazwa": "Hatchback",
@@ -382,12 +382,12 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 108
+    "liczba": 109
    }
   ],
-  "noweOdPaczki": 2207,
-  "hybrydy": 234,
-  "elektryczne": 147,
+  "noweOdPaczki": 2219,
+  "hybrydy": 239,
+  "elektryczne": 148,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -419,7 +419,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 427
+    "liczba": 439
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -759,7 +759,7 @@
   "miejsce": 534,
   "miejsceWMarce": 27,
   "modeliWMarce": 58,
-  "sredniRocznik": 2011.6
+  "sredniRocznik": 2011.7
  },
  "youtubeId": "",
  "zrodla": [

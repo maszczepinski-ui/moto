@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Qubo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 106 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: QUBO, QUBO L).",
-  "liczbaWPolsce": 2790,
-  "aktywne": 1917,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Qubo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 117 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: QUBO, QUBO L).",
+  "liczbaWPolsce": 2801,
+  "aktywne": 1928,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -23,7 +23,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 109
+    "liczba": 110
    },
    {
     "teryt": "06",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 345
+    "liczba": 347
    },
    {
     "teryt": "16",
@@ -51,7 +51,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 188
+    "liczba": 190
    },
    {
     "teryt": "20",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 494
+    "liczba": 498
    },
    {
     "teryt": "26",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 321
+    "liczba": 323
    },
    {
     "teryt": "32",
@@ -98,7 +98,7 @@
    },
    {
     "rok": 2011,
-    "liczba": 382
+    "liczba": 384
    },
    {
     "rok": 2012,
@@ -110,7 +110,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 225
+    "liczba": 226
    },
    {
     "rok": 2015,
@@ -158,17 +158,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 114
+    "liczba": 122
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1288
+    "liczba": 1289
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1067
+    "liczba": 1077
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -178,15 +178,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 1718
+    "liczba": 1719
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 955
+    "liczba": 957
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 114
+    "liczba": 122
    },
    {
     "nazwa": "Inne / brak danych",
@@ -196,7 +196,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1167
+    "liczba": 1175
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -204,7 +204,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 794
+    "liczba": 797
    },
    {
     "nazwa": "Inne / brak danych",
@@ -214,11 +214,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 2385
+    "liczba": 2395
    },
    {
     "nazwa": "Kombi",
-    "liczba": 180
+    "liczba": 181
    },
    {
     "nazwa": "Van",
@@ -233,7 +233,7 @@
     "liczba": 31
    }
   ],
-  "noweOdPaczki": 1106,
+  "noweOdPaczki": 1117,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -267,7 +267,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 245
+    "liczba": 256
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -604,10 +604,10 @@
     "liczba": 54
    }
   ],
-  "miejsce": 548,
+  "miejsce": 547,
   "miejsceWMarce": 33,
   "modeliWMarce": 61,
-  "sredniRocznik": 2013.7
+  "sredniRocznik": 2013.8
  },
  "youtubeId": "",
  "zrodla": [
@@ -620,24 +620,24 @@
  "adres": "/marki/fiat/qubo/",
  "konkurenci": [
   {
-   "slug": "hyundai-ix20",
-   "nazwa": "Hyundai ix20",
-   "adres": "/marki/hyundai/ix20/"
-  },
-  {
    "slug": "nissan-pulsar",
    "nazwa": "Nissan Pulsar",
    "adres": "/marki/nissan/pulsar/"
   },
   {
-   "slug": "kia-venga",
-   "nazwa": "Kia Venga",
-   "adres": "/marki/kia/venga/"
+   "slug": "hyundai-ix20",
+   "nazwa": "Hyundai ix20",
+   "adres": "/marki/hyundai/ix20/"
   },
   {
    "slug": "nissan-qashqai",
    "nazwa": "Nissan Qashqai",
    "adres": "/marki/nissan/qashqai/"
+  },
+  {
+   "slug": "kia-venga",
+   "nazwa": "Kia Venga",
+   "adres": "/marki/kia/venga/"
   },
   {
    "slug": "nissan-juke",

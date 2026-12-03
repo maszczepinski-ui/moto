@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Master – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 433 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MASTER, MASTER 2.8 DTI, MASTER 2.5 D, MASTER 2.5 DCI, MASTER E-TECH).",
-  "liczbaWPolsce": 3348,
-  "aktywne": 2284,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Master – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 438 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MASTER, MASTER 2.8 DTI, MASTER 2.5 D, MASTER 2.5 DCI, MASTER E-TECH).",
+  "liczbaWPolsce": 3353,
+  "aktywne": 2289,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,19 +26,19 @@
    },
    {
     "teryt": "06",
-    "liczba": 305
+    "liczba": 306
    },
    {
     "teryt": "08",
-    "liczba": 77
+    "liczba": 78
    },
    {
     "teryt": "10",
-    "liczba": 191
+    "liczba": 192
    },
    {
     "teryt": "12",
-    "liczba": 296
+    "liczba": 298
    },
    {
     "teryt": "14",
@@ -149,7 +149,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 92
+    "liczba": 93
    },
    {
     "rok": 2015,
@@ -161,7 +161,7 @@
    },
    {
     "rok": 2017,
-    "liczba": 72
+    "liczba": 73
    },
    {
     "rok": 2018,
@@ -173,7 +173,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 115
+    "liczba": 116
    },
    {
     "rok": 2021,
@@ -197,13 +197,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 103
+    "liczba": 105
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 3311
+    "liczba": 3316
    },
    {
     "nazwa": "Inne / brak danych",
@@ -213,7 +213,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,3 l",
-    "liczba": 1343
+    "liczba": 1346
    },
    {
     "nazwa": "2,5 l",
@@ -229,7 +229,7 @@
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 212
+    "liczba": 214
    },
    {
     "nazwa": "1,9 l",
@@ -247,7 +247,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1411
+    "liczba": 1414
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -255,7 +255,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 527
+    "liczba": 529
    },
    {
     "nazwa": "Inne / brak danych",
@@ -265,11 +265,11 @@
   "nadwozia": [
    {
     "nazwa": "Van",
-    "liczba": 1643
+    "liczba": 1644
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1060
+    "liczba": 1064
    },
    {
     "nazwa": "Furgon",
@@ -284,7 +284,7 @@
     "liczba": 169
    }
   ],
-  "noweOdPaczki": 1433,
+  "noweOdPaczki": 1438,
   "hybrydy": 0,
   "elektryczne": 7,
   "pierwszeRejestracje": [
@@ -318,7 +318,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 197
+    "liczba": 202
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -681,14 +681,14 @@
    "adres": "/marki/ford/transit/"
   },
   {
-   "slug": "opel-vivaro",
-   "nazwa": "Opel Vivaro",
-   "adres": "/marki/opel/vivaro/"
-  },
-  {
    "slug": "mercedes-benz-vito",
    "nazwa": "Mercedes-Benz Vito",
    "adres": "/marki/mercedes-benz/vito/"
+  },
+  {
+   "slug": "opel-vivaro",
+   "nazwa": "Opel Vivaro",
+   "adres": "/marki/opel/vivaro/"
   },
   {
    "slug": "mercedes-benz-viano",

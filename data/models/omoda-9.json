@@ -10,22 +10,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 9 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 426 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA 9, OMODA 9 PHEV).",
-  "liczbaWPolsce": 5426,
-  "aktywne": 5426,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 9 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 530 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA 9, OMODA 9 PHEV).",
+  "liczbaWPolsce": 5530,
+  "aktywne": 5530,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 439
+    "liczba": 448
    },
    {
     "teryt": "04",
-    "liczba": 275
+    "liczba": 281
    },
    {
     "teryt": "06",
-    "liczba": 180
+    "liczba": 181
    },
    {
     "teryt": "08",
@@ -33,23 +33,23 @@
    },
    {
     "teryt": "10",
-    "liczba": 350
+    "liczba": 355
    },
    {
     "teryt": "12",
-    "liczba": 411
+    "liczba": 413
    },
    {
     "teryt": "14",
-    "liczba": 960
+    "liczba": 984
    },
    {
     "teryt": "16",
-    "liczba": 126
+    "liczba": 127
    },
    {
     "teryt": "18",
-    "liczba": 188
+    "liczba": 189
    },
    {
     "teryt": "20",
@@ -57,60 +57,60 @@
    },
    {
     "teryt": "22",
-    "liczba": 535
+    "liczba": 559
    },
    {
     "teryt": "24",
-    "liczba": 743
+    "liczba": 759
    },
    {
     "teryt": "26",
-    "liczba": 86
+    "liczba": 89
    },
    {
     "teryt": "28",
-    "liczba": 147
+    "liczba": 149
    },
    {
     "teryt": "30",
-    "liczba": 488
+    "liczba": 497
    },
    {
     "teryt": "32",
-    "liczba": 219
+    "liczba": 220
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 4640
+    "liczba": 4641
    },
    {
     "rok": 2026,
-    "liczba": 785
+    "liczba": 888
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 5382
+    "liczba": 5484
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 44
+    "liczba": 46
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 5426
+    "liczba": 5530
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 4727
+    "liczba": 4831
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -128,11 +128,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 5426
+    "liczba": 5530
    }
   ],
-  "noweOdPaczki": 5426,
-  "hybrydy": 5382,
+  "noweOdPaczki": 5530,
+  "hybrydy": 5484,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -141,7 +141,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 3447
+    "liczba": 3551
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -478,10 +478,10 @@
     "liczba": 284
    }
   ],
-  "miejsce": 427,
+  "miejsce": 422,
   "miejsceWMarce": 2,
   "modeliWMarce": 3,
-  "sredniRocznik": 2025.1
+  "sredniRocznik": 2025.2
  },
  "youtubeId": "",
  "zrodla": [
@@ -504,14 +504,14 @@
    "adres": "/marki/toyota/yaris-cross/"
   },
   {
-   "slug": "chery-tiggo-8",
-   "nazwa": "Chery Tiggo 8",
-   "adres": "/marki/chery/tiggo-8/"
-  },
-  {
    "slug": "chery-tiggo-9",
    "nazwa": "Chery Tiggo 9",
    "adres": "/marki/chery/tiggo-9/"
+  },
+  {
+   "slug": "chery-tiggo-8",
+   "nazwa": "Chery Tiggo 8",
+   "adres": "/marki/chery/tiggo-8/"
   },
   {
    "slug": "jaecoo-8",

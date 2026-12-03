@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Honda ZR-V – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 109 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ZR-V).",
-  "liczbaWPolsce": 2109,
-  "aktywne": 2109,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Honda ZR-V – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 119 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ZR-V).",
+  "liczbaWPolsce": 2119,
+  "aktywne": 2119,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 204
+    "liczba": 206
    },
    {
     "teryt": "14",
-    "liczba": 520
+    "liczba": 525
    },
    {
     "teryt": "16",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 145
+    "liczba": 146
    },
    {
     "teryt": "20",
@@ -73,11 +73,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 155
+    "liczba": 156
    },
    {
     "teryt": "32",
-    "liczba": 78
+    "liczba": 79
    }
   ],
   "bezWojewodztwa": 0,
@@ -96,13 +96,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 191
+    "liczba": 201
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 2075
+    "liczba": 2085
    },
    {
     "nazwa": "Benzyna",
@@ -116,13 +116,13 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 2109
+    "liczba": 2119
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1806
+    "liczba": 1815
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -134,21 +134,21 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 29
+    "liczba": 30
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 2102
+    "liczba": 2112
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 7
    }
   ],
-  "noweOdPaczki": 2109,
-  "hybrydy": 2075,
+  "noweOdPaczki": 2119,
+  "hybrydy": 2085,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -165,7 +165,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 541
+    "liczba": 551
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -502,10 +502,10 @@
     "liczba": 92
    }
   ],
-  "miejsce": 613,
+  "miejsce": 611,
   "miejsceWMarce": 11,
   "modeliWMarce": 21,
-  "sredniRocznik": 2024.1
+  "sredniRocznik": 2024.2
  },
  "youtubeId": "",
  "zrodla": [
@@ -528,6 +528,11 @@
    "adres": "/marki/lexus/nx/"
   },
   {
+   "slug": "chery-tiggo-8",
+   "nazwa": "Chery Tiggo 8",
+   "adres": "/marki/chery/tiggo-8/"
+  },
+  {
    "slug": "lexus-ux",
    "nazwa": "Lexus UX",
    "adres": "/marki/lexus/ux/"
@@ -536,11 +541,6 @@
    "slug": "omoda-9",
    "nazwa": "Omoda 9",
    "adres": "/marki/omoda/9/"
-  },
-  {
-   "slug": "chery-tiggo-8",
-   "nazwa": "Chery Tiggo 8",
-   "adres": "/marki/chery/tiggo-8/"
   }
  ]
 }

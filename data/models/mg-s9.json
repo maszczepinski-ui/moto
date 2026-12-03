@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG S9 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 635 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG S9 PHEV, S9 PHEV).",
-  "liczbaWPolsce": 635,
-  "aktywne": 635,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG S9 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 672 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG S9 PHEV, S9 PHEV).",
+  "liczbaWPolsce": 672,
+  "aktywne": 672,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 39
+    "liczba": 41
    },
    {
     "teryt": "04",
-    "liczba": 41
+    "liczba": 43
    },
    {
     "teryt": "06",
@@ -29,11 +29,11 @@
    },
    {
     "teryt": "08",
-    "liczba": 18
+    "liczba": 20
    },
    {
     "teryt": "10",
-    "liczba": 22
+    "liczba": 23
    },
    {
     "teryt": "12",
@@ -41,43 +41,43 @@
    },
    {
     "teryt": "14",
-    "liczba": 117
+    "liczba": 123
    },
    {
     "teryt": "16",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "teryt": "18",
-    "liczba": 22
+    "liczba": 23
    },
    {
     "teryt": "20",
-    "liczba": 20
+    "liczba": 22
    },
    {
     "teryt": "22",
-    "liczba": 58
+    "liczba": 62
    },
    {
     "teryt": "24",
-    "liczba": 82
+    "liczba": 87
    },
    {
     "teryt": "26",
-    "liczba": 5
+    "liczba": 6
    },
    {
     "teryt": "28",
-    "liczba": 51
-   },
-   {
-    "teryt": "30",
     "liczba": 52
    },
    {
+    "teryt": "30",
+    "liczba": 59
+   },
+   {
     "teryt": "32",
-    "liczba": 48
+    "liczba": 50
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,25 +88,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 622
+    "liczba": 659
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 635
+    "liczba": 672
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 635
+    "liczba": 672
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 629
+    "liczba": 666
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -116,16 +116,16 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 635
+    "liczba": 672
    }
   ],
-  "noweOdPaczki": 635,
-  "hybrydy": 635,
+  "noweOdPaczki": 672,
+  "hybrydy": 672,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
     "rok": 2026,
-    "liczba": 635
+    "liczba": 672
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -462,7 +462,7 @@
     "liczba": 122
    }
   ],
-  "miejsce": 907,
+  "miejsce": 891,
   "miejsceWMarce": 5,
   "modeliWMarce": 8,
   "sredniRocznik": 2026.0
@@ -483,6 +483,11 @@
    "adres": "/marki/chery/tiggo-7/"
   },
   {
+   "slug": "geely-starray",
+   "nazwa": "Geely Starray",
+   "adres": "/marki/geely/starray/"
+  },
+  {
    "slug": "dacia-bigster",
    "nazwa": "Dacia Bigster",
    "adres": "/marki/dacia/bigster/"
@@ -491,11 +496,6 @@
    "slug": "chery-tiggo-4",
    "nazwa": "Chery Tiggo 4",
    "adres": "/marki/chery/tiggo-4/"
-  },
-  {
-   "slug": "geely-starray",
-   "nazwa": "Geely Starray",
-   "adres": "/marki/geely/starray/"
   },
   {
    "slug": "jaecoo-7",

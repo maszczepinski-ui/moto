@@ -5,19 +5,20 @@
  "generacja": "",
  "lataProdukcji": "2016–2022",
  "nadwozia": [
-  "hatchback"
+  "hatchback",
+  "sedan"
  ],
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai Ioniq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 379 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IONIQ).",
-  "liczbaWPolsce": 1692,
-  "aktywne": 1666,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai Ioniq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 384 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IONIQ).",
+  "liczbaWPolsce": 1697,
+  "aktywne": 1671,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 137
+    "liczba": 138
    },
    {
     "teryt": "04",
@@ -25,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 106
+    "liczba": 107
    },
    {
     "teryt": "08",
@@ -37,7 +38,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 159
+    "liczba": 160
    },
    {
     "teryt": "14",
@@ -73,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 200
+    "liczba": 202
    },
    {
     "teryt": "32",
@@ -84,11 +85,11 @@
   "roczniki": [
    {
     "rok": 2016,
-    "liczba": 157
+    "liczba": 158
    },
    {
     "rok": 2017,
-    "liczba": 367
+    "liczba": 368
    },
    {
     "rok": 2018,
@@ -96,7 +97,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 273
+    "liczba": 274
    },
    {
     "rok": 2020,
@@ -104,7 +105,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 148
+    "liczba": 149
    },
    {
     "rok": 2022,
@@ -116,17 +117,17 @@
    },
    {
     "rok": 2024,
-    "liczba": 6
+    "liczba": 7
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1117
+    "liczba": 1119
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 308
+    "liczba": 310
    },
    {
     "nazwa": "Benzyna",
@@ -138,23 +139,23 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1
+    "liczba": 2
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 1384
+    "liczba": 1386
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 308
+    "liczba": 311
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 868
+    "liczba": 873
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -172,11 +173,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1604
+    "liczba": 1607
    },
    {
     "nazwa": "Sedan",
-    "liczba": 50
+    "liczba": 51
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -184,12 +185,12 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 14
+    "liczba": 15
    }
   ],
-  "noweOdPaczki": 1379,
-  "hybrydy": 1112,
-  "elektryczne": 305,
+  "noweOdPaczki": 1384,
+  "hybrydy": 1114,
+  "elektryczne": 307,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -221,7 +222,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 273
+    "liczba": 278
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -558,7 +559,7 @@
     "liczba": 27
    }
   ],
-  "miejsce": 668,
+  "miejsce": 670,
   "miejsceWMarce": 23,
   "modeliWMarce": 36,
   "sredniRocznik": 2018.5
@@ -574,14 +575,14 @@
  "adres": "/marki/hyundai/ioniq/",
  "konkurenci": [
   {
-   "slug": "kia-proceed",
-   "nazwa": "Kia ProCeed",
-   "adres": "/marki/kia/proceed/"
-  },
-  {
    "slug": "ds-4",
    "nazwa": "DS 4",
    "adres": "/marki/ds/4/"
+  },
+  {
+   "slug": "kia-proceed",
+   "nazwa": "Kia ProCeed",
+   "adres": "/marki/kia/proceed/"
   },
   {
    "slug": "suzuki-vitara",

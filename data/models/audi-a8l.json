@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi A8L – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 375 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: A8L, A8L QUATTRO, A8L 4.2 QUATTRO).",
-  "liczbaWPolsce": 871,
-  "aktywne": 665,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi A8L – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 376 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: A8L, A8L QUATTRO, A8L 4.2 QUATTRO).",
+  "liczbaWPolsce": 872,
+  "aktywne": 666,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -69,7 +69,7 @@
    },
    {
     "teryt": "28",
-    "liczba": 29
+    "liczba": 30
    },
    {
     "teryt": "30",
@@ -156,7 +156,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 85
+    "liczba": 86
    },
    {
     "rok": 2015,
@@ -202,7 +202,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 308
+    "liczba": 309
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -236,7 +236,7 @@
    },
    {
     "nazwa": "4,0 l",
-    "liczba": 66
+    "liczba": 67
    },
    {
     "nazwa": "6,3 l",
@@ -254,7 +254,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 434
+    "liczba": 435
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -272,7 +272,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 839
+    "liczba": 840
    },
    {
     "nazwa": "Hatchback",
@@ -283,7 +283,7 @@
     "liczba": 20
    }
   ],
-  "noweOdPaczki": 375,
+  "noweOdPaczki": 376,
   "hybrydy": 45,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -317,7 +317,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 35
+    "liczba": 36
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -685,14 +685,14 @@
    "adres": "/marki/bmw/seria-8/"
   },
   {
-   "slug": "mercedes-benz-klasa-g",
-   "nazwa": "Mercedes-Benz Klasa G",
-   "adres": "/marki/mercedes-benz/klasa-g/"
-  },
-  {
    "slug": "jeep-grand-cherokee",
    "nazwa": "Jeep Grand Cherokee",
    "adres": "/marki/jeep/grand-cherokee/"
+  },
+  {
+   "slug": "mercedes-benz-klasa-g",
+   "nazwa": "Mercedes-Benz Klasa G",
+   "adres": "/marki/mercedes-benz/klasa-g/"
   }
  ]
 }

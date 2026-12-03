@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cupra Terramar – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 618 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TERRAMAR, TERRAMAR E-HYBRID).",
-  "liczbaWPolsce": 5618,
-  "aktywne": 5618,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cupra Terramar – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 699 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TERRAMAR, TERRAMAR E-HYBRID).",
+  "liczbaWPolsce": 5699,
+  "aktywne": 5699,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 422
+    "liczba": 427
    },
    {
     "teryt": "04",
-    "liczba": 246
+    "liczba": 249
    },
    {
     "teryt": "06",
@@ -29,27 +29,27 @@
    },
    {
     "teryt": "08",
-    "liczba": 128
+    "liczba": 129
    },
    {
     "teryt": "10",
-    "liczba": 268
+    "liczba": 275
    },
    {
     "teryt": "12",
-    "liczba": 536
+    "liczba": 545
    },
    {
     "teryt": "14",
-    "liczba": 1215
+    "liczba": 1235
    },
    {
     "teryt": "16",
-    "liczba": 120
+    "liczba": 123
    },
    {
     "teryt": "18",
-    "liczba": 183
+    "liczba": 188
    },
    {
     "teryt": "20",
@@ -57,11 +57,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 600
+    "liczba": 606
    },
    {
     "teryt": "24",
-    "liczba": 579
+    "liczba": 589
    },
    {
     "teryt": "26",
@@ -73,11 +73,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 587
+    "liczba": 594
    },
    {
     "teryt": "32",
-    "liczba": 210
+    "liczba": 215
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,37 +88,37 @@
    },
    {
     "rok": 2025,
-    "liczba": 3097
+    "liczba": 3107
    },
    {
     "rok": 2026,
-    "liczba": 1757
+    "liczba": 1828
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 4244
+    "liczba": 4311
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1374
+    "liczba": 1388
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 3284
+    "liczba": 3339
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 2334
+    "liczba": 2360
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 4725
+    "liczba": 4789
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -126,25 +126,25 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 238
+    "liczba": 250
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 121
+    "liczba": 126
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 5597
+    "liczba": 5678
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 21
    }
   ],
-  "noweOdPaczki": 5618,
-  "hybrydy": 1373,
+  "noweOdPaczki": 5699,
+  "hybrydy": 1387,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -157,7 +157,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2452
+    "liczba": 2533
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -494,7 +494,7 @@
     "liczba": 239
    }
   ],
-  "miejsce": 420,
+  "miejsce": 417,
   "miejsceWMarce": 3,
   "modeliWMarce": 6,
   "sredniRocznik": 2025.2
@@ -520,6 +520,11 @@
    "adres": "/marki/jetour/t2/"
   },
   {
+   "slug": "baic-beijing-3",
+   "nazwa": "BAIC Beijing 3",
+   "adres": "/marki/baic/beijing-3/"
+  },
+  {
    "slug": "baic-x55",
    "nazwa": "BAIC X55",
    "adres": "/marki/baic/x55/"
@@ -528,11 +533,6 @@
    "slug": "suzuki-swace",
    "nazwa": "Suzuki Swace",
    "adres": "/marki/suzuki/swace/"
-  },
-  {
-   "slug": "baic-beijing-3",
-   "nazwa": "BAIC Beijing 3",
-   "adres": "/marki/baic/beijing-3/"
   }
  ]
 }

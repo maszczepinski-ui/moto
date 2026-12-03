@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Porsche Cayman – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 400 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CAYMAN, CAYMAN S, CAYMAN GT4, CAYMAN GTS).",
-  "liczbaWPolsce": 400,
-  "aktywne": 400,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Porsche Cayman – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 401 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CAYMAN, CAYMAN S, CAYMAN GT4, CAYMAN GTS).",
+  "liczbaWPolsce": 401,
+  "aktywne": 401,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -31,7 +31,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "teryt": "10",
@@ -166,13 +166,13 @@
    },
    {
     "rok": 2025,
-    "liczba": 1
+    "liczba": 2
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 400
+    "liczba": 401
    }
   ],
   "pojemnosci": [
@@ -186,7 +186,7 @@
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 67
+    "liczba": 68
    },
    {
     "nazwa": "2,9 l",
@@ -212,7 +212,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 264
+    "liczba": 265
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -226,26 +226,18 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 14
+    "liczba": 15
    },
    {
     "nazwa": "Hatchback",
     "liczba": 13
    },
    {
-    "nazwa": "Sedan",
-    "liczba": 4
-   },
-   {
-    "nazwa": "Kabriolet",
-    "liczba": 4
-   },
-   {
     "nazwa": "Inne / brak danych",
-    "liczba": 11
+    "liczba": 19
    }
   ],
-  "noweOdPaczki": 400,
+  "noweOdPaczki": 401,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -279,7 +271,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 89
+    "liczba": 90
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -652,9 +644,9 @@
    "adres": "/marki/mazda/cx-9/"
   },
   {
-   "slug": "dodge-grand-caravan",
-   "nazwa": "Dodge Grand Caravan",
-   "adres": "/marki/dodge/grand-caravan/"
+   "slug": "bmw-z4",
+   "nazwa": "BMW Z4",
+   "adres": "/marki/bmw/z4/"
   }
  ]
 }

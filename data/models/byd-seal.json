@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Seal – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 672 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD SEAL, SEAL).",
-  "liczbaWPolsce": 672,
-  "aktywne": 672,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Seal – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 685 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD SEAL, SEAL).",
+  "liczbaWPolsce": 685,
+  "aktywne": 685,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 62
+    "liczba": 63
    },
    {
     "teryt": "04",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 47
+    "liczba": 48
    },
    {
     "teryt": "14",
-    "liczba": 186
+    "liczba": 187
    },
    {
     "teryt": "16",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 17
+    "liczba": 18
    },
    {
     "teryt": "20",
@@ -57,27 +57,27 @@
    },
    {
     "teryt": "22",
-    "liczba": 49
+    "liczba": 51
    },
    {
     "teryt": "24",
-    "liczba": 74
+    "liczba": 76
    },
    {
     "teryt": "26",
-    "liczba": 5
+    "liczba": 6
    },
    {
     "teryt": "28",
-    "liczba": 5
+    "liczba": 6
    },
    {
     "teryt": "30",
-    "liczba": 69
+    "liczba": 71
    },
    {
     "teryt": "32",
-    "liczba": 24
+    "liczba": 25
    }
   ],
   "bezWojewodztwa": 0,
@@ -92,17 +92,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 276
+    "liczba": 279
    },
    {
     "rok": 2026,
-    "liczba": 97
+    "liczba": 107
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 656
+    "liczba": 669
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
@@ -120,13 +120,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 656
+    "liczba": 669
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 594
+    "liczba": 605
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -134,7 +134,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 19
+    "liczba": 21
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -144,7 +144,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 657
+    "liczba": 670
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -155,9 +155,9 @@
     "liczba": 6
    }
   ],
-  "noweOdPaczki": 672,
+  "noweOdPaczki": 685,
   "hybrydy": 14,
-  "elektryczne": 656,
+  "elektryczne": 669,
   "pierwszeRejestracje": [
    {
     "rok": 2024,
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 267
+    "liczba": 280
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -506,7 +506,7 @@
     "liczba": 45
    }
   ],
-  "miejsce": 889,
+  "miejsce": 887,
   "miejsceWMarce": 6,
   "modeliWMarce": 8,
   "sredniRocznik": 2024.7
@@ -542,9 +542,9 @@
    "adres": "/marki/leapmotor/b10/"
   },
   {
-   "slug": "hyundai-ioniq5",
-   "nazwa": "Hyundai IONIQ5",
-   "adres": "/marki/hyundai/ioniq5/"
+   "slug": "tesla-model-y",
+   "nazwa": "Tesla Model Y",
+   "adres": "/marki/tesla/model-y/"
   }
  ]
 }

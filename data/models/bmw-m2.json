@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 084 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M2, M240I XDRIVE, M235I XDRIVE, M2 COMPETITION, M240I).",
-  "liczbaWPolsce": 3193,
-  "aktywne": 3175,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 096 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M2, M240I XDRIVE, M235I XDRIVE, M2 COMPETITION, M240I).",
+  "liczbaWPolsce": 3205,
+  "aktywne": 3187,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 156
+    "liczba": 157
    },
    {
     "teryt": "12",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 725
+    "liczba": 726
    },
    {
     "teryt": "16",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 394
+    "liczba": 400
    },
    {
     "teryt": "26",
@@ -70,11 +70,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 57
+    "liczba": 59
    },
    {
     "teryt": "30",
-    "liczba": 327
+    "liczba": 329
    },
    {
     "teryt": "32",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 128
+    "liczba": 129
    },
    {
     "rok": 2016,
@@ -109,7 +109,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 361
+    "liczba": 362
    },
    {
     "rok": 2021,
@@ -129,21 +129,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 496
+    "liczba": 498
    },
    {
     "rok": 2026,
-    "liczba": 195
+    "liczba": 203
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3150
+    "liczba": 3161
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 39
+    "liczba": 40
    },
    {
     "nazwa": "Inne / brak danych",
@@ -153,11 +153,11 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 2536
+    "liczba": 2546
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 651
+    "liczba": 653
    },
    {
     "nazwa": "Inne / brak danych",
@@ -167,7 +167,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1476
+    "liczba": 1484
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -175,21 +175,21 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 647
+    "liczba": 650
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 17
+    "liczba": 18
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 2400
+    "liczba": 2409
    },
    {
     "nazwa": "Sedan",
-    "liczba": 657
+    "liczba": 659
    },
    {
     "nazwa": "Kabriolet",
@@ -197,15 +197,15 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 39
+    "liczba": 40
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 35
    }
   ],
-  "noweOdPaczki": 3084,
-  "hybrydy": 39,
+  "noweOdPaczki": 3096,
+  "hybrydy": 40,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 604
+    "liczba": 616
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -575,7 +575,7 @@
     "liczba": 79
    }
   ],
-  "miejsce": 522,
+  "miejsce": 523,
   "miejsceWMarce": 17,
   "modeliWMarce": 43,
   "sredniRocznik": 2021.5
@@ -611,9 +611,9 @@
    "adres": "/marki/lexus/rx/"
   },
   {
-   "slug": "lexus-es",
-   "nazwa": "Lexus ES",
-   "adres": "/marki/lexus/es/"
+   "slug": "lexus-nx",
+   "nazwa": "Lexus NX",
+   "adres": "/marki/lexus/nx/"
   }
  ]
 }

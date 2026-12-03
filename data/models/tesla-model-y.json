@@ -11,22 +11,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Tesla Model Y – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 11 492 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODEL Y).",
-  "liczbaWPolsce": 11492,
-  "aktywne": 11492,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Tesla Model Y – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 11 585 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODEL Y).",
+  "liczbaWPolsce": 11585,
+  "aktywne": 11585,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 813
+    "liczba": 818
    },
    {
     "teryt": "04",
-    "liczba": 227
+    "liczba": 228
    },
    {
     "teryt": "06",
-    "liczba": 261
+    "liczba": 262
    },
    {
     "teryt": "08",
@@ -34,51 +34,51 @@
    },
    {
     "teryt": "10",
-    "liczba": 383
+    "liczba": 387
    },
    {
     "teryt": "12",
-    "liczba": 978
+    "liczba": 988
    },
    {
     "teryt": "14",
-    "liczba": 4241
+    "liczba": 4256
    },
    {
     "teryt": "16",
-    "liczba": 125
+    "liczba": 126
    },
    {
     "teryt": "18",
-    "liczba": 339
+    "liczba": 345
    },
    {
     "teryt": "20",
-    "liczba": 209
+    "liczba": 211
    },
    {
     "teryt": "22",
-    "liczba": 683
+    "liczba": 686
    },
    {
     "teryt": "24",
-    "liczba": 1490
+    "liczba": 1520
    },
    {
     "teryt": "26",
-    "liczba": 135
+    "liczba": 140
    },
    {
     "teryt": "28",
-    "liczba": 121
+    "liczba": 122
    },
    {
     "teryt": "30",
-    "liczba": 1163
+    "liczba": 1171
    },
    {
     "teryt": "32",
-    "liczba": 225
+    "liczba": 226
    }
   ],
   "bezWojewodztwa": 0,
@@ -93,15 +93,15 @@
    },
    {
     "rok": 2022,
-    "liczba": 813
+    "liczba": 817
    },
    {
     "rok": 2023,
-    "liczba": 3035
+    "liczba": 3043
    },
    {
     "rok": 2024,
-    "liczba": 2221
+    "liczba": 2226
    },
    {
     "rok": 2025,
@@ -109,13 +109,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 1998
+    "liczba": 2074
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 11490
+    "liczba": 11583
    },
    {
     "nazwa": "Inne / brak danych",
@@ -125,13 +125,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 11492
+    "liczba": 11585
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 9096
+    "liczba": 9169
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -139,7 +139,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 896
+    "liczba": 916
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -153,20 +153,20 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 10985
+    "liczba": 11068
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 375
+    "liczba": 383
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 132
+    "liczba": 134
    }
   ],
-  "noweOdPaczki": 11492,
+  "noweOdPaczki": 11585,
   "hybrydy": 0,
-  "elektryczne": 11488,
+  "elektryczne": 11581,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -190,7 +190,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2590
+    "liczba": 2683
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -530,7 +530,7 @@
   "miejsce": 309,
   "miejsceWMarce": 2,
   "modeliWMarce": 4,
-  "sredniRocznik": 2024.1
+  "sredniRocznik": 2024.2
  },
  "youtubeId": "",
  "zrodla": [
@@ -543,19 +543,14 @@
  "adres": "/marki/tesla/model-y/",
  "konkurenci": [
   {
-   "slug": "hyundai-ioniq5",
-   "nazwa": "Hyundai IONIQ5",
-   "adres": "/marki/hyundai/ioniq5/"
-  },
-  {
    "slug": "kia-ev3",
    "nazwa": "Kia EV3",
    "adres": "/marki/kia/ev3/"
   },
   {
-   "slug": "kia-ev6",
-   "nazwa": "Kia EV6",
-   "adres": "/marki/kia/ev6/"
+   "slug": "hyundai-ioniq5",
+   "nazwa": "Hyundai IONIQ5",
+   "adres": "/marki/hyundai/ioniq5/"
   },
   {
    "slug": "hyundai-inster",
@@ -566,6 +561,11 @@
    "slug": "byd-sealion-7",
    "nazwa": "BYD Sealion 7",
    "adres": "/marki/byd/sealion-7/"
+  },
+  {
+   "slug": "kia-ev6",
+   "nazwa": "Kia EV6",
+   "adres": "/marki/kia/ev6/"
   }
  ]
 }

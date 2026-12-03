@@ -12,18 +12,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Urban – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 929 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: URBAN CRUISER, URBAN CRUISER 1.4).",
-  "liczbaWPolsce": 1474,
-  "aktywne": 1213,
+  "stanNa": "2026-11-26",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Urban – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 943 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: URBAN CRUISER, URBAN CRUISER 1.4).",
+  "liczbaWPolsce": 1488,
+  "aktywne": 1227,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 77
+    "liczba": 80
    },
    {
     "teryt": "04",
-    "liczba": 58
+    "liczba": 59
    },
    {
     "teryt": "06",
@@ -35,7 +35,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 111
+    "liczba": 112
    },
    {
     "teryt": "12",
@@ -51,7 +51,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 131
+    "liczba": 133
    },
    {
     "teryt": "20",
@@ -59,23 +59,23 @@
    },
    {
     "teryt": "22",
-    "liczba": 73
+    "liczba": 76
    },
    {
     "teryt": "24",
-    "liczba": 127
+    "liczba": 128
    },
    {
     "teryt": "26",
-    "liczba": 66
+    "liczba": 67
    },
    {
     "teryt": "28",
-    "liczba": 59
+    "liczba": 60
    },
    {
     "teryt": "30",
-    "liczba": 91
+    "liczba": 92
    },
    {
     "teryt": "32",
@@ -90,7 +90,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 876
+    "liczba": 879
    },
    {
     "rok": 2010,
@@ -158,21 +158,21 @@
    },
    {
     "rok": 2026,
-    "liczba": 102
+    "liczba": 113
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 755
+    "liczba": 757
    },
    {
     "nazwa": "Diesel",
-    "liczba": 568
+    "liczba": 569
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 106
+    "liczba": 117
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -186,21 +186,21 @@
   "pojemnosci": [
    {
     "nazwa": "1,3 l",
-    "liczba": 793
+    "liczba": 795
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 571
+    "liczba": 572
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 110
+    "liczba": 121
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 869
+    "liczba": 872
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -208,21 +208,21 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 193
+    "liczba": 203
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 8
+    "liczba": 9
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 751
+    "liczba": 753
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 617
+    "liczba": 629
    },
    {
     "nazwa": "Kombi",
@@ -237,9 +237,9 @@
     "liczba": 25
    }
   ],
-  "noweOdPaczki": 929,
+  "noweOdPaczki": 943,
   "hybrydy": 0,
-  "elektryczne": 106,
+  "elektryczne": 117,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -271,7 +271,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 162
+    "liczba": 176
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -608,10 +608,10 @@
     "liczba": 31
    }
   ],
-  "miejsce": 700,
+  "miejsce": 698,
   "miejsceWMarce": 23,
-  "modeliWMarce": 44,
-  "sredniRocznik": 2010.7
+  "modeliWMarce": 45,
+  "sredniRocznik": 2010.9
  },
  "youtubeId": "",
  "zrodla": [
@@ -639,14 +639,14 @@
    "adres": "/marki/skoda/roomster/"
   },
   {
+   "slug": "fiat-qubo",
+   "nazwa": "Fiat Qubo",
+   "adres": "/marki/fiat/qubo/"
+  },
+  {
    "slug": "citroen-nemo",
    "nazwa": "Citroen Nemo",
    "adres": "/marki/citroen/nemo/"
-  },
-  {
-   "slug": "peugeot-bipper",
-   "nazwa": "Peugeot Bipper",
-   "adres": "/marki/peugeot/bipper/"
   }
  ]
 }
