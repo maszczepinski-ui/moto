@@ -14,13 +14,13 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 6 864 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M340I XDRIVE, M3 COMPETITION M XDRIVE, M3, M340D XDRIVE, M340I).",
-  "liczbaWPolsce": 7847,
-  "aktywne": 7222,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 6 875 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M340I XDRIVE, M3 COMPETITION M XDRIVE, M3, M340D XDRIVE, M340I).",
+  "liczbaWPolsce": 7858,
+  "aktywne": 7233,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 517
+    "liczba": 518
    },
    {
     "teryt": "04",
@@ -28,23 +28,23 @@
    },
    {
     "teryt": "06",
-    "liczba": 291
+    "liczba": 292
    },
    {
     "teryt": "08",
-    "liczba": 119
+    "liczba": 120
    },
    {
     "teryt": "10",
-    "liczba": 371
+    "liczba": 372
    },
    {
     "teryt": "12",
-    "liczba": 923
+    "liczba": 925
    },
    {
     "teryt": "14",
-    "liczba": 1951
+    "liczba": 1956
    },
    {
     "teryt": "16",
@@ -223,7 +223,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 570
+    "liczba": 571
    },
    {
     "rok": 2022,
@@ -231,7 +231,7 @@
    },
    {
     "rok": 2023,
-    "liczba": 929
+    "liczba": 930
    },
    {
     "rok": 2024,
@@ -243,25 +243,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 800
+    "liczba": 809
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 6094
+    "liczba": 6100
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1050
+    "liczba": 1052
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 326
+    "liczba": 327
    },
    {
     "nazwa": "Diesel",
-    "liczba": 310
+    "liczba": 312
    },
    {
     "nazwa": "Inne / brak danych",
@@ -271,7 +271,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 6032
+    "liczba": 6043
    },
    {
     "nazwa": "3,2 l",
@@ -293,7 +293,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 3581
+    "liczba": 3589
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -301,7 +301,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1990
+    "liczba": 1993
    },
    {
     "nazwa": "Inne / brak danych",
@@ -311,11 +311,11 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 4215
+    "liczba": 4219
    },
    {
     "nazwa": "Kombi",
-    "liczba": 1794
+    "liczba": 1800
    },
    {
     "nazwa": "Coupe",
@@ -327,11 +327,11 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 219
+    "liczba": 220
    }
   ],
-  "noweOdPaczki": 6864,
-  "hybrydy": 1376,
+  "noweOdPaczki": 6875,
+  "hybrydy": 1379,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -364,7 +364,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1387
+    "liczba": 1398
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -710,7 +710,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "m3",

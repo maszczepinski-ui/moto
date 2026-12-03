@@ -13,17 +13,17 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa GLA – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 15 966 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GLA 200, GLA 220 4MATIC, GLA 250 4MATIC, GLA 250, GLA 180).",
-  "liczbaWPolsce": 19729,
-  "aktywne": 18937,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa GLA – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 15 984 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GLA 200, GLA 220 4MATIC, GLA 250 4MATIC, GLA 250, GLA 180).",
+  "liczbaWPolsce": 19747,
+  "aktywne": 18955,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1574
+    "liczba": 1580
    },
    {
     "teryt": "04",
-    "liczba": 856
+    "liczba": 858
    },
    {
     "teryt": "06",
@@ -35,15 +35,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 939
+    "liczba": 941
    },
    {
     "teryt": "12",
-    "liczba": 1837
+    "liczba": 1841
    },
    {
     "teryt": "14",
-    "liczba": 4627
+    "liczba": 4631
    },
    {
     "teryt": "16",
@@ -106,15 +106,15 @@
    },
    {
     "rok": 2019,
-    "liczba": 1616
+    "liczba": 1619
    },
    {
     "rok": 2020,
-    "liczba": 2203
+    "liczba": 2206
    },
    {
     "rok": 2021,
-    "liczba": 1324
+    "liczba": 1326
    },
    {
     "rok": 2022,
@@ -126,47 +126,47 @@
    },
    {
     "rok": 2024,
-    "liczba": 1847
+    "liczba": 1848
    },
    {
     "rok": 2025,
-    "liczba": 1540
+    "liczba": 1541
    },
    {
     "rok": 2026,
-    "liczba": 1345
+    "liczba": 1353
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 13765
+    "liczba": 13772
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 3243
+    "liczba": 3250
    },
    {
     "nazwa": "Diesel",
-    "liczba": 2706
+    "liczba": 2707
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 15
+    "liczba": 18
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 7439
+    "liczba": 7447
    },
    {
     "nazwa": "1,3 l",
-    "liczba": 7102
+    "liczba": 7107
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 3783
+    "liczba": 3784
    },
    {
     "nazwa": "2,1 l",
@@ -178,13 +178,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 38
+    "liczba": 42
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 9298
+    "liczba": 9306
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -192,17 +192,17 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4241
+    "liczba": 4250
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 75
+    "liczba": 76
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 16983
+    "liczba": 16996
    },
    {
     "nazwa": "Hatchback",
@@ -210,16 +210,16 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 894
+    "liczba": 898
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 342
+    "liczba": 343
    }
   ],
-  "noweOdPaczki": 15966,
-  "hybrydy": 3243,
-  "elektryczne": 12,
+  "noweOdPaczki": 15984,
+  "hybrydy": 3250,
+  "elektryczne": 14,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -251,7 +251,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2916
+    "liczba": 2934
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -597,7 +597,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "klasa-gla",

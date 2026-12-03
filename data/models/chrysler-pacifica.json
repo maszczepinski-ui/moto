@@ -12,9 +12,9 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler Pacifica – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 11 654 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PACIFICA, PACIFICA LIMITED, PACIFICA TOURING L, PACIFICA 3.5 KAT, PACIFICA 3.6).",
-  "liczbaWPolsce": 13380,
-  "aktywne": 12304,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler Pacifica – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 11 677 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PACIFICA, PACIFICA LIMITED, PACIFICA TOURING L, PACIFICA 3.5 KAT, PACIFICA 3.6).",
+  "liczbaWPolsce": 13403,
+  "aktywne": 12327,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,11 +22,11 @@
    },
    {
     "teryt": "04",
-    "liczba": 414
+    "liczba": 415
    },
    {
     "teryt": "06",
-    "liczba": 941
+    "liczba": 943
    },
    {
     "teryt": "08",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 858
+    "liczba": 859
    },
    {
     "teryt": "12",
-    "liczba": 900
+    "liczba": 904
    },
    {
     "teryt": "14",
-    "liczba": 3752
+    "liczba": 3767
    },
    {
     "teryt": "16",
@@ -137,57 +137,57 @@
    },
    {
     "rok": 2016,
-    "liczba": 382
+    "liczba": 383
    },
    {
     "rok": 2017,
-    "liczba": 2547
+    "liczba": 2551
    },
    {
     "rok": 2018,
-    "liczba": 2124
+    "liczba": 2126
    },
    {
     "rok": 2019,
-    "liczba": 1306
+    "liczba": 1307
    },
    {
     "rok": 2020,
-    "liczba": 1426
+    "liczba": 1430
    },
    {
     "rok": 2021,
-    "liczba": 1386
+    "liczba": 1387
    },
    {
     "rok": 2022,
-    "liczba": 1403
+    "liczba": 1407
    },
    {
     "rok": 2023,
-    "liczba": 741
+    "liczba": 743
    },
    {
     "rok": 2024,
-    "liczba": 234
+    "liczba": 237
    },
    {
     "rok": 2025,
-    "liczba": 181
+    "liczba": 182
    }
   ],
   "paliwa": [
+   {
+    "nazwa": "Benzyna",
+    "liczba": 6081
+   },
    {
     "nazwa": "Benzyna + LPG",
     "liczba": 6078
    },
    {
-    "nazwa": "Benzyna",
-    "liczba": 6059
-   },
-   {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1209
+    "liczba": 1210
    },
    {
     "nazwa": "Inne / brak danych",
@@ -197,7 +197,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,6 l",
-    "liczba": 11663
+    "liczba": 11684
    },
    {
     "nazwa": "3,5 l",
@@ -209,13 +209,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 203
+    "liczba": 205
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 7476
+    "liczba": 7499
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -229,15 +229,15 @@
   "nadwozia": [
    {
     "nazwa": "Van",
-    "liczba": 5963
+    "liczba": 5971
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 3869
+    "liczba": 3878
    },
    {
     "nazwa": "Kombi",
-    "liczba": 2709
+    "liczba": 2713
    },
    {
     "nazwa": "Hatchback",
@@ -245,11 +245,11 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 533
+    "liczba": 535
    }
   ],
-  "noweOdPaczki": 11654,
-  "hybrydy": 1209,
+  "noweOdPaczki": 11677,
+  "hybrydy": 1210,
   "elektryczne": 1,
   "pierwszeRejestracje": [
    {
@@ -282,7 +282,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2613
+    "liczba": 2636
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -628,7 +628,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "chrysler",
  "modelSlug": "pacifica",

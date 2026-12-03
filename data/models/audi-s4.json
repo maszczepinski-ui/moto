@@ -13,9 +13,9 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi S4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 408 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S4, S4 AVANT, S4 AVANT QUATTRO, S4 QUATRO, S4 LIMOUSINE).",
-  "liczbaWPolsce": 2135,
-  "aktywne": 1773,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi S4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 411 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S4, S4 AVANT, S4 AVANT QUATTRO, S4 QUATRO, S4 LIMOUSINE).",
+  "liczbaWPolsce": 2138,
+  "aktywne": 1776,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -35,15 +35,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 113
+    "liczba": 114
    },
    {
     "teryt": "12",
-    "liczba": 229
+    "liczba": 230
    },
    {
     "teryt": "14",
-    "liczba": 372
+    "liczba": 373
    },
    {
     "teryt": "16",
@@ -194,7 +194,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 144
+    "liczba": 145
    },
    {
     "rok": 2019,
@@ -202,7 +202,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 45
+    "liczba": 46
    },
    {
     "rok": 2021,
@@ -210,7 +210,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 45
+    "liczba": 46
    },
    {
     "rok": 2023,
@@ -224,7 +224,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1750
+    "liczba": 1753
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -246,7 +246,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 1151
+    "liczba": 1153
    },
    {
     "nazwa": "4,2 l",
@@ -266,13 +266,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 62
+    "liczba": 63
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1198
+    "liczba": 1201
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -290,7 +290,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 1030
+    "liczba": 1031
    },
    {
     "nazwa": "Kombi",
@@ -306,10 +306,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 68
+    "liczba": 70
    }
   ],
-  "noweOdPaczki": 1408,
+  "noweOdPaczki": 1411,
   "hybrydy": 72,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -343,7 +343,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 164
+    "liczba": 167
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -683,13 +683,13 @@
   "miejsce": 606,
   "miejsceWMarce": 24,
   "modeliWMarce": 54,
-  "sredniRocznik": 2009.0
+  "sredniRocznik": 2009.1
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "s4",
@@ -701,14 +701,14 @@
    "adres": "/marki/lexus/gs/"
   },
   {
-   "slug": "lexus-is",
-   "nazwa": "Lexus IS",
-   "adres": "/marki/lexus/is/"
-  },
-  {
    "slug": "mercedes-benz-klasa-s",
    "nazwa": "Mercedes-Benz Klasa S",
    "adres": "/marki/mercedes-benz/klasa-s/"
+  },
+  {
+   "slug": "lexus-is",
+   "nazwa": "Lexus IS",
+   "adres": "/marki/lexus/is/"
   },
   {
    "slug": "mercedes-benz-klasa-cls",

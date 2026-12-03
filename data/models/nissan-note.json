@@ -12,13 +12,13 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Note – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 10 373 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: NOTE, NOTE 1.5 DCI, NOTE 1.4, NOTE 1.4 KAT, NOTE 1,5 DCI).",
-  "liczbaWPolsce": 30088,
-  "aktywne": 17714,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Note – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 10 379 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: NOTE, NOTE 1.5 DCI, NOTE 1.4, NOTE 1.4 KAT, NOTE 1,5 DCI).",
+  "liczbaWPolsce": 30094,
+  "aktywne": 17720,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1902
+    "liczba": 1903
    },
    {
     "teryt": "04",
@@ -30,11 +30,11 @@
    },
    {
     "teryt": "08",
-    "liczba": 1136
+    "liczba": 1138
    },
    {
     "teryt": "10",
-    "liczba": 2112
+    "liczba": 2113
    },
    {
     "teryt": "12",
@@ -42,11 +42,11 @@
    },
    {
     "teryt": "14",
-    "liczba": 5202
+    "liczba": 5203
    },
    {
     "teryt": "16",
-    "liczba": 514
+    "liczba": 515
    },
    {
     "teryt": "18",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 3643
+    "liczba": 3644
    },
    {
     "rok": 2008,
@@ -97,7 +97,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 3005
+    "liczba": 3006
    },
    {
     "rok": 2010,
@@ -113,11 +113,11 @@
    },
    {
     "rok": 2013,
-    "liczba": 2103
+    "liczba": 2105
    },
    {
     "rok": 2014,
-    "liczba": 2587
+    "liczba": 2588
    },
    {
     "rok": 2015,
@@ -126,16 +126,20 @@
    {
     "rok": 2016,
     "liczba": 942
+   },
+   {
+    "rok": 2017,
+    "liczba": 60
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 23596
+    "liczba": 23601
    },
    {
     "nazwa": "Diesel",
-    "liczba": 4357
+    "liczba": 4358
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -149,29 +153,29 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 15913
+    "liczba": 15914
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 5349
+    "liczba": 5350
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 4407
+    "liczba": 4409
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 4367
+    "liczba": 4368
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 52
+    "liczba": 53
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 15314
+    "liczba": 15320
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -189,7 +193,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 18526
+    "liczba": 18532
    },
    {
     "nazwa": "Hatchback",
@@ -208,7 +212,7 @@
     "liczba": 285
    }
   ],
-  "noweOdPaczki": 10373,
+  "noweOdPaczki": 10379,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -242,7 +246,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 886
+    "liczba": 892
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -588,7 +592,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "nissan",
  "modelSlug": "note",

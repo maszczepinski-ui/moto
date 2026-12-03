@@ -12,17 +12,17 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Juke – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 27 775 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JUKE, NISSAN JUKE, JUKE 1.6, JUKE 1.5 DCI, JUKE 1.5D).",
-  "liczbaWPolsce": 44612,
-  "aktywne": 36605,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Juke – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 27 810 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JUKE, NISSAN JUKE, JUKE 1.6, JUKE 1.5 DCI, JUKE 1.5D).",
+  "liczbaWPolsce": 44647,
+  "aktywne": 36640,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 3055
+    "liczba": 3057
    },
    {
     "teryt": "04",
-    "liczba": 2131
+    "liczba": 2132
    },
    {
     "teryt": "06",
@@ -30,11 +30,11 @@
    },
    {
     "teryt": "08",
-    "liczba": 1078
+    "liczba": 1079
    },
    {
     "teryt": "10",
-    "liczba": 2653
+    "liczba": 2655
    },
    {
     "teryt": "12",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 8404
+    "liczba": 8433
    },
    {
     "teryt": "16",
@@ -85,15 +85,15 @@
   "roczniki": [
    {
     "rok": 2010,
-    "liczba": 2218
+    "liczba": 2219
    },
    {
     "rok": 2011,
-    "liczba": 6499
+    "liczba": 6501
    },
    {
     "rok": 2012,
-    "liczba": 5421
+    "liczba": 5422
    },
    {
     "rok": 2013,
@@ -101,7 +101,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 3794
+    "liczba": 3796
    },
    {
     "rok": 2015,
@@ -109,7 +109,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 2827
+    "liczba": 2829
    },
    {
     "rok": 2017,
@@ -125,11 +125,11 @@
    },
    {
     "rok": 2020,
-    "liczba": 2663
+    "liczba": 2664
    },
    {
     "rok": 2021,
-    "liczba": 1227
+    "liczba": 1228
    },
    {
     "rok": 2022,
@@ -137,7 +137,7 @@
    },
    {
     "rok": 2023,
-    "liczba": 1083
+    "liczba": 1084
    },
    {
     "rok": 2024,
@@ -149,17 +149,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 345
+    "liczba": 369
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 34078
+    "liczba": 34111
    },
    {
     "nazwa": "Diesel",
-    "liczba": 8050
+    "liczba": 8051
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -167,7 +167,7 @@
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1062
+    "liczba": 1063
    },
    {
     "nazwa": "Inne / brak danych",
@@ -177,19 +177,19 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 21364
+    "liczba": 21371
    },
    {
     "nazwa": "1,0 l",
-    "liczba": 8808
+    "liczba": 8834
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 8075
+    "liczba": 8076
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 6316
+    "liczba": 6317
    },
    {
     "nazwa": "Inne / brak danych",
@@ -199,11 +199,11 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 16037
+    "liczba": 16048
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 15668
+    "liczba": 15692
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -217,11 +217,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 35359
+    "liczba": 35393
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 7995
+    "liczba": 7996
    },
    {
     "nazwa": "Kombi",
@@ -232,8 +232,8 @@
     "liczba": 620
    }
   ],
-  "noweOdPaczki": 27775,
-  "hybrydy": 1062,
+  "noweOdPaczki": 27810,
+  "hybrydy": 1063,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -266,7 +266,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 3671
+    "liczba": 3706
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -612,7 +612,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "nissan",
  "modelSlug": "juke",

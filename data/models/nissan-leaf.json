@@ -12,9 +12,9 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Leaf – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 148 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEAF, LEAF 40KWH, NISSAN LEAF 62KWH, NISSAN LEAF 40KWH, LEAF 30KWH).",
-  "liczbaWPolsce": 5638,
-  "aktywne": 5567,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Leaf – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 151 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEAF, LEAF 40KWH, NISSAN LEAF 62KWH, NISSAN LEAF 40KWH, LEAF 30KWH).",
+  "liczbaWPolsce": 5641,
+  "aktywne": 5570,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 254
+    "liczba": 255
    },
    {
     "teryt": "08",
@@ -34,11 +34,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 279
+    "liczba": 280
    },
    {
     "teryt": "12",
-    "liczba": 777
+    "liczba": 778
    },
    {
     "teryt": "14",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2012,
-    "liczba": 240
+    "liczba": 241
    },
    {
     "rok": 2013,
@@ -117,7 +117,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 797
+    "liczba": 799
    },
    {
     "rok": 2020,
@@ -151,7 +151,7 @@
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 5634
+    "liczba": 5637
    },
    {
     "nazwa": "Inne / brak danych",
@@ -161,7 +161,7 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 5638
+    "liczba": 5641
    }
   ],
   "pochodzenie": [
@@ -171,7 +171,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1715
+    "liczba": 1718
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -185,20 +185,20 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 3891
+    "liczba": 3892
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1698
+    "liczba": 1700
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 49
    }
   ],
-  "noweOdPaczki": 5148,
+  "noweOdPaczki": 5151,
   "hybrydy": 1,
-  "elektryczne": 5599,
+  "elektryczne": 5602,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -230,7 +230,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 438
+    "liczba": 441
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -576,7 +576,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "nissan",
  "modelSlug": "leaf",

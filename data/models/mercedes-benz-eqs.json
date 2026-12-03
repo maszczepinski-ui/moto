@@ -12,9 +12,9 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz EQS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 761 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EQS 450 4MATIC, EQS 580 4MATIC, EQS 450, EQS 500 4MATIC, EQS 350).",
-  "liczbaWPolsce": 761,
-  "aktywne": 761,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz EQS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 762 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EQS 450 4MATIC, EQS 580 4MATIC, EQS 450, EQS 500 4MATIC, EQS 350).",
+  "liczbaWPolsce": 762,
+  "aktywne": 762,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 234
+    "liczba": 235
    },
    {
     "teryt": "16",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 269
+    "liczba": 270
    },
    {
     "rok": 2023,
@@ -112,12 +112,16 @@
    {
     "nazwa": "Elektryczny",
     "liczba": 761
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 761
+    "liczba": 762
    }
   ],
   "pochodzenie": [
@@ -131,7 +135,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 73
+    "liczba": 74
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -153,14 +157,14 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 761,
+  "noweOdPaczki": 762,
   "hybrydy": 0,
   "elektryczne": 761,
   "pierwszeRejestracje": [
@@ -186,7 +190,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 67
+    "liczba": 68
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -532,12 +536,22 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "eqs",
  "adres": "/marki/mercedes-benz/eqs/",
  "konkurenci": [
+  {
+   "slug": "volvo-ex30",
+   "nazwa": "Volvo EX30",
+   "adres": "/marki/volvo/ex30/"
+  },
+  {
+   "slug": "audi-q6",
+   "nazwa": "Audi Q6",
+   "adres": "/marki/audi/q6/"
+  },
   {
    "slug": "volkswagen-id-3",
    "nazwa": "Volkswagen ID.3",
@@ -552,16 +566,6 @@
    "slug": "volkswagen-id-4",
    "nazwa": "Volkswagen ID.4",
    "adres": "/marki/volkswagen/id-4/"
-  },
-  {
-   "slug": "audi-q4",
-   "nazwa": "Audi Q4",
-   "adres": "/marki/audi/q4/"
-  },
-  {
-   "slug": "volvo-ex30",
-   "nazwa": "Volvo EX30",
-   "adres": "/marki/volvo/ex30/"
   }
  ]
 }

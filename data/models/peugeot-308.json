@@ -13,21 +13,21 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 308 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 53 857 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 308, 308 SW, 308 1.6 HDI, 308 CC, 308 1,6 HDI).",
-  "liczbaWPolsce": 88654,
-  "aktywne": 72173,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 308 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 53 875 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 308, 308 SW, 308 1.6 HDI, 308 CC, 308 1,6 HDI).",
+  "liczbaWPolsce": 88672,
+  "aktywne": 72191,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 5661
+    "liczba": 5663
    },
    {
     "teryt": "04",
-    "liczba": 4207
+    "liczba": 4209
    },
    {
     "teryt": "06",
-    "liczba": 3897
+    "liczba": 3900
    },
    {
     "teryt": "08",
@@ -35,15 +35,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 5300
+    "liczba": 5302
    },
    {
     "teryt": "12",
-    "liczba": 8184
+    "liczba": 8185
    },
    {
     "teryt": "14",
-    "liczba": 16240
+    "liczba": 16248
    },
    {
     "teryt": "16",
@@ -94,7 +94,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 7759
+    "liczba": 7760
    },
    {
     "rok": 2010,
@@ -102,7 +102,7 @@
    },
    {
     "rok": 2011,
-    "liczba": 5039
+    "liczba": 5040
    },
    {
     "rok": 2012,
@@ -110,7 +110,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 3316
+    "liczba": 3317
    },
    {
     "rok": 2014,
@@ -118,19 +118,19 @@
    },
    {
     "rok": 2015,
-    "liczba": 9227
+    "liczba": 9230
    },
    {
     "rok": 2016,
-    "liczba": 6130
+    "liczba": 6131
    },
    {
     "rok": 2017,
-    "liczba": 4765
+    "liczba": 4766
    },
    {
     "rok": 2018,
-    "liczba": 4583
+    "liczba": 4584
    },
    {
     "rok": 2019,
@@ -142,11 +142,11 @@
    },
    {
     "rok": 2021,
-    "liczba": 1103
+    "liczba": 1104
    },
    {
     "rok": 2022,
-    "liczba": 2488
+    "liczba": 2490
    },
    {
     "rok": 2023,
@@ -162,17 +162,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 969
+    "liczba": 975
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 60102
+    "liczba": 60114
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 26120
+    "liczba": 26126
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -186,19 +186,19 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 53607
+    "liczba": 53614
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 13761
+    "liczba": 13764
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 11967
+    "liczba": 11974
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 7578
+    "liczba": 7579
    },
    {
     "nazwa": "1,4 l",
@@ -212,7 +212,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 40808
+    "liczba": 40820
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -220,7 +220,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 19192
+    "liczba": 19198
    },
    {
     "nazwa": "Inne / brak danych",
@@ -230,15 +230,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 37749
+    "liczba": 37757
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 24849
+    "liczba": 24853
    },
    {
     "nazwa": "Kombi",
-    "liczba": 23424
+    "liczba": 23430
    },
    {
     "nazwa": "Kabriolet",
@@ -249,7 +249,7 @@
     "liczba": 951
    }
   ],
-  "noweOdPaczki": 53857,
+  "noweOdPaczki": 53875,
   "hybrydy": 891,
   "elektryczne": 58,
   "pierwszeRejestracje": [
@@ -283,7 +283,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 6717
+    "liczba": 6735
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -629,7 +629,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "308",

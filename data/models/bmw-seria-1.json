@@ -12,17 +12,17 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Seria 1 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 56 668 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 116I, 118D, 118I, 120D, 116D).",
-  "liczbaWPolsce": 80726,
-  "aktywne": 71615,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Seria 1 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 56 701 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 116I, 118D, 118I, 120D, 116D).",
+  "liczbaWPolsce": 80759,
+  "aktywne": 71648,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 7258
+    "liczba": 7265
    },
    {
     "teryt": "04",
-    "liczba": 4343
+    "liczba": 4346
    },
    {
     "teryt": "06",
@@ -30,23 +30,23 @@
    },
    {
     "teryt": "08",
-    "liczba": 2153
+    "liczba": 2157
    },
    {
     "teryt": "10",
-    "liczba": 5041
+    "liczba": 5044
    },
    {
     "teryt": "12",
-    "liczba": 7006
+    "liczba": 7012
    },
    {
     "teryt": "14",
-    "liczba": 11483
+    "liczba": 11492
    },
    {
     "teryt": "16",
-    "liczba": 1788
+    "liczba": 1789
    },
    {
     "teryt": "18",
@@ -89,59 +89,59 @@
    },
    {
     "rok": 2005,
-    "liczba": 7904
+    "liczba": 7907
    },
    {
     "rok": 2006,
-    "liczba": 7332
+    "liczba": 7333
    },
    {
     "rok": 2007,
-    "liczba": 7319
+    "liczba": 7320
    },
    {
     "rok": 2008,
-    "liczba": 8153
+    "liczba": 8155
    },
    {
     "rok": 2009,
-    "liczba": 6535
+    "liczba": 6537
    },
    {
     "rok": 2010,
-    "liczba": 4635
+    "liczba": 4638
    },
    {
     "rok": 2011,
-    "liczba": 4041
+    "liczba": 4044
    },
    {
     "rok": 2012,
-    "liczba": 4407
+    "liczba": 4409
    },
    {
     "rok": 2013,
-    "liczba": 3399
+    "liczba": 3401
    },
    {
     "rok": 2014,
-    "liczba": 2698
+    "liczba": 2700
    },
    {
     "rok": 2015,
-    "liczba": 2115
+    "liczba": 2116
    },
    {
     "rok": 2016,
-    "liczba": 1648
+    "liczba": 1652
    },
    {
     "rok": 2017,
-    "liczba": 1475
+    "liczba": 1477
    },
    {
     "rok": 2018,
-    "liczba": 1211
+    "liczba": 1213
    },
    {
     "rok": 2019,
@@ -169,21 +169,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 1863
+    "liczba": 1864
    },
    {
     "rok": 2026,
-    "liczba": 1519
+    "liczba": 1521
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 39725
+    "liczba": 39746
    },
    {
     "nazwa": "Diesel",
-    "liczba": 37050
+    "liczba": 37062
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
@@ -201,15 +201,15 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 46386
+    "liczba": 46405
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 19796
+    "liczba": 19803
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 13795
+    "liczba": 13802
    },
    {
     "nazwa": "Inne / brak danych",
@@ -219,7 +219,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 41847
+    "liczba": 41878
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -227,7 +227,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 8963
+    "liczba": 8965
    },
    {
     "nazwa": "Inne / brak danych",
@@ -237,11 +237,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 48893
+    "liczba": 48906
    },
    {
     "nazwa": "Kombi",
-    "liczba": 26906
+    "liczba": 26926
    },
    {
     "nazwa": "Coupe",
@@ -260,7 +260,7 @@
     "liczba": 1415
    }
   ],
-  "noweOdPaczki": 56668,
+  "noweOdPaczki": 56701,
   "hybrydy": 1758,
   "elektryczne": 2,
   "pierwszeRejestracje": [
@@ -294,7 +294,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 6412
+    "liczba": 6445
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -640,7 +640,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "seria-1",

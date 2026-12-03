@@ -12,25 +12,25 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda 2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 13 865 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 2, MAZDA 2, 2 1.4, 2 1.4 KAT, 2 HYBRID).",
-  "liczbaWPolsce": 30366,
-  "aktywne": 21845,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda 2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 13 873 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 2, MAZDA 2, 2 1.4, 2 1.4 KAT, 2 HYBRID).",
+  "liczbaWPolsce": 30374,
+  "aktywne": 21853,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 2390
+    "liczba": 2391
    },
    {
     "teryt": "04",
-    "liczba": 1533
+    "liczba": 1534
    },
    {
     "teryt": "06",
-    "liczba": 1447
+    "liczba": 1449
    },
    {
     "teryt": "08",
-    "liczba": 913
+    "liczba": 915
    },
    {
     "teryt": "10",
@@ -42,11 +42,11 @@
    },
    {
     "teryt": "14",
-    "liczba": 3921
+    "liczba": 3922
    },
    {
     "teryt": "16",
-    "liczba": 742
+    "liczba": 743
    },
    {
     "teryt": "18",
@@ -105,11 +105,11 @@
    },
    {
     "rok": 2008,
-    "liczba": 4777
+    "liczba": 4779
    },
    {
     "rok": 2009,
-    "liczba": 3794
+    "liczba": 3797
    },
    {
     "rok": 2010,
@@ -137,7 +137,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 961
+    "liczba": 963
    },
    {
     "rok": 2017,
@@ -149,7 +149,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 712
+    "liczba": 713
    },
    {
     "rok": 2020,
@@ -175,11 +175,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 24701
+    "liczba": 24708
    },
    {
     "nazwa": "Diesel",
-    "liczba": 3778
+    "liczba": 3779
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -197,15 +197,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,3 l",
-    "liczba": 11899
+    "liczba": 11902
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 7892
+    "liczba": 7893
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 7280
+    "liczba": 7284
    },
    {
     "nazwa": "1,2 l",
@@ -223,7 +223,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 20682
+    "liczba": 20690
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -241,7 +241,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 28733
+    "liczba": 28741
    },
    {
     "nazwa": "Kombi",
@@ -252,7 +252,7 @@
     "liczba": 706
    }
   ],
-  "noweOdPaczki": 13865,
+  "noweOdPaczki": 13873,
   "hybrydy": 313,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -286,7 +286,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1354
+    "liczba": 1362
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -632,21 +632,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "mazda",
  "modelSlug": "2",
  "adres": "/marki/mazda/2/",
  "konkurenci": [
   {
-   "slug": "skoda-fabia",
-   "nazwa": "Skoda Fabia",
-   "adres": "/marki/skoda/fabia/"
-  },
-  {
    "slug": "suzuki-swift",
    "nazwa": "Suzuki Swift",
    "adres": "/marki/suzuki/swift/"
+  },
+  {
+   "slug": "skoda-fabia",
+   "nazwa": "Skoda Fabia",
+   "adres": "/marki/skoda/fabia/"
   },
   {
    "slug": "alfa-romeo-mito",

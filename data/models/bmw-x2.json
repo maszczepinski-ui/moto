@@ -13,9 +13,9 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW X2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 678 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: X2 SDRIVE20I, X2 SDRIVE18I, X2 XDRIVE20D, X2, X2 SDRIVE18D).",
-  "liczbaWPolsce": 8129,
-  "aktywne": 8129,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW X2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 685 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: X2 SDRIVE20I, X2 SDRIVE18I, X2 XDRIVE20D, X2, X2 SDRIVE18D).",
+  "liczbaWPolsce": 8136,
+  "aktywne": 8136,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -23,11 +23,11 @@
    },
    {
     "teryt": "04",
-    "liczba": 331
+    "liczba": 333
    },
    {
     "teryt": "06",
-    "liczba": 248
+    "liczba": 249
    },
    {
     "teryt": "08",
@@ -39,11 +39,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 812
+    "liczba": 813
    },
    {
     "teryt": "14",
-    "liczba": 1890
+    "liczba": 1893
    },
    {
     "teryt": "16",
@@ -94,7 +94,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 795
+    "liczba": 796
    },
    {
     "rok": 2021,
@@ -102,7 +102,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 737
+    "liczba": 738
    },
    {
     "rok": 2023,
@@ -114,17 +114,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 1105
+    "liczba": 1106
    },
    {
     "rok": 2026,
-    "liczba": 582
+    "liczba": 586
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 4808
+    "liczba": 4812
    },
    {
     "nazwa": "Diesel",
@@ -132,25 +132,25 @@
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 988
+    "liczba": 989
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 376
+    "liczba": 377
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 6
+    "liczba": 7
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 4711
+    "liczba": 4715
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 3416
+    "liczba": 3419
    },
    {
     "nazwa": "Inne / brak danych",
@@ -160,7 +160,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 3670
+    "liczba": 3673
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -168,7 +168,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1632
+    "liczba": 1636
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -182,24 +182,24 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4012
+    "liczba": 4013
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 3629
+    "liczba": 3634
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 348
+    "liczba": 349
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 140
    }
   ],
-  "noweOdPaczki": 7678,
-  "hybrydy": 1364,
-  "elektryczne": 0,
+  "noweOdPaczki": 7685,
+  "hybrydy": 1366,
+  "elektryczne": 1,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -231,7 +231,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1325
+    "liczba": 1332
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -577,7 +577,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "x2",

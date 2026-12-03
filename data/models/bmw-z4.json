@@ -12,9 +12,9 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Z4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 172 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Z4, Z4 M40I, Z4 SDRIVE30I, Z4 SDRIVE20I, Z4 SDRIVE 20I).",
-  "liczbaWPolsce": 2840,
-  "aktywne": 2505,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Z4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 175 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Z4, Z4 M40I, Z4 SDRIVE30I, Z4 SDRIVE20I, Z4 SDRIVE 20I).",
+  "liczbaWPolsce": 2843,
+  "aktywne": 2508,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 83
+    "liczba": 84
    },
    {
     "teryt": "08",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 251
+    "liczba": 252
    },
    {
     "teryt": "14",
-    "liczba": 563
+    "liczba": 564
    },
    {
     "teryt": "16",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2003,
-    "liczba": 437
+    "liczba": 438
    },
    {
     "rok": 2004,
@@ -105,7 +105,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 176
+    "liczba": 177
    },
    {
     "rok": 2008,
@@ -117,7 +117,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 106
+    "liczba": 107
    },
    {
     "rok": 2011,
@@ -187,7 +187,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2796
+    "liczba": 2799
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -201,7 +201,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 1054
+    "liczba": 1057
    },
    {
     "nazwa": "2,0 l",
@@ -227,7 +227,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1442
+    "liczba": 1445
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -245,11 +245,11 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 2522
+    "liczba": 2524
    },
    {
     "nazwa": "Coupe",
-    "liczba": 218
+    "liczba": 219
    },
    {
     "nazwa": "Hatchback",
@@ -260,7 +260,7 @@
     "liczba": 68
    }
   ],
-  "noweOdPaczki": 2172,
+  "noweOdPaczki": 2175,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -294,7 +294,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 439
+    "liczba": 442
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -631,7 +631,7 @@
     "liczba": 25
    }
   ],
-  "miejsce": 543,
+  "miejsce": 542,
   "miejsceWMarce": 19,
   "modeliWMarce": 43,
   "sredniRocznik": 2011.2
@@ -640,7 +640,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "z4",
@@ -662,14 +662,14 @@
    "adres": "/marki/lexus/is/"
   },
   {
-   "slug": "land-rover-discovery",
-   "nazwa": "Land Rover Discovery",
-   "adres": "/marki/land-rover/discovery/"
-  },
-  {
    "slug": "toyota-camry",
    "nazwa": "Toyota Camry",
    "adres": "/marki/toyota/camry/"
+  },
+  {
+   "slug": "land-rover-discovery",
+   "nazwa": "Land Rover Discovery",
+   "adres": "/marki/land-rover/discovery/"
   }
  ]
 }

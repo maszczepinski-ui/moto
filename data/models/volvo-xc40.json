@@ -12,13 +12,13 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo XC40 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 31 635 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XC40, XC40 T5 TWIN ENGINE, XC40 HYBRID, XC40 RECHARGE).",
-  "liczbaWPolsce": 33130,
-  "aktywne": 33128,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo XC40 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 31 669 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XC40, XC40 T5 TWIN ENGINE, XC40 HYBRID, XC40 RECHARGE).",
+  "liczbaWPolsce": 33164,
+  "aktywne": 33162,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 2446
+    "liczba": 2448
    },
    {
     "teryt": "04",
@@ -26,27 +26,27 @@
    },
    {
     "teryt": "06",
-    "liczba": 1348
+    "liczba": 1352
    },
    {
     "teryt": "08",
-    "liczba": 481
+    "liczba": 483
    },
    {
     "teryt": "10",
-    "liczba": 1814
+    "liczba": 1815
    },
    {
     "teryt": "12",
-    "liczba": 2942
+    "liczba": 2945
    },
    {
     "teryt": "14",
-    "liczba": 8304
+    "liczba": 8324
    },
    {
     "teryt": "16",
-    "liczba": 439
+    "liczba": 441
    },
    {
     "teryt": "18",
@@ -85,53 +85,53 @@
   "roczniki": [
    {
     "rok": 2018,
-    "liczba": 1693
+    "liczba": 1699
    },
    {
     "rok": 2019,
-    "liczba": 3708
+    "liczba": 3709
    },
    {
     "rok": 2020,
-    "liczba": 4254
+    "liczba": 4257
    },
    {
     "rok": 2021,
-    "liczba": 4349
+    "liczba": 4350
    },
    {
     "rok": 2022,
-    "liczba": 3300
+    "liczba": 3303
    },
    {
     "rok": 2023,
-    "liczba": 3193
+    "liczba": 3194
    },
    {
     "rok": 2024,
-    "liczba": 4163
+    "liczba": 4164
    },
    {
     "rok": 2025,
-    "liczba": 4970
+    "liczba": 4973
    },
    {
     "rok": 2026,
-    "liczba": 3315
+    "liczba": 3330
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 18463
+    "liczba": 18481
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 10270
+    "liczba": 10281
    },
    {
     "nazwa": "Diesel",
-    "liczba": 3657
+    "liczba": 3662
    },
    {
     "nazwa": "Elektryczny",
@@ -145,11 +145,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 24654
+    "liczba": 24684
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 7818
+    "liczba": 7822
    },
    {
     "nazwa": "Inne / brak danych",
@@ -159,7 +159,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 17255
+    "liczba": 17268
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -167,7 +167,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 6724
+    "liczba": 6745
    },
    {
     "nazwa": "Inne / brak danych",
@@ -177,23 +177,23 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 30661
+    "liczba": 30687
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1562
+    "liczba": 1567
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 524
+    "liczba": 525
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 383
+    "liczba": 385
    }
   ],
-  "noweOdPaczki": 31635,
-  "hybrydy": 10273,
+  "noweOdPaczki": 31669,
+  "hybrydy": 10284,
   "elektryczne": 643,
   "pierwszeRejestracje": [
    {
@@ -226,7 +226,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 6263
+    "liczba": 6297
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -572,7 +572,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "volvo",
  "modelSlug": "xc40",

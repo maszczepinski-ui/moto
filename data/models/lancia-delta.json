@@ -13,9 +13,9 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lancia Delta – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 222 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DELTA, DELTA 1.6, DELTA 1.6 KAT, LANCIA DELTA, DELTA 1.8 KAT).",
-  "liczbaWPolsce": 5328,
-  "aktywne": 3272,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lancia Delta – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 224 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DELTA, DELTA 1.6, DELTA 1.6 KAT, LANCIA DELTA, DELTA 1.8 KAT).",
+  "liczbaWPolsce": 5330,
+  "aktywne": 3274,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -39,11 +39,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 639
+    "liczba": 640
    },
    {
     "teryt": "14",
-    "liczba": 746
+    "liczba": 747
    },
    {
     "teryt": "16",
@@ -198,11 +198,11 @@
    },
    {
     "rok": 2008,
-    "liczba": 777
+    "liczba": 778
    },
    {
     "rok": 2009,
-    "liczba": 1206
+    "liczba": 1207
    },
    {
     "rok": 2010,
@@ -228,7 +228,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2143
+    "liczba": 2144
    },
    {
     "nazwa": "Diesel",
@@ -236,7 +236,7 @@
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 697
+    "liczba": 698
    },
    {
     "nazwa": "Inne / brak danych",
@@ -250,7 +250,7 @@
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 1786
+    "liczba": 1788
    },
    {
     "nazwa": "2,0 l",
@@ -284,7 +284,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2900
+    "liczba": 2902
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -306,7 +306,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1888
+    "liczba": 1890
    },
    {
     "nazwa": "Sedan",
@@ -321,7 +321,7 @@
     "liczba": 395
    }
   ],
-  "noweOdPaczki": 2222,
+  "noweOdPaczki": 2224,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -355,7 +355,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 170
+    "liczba": 172
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -701,7 +701,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "lancia",
  "modelSlug": "delta",
@@ -723,14 +723,14 @@
    "adres": "/marki/renault/megane/ii/"
   },
   {
-   "slug": "volkswagen-golf-v",
-   "nazwa": "Volkswagen Golf V",
-   "adres": "/marki/volkswagen/golf/v/"
-  },
-  {
    "slug": "fiat-bravo",
    "nazwa": "Fiat Bravo",
    "adres": "/marki/fiat/bravo/"
+  },
+  {
+   "slug": "volkswagen-golf-v",
+   "nazwa": "Volkswagen Golf V",
+   "adres": "/marki/volkswagen/golf/v/"
   }
  ]
 }

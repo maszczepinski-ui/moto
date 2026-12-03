@@ -14,13 +14,13 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Seria 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 12 591 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 430I XDRIVE, 420D XDRIVE, 420D, 430I, 420I).",
-  "liczbaWPolsce": 14062,
-  "aktywne": 13734,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Seria 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 12 609 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 430I XDRIVE, 420D XDRIVE, 420D, 430I, 420I).",
+  "liczbaWPolsce": 14080,
+  "aktywne": 13752,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1181
+    "liczba": 1182
    },
    {
     "teryt": "04",
@@ -28,7 +28,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 566
+    "liczba": 567
    },
    {
     "teryt": "08",
@@ -36,15 +36,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 739
+    "liczba": 742
    },
    {
     "teryt": "12",
-    "liczba": 1530
+    "liczba": 1534
    },
    {
     "teryt": "14",
-    "liczba": 2953
+    "liczba": 2962
    },
    {
     "teryt": "16",
@@ -91,23 +91,23 @@
    },
    {
     "rok": 2014,
-    "liczba": 1646
+    "liczba": 1647
    },
    {
     "rok": 2015,
-    "liczba": 1904
+    "liczba": 1905
    },
    {
     "rok": 2016,
-    "liczba": 1552
+    "liczba": 1557
    },
    {
     "rok": 2017,
-    "liczba": 1272
+    "liczba": 1274
    },
    {
     "rok": 2018,
-    "liczba": 1150
+    "liczba": 1151
    },
    {
     "rok": 2019,
@@ -123,11 +123,11 @@
    },
    {
     "rok": 2022,
-    "liczba": 1098
+    "liczba": 1099
    },
    {
     "rok": 2023,
-    "liczba": 1020
+    "liczba": 1021
    },
    {
     "rok": 2024,
@@ -135,39 +135,39 @@
    },
    {
     "rok": 2025,
-    "liczba": 805
+    "liczba": 806
    },
    {
     "rok": 2026,
-    "liczba": 450
+    "liczba": 455
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 8991
+    "liczba": 9005
    },
    {
     "nazwa": "Diesel",
-    "liczba": 3726
+    "liczba": 3728
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 1289
+    "liczba": 1290
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 56
+    "liczba": 57
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 11985
+    "liczba": 12000
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 2012
+    "liczba": 2015
    },
    {
     "nazwa": "Inne / brak danych",
@@ -177,7 +177,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 5666
+    "liczba": 5681
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -185,7 +185,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2846
+    "liczba": 2849
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -199,11 +199,11 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 6323
+    "liczba": 6331
    },
    {
     "nazwa": "Coupe",
-    "liczba": 5169
+    "liczba": 5176
    },
    {
     "nazwa": "Kabriolet",
@@ -211,19 +211,19 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 844
+    "liczba": 846
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 160
+    "liczba": 161
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 130
    }
   ],
-  "noweOdPaczki": 12591,
-  "hybrydy": 1325,
+  "noweOdPaczki": 12609,
+  "hybrydy": 1327,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -256,7 +256,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2462
+    "liczba": 2480
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -602,7 +602,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "seria-4",

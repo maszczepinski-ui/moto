@@ -14,13 +14,13 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Mustang – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 13 668 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MUSTANG, MUSTANG MACH-E, MUSTANG GT, MUSTANG 5.0 GT, MUSTANG 3.7 V6 COUPE).",
-  "liczbaWPolsce": 18038,
-  "aktywne": 16397,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Mustang – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 13 680 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MUSTANG, MUSTANG MACH-E, MUSTANG GT, MUSTANG 5.0 GT, MUSTANG 3.7 V6 COUPE).",
+  "liczbaWPolsce": 18050,
+  "aktywne": 16409,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1313
+    "liczba": 1315
    },
    {
     "teryt": "04",
@@ -28,7 +28,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 746
+    "liczba": 747
    },
    {
     "teryt": "08",
@@ -36,15 +36,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 1057
+    "liczba": 1059
    },
    {
     "teryt": "12",
-    "liczba": 1785
+    "liczba": 1789
    },
    {
     "teryt": "14",
-    "liczba": 3585
+    "liczba": 3588
    },
    {
     "teryt": "16",
@@ -251,7 +251,7 @@
    },
    {
     "rok": 2006,
-    "liczba": 339
+    "liczba": 340
    },
    {
     "rok": 2007,
@@ -271,7 +271,7 @@
    },
    {
     "rok": 2011,
-    "liczba": 323
+    "liczba": 324
    },
    {
     "rok": 2012,
@@ -279,11 +279,11 @@
    },
    {
     "rok": 2013,
-    "liczba": 878
+    "liczba": 880
    },
    {
     "rok": 2014,
-    "liczba": 1285
+    "liczba": 1287
    },
    {
     "rok": 2015,
@@ -295,7 +295,7 @@
    },
    {
     "rok": 2017,
-    "liczba": 1267
+    "liczba": 1268
    },
    {
     "rok": 2018,
@@ -303,7 +303,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 1320
+    "liczba": 1321
    },
    {
     "rok": 2020,
@@ -315,15 +315,15 @@
    },
    {
     "rok": 2022,
-    "liczba": 1370
+    "liczba": 1371
    },
    {
     "rok": 2023,
-    "liczba": 481
+    "liczba": 483
    },
    {
     "rok": 2024,
-    "liczba": 389
+    "liczba": 390
    },
    {
     "rok": 2025,
@@ -337,11 +337,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 14606
+    "liczba": 14616
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 1866
+    "liczba": 1868
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -355,15 +355,15 @@
   "pojemnosci": [
    {
     "nazwa": "5,0 l",
-    "liczba": 5775
+    "liczba": 5777
    },
    {
     "nazwa": "3,7 l",
-    "liczba": 4459
+    "liczba": 4463
    },
    {
     "nazwa": "2,3 l",
-    "liczba": 1962
+    "liczba": 1965
    },
    {
     "nazwa": "4,7 l",
@@ -371,7 +371,7 @@
    },
    {
     "nazwa": "4,6 l",
-    "liczba": 822
+    "liczba": 823
    },
    {
     "nazwa": "4,0 l",
@@ -387,13 +387,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2786
+    "liczba": 2788
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 7872
+    "liczba": 7884
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -411,7 +411,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 12129
+    "liczba": 12137
    },
    {
     "nazwa": "Kabriolet",
@@ -427,16 +427,16 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 295
+    "liczba": 298
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 554
+    "liczba": 555
    }
   ],
-  "noweOdPaczki": 13668,
+  "noweOdPaczki": 13680,
   "hybrydy": 0,
-  "elektryczne": 1866,
+  "elektryczne": 1868,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -468,7 +468,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1561
+    "liczba": 1573
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -814,7 +814,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "ford",
  "modelSlug": "mustang",

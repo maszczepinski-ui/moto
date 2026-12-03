@@ -12,9 +12,9 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa SL – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 484 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SL 500, SL 550, SL, SL 320, SL 55 AMG).",
-  "liczbaWPolsce": 6048,
-  "aktywne": 5281,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa SL – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 487 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SL 500, SL 550, SL, SL 320, SL 55 AMG).",
+  "liczbaWPolsce": 6051,
+  "aktywne": 5284,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 386
+    "liczba": 387
    },
    {
     "teryt": "12",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 1234
+    "liczba": 1236
    },
    {
     "teryt": "16",
@@ -169,11 +169,11 @@
    },
    {
     "rok": 2001,
-    "liczba": 222
+    "liczba": 223
    },
    {
     "rok": 2002,
-    "liczba": 344
+    "liczba": 345
    },
    {
     "rok": 2003,
@@ -221,7 +221,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 95
+    "liczba": 96
    },
    {
     "rok": 2015,
@@ -263,7 +263,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 5946
+    "liczba": 5949
    },
    {
     "nazwa": "Inne / brak danych",
@@ -273,7 +273,7 @@
   "pojemnosci": [
    {
     "nazwa": "5,0 l",
-    "liczba": 2977
+    "liczba": 2979
    },
    {
     "nazwa": "5,5 l",
@@ -289,7 +289,7 @@
    },
    {
     "nazwa": "4,7 l",
-    "liczba": 338
+    "liczba": 339
    },
    {
     "nazwa": "6,0 l",
@@ -311,7 +311,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4276
+    "liczba": 4279
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -329,7 +329,7 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 5015
+    "liczba": 5017
    },
    {
     "nazwa": "Coupe",
@@ -340,11 +340,15 @@
     "liczba": 161
    },
    {
+    "nazwa": "Hatchback",
+    "liczba": 61
+   },
+   {
     "nazwa": "Inne / brak danych",
-    "liczba": 224
+    "liczba": 164
    }
   ],
-  "noweOdPaczki": 4484,
+  "noweOdPaczki": 4487,
   "hybrydy": 4,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -378,7 +382,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 668
+    "liczba": 671
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -724,7 +728,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "klasa-sl",

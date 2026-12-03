@@ -13,17 +13,17 @@
  "daneTestowe": false,
  "cepik": {
   "stanNa": "2026-11-18",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa B – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 23 220 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: B 180 CDI, B 180, B 200, B 170, B 200 CDI).",
-  "liczbaWPolsce": 39799,
-  "aktywne": 32093,
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa B – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 23 230 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: B 180 CDI, B 180, B 200, B 170, B 200 CDI).",
+  "liczbaWPolsce": 39809,
+  "aktywne": 32103,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 3433
+    "liczba": 3434
    },
    {
     "teryt": "04",
-    "liczba": 2254
+    "liczba": 2255
    },
    {
     "teryt": "06",
@@ -31,23 +31,23 @@
    },
    {
     "teryt": "08",
-    "liczba": 1392
+    "liczba": 1393
    },
    {
     "teryt": "10",
-    "liczba": 2240
+    "liczba": 2241
    },
    {
     "teryt": "12",
-    "liczba": 2622
+    "liczba": 2624
    },
    {
     "teryt": "14",
-    "liczba": 5064
+    "liczba": 5065
    },
    {
     "teryt": "16",
-    "liczba": 1345
+    "liczba": 1348
    },
    {
     "teryt": "18",
@@ -86,7 +86,7 @@
   "roczniki": [
    {
     "rok": 2005,
-    "liczba": 3136
+    "liczba": 3137
    },
    {
     "rok": 2006,
@@ -94,15 +94,15 @@
    },
    {
     "rok": 2007,
-    "liczba": 4643
+    "liczba": 4644
    },
    {
     "rok": 2008,
-    "liczba": 4348
+    "liczba": 4350
    },
    {
     "rok": 2009,
-    "liczba": 3288
+    "liczba": 3289
    },
    {
     "rok": 2010,
@@ -110,7 +110,7 @@
    },
    {
     "rok": 2011,
-    "liczba": 2319
+    "liczba": 2320
    },
    {
     "rok": 2012,
@@ -118,7 +118,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 2319
+    "liczba": 2321
    },
    {
     "rok": 2014,
@@ -142,7 +142,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 951
+    "liczba": 952
    },
    {
     "rok": 2020,
@@ -150,7 +150,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 266
+    "liczba": 267
    },
    {
     "rok": 2022,
@@ -168,11 +168,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 22692
+    "liczba": 22694
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 15038
+    "liczba": 15045
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -180,17 +180,17 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 407
+    "liczba": 408
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 18886
+    "liczba": 18888
    },
    {
     "nazwa": "1,7 l",
-    "liczba": 6147
+    "liczba": 6151
    },
    {
     "nazwa": "1,5 l",
@@ -198,15 +198,15 @@
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 4115
+    "liczba": 4116
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 3925
+    "liczba": 3927
    },
    {
     "nazwa": "1,3 l",
-    "liczba": 1110
+    "liczba": 1111
    },
    {
     "nazwa": "2,1 l",
@@ -220,7 +220,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 24682
+    "liczba": 24692
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -238,11 +238,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 23630
+    "liczba": 23638
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 11924
+    "liczba": 11926
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -257,8 +257,8 @@
     "liczba": 707
    }
   ],
-  "noweOdPaczki": 23220,
-  "hybrydy": 251,
+  "noweOdPaczki": 23230,
+  "hybrydy": 252,
   "elektryczne": 98,
   "pierwszeRejestracje": [
    {
@@ -291,7 +291,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2596
+    "liczba": 2606
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -637,7 +637,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-11-25",
+ "dataAktualizacji": "2026-12-03",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "klasa-b",
