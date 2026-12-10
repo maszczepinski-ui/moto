@@ -2,7 +2,7 @@
 // Dostęp tylko dla osoby z prawem zapisu do repozytorium strony (token GitHub z panelu).
 // GET  – sprawdzenie połączenia (nazwa głosu, pozostałe kredyty)
 // POST – { tekst } → { mp3Base64, srt, czas }
-import { toAdmin, tokenZZapytania } from '@/lib/admin-dostep';
+import { toAdmin, BRAK_DOSTEPU } from '@/lib/admin-dostep';
 import { generujLektora, lektorSkonfigurowany, sprawdzLektora, MAKS_ZNAKOW } from '@/lib/lektor';
 
 export const dynamic = 'force-dynamic';
@@ -12,7 +12,7 @@ export const maxDuration = 60;
 const json = (d: unknown, status = 200) => new Response(JSON.stringify(d), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
 
 export async function GET(req: Request) {
-  if (!(await toAdmin(tokenZZapytania(req)))) return json({ blad: 'Brak dostępu – zaloguj się w panelu tokenem GitHub.' }, 401);
+  if (!(await toAdmin(req))) return json({ blad: BRAK_DOSTEPU }, 401);
   if (!lektorSkonfigurowany()) return json({ blad: 'brak-konfiguracji' }, 503);
   try {
     return json(await sprawdzLektora());
@@ -22,7 +22,7 @@ export async function GET(req: Request) {
 }
 
 export async function POST(req: Request) {
-  if (!(await toAdmin(tokenZZapytania(req)))) return json({ blad: 'Brak dostępu – zaloguj się w panelu tokenem GitHub.' }, 401);
+  if (!(await toAdmin(req))) return json({ blad: BRAK_DOSTEPU }, 401);
   if (!lektorSkonfigurowany()) return json({ blad: 'brak-konfiguracji' }, 503);
   let tekst = '';
   try {

@@ -22,10 +22,10 @@ export default function Lektor({ token, tekst, onTekst, nazwa }: { token: string
   const zaDlugo = sekundy !== '' && szac > sekundy + 1;
 
   async function zapytaj(metoda: 'GET' | 'POST', body?: object) {
-    if (!token.trim()) throw new Error('Najpierw zaloguj się tokenem w sekcji „Dostęp” wyżej.');
+    if (!token.trim()) throw new Error('Najpierw zaloguj się do panelu.');
     const r = await fetch('/api/lektor/', {
       method: metoda,
-      headers: { Authorization: `Bearer ${token.trim()}`, ...(body ? { 'Content-Type': 'application/json' } : {}) },
+      headers: { 'x-panel': '1', ...(body ? { 'Content-Type': 'application/json' } : {}) },
       body: body ? JSON.stringify(body) : undefined,
       cache: 'no-store'
     });

@@ -60,7 +60,7 @@ export default function Statystyki({ token }: { token: string }) {
     setPraca(true);
     setBlad('');
     try {
-      const r = await fetch(`/api/statystyki/?dni=${dni}`, { headers: { Authorization: `Bearer ${token.trim()}` }, cache: 'no-store' });
+      const r = await fetch(`/api/statystyki/?dni=${dni}`, { headers: { 'x-panel': '1' }, cache: 'no-store' });
       const j = await r.json();
       if (!r.ok) {
         setDane(null);
@@ -127,7 +127,7 @@ export default function Statystyki({ token }: { token: string }) {
           </div>
         </div>
 
-        {!token.trim() && <p className="text-sm text-slate-500">Najpierw zaloguj się tokenem w sekcji „Dostęp” wyżej.</p>}
+        {!token.trim() && <p className="text-sm text-slate-500">Najpierw zaloguj się do panelu.</p>}
 
         {blad === 'brak-konfiguracji' && (
           <div className="rounded-xl bg-steel-50 dark:bg-slate-800 p-4 text-sm text-slate-800 dark:text-slate-200 space-y-2">

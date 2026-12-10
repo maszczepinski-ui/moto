@@ -367,7 +367,7 @@ function GdzieUzupelnic({ token, modele, pokrycie }: { token: string; modele: Mo
       setZrodlo('cepik');
       setWiersze([...modele].sort((a, b) => b.liczba - a.liczba).slice(0, 30).map((m) => ({ m, odslony: null })));
     };
-    fetch('/api/statystyki/?dni=28&raport=karty', { headers: { Authorization: `Bearer ${token.trim()}` }, cache: 'no-store' })
+    fetch('/api/statystyki/?dni=28&raport=karty', { headers: { 'x-panel': '1' }, cache: 'no-store' })
       .then(async (r) => {
         const j = await r.json();
         if (!r.ok) {

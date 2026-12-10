@@ -58,7 +58,7 @@ export default function MapaStrony({ token }: { token: string }) {
       setLaduje(true);
       setKomunikat('');
       try {
-        const r = await fetch('/api/mapa-strony/', { method: zglos ? 'POST' : 'GET', headers: { Authorization: `Bearer ${token}` }, cache: 'no-store' });
+        const r = await fetch('/api/mapa-strony/', { method: zglos ? 'POST' : 'GET', headers: { 'x-panel': '1' }, cache: 'no-store' });
         const j = (await r.json()) as Dane & { blad?: string };
         if (!r.ok) setKomunikat(j.blad || 'Nie udało się pobrać danych.');
         else {

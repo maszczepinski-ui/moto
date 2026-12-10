@@ -86,7 +86,7 @@ export default function Inspiracje({ api, branch, token, onNapisz }: { api: ApiP
     try {
       const q = new URLSearchParams({ kanaly: JSON.stringify(k.kanaly) });
       if (odswiez) q.set('odswiez', '1');
-      const r = await fetch(`/api/inspiracje/?${q}`, { headers: { Authorization: `Bearer ${token.trim()}` }, cache: 'no-store' });
+      const r = await fetch(`/api/inspiracje/?${q}`, { headers: { 'x-panel': '1' }, cache: 'no-store' });
       const j = (await r.json()) as Odpowiedz;
       if (!r.ok) throw new Error(j.blad || `błąd ${r.status}`);
       setDane(j);

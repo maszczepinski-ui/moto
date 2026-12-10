@@ -213,7 +213,7 @@ export default function Aktualnosci({ api, branch, token }: { api: ApiPelne; bra
       await api(`/actions/workflows/${WORKFLOW}/dispatches`, 'POST', { ref: branch });
       setKom({ ok: true, tekst: 'Automat sprawdza źródła. Za 2–5 minut kliknij „Odśwież listę”.' });
     } catch (e) {
-      setKom({ ok: false, tekst: `Nie udało się uruchomić: ${(e as Error).message} Sprawdź, czy token ma uprawnienie „Actions: Read and write”.` });
+      setKom({ ok: false, tekst: `Nie udało się uruchomić: ${(e as Error).message} Sprawdź, czy token w Vercelu (PANEL_GITHUB_TOKEN) ma uprawnienie „Actions: Read and write”.` });
     } finally {
       setPraca(false);
     }

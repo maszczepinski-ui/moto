@@ -1,6 +1,6 @@
 // Inspiracje do aktualności: najnowsze nagłówki z kanałów RSS (config/zrodla-inspiracji.json).
 // Tylko dla panelu admina (token GitHub z prawem zapisu). Na stronie publicznej nic z tego się nie pokazuje.
-import { toAdmin, tokenZZapytania } from '@/lib/admin-dostep';
+import { toAdmin, BRAK_DOSTEPU } from '@/lib/admin-dostep';
 import { czytajKanal, type WpisRss } from '@/lib/rss';
 import zrodla from '@/config/zrodla-inspiracji.json';
 
@@ -26,7 +26,7 @@ async function pobierz(k: Kanal) {
 }
 
 export async function GET(req: Request) {
-  if (!(await toAdmin(tokenZZapytania(req)))) return json({ blad: 'Brak dostępu – zaloguj się w panelu tokenem GitHub.' }, 401);
+  if (!(await toAdmin(req))) return json({ blad: BRAK_DOSTEPU }, 401);
   const adres = new URL(req.url);
   // panel może podać własną listę kanałów (np. świeżo zmienioną, zanim strona się przebuduje)
   let kanaly = (zrodla.kanaly as Kanal[]).filter((k) => k.wlaczony);

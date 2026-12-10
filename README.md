@@ -42,7 +42,10 @@ Panel jest pod adresem **/admin** (`https://moto-raport.pl/admin`). Zmiany zapis
    - Expiration: np. 1 rok,
    - Repository access: **Only select repositories** → wybierz repozytorium strony,
    - Permissions → Repository permissions → **Contents: Read and write** oraz **Actions: Read and write** (to drugie jest potrzebne do przycisku „Aktualizuj dane”).
-3. Skopiuj token (zaczyna się od `github_pat_`), wejdź na `/admin`, wklej go i kliknij **Połącz**. Token zapamięta się w tej przeglądarce. Nie udostępniaj go nikomu.
+3. Skopiuj token (zaczyna się od `github_pat_`) i wpisz go **tylko w Vercelu**: projekt → **Settings** → **Environment Variables** → nazwa `PANEL_GITHUB_TOKEN`. Obok dodaj `PANEL_EMAIL` – Twój e-mail, na który przychodzą kody logowania. Potrzebne są też już ustawione `RESEND_API_KEY`, `MAIL_OD` i baza Upstash. Potem **Redeploy**.
+4. Wejdź na `/admin` → **Wyślij kod logowania na e-mail** → wpisz kod z maila. Potem w zakładce **Logowanie** kliknij **Dodaj to urządzenie** – od tej chwili logujesz się odciskiem palca / Face ID. Zrób to na każdym swoim telefonie i komputerze.
+
+Bezpieczeństwo: token nigdy nie trafia do przeglądarki, sesja trwa 30 dni, 5 błędnych prób blokuje logowanie na 15 minut, a logowanie z nowego urządzenia wysyła Ci maila. W zakładce **Logowanie** możesz wylogować wszystkie urządzenia.
 
 **Zakładki panelu:**
 - *Linki i moduły* – włączniki boksów (VIN, ubezpieczenia, części Allegro/Ceneo), linki partnerskie ze znacznikami `{marka}`, `{model}`, `{slug}`, `{fraza}`, kolejność boksów i wykluczenia (np. „ukryj VIN, gdy średni rocznik ≥ 2024”).

@@ -82,7 +82,7 @@ export default function RaportGoogle({ token }: { token: string }) {
       setLaduje(true);
       setBlad('');
       try {
-        const r = await fetch(`/api/search-console/?raport=ruch&dni=${okres}`, { headers: { Authorization: `Bearer ${token}` }, cache: 'no-store' });
+        const r = await fetch(`/api/search-console/?raport=ruch&dni=${okres}`, { headers: { 'x-panel': '1' }, cache: 'no-store' });
         const j = await r.json();
         if (j.blad) setBlad(j.blad);
         else setRaport(j);
@@ -102,7 +102,7 @@ export default function RaportGoogle({ token }: { token: string }) {
   async function sprawdzIndeks() {
     setSprawdza(true);
     try {
-      const r = await fetch('/api/search-console/?raport=indeks', { headers: { Authorization: `Bearer ${token}` }, cache: 'no-store' });
+      const r = await fetch('/api/search-console/?raport=indeks', { headers: { 'x-panel': '1' }, cache: 'no-store' });
       const j = await r.json();
       if (j.blad) setBlad(j.blad);
       else setIndeks(j.strony);

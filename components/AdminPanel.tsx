@@ -5,10 +5,13 @@
 // 1) pobiera plik data/panel.json z Twojego repozytorium na GitHubie,
 // 2) pozwala zmienić linki partnerskie, moduły, kody, filmy i opisy,
 // 3) zapisuje plik z powrotem na GitHubie – Vercel sam przebudowuje stronę.
-// Klucz dostępu (token GitHub) zapisuje się tylko w tej przeglądarce.
+// Logowanie: odcisk palca / Face ID albo kod z e-maila (components/admin/Logowanie.tsx). Token GitHub jest tylko w Vercelu.
 // =====================================================================
 
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import Logowanie from '@/components/admin/Logowanie';
+import LogowanieUstawienia from '@/components/admin/LogowanieUstawienia';
+import { githubPrzezPanel, panelFetch } from '@/lib/panel-klient';
 import Aktualizacje from '@/components/admin/Aktualizacje';
 import MapaStrony from '@/components/admin/MapaStrony';
 import RaportGoogle from '@/components/admin/RaportGoogle';
@@ -26,7 +29,7 @@ import OpisFilmu from '@/components/admin/OpisFilmu';
 import LogoIkona, { type Marka } from '@/components/admin/LogoIkona';
 import { site } from '@/config/site';
 import {
-  KeyRound, Link2, Film, Save, Trash2, Plus, RefreshCw, CheckCircle2, AlertTriangle, LogOut, Code2, Megaphone, Search, FileText, ArrowUp, ArrowDown, Ban, Database, Package, Clapperboard, Newspaper, Share2,
+  Fingerprint, Link2, Film, Save, Trash2, Plus, RefreshCw, CheckCircle2, AlertTriangle, LogOut, Code2, Megaphone, Search, FileText, ArrowUp, ArrowDown, Ban, Database, Package, Clapperboard, Newspaper, Share2,
   Fuel,
   Palette,
   BarChart3,
@@ -68,8 +71,6 @@ type StronaOpcja = { sciezka: string; nazwa: string };
 type Szkic = { slug: string; nazwa: string; adres: string; eksploatacja: string; koszty: string; podsumowanie: string; wygenerowano: string; wstep?: string; zrodla?: { nazwa: string; url: string }[] };
 
 const PLIK = 'data/panel.json';
-const K_TOKEN = 'atlas-admin-token';
-const K_REPO = 'atlas-admin-repo';
 const K_ZAKLADKA = 'atlas-admin-zakladka';
 
 import { input, karta, etykieta } from '@/components/admin/wspolne';
@@ -100,34 +101,6 @@ function zBase64(b64: string) {
   const bin = atob(b64.replace(/\n/g, ''));
   return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
 }
-
-// Token domyślnie pamiętamy tylko do zamknięcia karty przeglądarki (sessionStorage).
-// „Zapamiętaj na tym komputerze” zapisuje go na stałe (localStorage) – wygodniej, ale tylko na własnym komputerze.
-const pamiec = {
-  get: (k: string) => {
-    try {
-      return localStorage.getItem(k) || sessionStorage.getItem(k) || '';
-    } catch {
-      return '';
-    }
-  },
-  trwaly: (k: string) => {
-    try {
-      return !!localStorage.getItem(k);
-    } catch {
-      return false;
-    }
-  },
-  set: (k: string, v: string, trwale = true) => {
-    try {
-      localStorage.removeItem(k);
-      sessionStorage.removeItem(k);
-      if (v) (trwale ? localStorage : sessionStorage).setItem(k, v);
-    } catch {
-      /* brak pamięci przeglądarki – trzeba będzie wkleić token ponownie */
-    }
-  }
-};
 
 /** Uzupełnia brakujące pola (np. plik zapisany starszą wersją panelu) */
 function uzupelnij(d: Partial<Dane>): Dane {
@@ -180,7 +153,7 @@ function Przelacznik({ wlaczony, onChange, label }: { wlaczony: boolean; onChang
   );
 }
 
-type Zakladka = 'statystyki' | 'ceneo' | 'chinskie' | 'silniki' | 'linki' | 'filmy' | 'artykuly' | 'aktualnosci' | 'social' | 'produkty' | 'kody' | 'seo' | 'opisy' | 'aktualizacje' | 'wyglad';
+type Zakladka = 'statystyki' | 'ceneo' | 'chinskie' | 'silniki' | 'linki' | 'filmy' | 'artykuly' | 'aktualnosci' | 'social' | 'produkty' | 'kody' | 'seo' | 'opisy' | 'aktualizacje' | 'wyglad' | 'logowanie';
 
 export default function AdminPanel({
   modele,
@@ -199,9 +172,9 @@ export default function AdminPanel({
   repo: string;
   branch: string;
 }) {
+  // „token” nie jest już kluczem – to tylko znacznik „zalogowano” dla zakładek, które go sprawdzają
   const [token, setToken] = useState('');
-  const [zapamietaj, setZapamietaj] = useState(false);
-  const [repo, setRepo] = useState(repoDomyslne);
+  const repo = repoDomyslne;
   const [dane, setDane] = useState<Dane | null>(null);
   const [sha, setSha] = useState('');
   const [zmiany, setZmiany] = useState(false);
@@ -232,16 +205,13 @@ export default function AdminPanel({
   useEffect(() => oznaczPrzyPierwszymWejsciu(), []);
 
   useEffect(() => {
-    setToken(pamiec.get(K_TOKEN));
-    setZapamietaj(pamiec.trwaly(K_TOKEN));
-    setRepo(pamiec.get(K_REPO) || repoDomyslne);
     try {
       const z = localStorage.getItem(K_ZAKLADKA) as Zakladka | null;
       if (z) setZakladka(z);
     } catch {
       /* brak pamięci przeglądarki */
     }
-  }, [repoDomyslne]);
+  }, []);
 
   // ostrzeżenie przed zamknięciem karty, gdy zmiany nie są zapisane
   useEffect(() => {
@@ -258,57 +228,23 @@ export default function AdminPanel({
     return () => clearTimeout(t);
   }, [status]);
 
-  /** Dowolne zapytanie do API GitHuba dla tego repozytorium (np. uruchomienie aktualizacji danych) */
-  async function api(sciezka: string, metoda: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE' = 'GET', body?: object) {
-    let r: Response;
-    try {
-      r = await fetch(`https://api.github.com/repos/${repo.trim()}${sciezka}`, {
-        method: metoda,
-        headers: { Authorization: `Bearer ${token.trim()}`, Accept: 'application/vnd.github+json' },
-        body: body ? JSON.stringify(body) : undefined,
-        cache: 'no-store'
-      });
-    } catch {
-      throw new Error('Brak połączenia z GitHubem.');
-    }
-    if (!r.ok) throw new Error(r.status === 401 ? 'Nieprawidłowy token.' : r.status === 403 ? 'Token nie ma potrzebnych uprawnień.' : r.status === 404 ? 'Nie znaleziono (sprawdź uprawnienia tokenu i czy plik automatu jest w repozytorium).' : `Błąd GitHuba ${r.status}.`);
-    return r.status === 204 ? {} : r.json();
-  }
+  /** Dowolne zapytanie do API GitHuba dla tego repozytorium – przez serwer strony, który dokłada token z Vercela */
+  const api = githubPrzezPanel;
 
   async function gh(metoda: 'GET' | 'PUT', body?: object) {
-    let r: Response;
     try {
-      r = await fetch(`https://api.github.com/repos/${repo.trim()}/contents/${PLIK}${metoda === 'GET' ? `?ref=${branch}` : ''}`, {
-        method: metoda,
-        headers: { Authorization: `Bearer ${token.trim()}`, Accept: 'application/vnd.github+json' },
-        body: body ? JSON.stringify(body) : undefined,
-        cache: 'no-store'
-      });
-    } catch {
-      throw new Error('Brak połączenia z GitHubem. Sprawdź internet i spróbuj ponownie.');
+      return await githubPrzezPanel(`/contents/${PLIK}${metoda === 'GET' ? `?ref=${branch}` : ''}`, metoda, body);
+    } catch (e) {
+      if ((e as { status?: number }).status === 404) throw new Error(`Nie znaleziono pliku ${PLIK} w repozytorium.`);
+      throw e;
     }
-    if (!r.ok) {
-      const opis =
-        r.status === 401
-          ? 'Nieprawidłowy albo wygasły token.'
-          : r.status === 403
-          ? 'Token nie ma uprawnień do zapisu w tym repozytorium.'
-          : r.status === 404
-          ? `Nie znaleziono repozytorium „${repo}” albo pliku ${PLIK}.`
-          : r.status === 409
-          ? 'Plik zmienił się w międzyczasie. Kliknij „Wczytaj ponownie” i powtórz zmianę.'
-          : `GitHub zwrócił błąd ${r.status}.`;
-      throw new Error(opis);
-    }
-    return r.json();
   }
 
   async function wczytaj() {
     setPraca(true);
     setStatus({ typ: 'info', tekst: 'Wczytuję dane z GitHuba…' });
     try {
-      pamiec.set(K_TOKEN, token.trim(), zapamietaj);
-      pamiec.set(K_REPO, repo.trim());
+      setToken('sesja');
       const j = await gh('GET');
       setDane(uzupelnij(JSON.parse(zBase64(j.content)) as Partial<Dane>));
       setSha(j.sha);
@@ -411,12 +347,24 @@ export default function AdminPanel({
     });
   }
 
-  function wyloguj() {
-    pamiec.set(K_TOKEN, '');
+  async function wyloguj() {
+    await panelFetch('/api/panel/sesja/', { method: 'DELETE' }).catch(() => undefined);
     setToken('');
     setDane(null);
-    setStatus({ typ: 'info', tekst: 'Token usunięty z tej przeglądarki.' });
+    setStatus({ typ: 'info', tekst: 'Wylogowano.' });
   }
+  function poWylogowaniuWszedzie() {
+    setToken('');
+    setDane(null);
+    setStatus({ typ: 'info', tekst: 'Wylogowano wszystkie urządzenia.' });
+  }
+
+  // Logowanie wywołuje najnowszą wersję „wczytaj” – stała funkcja, żeby ekran logowania nie odświeżał się w kółko
+  const wczytajRef = useRef(wczytaj);
+  wczytajRef.current = wczytaj;
+  const poZalogowaniu = useCallback(() => {
+    wczytajRef.current();
+  }, []);
 
   // Menu panelu podzielone na grupy – łatwiej znaleźć to, czego szukasz
   const ik = 'w-4 h-4 flex-shrink-0';
@@ -451,7 +399,8 @@ export default function AdminPanel({
         { k: 'linki', nazwa: 'Linki i moduły', ikona: <Link2 className={ik} />, opis: 'Linki partnerskie i moduły widoczne na kartach modeli.' },
         { k: 'seo', nazwa: 'SEO, reklamy i ceny', ikona: <Megaphone className={ik} />, opis: 'Google Search Console, Analytics, reklamy i ceny paliw.' },
         { k: 'kody', nazwa: 'Kody na stronie', ikona: <Code2 className={ik} />, opis: 'Własne kody (np. weryfikacyjne) wklejane na całej stronie albo jednej podstronie.' },
-        { k: 'wyglad', nazwa: 'Logo i ikona', ikona: <Palette className={ik} />, opis: 'Logo w nagłówku i ikona strony w przeglądarce oraz w telefonie.' }
+        { k: 'wyglad', nazwa: 'Logo i ikona', ikona: <Palette className={ik} />, opis: 'Logo w nagłówku i ikona strony w przeglądarce oraz w telefonie.' },
+        { k: 'logowanie', nazwa: 'Logowanie', ikona: <Fingerprint className={ik} />, opis: 'Odcisk palca / Face ID na Twoich urządzeniach i wylogowanie wszędzie.' }
       ]
     }
   ];
@@ -490,65 +439,10 @@ export default function AdminPanel({
   // ===================== EKRAN LOGOWANIA =====================
   if (!dane) {
     return (
-      <div className="min-h-[70vh] flex items-center justify-center px-4 py-12">
-        <div className="w-full max-w-md space-y-5">
-          <div className="text-center">
-            <span className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-steel-600 text-white shadow-lg shadow-steel-600/20">
-              <LayoutDashboard className="w-6 h-6" aria-hidden="true" />
-            </span>
-            <h1 className="mt-4 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">Panel {site.name}</h1>
-            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Zaloguj się kluczem z GitHuba, żeby zarządzać stroną.</p>
-          </div>
-          {komunikat}
-          <section className={karta}>
-            <div>
-              <label htmlFor="a-token" className={etykieta}>
-                Token GitHub
-              </label>
-              <div className="relative">
-                <KeyRound className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" aria-hidden="true" />
-                <input
-                  id="a-token"
-                  type="password"
-                  autoComplete="off"
-                  value={token}
-                  onChange={(e) => setToken(e.target.value)}
-                  onKeyDown={(e) => e.key === 'Enter' && token.trim() && !praca && wczytaj()}
-                  className={`${input} pl-9`}
-                  placeholder="github_pat_…"
-                />
-              </div>
-              <p className="mt-1.5 text-xs text-slate-500">Jak go zdobyć – instrukcja w pliku README repozytorium.</p>
-            </div>
-            <label className="flex items-start gap-2.5 text-sm text-slate-700 dark:text-slate-300 cursor-pointer">
-              <input type="checkbox" checked={zapamietaj} onChange={(e) => setZapamietaj(e.target.checked)} className="mt-0.5 w-4 h-4 rounded accent-steel-600" />
-              <span>
-                Zapamiętaj na tym urządzeniu
-                <span className="block text-xs text-slate-500">Tylko na własnym komputerze lub telefonie. Bez zaznaczenia token zniknie po zamknięciu karty.</span>
-              </span>
-            </label>
-            <details className="group text-sm">
-              <summary className="cursor-pointer select-none text-xs font-semibold text-slate-500 hover:text-slate-700 dark:hover:text-slate-300">Ustawienia zaawansowane</summary>
-              <div className="mt-3">
-                <Pole id="a-repo" label="Repozytorium (login/nazwa)" value={repo} onChange={setRepo} />
-              </div>
-            </details>
-            <button
-              type="button"
-              onClick={wczytaj}
-              disabled={!token.trim() || praca}
-              className="w-full inline-flex items-center justify-center gap-2 bg-steel-600 hover:bg-steel-700 disabled:opacity-50 text-white font-semibold px-4 py-2.5 rounded-xl shadow-sm transition"
-            >
-              <RefreshCw className={`w-4 h-4 ${praca ? 'animate-spin' : ''}`} aria-hidden="true" /> {praca ? 'Łączę…' : 'Zaloguj'}
-            </button>
-            {token && (
-              <button type="button" onClick={wyloguj} className="w-full text-xs font-semibold text-slate-500 hover:text-rose-600">
-                Usuń zapisany token z tej przeglądarki
-              </button>
-            )}
-          </section>
-        </div>
-      </div>
+      <>
+        {status && <div className="max-w-md mx-auto px-4 pt-8">{komunikat}</div>}
+        <Logowanie onZalogowano={poZalogowaniu} />
+      </>
     );
   }
 
@@ -1109,6 +1003,7 @@ export default function AdminPanel({
           {zakladka === 'ceneo' && <LinkiCeneo api={api} branch={branch} />}
           {zakladka === 'chinskie' && <ChinskieAuta api={api} branch={branch} nazwy={nazwyModeli} />}
           {zakladka === 'silniki' && <Silniki api={api} branch={branch} nazwy={nazwyModeli} uzycia={uzyciaSilnikow()} token={token} modele={modele} pokrycie={pokrycie} />}
+          {zakladka === 'logowanie' && <LogowanieUstawienia onWylogowano={poWylogowaniuWszedzie} />}
           {zakladka === 'wyglad' && <LogoIkona api={api} branch={branch} marka={dane.marka} zmiany={zmiany} onZapisano={wczytaj} />}
 
           {/* ===================== OPISY ===================== */}

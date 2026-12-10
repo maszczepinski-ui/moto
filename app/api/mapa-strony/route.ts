@@ -1,5 +1,5 @@
 // Panel admina → SEO → „Mapa strony”: podgląd (GET) i ręczne zgłoszenie w Google Search Console (POST).
-import { toAdmin, tokenZZapytania } from '@/lib/admin-dostep';
+import { toAdmin, BRAK_DOSTEPU } from '@/lib/admin-dostep';
 import { podsumowanieMap } from '@/lib/sitemapy';
 import { ADRES_MAPY, gscSkonfigurowane, stanMapyGoogle, zglosMapeGoogle } from '@/lib/search-console';
 
@@ -19,11 +19,11 @@ async function odpowiedz(zglos: boolean) {
 }
 
 export async function GET(req: Request) {
-  if (!(await toAdmin(tokenZZapytania(req)))) return json({ blad: 'Brak dostępu – zaloguj się w panelu tokenem GitHub.' }, 401);
+  if (!(await toAdmin(req))) return json({ blad: BRAK_DOSTEPU }, 401);
   return odpowiedz(false);
 }
 
 export async function POST(req: Request) {
-  if (!(await toAdmin(tokenZZapytania(req)))) return json({ blad: 'Brak dostępu – zaloguj się w panelu tokenem GitHub.' }, 401);
+  if (!(await toAdmin(req))) return json({ blad: BRAK_DOSTEPU }, 401);
   return odpowiedz(true);
 }

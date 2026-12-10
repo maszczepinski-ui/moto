@@ -17,7 +17,8 @@ const NAGLOWKI = [
   { key: 'Content-Security-Policy', value: "frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" }
 ];
 
-// Panel admina: tu jest token do GitHuba, więc obowiązują dużo ostrzejsze zasady – strona może łączyć się tylko z sobą i z GitHubem,
+// Panel admina: obowiązują dużo ostrzejsze zasady – strona może łączyć się tylko z sobą (GitHub idzie przez serwer strony)
+// i z magazynem Vercel Blob (wgrywanie dużych filmów),
 // a skrypty z zewnątrz (reklamy, statystyki, kody z panelu) nie mogą niczego wysłać na obce serwery.
 const CSP_ADMIN = [
   "default-src 'self'",
@@ -27,7 +28,7 @@ const CSP_ADMIN = [
   "font-src 'self' data:",
   // odsłuch lektora z ElevenLabs w zakładce Social (nagranie przychodzi jako data:)
   "media-src 'self' data: blob:",
-  `connect-src 'self' https://api.github.com${dev ? ' ws:' : ''}`,
+  `connect-src 'self' https://vercel.com https://*.blob.vercel-storage.com${dev ? ' ws:' : ''}`,
   "frame-src 'none'",
   "frame-ancestors 'none'",
   "object-src 'none'",

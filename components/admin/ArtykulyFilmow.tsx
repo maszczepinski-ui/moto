@@ -166,7 +166,7 @@ export default function ArtykulyFilmow({ api, branch, modele }: { api: ApiPelne;
       setKom({ ok: true, tekst: 'Transkrypcja zapisana. Automat pisze szkic artykułu – zwykle 1–3 minuty. Potem kliknij „Odśwież listę”.' });
       setTranskrypcja('');
     } catch (e) {
-      setKom({ ok: false, tekst: `Nie udało się: ${(e as Error).message} Sprawdź, czy token ma uprawnienie „Actions: Read and write”.` });
+      setKom({ ok: false, tekst: `Nie udało się: ${(e as Error).message} Sprawdź, czy token w Vercelu (PANEL_GITHUB_TOKEN) ma uprawnienie „Actions: Read and write”.` });
     } finally {
       setPraca(false);
     }

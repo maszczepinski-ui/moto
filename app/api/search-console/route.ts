@@ -1,5 +1,5 @@
 // Panel admina → SEO → „Raport z Google”: ruch z wyszukiwarki (?raport=ruch&dni=28) i stan indeksowania kart (?raport=indeks).
-import { toAdmin, tokenZZapytania } from '@/lib/admin-dostep';
+import { toAdmin, BRAK_DOSTEPU } from '@/lib/admin-dostep';
 import { site } from '@/config/site';
 import { getAllModels } from '@/lib/models';
 import { ocenyKarty } from '@/lib/plusy-minusy';
@@ -21,7 +21,7 @@ function wazneAdresy(): string[] {
 }
 
 export async function GET(req: Request) {
-  if (!(await toAdmin(tokenZZapytania(req)))) return json({ blad: 'Brak dostępu – zaloguj się w panelu tokenem GitHub.' }, 401);
+  if (!(await toAdmin(req))) return json({ blad: BRAK_DOSTEPU }, 401);
   if (!gscSkonfigurowane()) return json({ blad: 'brak-klucza' });
   const u = new URL(req.url);
   try {
