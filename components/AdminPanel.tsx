@@ -5,7 +5,7 @@
 // 1) pobiera plik data/panel.json z Twojego repozytorium na GitHubie,
 // 2) pozwala zmienić linki partnerskie, moduły, kody, filmy i opisy,
 // 3) zapisuje plik z powrotem na GitHubie – Vercel sam przebudowuje stronę.
-// Logowanie: odcisk palca / Face ID albo kod z e-maila (components/admin/Logowanie.tsx). Token GitHub jest tylko w Vercelu.
+// Logowanie: e-mail + hasło + kod z aplikacji Authenticator (components/admin/Logowanie.tsx). Token GitHub jest tylko w Vercelu.
 // =====================================================================
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -29,7 +29,7 @@ import OpisFilmu from '@/components/admin/OpisFilmu';
 import LogoIkona, { type Marka } from '@/components/admin/LogoIkona';
 import { site } from '@/config/site';
 import {
-  Fingerprint, Link2, Film, Save, Trash2, Plus, RefreshCw, CheckCircle2, AlertTriangle, LogOut, Code2, Megaphone, Search, FileText, ArrowUp, ArrowDown, Ban, Database, Package, Clapperboard, Newspaper, Share2,
+  KeyRound, Link2, Film, Save, Trash2, Plus, RefreshCw, CheckCircle2, AlertTriangle, LogOut, Code2, Megaphone, Search, FileText, ArrowUp, ArrowDown, Ban, Database, Package, Clapperboard, Newspaper, Share2,
   Fuel,
   Palette,
   BarChart3,
@@ -400,7 +400,7 @@ export default function AdminPanel({
         { k: 'seo', nazwa: 'SEO, reklamy i ceny', ikona: <Megaphone className={ik} />, opis: 'Google Search Console, Analytics, reklamy i ceny paliw.' },
         { k: 'kody', nazwa: 'Kody na stronie', ikona: <Code2 className={ik} />, opis: 'Własne kody (np. weryfikacyjne) wklejane na całej stronie albo jednej podstronie.' },
         { k: 'wyglad', nazwa: 'Logo i ikona', ikona: <Palette className={ik} />, opis: 'Logo w nagłówku i ikona strony w przeglądarce oraz w telefonie.' },
-        { k: 'logowanie', nazwa: 'Logowanie', ikona: <Fingerprint className={ik} />, opis: 'Odcisk palca / Face ID na Twoich urządzeniach i wylogowanie wszędzie.' }
+        { k: 'logowanie', nazwa: 'Logowanie', ikona: <KeyRound className={ik} />, opis: 'Hasło, aplikacja Authenticator, kody zapasowe i wylogowanie wszędzie.' }
       ]
     }
   ];

@@ -1,7 +1,8 @@
 // Logowanie do panelu admina – bez tokenu w przeglądarce.
-// Token GitHub siedzi tylko w Vercelu (PANEL_GITHUB_TOKEN). Admin loguje się odciskiem palca / Face ID (passkey)
-// albo kodem wysłanym na e-mail (PANEL_EMAIL). Po zalogowaniu przeglądarka dostaje ciasteczko sesji
-// (httpOnly – skrypty na stronie go nie widzą), a sesja jest zapisana w bazie Upstash.
+// Token GitHub siedzi tylko w Vercelu (PANEL_GITHUB_TOKEN). Admin loguje się e-mailem i hasłem, a potem kodem
+// z aplikacji Authenticator (lib/panel-konto.ts). Kod na e-mail służy tylko do pierwszego ustawienia i odzyskania hasła.
+// Po zalogowaniu przeglądarka dostaje ciasteczko sesji (httpOnly – skrypty na stronie go nie widzą),
+// a sesja jest zapisana w bazie Upstash.
 //
 // Zmienne w Vercelu:
 //   PANEL_GITHUB_TOKEN – token GitHub z prawem zapisu do repozytorium strony (ten sam, którym logowałeś się wcześniej)
@@ -24,9 +25,7 @@ const K = {
   kod: 'panel:kod',
   kodProby: 'panel:kod:proby',
   wysylki: 'panel:kod:wysylki',
-  proby: (ip: string) => `panel:proby:${ip}`,
-  klucze: 'panel:klucze',
-  wyzwanie: (id: string) => `panel:wyzwanie:${id}`
+  proby: (ip: string) => `panel:proby:${ip}`
 };
 
 export const json = (d: unknown, status = 200, ciastkaDoUstawienia: string[] = []) => {
@@ -36,7 +35,7 @@ export const json = (d: unknown, status = 200, ciastkaDoUstawienia: string[] = [
 };
 
 export const hash = (t: string) => createHash('sha256').update(t).digest('hex');
-const losowe = (n = 32) => randomBytes(n).toString('base64url');
+export const losowe = (n = 32) => randomBytes(n).toString('base64url');
 
 export function konfiguracjaPanelu() {
   const brak: string[] = [];
@@ -67,7 +66,7 @@ export function adresIp(req: Request) {
 }
 
 /** Nazwa urządzenia do maila z ostrzeżeniem, np. „iPhone · Safari” */
-function nazwaUrzadzenia(req: Request) {
+export function nazwaUrzadzenia(req: Request) {
   const ua = req.headers.get('user-agent') || '';
   const sys = /iPhone/.test(ua) ? 'iPhone' : /iPad/.test(ua) ? 'iPad' : /Android/.test(ua) ? 'Android' : /Windows/.test(ua) ? 'Windows' : /Mac OS/.test(ua) ? 'Mac' : /Linux/.test(ua) ? 'Linux' : 'nieznany system';
   const prz = /Edg\//.test(ua) ? 'Edge' : /OPR\//.test(ua) ? 'Opera' : /Firefox\//.test(ua) ? 'Firefox' : /Chrome\//.test(ua) ? 'Chrome' : /Safari\//.test(ua) ? 'Safari' : 'przeglądarka';
@@ -107,7 +106,7 @@ export async function utworzSesje(req: Request, sposob: string): Promise<string[
     await redis([['SADD', K.urzadzenia, hash(urz)]]);
     await wyslijMailPanelu(
       'Nowe logowanie do panelu MotoRaport',
-      `Ktoś zalogował się do panelu admina z nowego urządzenia: ${nazwaUrzadzenia(req)} (${sposob}), ${new Date().toLocaleString('pl-PL', { timeZone: 'Europe/Warsaw' })}.\n\nJeśli to Ty – wszystko w porządku. Jeśli nie – wejdź do panelu → Ustawienia → Logowanie i kliknij „Wyloguj wszystkie urządzenia”, a potem usuń nieznane klucze.`
+      `Ktoś zalogował się do panelu admina z nowego urządzenia: ${nazwaUrzadzenia(req)} (${sposob}), ${new Date().toLocaleString('pl-PL', { timeZone: 'Europe/Warsaw' })}.\n\nJeśli to Ty – wszystko w porządku. Jeśli nie – od razu zmień hasło w panelu (Ustawienia → Logowanie) i kliknij „Wyloguj wszystkie urządzenia”.`
     ).catch(() => undefined);
   }
   return [ustawCiastko(req, CIASTKO, id, SEK_SESJI), ustawCiastko(req, CIASTKO_URZ, urz, 400 * 86400)];
@@ -139,7 +138,7 @@ export const KOMUNIKAT_BLOKADY = 'Za dużo nieudanych prób. Logowanie z tego mi
 
 // ---------- kod na e-mail ----------
 
-async function wyslijMailPanelu(temat: string, tekst: string) {
+export async function wyslijMailPanelu(temat: string, tekst: string) {
   const r = await fetch(process.env.RESEND_URL || 'https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
@@ -156,8 +155,8 @@ export async function wyslijKod(req: Request): Promise<string | null> {
   const kod = String(randomInt(0, 1_000_000)).padStart(6, '0');
   await redis([['SET', K.kod, hash(kod), 'EX', 10 * 60], ['DEL', K.kodProby]]);
   await wyslijMailPanelu(
-    `Kod logowania do panelu: ${kod}`,
-    `Twój kod logowania do panelu MotoRaport: ${kod}\n\nKod działa 10 minut i tylko raz. Urządzenie: ${nazwaUrzadzenia(req)}.\nJeśli to nie Ty prosiłeś o kod – nic nie rób, bez kodu nikt się nie zaloguje.`
+    `Kod do panelu: ${kod}`,
+    `Twój kod do panelu MotoRaport: ${kod}\n\nKod działa 10 minut i tylko raz. Urządzenie: ${nazwaUrzadzenia(req)}.\nKod służy do ustawienia albo zmiany hasła – samo logowanie wymaga też hasła i aplikacji Authenticator.\nJeśli to nie Ty prosiłeś o kod – nic nie rób.`
   );
   return null;
 }
@@ -181,39 +180,4 @@ export function ukrytyEmail() {
   const e = process.env.PANEL_EMAIL || '';
   const [l, d] = e.split('@');
   return l && d ? `${l.slice(0, 2)}${'•'.repeat(Math.max(1, l.length - 2))}@${d}` : '';
-}
-
-// ---------- klucze passkey (odcisk palca / Face ID) ----------
-
-export type Klucz = { id: string; publiczny: string; licznik: number; transporty?: string[]; nazwa: string; dodano: string; uzyto?: string };
-
-export async function klucze(): Promise<Klucz[]> {
-  const [j] = await redis([['GET', K.klucze]]);
-  try {
-    return j ? (JSON.parse(String(j)) as Klucz[]) : [];
-  } catch {
-    return [];
-  }
-}
-export async function zapiszKlucze(lista: Klucz[]) {
-  await redis([['SET', K.klucze, JSON.stringify(lista)]]);
-}
-
-export async function zapiszWyzwanie(wyzwanie: string): Promise<string> {
-  const id = losowe(16);
-  await redis([['SET', K.wyzwanie(id), wyzwanie, 'EX', 5 * 60]]);
-  return id;
-}
-export async function wezWyzwanie(id: string): Promise<string | null> {
-  if (!id || id.length > 60) return null;
-  const [w] = await redis([['GET', K.wyzwanie(id)], ['DEL', K.wyzwanie(id)]]);
-  return w ? String(w) : null;
-}
-
-/** Domena i adres strony dla passkey (moto-raport.pl działa też dla www.) */
-export function strona(req: Request, nazwaUrz = false) {
-  const u = new URL(req.url);
-  const host = (req.headers.get('x-forwarded-host') || u.host).split(',')[0].trim();
-  const proto = (req.headers.get('x-forwarded-proto') || u.protocol.replace(':', '')).split(',')[0].trim();
-  return { rpID: host.replace(/:\d+$/, '').replace(/^www\./, ''), origin: `${proto}://${host}`, ...(nazwaUrz ? { urzadzenie: nazwaUrzadzenia(req) } : {}) };
 }
