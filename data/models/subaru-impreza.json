@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Impreza – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 663 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IMPREZA, IMPREZA WRX, IMPREZA WRX STI, IMPREZA 2.0 KAT, IMPREZA 2.0).",
-  "liczbaWPolsce": 9431,
-  "aktywne": 5755,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Impreza – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 669 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IMPREZA, IMPREZA WRX, IMPREZA WRX STI, IMPREZA 2.0 KAT, IMPREZA 2.0).",
+  "liczbaWPolsce": 9437,
+  "aktywne": 5761,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -31,7 +31,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 132
+    "liczba": 133
    },
    {
     "teryt": "10",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 1629
+    "liczba": 1630
    },
    {
     "teryt": "16",
@@ -51,7 +51,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 541
+    "liczba": 542
    },
    {
     "teryt": "20",
@@ -59,7 +59,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 392
+    "liczba": 393
    },
    {
     "teryt": "24",
@@ -67,7 +67,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 219
+    "liczba": 220
    },
    {
     "teryt": "28",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 433
+    "liczba": 434
    },
    {
     "teryt": "32",
@@ -118,7 +118,7 @@
    },
    {
     "rok": 2001,
-    "liczba": 431
+    "liczba": 432
    },
    {
     "rok": 2002,
@@ -126,7 +126,7 @@
    },
    {
     "rok": 2003,
-    "liczba": 527
+    "liczba": 528
    },
    {
     "rok": 2004,
@@ -138,7 +138,7 @@
    },
    {
     "rok": 2006,
-    "liczba": 661
+    "liczba": 662
    },
    {
     "rok": 2007,
@@ -146,15 +146,15 @@
    },
    {
     "rok": 2008,
-    "liczba": 813
+    "liczba": 814
    },
    {
     "rok": 2009,
-    "liczba": 508
+    "liczba": 509
    },
    {
     "rok": 2010,
-    "liczba": 360
+    "liczba": 361
    },
    {
     "rok": 2011,
@@ -204,7 +204,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 6755
+    "liczba": 6761
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -222,11 +222,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 6357
+    "liczba": 6362
    },
    {
     "nazwa": "2,5 l",
-    "liczba": 1206
+    "liczba": 1207
    },
    {
     "nazwa": "1,5 l",
@@ -248,7 +248,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4853
+    "liczba": 4859
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -266,15 +266,15 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 3865
+    "liczba": 3867
    },
    {
     "nazwa": "Kombi",
-    "liczba": 3279
+    "liczba": 3281
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1879
+    "liczba": 1881
    },
    {
     "nazwa": "Coupe",
@@ -285,7 +285,7 @@
     "liczba": 306
    }
   ],
-  "noweOdPaczki": 3663,
+  "noweOdPaczki": 3669,
   "hybrydy": 10,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -319,7 +319,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 375
+    "liczba": 381
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -654,6 +654,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 42
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 23
    }
   ],
   "miejsce": 334,
@@ -665,7 +669,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "subaru",
  "modelSlug": "impreza",

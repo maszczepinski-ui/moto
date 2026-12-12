@@ -10,58 +10,58 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Geely Starray – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 759 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: STARRAY EM-I, STARRAY).",
-  "liczbaWPolsce": 1759,
-  "aktywne": 1759,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Geely Starray – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 102 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: STARRAY EM-I, STARRAY).",
+  "liczbaWPolsce": 2102,
+  "aktywne": 2102,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 161
+    "liczba": 172
    },
    {
     "teryt": "04",
-    "liczba": 79
+    "liczba": 92
    },
    {
     "teryt": "06",
-    "liczba": 64
+    "liczba": 71
    },
    {
     "teryt": "08",
-    "liczba": 10
+    "liczba": 19
    },
    {
     "teryt": "10",
-    "liczba": 104
+    "liczba": 116
    },
    {
     "teryt": "12",
-    "liczba": 117
+    "liczba": 133
    },
    {
     "teryt": "14",
-    "liczba": 481
+    "liczba": 698
    },
    {
     "teryt": "16",
-    "liczba": 33
+    "liczba": 34
    },
    {
     "teryt": "18",
-    "liczba": 22
+    "liczba": 23
    },
    {
     "teryt": "20",
-    "liczba": 65
+    "liczba": 83
    },
    {
     "teryt": "22",
-    "liczba": 218
+    "liczba": 226
    },
    {
     "teryt": "24",
-    "liczba": 144
+    "liczba": 158
    },
    {
     "teryt": "26",
@@ -69,11 +69,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 36
+    "liczba": 50
    },
    {
     "teryt": "30",
-    "liczba": 149
+    "liczba": 151
    },
    {
     "teryt": "32",
@@ -84,17 +84,17 @@
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 949
+    "liczba": 950
    },
    {
     "rok": 2026,
-    "liczba": 810
+    "liczba": 1152
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1748
+    "liczba": 2091
    },
    {
     "nazwa": "Inne / brak danych",
@@ -104,39 +104,43 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 1759
+    "liczba": 2101
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1591
+    "liczba": 1923
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
-    "liczba": 94
+    "liczba": 95
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 39
+    "liczba": 48
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 35
+    "liczba": 36
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1753
+    "liczba": 2095
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 6
+    "liczba": 7
    }
   ],
-  "noweOdPaczki": 1759,
-  "hybrydy": 1748,
+  "noweOdPaczki": 2102,
+  "hybrydy": 2091,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -145,7 +149,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1692
+    "liczba": 2035
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -480,18 +484,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 241
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 446
    }
   ],
-  "miejsce": 660,
+  "miejsce": 617,
   "miejsceWMarce": 1,
-  "modeliWMarce": 2,
+  "modeliWMarce": 3,
   "sredniRocznik": 2025.5
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "geely",
  "modelSlug": "starray",

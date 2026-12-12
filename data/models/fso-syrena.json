@@ -10,7 +10,7 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
+  "stanNa": "2026-12-05",
   "jakLiczone": "Wszystkie zarejestrowane samochody osobowe FSO Syrena – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 31 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SYRENA 105, SYRENA 105 L, SYRENA 104, SYRENA, SYRENA 103).",
   "liczbaWPolsce": 134556,
   "aktywne": 204,
@@ -604,9 +604,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 0
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 0
    }
   ],
-  "miejsce": 38,
+  "miejsce": 39,
   "miejsceWMarce": 2,
   "modeliWMarce": 13,
   "sredniRocznik": 1974.7
@@ -615,7 +619,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "fso",
  "modelSlug": "syrena",

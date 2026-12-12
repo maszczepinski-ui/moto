@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Porsche 928 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 126 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 928, 928 S, 928 S4, 928 GTS).",
-  "liczbaWPolsce": 250,
-  "aktywne": 147,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Porsche 928 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 127 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 928, 928 S, 928 S4, 928 GTS).",
+  "liczbaWPolsce": 251,
+  "aktywne": 148,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 26
+    "liczba": 27
    },
    {
     "teryt": "32",
@@ -118,7 +118,7 @@
    },
    {
     "rok": 1985,
-    "liczba": 21
+    "liczba": 22
    },
    {
     "rok": 1986,
@@ -172,7 +172,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 209
+    "liczba": 210
    },
    {
     "nazwa": "Inne / brak danych",
@@ -182,7 +182,7 @@
   "pojemnosci": [
    {
     "nazwa": "5,0 l",
-    "liczba": 78
+    "liczba": 79
    },
    {
     "nazwa": "4,7 l",
@@ -216,7 +216,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 143
+    "liczba": 144
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -234,7 +234,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 183
+    "liczba": 184
    },
    {
     "nazwa": "Hatchback",
@@ -253,7 +253,7 @@
     "liczba": 34
    }
   ],
-  "noweOdPaczki": 126,
+  "noweOdPaczki": 127,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -287,7 +287,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 13
+    "liczba": 14
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -622,9 +622,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 5
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 0
    }
   ],
-  "miejsce": 1221,
+  "miejsce": 1220,
   "miejsceWMarce": 12,
   "modeliWMarce": 12,
   "sredniRocznik": 1985.5
@@ -633,7 +637,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "porsche",
  "modelSlug": "928",

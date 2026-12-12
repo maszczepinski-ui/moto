@@ -5,15 +5,16 @@
  "generacja": "",
  "lataProdukcji": "2022–2026",
  "nadwozia": [
-  "kombi"
+  "kombi",
+  "van"
  ],
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Id.buzz – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 207 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID.BUZZ PRO 150 KW, ID.BUZZ 4MOTION LR 250 KW).",
-  "liczbaWPolsce": 207,
-  "aktywne": 207,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Id.buzz – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 209 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID.BUZZ PRO 150 KW, ID.BUZZ 4MOTION LR 250 KW).",
+  "liczbaWPolsce": 209,
+  "aktywne": 209,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 3
+    "liczba": 4
    },
    {
     "teryt": "08",
@@ -77,7 +78,7 @@
    },
    {
     "teryt": "32",
-    "liczba": 6
+    "liczba": 7
    }
   ],
   "bezWojewodztwa": 0,
@@ -100,25 +101,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 4
+    "liczba": 6
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 207
+    "liczba": 209
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 207
+    "liczba": 209
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 154
+    "liczba": 156
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -140,12 +141,12 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 5
+    "liczba": 7
    }
   ],
-  "noweOdPaczki": 207,
+  "noweOdPaczki": 209,
   "hybrydy": 0,
-  "elektryczne": 207,
+  "elektryczne": 209,
   "pierwszeRejestracje": [
    {
     "rok": 2022,
@@ -165,7 +166,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 5
+    "liczba": 7
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -500,18 +501,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 9
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 6
    }
   ],
-  "miejsce": 1271,
+  "miejsce": 1269,
   "miejsceWMarce": 59,
   "modeliWMarce": 61,
-  "sredniRocznik": 2022.7
+  "sredniRocznik": 2022.8
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "id-buzz",

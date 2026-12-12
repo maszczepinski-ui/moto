@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 827 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA 7, OMODA7).",
-  "liczbaWPolsce": 827,
-  "aktywne": 827,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 866 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA 7, OMODA7).",
+  "liczbaWPolsce": 866,
+  "aktywne": 866,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 78
+    "liczba": 80
    },
    {
     "teryt": "04",
-    "liczba": 56
+    "liczba": 60
    },
    {
     "teryt": "06",
@@ -33,23 +33,23 @@
    },
    {
     "teryt": "10",
-    "liczba": 46
+    "liczba": 47
    },
    {
     "teryt": "12",
-    "liczba": 56
+    "liczba": 61
    },
    {
     "teryt": "14",
-    "liczba": 144
+    "liczba": 153
    },
    {
     "teryt": "16",
-    "liczba": 17
+    "liczba": 18
    },
    {
     "teryt": "18",
-    "liczba": 28
+    "liczba": 29
    },
    {
     "teryt": "20",
@@ -57,11 +57,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 79
+    "liczba": 83
    },
    {
     "teryt": "24",
-    "liczba": 93
+    "liczba": 99
    },
    {
     "teryt": "26",
@@ -73,44 +73,44 @@
    },
    {
     "teryt": "30",
-    "liczba": 103
+    "liczba": 106
    },
    {
     "teryt": "32",
-    "liczba": 31
+    "liczba": 34
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 570
+    "liczba": 571
    },
    {
     "rok": 2026,
-    "liczba": 257
+    "liczba": 295
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 822
+    "liczba": 859
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 5
+    "liczba": 7
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 827
+    "liczba": 866
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 629
+    "liczba": 668
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -124,16 +124,16 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 827
+    "liczba": 866
    }
   ],
-  "noweOdPaczki": 827,
-  "hybrydy": 822,
+  "noweOdPaczki": 866,
+  "hybrydy": 859,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
     "rok": 2026,
-    "liczba": 827
+    "liczba": 866
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -468,9 +468,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 75
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 71
    }
   ],
-  "miejsce": 832,
+  "miejsce": 822,
   "miejsceWMarce": 3,
   "modeliWMarce": 3,
   "sredniRocznik": 2025.3
@@ -479,7 +483,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "omoda",
  "modelSlug": "7",

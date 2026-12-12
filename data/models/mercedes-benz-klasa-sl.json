@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa SL – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 500 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SL 500, SL 550, SL, SL 320, SL 55 AMG).",
-  "liczbaWPolsce": 6064,
-  "aktywne": 5297,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa SL – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 507 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SL 500, SL 550, SL, SL 320, SL 55 AMG).",
+  "liczbaWPolsce": 6071,
+  "aktywne": 5304,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 1236
+    "liczba": 1237
    },
    {
     "teryt": "16",
@@ -58,11 +58,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 390
+    "liczba": 392
    },
    {
     "teryt": "24",
-    "liczba": 592
+    "liczba": 594
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 764
+    "liczba": 766
    },
    {
     "teryt": "32",
@@ -109,7 +109,7 @@
    },
    {
     "rok": 1986,
-    "liczba": 27
+    "liczba": 28
    },
    {
     "rok": 1987,
@@ -149,7 +149,7 @@
    },
    {
     "rok": 1996,
-    "liczba": 216
+    "liczba": 217
    },
    {
     "rok": 1997,
@@ -173,7 +173,7 @@
    },
    {
     "rok": 2002,
-    "liczba": 345
+    "liczba": 347
    },
    {
     "rok": 2003,
@@ -181,7 +181,7 @@
    },
    {
     "rok": 2004,
-    "liczba": 342
+    "liczba": 343
    },
    {
     "rok": 2005,
@@ -201,7 +201,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 145
+    "liczba": 146
    },
    {
     "rok": 2010,
@@ -233,7 +233,7 @@
    },
    {
     "rok": 2017,
-    "liczba": 41
+    "liczba": 42
    },
    {
     "rok": 2018,
@@ -263,7 +263,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 5961
+    "liczba": 5968
    },
    {
     "nazwa": "Inne / brak danych",
@@ -273,15 +273,15 @@
   "pojemnosci": [
    {
     "nazwa": "5,0 l",
-    "liczba": 2987
+    "liczba": 2989
    },
    {
     "nazwa": "5,5 l",
-    "liczba": 716
+    "liczba": 718
    },
    {
     "nazwa": "3,2 l",
-    "liczba": 401
+    "liczba": 402
    },
    {
     "nazwa": "5,4 l",
@@ -297,7 +297,7 @@
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 211
+    "liczba": 212
    },
    {
     "nazwa": "3,7 l",
@@ -305,13 +305,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 635
+    "liczba": 636
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4292
+    "liczba": 4299
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -329,7 +329,7 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 5024
+    "liczba": 5029
    },
    {
     "nazwa": "Coupe",
@@ -345,10 +345,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 165
+    "liczba": 167
    }
   ],
-  "noweOdPaczki": 4500,
+  "noweOdPaczki": 4507,
   "hybrydy": 4,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -382,7 +382,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 684
+    "liczba": 691
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -717,9 +717,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 64
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 40
    }
   ],
-  "miejsce": 408,
+  "miejsce": 409,
   "miejsceWMarce": 23,
   "modeliWMarce": 58,
   "sredniRocznik": 2000.9
@@ -728,7 +732,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "klasa-sl",

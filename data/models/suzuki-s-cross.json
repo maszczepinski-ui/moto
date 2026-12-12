@@ -10,22 +10,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Suzuki S-Cross – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 923 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S-CROSS).",
-  "liczbaWPolsce": 7923,
-  "aktywne": 7923,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Suzuki S-Cross – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 991 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S-CROSS).",
+  "liczbaWPolsce": 7991,
+  "aktywne": 7991,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 540
+    "liczba": 542
    },
    {
     "teryt": "04",
-    "liczba": 254
+    "liczba": 256
    },
    {
     "teryt": "06",
-    "liczba": 311
+    "liczba": 313
    },
    {
     "teryt": "08",
@@ -33,58 +33,58 @@
    },
    {
     "teryt": "10",
-    "liczba": 468
+    "liczba": 470
    },
    {
     "teryt": "12",
-    "liczba": 1106
+    "liczba": 1113
    },
    {
     "teryt": "14",
-    "liczba": 1444
+    "liczba": 1460
    },
    {
     "teryt": "16",
-    "liczba": 161
+    "liczba": 162
    },
    {
     "teryt": "18",
-    "liczba": 309
+    "liczba": 313
    },
    {
     "teryt": "20",
-    "liczba": 199
+    "liczba": 206
    },
    {
     "teryt": "22",
-    "liczba": 537
+    "liczba": 539
    },
    {
     "teryt": "24",
-    "liczba": 1121
+    "liczba": 1133
    },
    {
     "teryt": "26",
-    "liczba": 286
+    "liczba": 288
    },
    {
     "teryt": "28",
-    "liczba": 268
+    "liczba": 272
    },
    {
     "teryt": "30",
-    "liczba": 506
+    "liczba": 510
    },
    {
     "teryt": "32",
-    "liczba": 221
+    "liczba": 222
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2022,
-    "liczba": 285
+    "liczba": 287
    },
    {
     "rok": 2023,
@@ -92,25 +92,25 @@
    },
    {
     "rok": 2024,
-    "liczba": 2705
+    "liczba": 2707
    },
    {
     "rok": 2025,
-    "liczba": 1387
+    "liczba": 1390
    },
    {
     "rok": 2026,
-    "liczba": 864
+    "liczba": 925
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 5426
+    "liczba": 5473
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 2485
+    "liczba": 2506
    },
    {
     "nazwa": "Inne / brak danych",
@@ -120,7 +120,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 6592
+    "liczba": 6660
    },
    {
     "nazwa": "1,5 l",
@@ -134,7 +134,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 6603
+    "liczba": 6666
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -142,11 +142,11 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 106
+    "liczba": 110
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 76
+    "liczba": 77
    },
    {
     "nazwa": "Inne / brak danych",
@@ -156,15 +156,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 7905
+    "liczba": 7973
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 18
    }
   ],
-  "noweOdPaczki": 7923,
-  "hybrydy": 2485,
+  "noweOdPaczki": 7991,
+  "hybrydy": 2506,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -185,7 +185,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1513
+    "liczba": 1581
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -520,6 +520,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 146
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 158
    }
   ],
   "miejsce": 366,
@@ -531,7 +535,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "suzuki",
  "modelSlug": "s-cross",
@@ -543,14 +547,14 @@
    "adres": "/marki/renault/arkana/"
   },
   {
-   "slug": "mg-zs",
-   "nazwa": "MG ZS",
-   "adres": "/marki/mg/zs/"
-  },
-  {
    "slug": "mg-hs",
    "nazwa": "MG HS",
    "adres": "/marki/mg/hs/"
+  },
+  {
+   "slug": "mg-zs",
+   "nazwa": "MG ZS",
+   "adres": "/marki/mg/zs/"
   },
   {
    "slug": "dacia-bigster",

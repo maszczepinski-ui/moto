@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai Elantra – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 6 047 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ELANTRA, ELANTRA 2.0 KAT, ELANTRA 2.0 CRDI, ELANTRA 1.6 KAT, ELANTRA GT).",
-  "liczbaWPolsce": 11352,
-  "aktywne": 8849,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai Elantra – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 6 050 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ELANTRA, ELANTRA 2.0 KAT, ELANTRA 2.0 CRDI, ELANTRA 1.6 KAT, ELANTRA GT).",
+  "liczbaWPolsce": 11355,
+  "aktywne": 8852,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -30,7 +30,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 335
+    "liczba": 336
    },
    {
     "teryt": "10",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 1619
+    "liczba": 1621
    },
    {
     "teryt": "26",
@@ -165,7 +165,7 @@
    },
    {
     "rok": 2012,
-    "liczba": 438
+    "liczba": 439
    },
    {
     "rok": 2013,
@@ -193,7 +193,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 1035
+    "liczba": 1036
    },
    {
     "rok": 2020,
@@ -213,13 +213,13 @@
    },
    {
     "rok": 2024,
-    "liczba": 897
+    "liczba": 898
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 9809
+    "liczba": 9812
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -237,11 +237,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 9915
+    "liczba": 9916
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 1072
+    "liczba": 1073
    },
    {
     "nazwa": "1,8 l",
@@ -249,7 +249,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 42
+    "liczba": 43
    }
   ],
   "pochodzenie": [
@@ -263,7 +263,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1246
+    "liczba": 1249
    },
    {
     "nazwa": "Inne / brak danych",
@@ -273,7 +273,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 10458
+    "liczba": 10460
    },
    {
     "nazwa": "Hatchback",
@@ -281,10 +281,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 178
+    "liczba": 179
    }
   ],
-  "noweOdPaczki": 6047,
+  "noweOdPaczki": 6050,
   "hybrydy": 17,
   "elektryczne": 1,
   "pierwszeRejestracje": [
@@ -318,7 +318,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 110
+    "liczba": 113
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -653,9 +653,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 15
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 6
    }
   ],
-  "miejsce": 311,
+  "miejsce": 312,
   "miejsceWMarce": 11,
   "modeliWMarce": 36,
   "sredniRocznik": 2017.0
@@ -664,7 +668,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "hyundai",
  "modelSlug": "elantra",

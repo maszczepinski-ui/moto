@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 407 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 149 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 407, 407 SW, 407 2.0 HDI, 407 1.6 HDI, 407 SW 2.0 HDI).",
-  "liczbaWPolsce": 40086,
-  "aktywne": 20075,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 407 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 153 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 407, 407 SW, 407 2.0 HDI, 407 1.6 HDI, 407 SW 2.0 HDI).",
+  "liczbaWPolsce": 40090,
+  "aktywne": 20079,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -43,15 +43,15 @@
    },
    {
     "teryt": "14",
-    "liczba": 5923
+    "liczba": 5925
    },
    {
     "teryt": "16",
-    "liczba": 664
+    "liczba": 665
    },
    {
     "teryt": "18",
-    "liczba": 2780
+    "liczba": 2781
    },
    {
     "teryt": "20",
@@ -90,7 +90,7 @@
    },
    {
     "rok": 2005,
-    "liczba": 11109
+    "liczba": 11110
    },
    {
     "rok": 2006,
@@ -98,7 +98,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 7190
+    "liczba": 7191
    },
    {
     "rok": 2008,
@@ -106,11 +106,11 @@
    },
    {
     "rok": 2009,
-    "liczba": 1925
+    "liczba": 1926
    },
    {
     "rok": 2010,
-    "liczba": 1065
+    "liczba": 1066
    },
    {
     "rok": 2011,
@@ -120,11 +120,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 28284
+    "liczba": 28287
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 6217
+    "liczba": 6218
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -138,11 +138,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 25598
+    "liczba": 25599
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 7924
+    "liczba": 7925
    },
    {
     "nazwa": "1,7 l",
@@ -150,7 +150,7 @@
    },
    {
     "nazwa": "2,2 l",
-    "liczba": 1809
+    "liczba": 1810
    },
    {
     "nazwa": "2,7 l",
@@ -158,13 +158,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 442
+    "liczba": 443
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 22601
+    "liczba": 22605
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -182,26 +182,26 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 19265
+    "liczba": 19266
    },
    {
     "nazwa": "Sedan",
-    "liczba": 17878
+    "liczba": 17879
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1242
+    "liczba": 1243
    },
    {
     "nazwa": "Coupe",
-    "liczba": 1059
+    "liczba": 1060
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 642
    }
   ],
-  "noweOdPaczki": 7149,
+  "noweOdPaczki": 7153,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -235,7 +235,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 207
+    "liczba": 211
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -570,6 +570,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 26
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 10
    }
   ],
   "miejsce": 131,
@@ -581,7 +585,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "407",

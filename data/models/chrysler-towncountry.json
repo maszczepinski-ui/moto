@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler Towncountry – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 811 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOWNCOUNTRY, TOWNCOUNTRY S).",
-  "liczbaWPolsce": 811,
-  "aktywne": 811,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler Towncountry – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 812 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOWNCOUNTRY, TOWNCOUNTRY S).",
+  "liczbaWPolsce": 812,
+  "aktywne": 812,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 48
+    "liczba": 49
    },
    {
     "teryt": "04",
@@ -129,7 +129,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 193
+    "liczba": 194
    },
    {
     "rok": 2016,
@@ -139,7 +139,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 566
+    "liczba": 567
    },
    {
     "nazwa": "Benzyna",
@@ -153,7 +153,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,6 l",
-    "liczba": 772
+    "liczba": 773
    },
    {
     "nazwa": "3,8 l",
@@ -171,7 +171,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 323
+    "liczba": 324
    },
    {
     "nazwa": "Inne / brak danych",
@@ -185,7 +185,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 229
+    "liczba": 230
    },
    {
     "nazwa": "Kombi",
@@ -200,7 +200,7 @@
     "liczba": 20
    }
   ],
-  "noweOdPaczki": 811,
+  "noweOdPaczki": 812,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -234,7 +234,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 28
+    "liczba": 29
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -569,9 +569,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 3
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 0
    }
   ],
-  "miejsce": 836,
+  "miejsce": 839,
   "miejsceWMarce": 13,
   "modeliWMarce": 21,
   "sredniRocznik": 2014.0
@@ -580,7 +584,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chrysler",
  "modelSlug": "towncountry",

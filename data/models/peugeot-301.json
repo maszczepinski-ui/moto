@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 301 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 51 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 301).",
-  "liczbaWPolsce": 3620,
-  "aktywne": 1516,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 301 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 52 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 301).",
+  "liczbaWPolsce": 3621,
+  "aktywne": 1517,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 537
+    "liczba": 538
    },
    {
     "teryt": "26",
@@ -100,7 +100,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 362
+    "liczba": 363
    },
    {
     "rok": 2017,
@@ -118,7 +118,7 @@
    },
    {
     "nazwa": "Diesel",
-    "liczba": 845
+    "liczba": 846
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -132,7 +132,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 2374
+    "liczba": 2375
    },
    {
     "nazwa": "1,2 l",
@@ -154,7 +154,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 51
+    "liczba": 52
    },
    {
     "nazwa": "Inne / brak danych",
@@ -164,14 +164,14 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 3571
+    "liczba": 3572
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 49
    }
   ],
-  "noweOdPaczki": 51,
+  "noweOdPaczki": 52,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -201,7 +201,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 6
+    "liczba": 7
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -536,6 +536,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 0
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
   "miejsce": 496,
@@ -547,7 +551,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "301",

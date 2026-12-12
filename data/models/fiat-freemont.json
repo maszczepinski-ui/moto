@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Freemont – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 344 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FREEMONT, FREEMONT 3.6 AWD, FREEMONT 2.0 AWD, FREEMONT 2.0 MJ).",
-  "liczbaWPolsce": 11648,
-  "aktywne": 10922,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Freemont – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 363 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FREEMONT, FREEMONT 3.6 AWD, FREEMONT 2.0 AWD, FREEMONT 2.0 MJ).",
+  "liczbaWPolsce": 11667,
+  "aktywne": 10941,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 965
+    "liczba": 966
    },
    {
     "teryt": "04",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 595
+    "liczba": 597
    },
    {
     "teryt": "08",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 540
+    "liczba": 542
    },
    {
     "teryt": "12",
-    "liczba": 1482
+    "liczba": 1485
    },
    {
     "teryt": "14",
-    "liczba": 1302
+    "liczba": 1305
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 849
+    "liczba": 851
    },
    {
     "teryt": "20",
@@ -58,19 +58,19 @@
    },
    {
     "teryt": "22",
-    "liczba": 763
+    "liczba": 765
    },
    {
     "teryt": "24",
-    "liczba": 1809
+    "liczba": 1810
    },
    {
     "teryt": "26",
-    "liczba": 346
+    "liczba": 347
    },
    {
     "teryt": "28",
-    "liczba": 368
+    "liczba": 369
    },
    {
     "teryt": "30",
@@ -78,30 +78,30 @@
    },
    {
     "teryt": "32",
-    "liczba": 378
+    "liczba": 379
    }
   ],
   "bezWojewodztwa": 37,
   "roczniki": [
    {
     "rok": 2011,
-    "liczba": 1357
+    "liczba": 1358
    },
    {
     "rok": 2012,
-    "liczba": 3193
+    "liczba": 3196
    },
    {
     "rok": 2013,
-    "liczba": 2351
+    "liczba": 2357
    },
    {
     "rok": 2014,
-    "liczba": 2596
+    "liczba": 2603
    },
    {
     "rok": 2015,
-    "liczba": 1865
+    "liczba": 1867
    },
    {
     "rok": 2016,
@@ -111,7 +111,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 11075
+    "liczba": 11094
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -129,7 +129,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 11111
+    "liczba": 11130
    },
    {
     "nazwa": "3,6 l",
@@ -143,7 +143,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 7473
+    "liczba": 7491
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -151,7 +151,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 482
+    "liczba": 483
    },
    {
     "nazwa": "Inne / brak danych",
@@ -161,11 +161,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 8562
+    "liczba": 8578
    },
    {
     "nazwa": "Kombi",
-    "liczba": 1733
+    "liczba": 1735
    },
    {
     "nazwa": "Van",
@@ -173,7 +173,7 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 218
+    "liczba": 219
    },
    {
     "nazwa": "Terenowy",
@@ -184,7 +184,7 @@
     "liczba": 74
    }
   ],
-  "noweOdPaczki": 9344,
+  "noweOdPaczki": 9363,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -218,7 +218,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1422
+    "liczba": 1441
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -553,9 +553,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 109
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 82
    }
   ],
-  "miejsce": 307,
+  "miejsce": 308,
   "miejsceWMarce": 14,
   "modeliWMarce": 61,
   "sredniRocznik": 2013.1
@@ -564,7 +568,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "fiat",
  "modelSlug": "freemont",

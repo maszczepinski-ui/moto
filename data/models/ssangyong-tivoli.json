@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe SsangYong (KGM) Tivoli – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 815 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIVOLI, TIVOLI GRAND, SSANGYONG TIVOLI, SSANGYONG TIVOLI GRAND, TIVOLI 1.6 CRDI).",
-  "liczbaWPolsce": 4380,
-  "aktywne": 4260,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe SsangYong (KGM) Tivoli – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 830 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIVOLI, TIVOLI GRAND, SSANGYONG TIVOLI, SSANGYONG TIVOLI GRAND, TIVOLI 1.6 CRDI).",
+  "liczbaWPolsce": 4395,
+  "aktywne": 4275,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 175
+    "liczba": 176
    },
    {
     "teryt": "04",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 951
+    "liczba": 954
    },
    {
     "teryt": "16",
@@ -49,11 +49,11 @@
    },
    {
     "teryt": "18",
-    "liczba": 402
+    "liczba": 406
    },
    {
     "teryt": "20",
-    "liczba": 108
+    "liczba": 109
    },
    {
     "teryt": "22",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 646
+    "liczba": 649
    },
    {
     "teryt": "26",
@@ -73,22 +73,22 @@
    },
    {
     "teryt": "30",
-    "liczba": 327
+    "liczba": 329
    },
    {
     "teryt": "32",
-    "liczba": 178
+    "liczba": 179
    }
   ],
   "bezWojewodztwa": 3,
   "roczniki": [
    {
     "rok": 2015,
-    "liczba": 317
+    "liczba": 318
    },
    {
     "rok": 2016,
-    "liczba": 343
+    "liczba": 346
    },
    {
     "rok": 2017,
@@ -104,7 +104,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 56
+    "liczba": 57
    },
    {
     "rok": 2021,
@@ -124,17 +124,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 441
+    "liczba": 442
    },
    {
     "rok": 2026,
-    "liczba": 125
+    "liczba": 134
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2945
+    "liczba": 2960
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -152,11 +152,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 3099
+    "liczba": 3110
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 1266
+    "liczba": 1270
    },
    {
     "nazwa": "Inne / brak danych",
@@ -166,7 +166,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2660
+    "liczba": 2670
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -174,7 +174,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 534
+    "liczba": 539
    },
    {
     "nazwa": "Inne / brak danych",
@@ -184,11 +184,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4168
+    "liczba": 4182
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 129
+    "liczba": 130
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -199,7 +199,7 @@
     "liczba": 31
    }
   ],
-  "noweOdPaczki": 3815,
+  "noweOdPaczki": 3830,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -233,7 +233,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 396
+    "liczba": 411
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -568,9 +568,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 41
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 31
    }
   ],
-  "miejsce": 472,
+  "miejsce": 473,
   "miejsceWMarce": 2,
   "modeliWMarce": 10,
   "sredniRocznik": 2021.0
@@ -579,7 +583,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ssangyong-kgm",
  "modelSlug": "tivoli",

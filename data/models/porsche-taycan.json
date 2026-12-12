@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Porsche Taycan – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 481 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TAYCAN 4S, TAYCAN, TAYCAN TURBO, TAYCAN GTS, TAYCAN 4).",
-  "liczbaWPolsce": 1481,
-  "aktywne": 1481,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Porsche Taycan – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 489 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TAYCAN 4S, TAYCAN, TAYCAN TURBO, TAYCAN GTS, TAYCAN 4).",
+  "liczbaWPolsce": 1489,
+  "aktywne": 1489,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 101
+    "liczba": 102
    },
    {
     "teryt": "04",
@@ -39,11 +39,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 203
+    "liczba": 204
    },
    {
     "teryt": "14",
-    "liczba": 402
+    "liczba": 405
    },
    {
     "teryt": "16",
@@ -59,7 +59,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 103
+    "liczba": 104
    },
    {
     "teryt": "24",
@@ -75,18 +75,18 @@
    },
    {
     "teryt": "30",
-    "liczba": 168
+    "liczba": 169
    },
    {
     "teryt": "32",
-    "liczba": 48
+    "liczba": 49
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2020,
-    "liczba": 178
+    "liczba": 179
    },
    {
     "rok": 2021,
@@ -94,11 +94,11 @@
    },
    {
     "rok": 2022,
-    "liczba": 369
+    "liczba": 370
    },
    {
     "rok": 2023,
-    "liczba": 265
+    "liczba": 266
    },
    {
     "rok": 2024,
@@ -106,17 +106,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 97
+    "liczba": 99
    },
    {
     "rok": 2026,
-    "liczba": 35
+    "liczba": 38
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 1480
+    "liczba": 1488
    },
    {
     "nazwa": "Inne / brak danych",
@@ -126,13 +126,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1481
+    "liczba": 1489
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 616
+    "liczba": 619
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -140,7 +140,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 349
+    "liczba": 354
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -154,11 +154,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 811
+    "liczba": 816
    },
    {
     "nazwa": "Kombi",
-    "liczba": 557
+    "liczba": 560
    },
    {
     "nazwa": "Sedan",
@@ -173,9 +173,9 @@
     "liczba": 7
    }
   ],
-  "noweOdPaczki": 1481,
+  "noweOdPaczki": 1489,
   "hybrydy": 0,
-  "elektryczne": 1480,
+  "elektryczne": 1488,
   "pierwszeRejestracje": [
    {
     "rok": 2020,
@@ -203,7 +203,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 246
+    "liczba": 254
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -538,6 +538,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 36
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 26
    }
   ],
   "miejsce": 700,
@@ -549,7 +553,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "porsche",
  "modelSlug": "taycan",

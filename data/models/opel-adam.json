@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Adam – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 895 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ADAM, ADAM 1.2 I).",
-  "liczbaWPolsce": 5483,
-  "aktywne": 4739,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Adam – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 913 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ADAM, ADAM 1.2 I).",
+  "liczbaWPolsce": 5501,
+  "aktywne": 4757,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 378
+    "liczba": 379
    },
    {
     "teryt": "04",
-    "liczba": 225
+    "liczba": 226
    },
    {
     "teryt": "06",
@@ -33,19 +33,19 @@
    },
    {
     "teryt": "10",
-    "liczba": 292
+    "liczba": 294
    },
    {
     "teryt": "12",
-    "liczba": 680
+    "liczba": 681
    },
    {
     "teryt": "14",
-    "liczba": 609
+    "liczba": 613
    },
    {
     "teryt": "16",
-    "liczba": 164
+    "liczba": 165
    },
    {
     "teryt": "18",
@@ -53,31 +53,31 @@
    },
    {
     "teryt": "20",
-    "liczba": 68
+    "liczba": 69
    },
    {
     "teryt": "22",
-    "liczba": 267
+    "liczba": 269
    },
    {
     "teryt": "24",
-    "liczba": 1256
+    "liczba": 1257
    },
    {
     "teryt": "26",
-    "liczba": 90
+    "liczba": 91
    },
    {
     "teryt": "28",
-    "liczba": 114
+    "liczba": 115
    },
    {
     "teryt": "30",
-    "liczba": 667
+    "liczba": 668
    },
    {
     "teryt": "32",
-    "liczba": 171
+    "liczba": 172
    }
   ],
   "bezWojewodztwa": 13,
@@ -88,37 +88,37 @@
    },
    {
     "rok": 2013,
-    "liczba": 1485
+    "liczba": 1488
    },
    {
     "rok": 2014,
-    "liczba": 1195
+    "liczba": 1197
    },
    {
     "rok": 2015,
-    "liczba": 942
+    "liczba": 947
    },
    {
     "rok": 2016,
-    "liczba": 720
+    "liczba": 722
    },
    {
     "rok": 2017,
-    "liczba": 516
+    "liczba": 517
    },
    {
     "rok": 2018,
-    "liczba": 349
+    "liczba": 353
    },
    {
     "rok": 2019,
-    "liczba": 177
+    "liczba": 178
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 5269
+    "liczba": 5287
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -132,15 +132,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 3726
+    "liczba": 3737
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 1411
+    "liczba": 1416
    },
    {
     "nazwa": "1,0 l",
-    "liczba": 331
+    "liczba": 333
    },
    {
     "nazwa": "Inne / brak danych",
@@ -150,7 +150,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3061
+    "liczba": 3079
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -168,14 +168,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 5371
+    "liczba": 5389
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 112
    }
   ],
-  "noweOdPaczki": 3895,
+  "noweOdPaczki": 3913,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -209,7 +209,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 867
+    "liczba": 885
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -544,6 +544,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 96
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 60
    }
   ],
   "miejsce": 423,
@@ -555,7 +559,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "opel",
  "modelSlug": "adam",

@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Tahoe – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 250 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TAHOE).",
-  "liczbaWPolsce": 378,
-  "aktywne": 306,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Tahoe – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 251 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TAHOE).",
+  "liczbaWPolsce": 379,
+  "aktywne": 307,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 88
+    "liczba": 89
    },
    {
     "teryt": "16",
@@ -218,7 +218,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1
+    "liczba": 2
    }
   ],
   "paliwa": [
@@ -228,7 +228,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 174
+    "liczba": 175
    },
    {
     "nazwa": "Diesel",
@@ -258,7 +258,7 @@
    },
    {
     "nazwa": "6,2 l",
-    "liczba": 11
+    "liczba": 12
    },
    {
     "nazwa": "6,5 l",
@@ -276,7 +276,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 225
+    "liczba": 226
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -294,7 +294,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 109
+    "liczba": 110
    },
    {
     "nazwa": "Terenowy",
@@ -313,7 +313,7 @@
     "liczba": 24
    }
   ],
-  "noweOdPaczki": 250,
+  "noweOdPaczki": 251,
   "hybrydy": 11,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -347,7 +347,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 42
+    "liczba": 43
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -682,18 +682,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 5
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
   "miejsce": 1080,
   "miejsceWMarce": 19,
   "modeliWMarce": 24,
-  "sredniRocznik": 2005.4
+  "sredniRocznik": 2005.5
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chevrolet",
  "modelSlug": "tahoe",
@@ -720,9 +724,9 @@
    "adres": "/marki/mercedes-benz/klasa-sl/"
   },
   {
-   "slug": "subaru-legacy",
-   "nazwa": "Subaru Legacy",
-   "adres": "/marki/subaru/legacy/"
+   "slug": "mercedes-benz-klasa-ml",
+   "nazwa": "Mercedes-Benz Klasa ML",
+   "adres": "/marki/mercedes-benz/klasa-ml/"
   }
  ]
 }

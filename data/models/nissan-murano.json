@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Murano – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 896 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MURANO, MURANO 3.5 KAT, MURANO 3.5).",
-  "liczbaWPolsce": 2608,
-  "aktywne": 1667,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Murano – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 899 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MURANO, MURANO 3.5 KAT, MURANO 3.5).",
+  "liczbaWPolsce": 2611,
+  "aktywne": 1670,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 500
+    "liczba": 501
    },
    {
     "teryt": "16",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 186
+    "liczba": 187
    },
    {
     "teryt": "20",
@@ -76,7 +76,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 196
+    "liczba": 197
    },
    {
     "teryt": "32",
@@ -99,7 +99,7 @@
    },
    {
     "rok": 2006,
-    "liczba": 360
+    "liczba": 361
    },
    {
     "rok": 2007,
@@ -111,7 +111,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 121
+    "liczba": 122
    },
    {
     "rok": 2010,
@@ -163,7 +163,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 10
+    "liczba": 11
    },
    {
     "rok": 2023,
@@ -181,7 +181,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1028
+    "liczba": 1031
    },
    {
     "nazwa": "Diesel",
@@ -195,7 +195,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,5 l",
-    "liczba": 2230
+    "liczba": 2233
    },
    {
     "nazwa": "2,5 l",
@@ -209,7 +209,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1272
+    "liczba": 1275
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -231,7 +231,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 692
+    "liczba": 695
    },
    {
     "nazwa": "Hatchback",
@@ -250,7 +250,7 @@
     "liczba": 139
    }
   ],
-  "noweOdPaczki": 896,
+  "noweOdPaczki": 899,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -284,7 +284,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 75
+    "liczba": 78
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -619,6 +619,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 9
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 7
    }
   ],
   "miejsce": 564,
@@ -630,21 +634,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "nissan",
  "modelSlug": "murano",
  "adres": "/marki/nissan/murano/",
  "konkurenci": [
   {
-   "slug": "jeep-grand-cherokee",
-   "nazwa": "Jeep Grand Cherokee",
-   "adres": "/marki/jeep/grand-cherokee/"
-  },
-  {
    "slug": "jeep-cherokee",
    "nazwa": "Jeep Cherokee",
    "adres": "/marki/jeep/cherokee/"
+  },
+  {
+   "slug": "jeep-grand-cherokee",
+   "nazwa": "Jeep Grand Cherokee",
+   "adres": "/marki/jeep/grand-cherokee/"
   },
   {
    "slug": "jeep-liberty",

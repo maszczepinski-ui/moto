@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi 80 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 004 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 80, 80 1.6, 80 1.8, 80 2.0 KAT, 80 1.8 KAT).",
-  "liczbaWPolsce": 125599,
-  "aktywne": 10277,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi 80 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 010 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 80, 80 1.6, 80 1.8, 80 2.0 KAT, 80 1.8 KAT).",
+  "liczbaWPolsce": 125605,
+  "aktywne": 10283,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 10702
+    "liczba": 10703
    },
    {
     "teryt": "04",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 14280
+    "liczba": 14281
    },
    {
     "teryt": "08",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 7799
+    "liczba": 7800
    },
    {
     "teryt": "14",
-    "liczba": 12761
+    "liczba": 12762
    },
    {
     "teryt": "16",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 8209
+    "liczba": 8210
    },
    {
     "teryt": "26",
@@ -70,7 +70,7 @@
    },
    {
     "teryt": "28",
-    "liczba": 7842
+    "liczba": 7843
    },
    {
     "teryt": "30",
@@ -85,7 +85,7 @@
   "roczniki": [
    {
     "rok": 1973,
-    "liczba": 437
+    "liczba": 438
    },
    {
     "rok": 1974,
@@ -149,11 +149,11 @@
    },
    {
     "rok": 1989,
-    "liczba": 5813
+    "liczba": 5814
    },
    {
     "rok": 1990,
-    "liczba": 7988
+    "liczba": 7989
    },
    {
     "rok": 1991,
@@ -161,7 +161,7 @@
    },
    {
     "rok": 1992,
-    "liczba": 15598
+    "liczba": 15599
    },
    {
     "rok": 1993,
@@ -169,7 +169,7 @@
    },
    {
     "rok": 1994,
-    "liczba": 17792
+    "liczba": 17794
    },
    {
     "rok": 1995,
@@ -195,7 +195,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 29567
+    "liczba": 29573
    },
    {
     "nazwa": "?+LPG",
@@ -209,15 +209,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 31640
+    "liczba": 31641
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 29160
+    "liczba": 29161
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 28585
+    "liczba": 28587
    },
    {
     "nazwa": "1,9 l",
@@ -233,11 +233,11 @@
    },
    {
     "nazwa": "2,6 l",
-    "liczba": 1292
+    "liczba": 1293
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 3985
+    "liczba": 3986
    }
   ],
   "pochodzenie": [
@@ -247,7 +247,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 34478
+    "liczba": 34484
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -261,7 +261,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 74732
+    "liczba": 74735
    },
    {
     "nazwa": "Kombi",
@@ -273,14 +273,14 @@
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 1310
+    "liczba": 1311
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 35139
+    "liczba": 35141
    }
   ],
-  "noweOdPaczki": 2004,
+  "noweOdPaczki": 2010,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -314,7 +314,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 265
+    "liczba": 271
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -649,6 +649,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 28
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 24
    }
   ],
   "miejsce": 42,
@@ -660,7 +664,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "80",

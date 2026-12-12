@@ -11,38 +11,38 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Atto 2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 773 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD ATTO 2 DM-I, BYD ATTO 2, ATTO 2 DM-I).",
-  "liczbaWPolsce": 2773,
-  "aktywne": 2773,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Atto 2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 002 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD ATTO 2 DM-I, BYD ATTO 2, ATTO 2 DM-I).",
+  "liczbaWPolsce": 3002,
+  "aktywne": 3002,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 233
+    "liczba": 248
    },
    {
     "teryt": "04",
-    "liczba": 97
+    "liczba": 99
    },
    {
     "teryt": "06",
-    "liczba": 73
+    "liczba": 77
    },
    {
     "teryt": "08",
-    "liczba": 85
+    "liczba": 87
    },
    {
     "teryt": "10",
-    "liczba": 143
+    "liczba": 149
    },
    {
     "teryt": "12",
-    "liczba": 305
+    "liczba": 368
    },
    {
     "teryt": "14",
-    "liczba": 554
+    "liczba": 568
    },
    {
     "teryt": "16",
@@ -50,56 +50,56 @@
    },
    {
     "teryt": "18",
-    "liczba": 94
+    "liczba": 98
    },
    {
     "teryt": "20",
-    "liczba": 45
+    "liczba": 46
    },
    {
     "teryt": "22",
-    "liczba": 237
+    "liczba": 332
    },
    {
     "teryt": "24",
-    "liczba": 403
+    "liczba": 416
    },
    {
     "teryt": "26",
-    "liczba": 36
+    "liczba": 39
    },
    {
     "teryt": "28",
-    "liczba": 37
+    "liczba": 38
    },
    {
     "teryt": "30",
-    "liczba": 274
+    "liczba": 277
    },
    {
     "teryt": "32",
-    "liczba": 115
+    "liczba": 118
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 967
+    "liczba": 969
    },
    {
     "rok": 2026,
-    "liczba": 1805
+    "liczba": 2032
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1739
+    "liczba": 1948
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 1028
+    "liczba": 1048
    },
    {
     "nazwa": "Inne / brak danych",
@@ -109,17 +109,17 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 1745
+    "liczba": 1954
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1028
+    "liczba": 1048
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2610
+    "liczba": 2837
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -127,7 +127,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 22
+    "liczba": 24
    },
    {
     "nazwa": "Inne / brak danych",
@@ -137,16 +137,16 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1965
+    "liczba": 2192
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 808
+    "liczba": 810
    }
   ],
-  "noweOdPaczki": 2773,
-  "hybrydy": 1738,
-  "elektryczne": 1028,
+  "noweOdPaczki": 3002,
+  "hybrydy": 1947,
+  "elektryczne": 1048,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -154,7 +154,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2162
+    "liczba": 2391
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -489,9 +489,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 236
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 433
    }
   ],
-  "miejsce": 550,
+  "miejsce": 536,
   "miejsceWMarce": 3,
   "modeliWMarce": 8,
   "sredniRocznik": 2025.7
@@ -500,7 +504,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "byd",
  "modelSlug": "atto-2",
@@ -512,14 +516,14 @@
    "adres": "/marki/omoda/9/"
   },
   {
-   "slug": "jaecoo-8",
-   "nazwa": "Jaecoo 8",
-   "adres": "/marki/jaecoo/8/"
-  },
-  {
    "slug": "chery-tiggo-9",
    "nazwa": "Chery Tiggo 9",
    "adres": "/marki/chery/tiggo-9/"
+  },
+  {
+   "slug": "jaecoo-8",
+   "nazwa": "Jaecoo 8",
+   "adres": "/marki/jaecoo/8/"
   },
   {
    "slug": "toyota-yaris-cross",

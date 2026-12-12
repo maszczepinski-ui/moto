@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz 450 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 350 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 450 SL, 450 SLC, 450, 450 SEL, 450 SE).",
-  "liczbaWPolsce": 523,
-  "aktywne": 424,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz 450 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 352 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 450 SL, 450 SLC, 450, 450 SEL, 450 SE).",
+  "liczbaWPolsce": 525,
+  "aktywne": 426,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -31,7 +31,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 7
+    "liczba": 8
    },
    {
     "teryt": "10",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 65
+    "liczba": 66
    },
    {
     "teryt": "32",
@@ -90,7 +90,7 @@
    },
    {
     "rok": 1973,
-    "liczba": 52
+    "liczba": 53
    },
    {
     "rok": 1974,
@@ -286,7 +286,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 1
+    "liczba": 2
    },
    {
     "rok": 2023,
@@ -296,7 +296,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 504
+    "liczba": 506
    },
    {
     "nazwa": "Inne / brak danych",
@@ -326,13 +326,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 15
+    "liczba": 17
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 407
+    "liczba": 409
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -354,7 +354,7 @@
    },
    {
     "nazwa": "Sedan",
-    "liczba": 84
+    "liczba": 85
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -362,10 +362,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 33
+    "liczba": 34
    }
   ],
-  "noweOdPaczki": 350,
+  "noweOdPaczki": 352,
   "hybrydy": 4,
   "elektryczne": 1,
   "pierwszeRejestracje": [
@@ -399,7 +399,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 44
+    "liczba": 46
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -734,18 +734,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 4
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
   "miejsce": 965,
   "miejsceWMarce": 47,
   "modeliWMarce": 58,
-  "sredniRocznik": 1978.6
+  "sredniRocznik": 1978.7
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "450",
@@ -757,6 +761,11 @@
    "adres": "/marki/fiat/124/"
   },
   {
+   "slug": "opel-manta",
+   "nazwa": "Opel Manta",
+   "adres": "/marki/opel/manta/"
+  },
+  {
    "slug": "fiat-132",
    "nazwa": "Fiat 132",
    "adres": "/marki/fiat/132/"
@@ -765,11 +774,6 @@
    "slug": "ford-taunus",
    "nazwa": "Ford Taunus",
    "adres": "/marki/ford/taunus/"
-  },
-  {
-   "slug": "opel-manta",
-   "nazwa": "Opel Manta",
-   "adres": "/marki/opel/manta/"
   },
   {
    "slug": "polski-fiat-125p",

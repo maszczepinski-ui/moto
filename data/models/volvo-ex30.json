@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo EX30 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 142 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EX30, EX30 CROSS COUNTRY).",
-  "liczbaWPolsce": 2142,
-  "aktywne": 2142,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo EX30 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 147 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EX30, EX30 CROSS COUNTRY).",
+  "liczbaWPolsce": 2147,
+  "aktywne": 2147,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -29,7 +29,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "teryt": "10",
@@ -37,7 +37,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 232
+    "liczba": 233
    },
    {
     "teryt": "14",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 222
+    "liczba": 223
    },
    {
     "teryt": "26",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 306
+    "liczba": 308
    },
    {
     "teryt": "32",
@@ -88,27 +88,31 @@
    },
    {
     "rok": 2024,
-    "liczba": 1168
+    "liczba": 1170
    },
    {
     "rok": 2025,
-    "liczba": 84
+    "liczba": 86
    },
    {
     "rok": 2026,
-    "liczba": 421
+    "liczba": 422
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2142
+    "liczba": 2146
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2142
+    "liczba": 2147
    }
   ],
   "pochodzenie": [
@@ -122,7 +126,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 71
+    "liczba": 76
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -132,16 +136,16 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 2125
+    "liczba": 2129
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 17
+    "liczba": 18
    }
   ],
-  "noweOdPaczki": 2142,
+  "noweOdPaczki": 2147,
   "hybrydy": 0,
-  "elektryczne": 2142,
+  "elektryczne": 2146,
   "pierwszeRejestracje": [
    {
     "rok": 2023,
@@ -157,7 +161,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 485
+    "liczba": 490
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -492,9 +496,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 36
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 12
    }
   ],
-  "miejsce": 606,
+  "miejsce": 607,
   "miejsceWMarce": 21,
   "modeliWMarce": 34,
   "sredniRocznik": 2024.2
@@ -503,7 +511,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volvo",
  "modelSlug": "ex30",

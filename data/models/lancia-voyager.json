@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lancia Voyager – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 296 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: VOYAGER).",
-  "liczbaWPolsce": 620,
-  "aktywne": 469,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lancia Voyager – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 298 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: VOYAGER).",
+  "liczbaWPolsce": 622,
+  "aktywne": 471,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,7 +22,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 29
+    "liczba": 30
    },
    {
     "teryt": "06",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 155
+    "liczba": 156
    },
    {
     "teryt": "16",
@@ -93,7 +93,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 134
+    "liczba": 136
    },
    {
     "rok": 2014,
@@ -107,7 +107,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 466
+    "liczba": 468
    },
    {
     "nazwa": "Benzyna",
@@ -125,7 +125,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,8 l",
-    "liczba": 470
+    "liczba": 472
    },
    {
     "nazwa": "3,6 l",
@@ -139,7 +139,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 229
+    "liczba": 231
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -153,11 +153,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 428
+    "liczba": 429
    },
    {
     "nazwa": "Van",
-    "liczba": 116
+    "liczba": 117
    },
    {
     "nazwa": "Kombi",
@@ -168,7 +168,7 @@
     "liczba": 9
    }
   ],
-  "noweOdPaczki": 296,
+  "noweOdPaczki": 298,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -202,7 +202,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 56
+    "liczba": 58
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -537,9 +537,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 5
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
-  "miejsce": 917,
+  "miejsce": 916,
   "miejsceWMarce": 10,
   "modeliWMarce": 15,
   "sredniRocznik": 2012.6
@@ -548,7 +552,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "lancia",
  "modelSlug": "voyager",

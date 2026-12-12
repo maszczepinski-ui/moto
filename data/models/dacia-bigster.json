@@ -10,58 +10,58 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Bigster – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 211 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BIGSTER).",
-  "liczbaWPolsce": 8211,
-  "aktywne": 8211,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Bigster – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 410 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BIGSTER).",
+  "liczbaWPolsce": 8410,
+  "aktywne": 8410,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 598
+    "liczba": 604
    },
    {
     "teryt": "04",
-    "liczba": 286
+    "liczba": 290
    },
    {
     "teryt": "06",
-    "liczba": 242
+    "liczba": 248
    },
    {
     "teryt": "08",
-    "liczba": 165
+    "liczba": 166
    },
    {
     "teryt": "10",
-    "liczba": 362
+    "liczba": 367
    },
    {
     "teryt": "12",
-    "liczba": 681
+    "liczba": 689
    },
    {
     "teryt": "14",
-    "liczba": 2666
+    "liczba": 2773
    },
    {
     "teryt": "16",
-    "liczba": 108
+    "liczba": 111
    },
    {
     "teryt": "18",
-    "liczba": 161
+    "liczba": 165
    },
    {
     "teryt": "20",
-    "liczba": 122
+    "liczba": 126
    },
    {
     "teryt": "22",
-    "liczba": 626
+    "liczba": 633
    },
    {
     "teryt": "24",
-    "liczba": 960
+    "liczba": 986
    },
    {
     "teryt": "26",
@@ -69,50 +69,50 @@
    },
    {
     "teryt": "28",
-    "liczba": 305
+    "liczba": 309
    },
    {
     "teryt": "30",
-    "liczba": 572
+    "liczba": 583
    },
    {
     "teryt": "32",
-    "liczba": 286
+    "liczba": 289
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 4873
+    "liczba": 4883
    },
    {
     "rok": 2026,
-    "liczba": 3335
+    "liczba": 3524
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 3690
+    "liczba": 3781
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 3577
+    "liczba": 3671
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 944
+    "liczba": 958
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 4809
+    "liczba": 4921
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 3401
+    "liczba": 3488
    },
    {
     "nazwa": "Inne / brak danych",
@@ -122,7 +122,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 7882
+    "liczba": 8077
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -130,25 +130,25 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 56
+    "liczba": 57
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 8
+    "liczba": 11
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 8209
+    "liczba": 8408
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 2
    }
   ],
-  "noweOdPaczki": 8211,
-  "hybrydy": 3690,
+  "noweOdPaczki": 8410,
+  "hybrydy": 3781,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -157,7 +157,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 4668
+    "liczba": 4867
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -492,9 +492,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 389
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 405
    }
   ],
-  "miejsce": 361,
+  "miejsce": 356,
   "miejsceWMarce": 8,
   "modeliWMarce": 12,
   "sredniRocznik": 2025.4
@@ -503,7 +507,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "dacia",
  "modelSlug": "bigster",

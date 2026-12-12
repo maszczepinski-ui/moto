@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz 560 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 917 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 560 SEC, 560 SL, 560 SEL, 560, 560 SE).",
-  "liczbaWPolsce": 1376,
-  "aktywne": 1119,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz 560 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 919 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 560 SEC, 560 SL, 560 SEL, 560, 560 SE).",
+  "liczbaWPolsce": 1378,
+  "aktywne": 1121,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 79
+    "liczba": 81
    },
    {
     "teryt": "04",
@@ -102,11 +102,11 @@
    },
    {
     "rok": 1988,
-    "liczba": 257
+    "liczba": 258
    },
    {
     "rok": 1989,
-    "liczba": 242
+    "liczba": 243
    },
    {
     "rok": 1990,
@@ -140,7 +140,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1324
+    "liczba": 1326
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -154,7 +154,7 @@
   "pojemnosci": [
    {
     "nazwa": "5,5 l",
-    "liczba": 1329
+    "liczba": 1331
    },
    {
     "nazwa": "5,6 l",
@@ -168,7 +168,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 998
+    "liczba": 1000
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -194,7 +194,7 @@
    },
    {
     "nazwa": "Sedan",
-    "liczba": 225
+    "liczba": 226
    },
    {
     "nazwa": "Hatchback",
@@ -202,10 +202,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 72
+    "liczba": 73
    }
   ],
-  "noweOdPaczki": 917,
+  "noweOdPaczki": 919,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -239,7 +239,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 111
+    "liczba": 113
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -574,9 +574,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 13
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 6
    }
   ],
-  "miejsce": 716,
+  "miejsce": 717,
   "miejsceWMarce": 36,
   "modeliWMarce": 58,
   "sredniRocznik": 1988.1
@@ -585,7 +589,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "560",

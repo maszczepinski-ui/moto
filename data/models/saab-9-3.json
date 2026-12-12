@@ -13,14 +13,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Saab 9-3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 666 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 9-3, 9-3 VECTOR, 9-3 1.9 TID, 9-3 2.2 TID, 9-3 AERO).",
-  "liczbaWPolsce": 18946,
-  "aktywne": 11580,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Saab 9-3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 671 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 9-3, 9-3 VECTOR, 9-3 1.9 TID, 9-3 2.2 TID, 9-3 AERO).",
+  "liczbaWPolsce": 18951,
+  "aktywne": 11585,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 965
+    "liczba": 966
    },
    {
     "teryt": "04",
@@ -36,15 +36,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 1381
+    "liczba": 1382
    },
    {
     "teryt": "12",
-    "liczba": 1593
+    "liczba": 1594
    },
    {
     "teryt": "14",
-    "liczba": 4615
+    "liczba": 4616
    },
    {
     "teryt": "16",
@@ -72,7 +72,7 @@
    },
    {
     "teryt": "28",
-    "liczba": 536
+    "liczba": 537
    },
    {
     "teryt": "30",
@@ -103,7 +103,7 @@
    },
    {
     "rok": 2002,
-    "liczba": 814
+    "liczba": 815
    },
    {
     "rok": 2003,
@@ -115,15 +115,15 @@
    },
    {
     "rok": 2005,
-    "liczba": 2270
+    "liczba": 2271
    },
    {
     "rok": 2006,
-    "liczba": 2435
+    "liczba": 2436
    },
    {
     "rok": 2007,
-    "liczba": 2668
+    "liczba": 2669
    },
    {
     "rok": 2008,
@@ -135,7 +135,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 491
+    "liczba": 492
    },
    {
     "rok": 2011,
@@ -145,11 +145,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 8935
+    "liczba": 8937
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 6097
+    "liczba": 6100
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -163,11 +163,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 8585
+    "liczba": 8588
    },
    {
     "nazwa": "1,9 l",
-    "liczba": 7448
+    "liczba": 7450
    },
    {
     "nazwa": "2,2 l",
@@ -189,7 +189,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 11747
+    "liczba": 11752
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -207,19 +207,19 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 10115
+    "liczba": 10116
    },
    {
     "nazwa": "Kombi",
-    "liczba": 4893
+    "liczba": 4895
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1861
+    "liczba": 1862
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 1543
+    "liczba": 1544
    },
    {
     "nazwa": "Coupe",
@@ -230,7 +230,7 @@
     "liczba": 344
    }
   ],
-  "noweOdPaczki": 5666,
+  "noweOdPaczki": 5671,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -264,7 +264,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 248
+    "liczba": 253
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -599,6 +599,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 19
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 12
    }
   ],
   "miejsce": 226,
@@ -610,7 +614,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "saab",
  "modelSlug": "9-3",

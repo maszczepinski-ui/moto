@@ -11,22 +11,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Golf Sportsvan – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 406 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GOLF SPORTSVAN).",
-  "liczbaWPolsce": 17038,
-  "aktywne": 12208,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Golf Sportsvan – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 438 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GOLF SPORTSVAN).",
+  "liczbaWPolsce": 17070,
+  "aktywne": 12240,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1013
+    "liczba": 1019
    },
    {
     "teryt": "04",
-    "liczba": 494
+    "liczba": 495
    },
    {
     "teryt": "06",
-    "liczba": 343
+    "liczba": 344
    },
    {
     "teryt": "08",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 670
+    "liczba": 671
    },
    {
     "teryt": "12",
@@ -42,11 +42,11 @@
    },
    {
     "teryt": "14",
-    "liczba": 1830
+    "liczba": 1835
    },
    {
     "teryt": "16",
-    "liczba": 562
+    "liczba": 564
    },
    {
     "teryt": "18",
@@ -54,15 +54,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 194
+    "liczba": 198
    },
    {
     "teryt": "22",
-    "liczba": 2169
+    "liczba": 2171
    },
    {
     "teryt": "24",
-    "liczba": 2536
+    "liczba": 2540
    },
    {
     "teryt": "26",
@@ -70,11 +70,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 266
+    "liczba": 267
    },
    {
     "teryt": "30",
-    "liczba": 2421
+    "liczba": 2426
    },
    {
     "teryt": "32",
@@ -85,23 +85,23 @@
   "roczniki": [
    {
     "rok": 2014,
-    "liczba": 1875
+    "liczba": 1885
    },
    {
     "rok": 2015,
-    "liczba": 3257
+    "liczba": 3267
    },
    {
     "rok": 2016,
-    "liczba": 3227
+    "liczba": 3232
    },
    {
     "rok": 2017,
-    "liczba": 3997
+    "liczba": 3999
    },
    {
     "rok": 2018,
-    "liczba": 2650
+    "liczba": 2655
    },
    {
     "rok": 2019,
@@ -115,37 +115,37 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 14138
+    "liczba": 14158
    },
    {
     "nazwa": "Diesel",
-    "liczba": 2876
+    "liczba": 2887
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 24
+    "liczba": 25
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 7356
+    "liczba": 7369
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 3614
+    "liczba": 3616
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 2460
+    "liczba": 2465
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 2028
+    "liczba": 2036
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 857
+    "liczba": 861
    },
    {
     "nazwa": "1,0 l",
@@ -163,7 +163,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3599
+    "liczba": 3631
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -177,18 +177,18 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 16219
+    "liczba": 16249
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 514
+    "liczba": 515
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 305
+    "liczba": 306
    }
   ],
-  "noweOdPaczki": 5406,
+  "noweOdPaczki": 5438,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -222,7 +222,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 927
+    "liczba": 959
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -557,6 +557,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 110
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 83
    }
   ],
   "miejsce": 244,
@@ -568,7 +572,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "golf-sportsvan",

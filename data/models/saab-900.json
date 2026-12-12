@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Saab 900 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 510 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 900, 900 2.0, 900 S, 900 2.0 KAT, 900 2.0 TURBO).",
-  "liczbaWPolsce": 2633,
-  "aktywne": 834,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Saab 900 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 511 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 900, 900 2.0, 900 S, 900 2.0 KAT, 900 2.0 TURBO).",
+  "liczbaWPolsce": 2634,
+  "aktywne": 835,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 785
+    "liczba": 786
    },
    {
     "teryt": "16",
@@ -127,7 +127,7 @@
    },
    {
     "rok": 1989,
-    "liczba": 108
+    "liczba": 109
    },
    {
     "rok": 1990,
@@ -173,7 +173,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1800
+    "liczba": 1801
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -203,7 +203,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 51
+    "liczba": 52
    }
   ],
   "pochodzenie": [
@@ -213,7 +213,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1235
+    "liczba": 1236
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -231,7 +231,7 @@
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 551
+    "liczba": 552
    },
    {
     "nazwa": "Sedan",
@@ -250,7 +250,7 @@
     "liczba": 303
    }
   ],
-  "noweOdPaczki": 510,
+  "noweOdPaczki": 511,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -284,7 +284,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 53
+    "liczba": 54
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -619,9 +619,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 6
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 3
    }
   ],
-  "miejsce": 560,
+  "miejsce": 562,
   "miejsceWMarce": 3,
   "modeliWMarce": 6,
   "sredniRocznik": 1992.4
@@ -630,7 +634,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "saab",
  "modelSlug": "900",

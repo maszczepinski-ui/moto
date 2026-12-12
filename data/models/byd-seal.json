@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Seal – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 685 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD SEAL, SEAL).",
-  "liczbaWPolsce": 685,
-  "aktywne": 685,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Seal – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 694 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD SEAL, SEAL).",
+  "liczbaWPolsce": 694,
+  "aktywne": 694,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 63
+    "liczba": 64
    },
    {
     "teryt": "04",
@@ -25,7 +25,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 13
+    "liczba": 14
    },
    {
     "teryt": "08",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 187
+    "liczba": 189
    },
    {
     "teryt": "16",
@@ -49,11 +49,11 @@
    },
    {
     "teryt": "18",
-    "liczba": 18
+    "liczba": 19
    },
    {
     "teryt": "20",
-    "liczba": 14
+    "liczba": 15
    },
    {
     "teryt": "22",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 76
+    "liczba": 79
    },
    {
     "teryt": "26",
@@ -96,13 +96,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 107
+    "liczba": 116
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 669
+    "liczba": 678
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
@@ -120,13 +120,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 669
+    "liczba": 678
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 605
+    "liczba": 614
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -144,7 +144,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 670
+    "liczba": 679
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -155,9 +155,9 @@
     "liczba": 6
    }
   ],
-  "noweOdPaczki": 685,
+  "noweOdPaczki": 694,
   "hybrydy": 14,
-  "elektryczne": 669,
+  "elektryczne": 678,
   "pierwszeRejestracje": [
    {
     "rok": 2024,
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 280
+    "liczba": 289
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -504,10 +504,14 @@
    {
     "miesiac": "2026-10",
     "liczba": 45
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 30
    }
   ],
-  "miejsce": 887,
-  "miejsceWMarce": 6,
+  "miejsce": 886,
+  "miejsceWMarce": 8,
   "modeliWMarce": 8,
   "sredniRocznik": 2024.7
  },
@@ -515,7 +519,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "byd",
  "modelSlug": "seal",

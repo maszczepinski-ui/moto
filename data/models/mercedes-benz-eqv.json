@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Eqv – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 208 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EQV, EQV 300).",
-  "liczbaWPolsce": 208,
-  "aktywne": 208,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Eqv – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 209 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EQV, EQV 300).",
+  "liczbaWPolsce": 209,
+  "aktywne": 209,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 27
+    "liczba": 28
    },
    {
     "teryt": "32",
@@ -101,7 +101,7 @@
    },
    {
     "rok": 2024,
-    "liczba": 30
+    "liczba": 31
    },
    {
     "rok": 2025,
@@ -115,13 +115,13 @@
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 208
+    "liczba": 209
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 208
+    "liczba": 209
    }
   ],
   "pochodzenie": [
@@ -135,7 +135,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 12
+    "liczba": 13
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -145,7 +145,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 183
+    "liczba": 184
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -156,9 +156,9 @@
     "liczba": 3
    }
   ],
-  "noweOdPaczki": 208,
+  "noweOdPaczki": 209,
   "hybrydy": 0,
-  "elektryczne": 208,
+  "elektryczne": 209,
   "pierwszeRejestracje": [
    {
     "rok": 2020,
@@ -186,7 +186,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 7
+    "liczba": 8
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -521,9 +521,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 1
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
-  "miejsce": 1269,
+  "miejsce": 1268,
   "miejsceWMarce": 57,
   "modeliWMarce": 58,
   "sredniRocznik": 2022.2
@@ -532,7 +536,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "eqv",

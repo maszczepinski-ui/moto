@@ -13,14 +13,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW X4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 10 211 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: X4 XDRIVE20D, X4 XDRIVE20I, X4 XDRIVE30I, X4, X4 XDRIVE30D).",
-  "liczbaWPolsce": 12893,
-  "aktywne": 12412,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW X4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 10 228 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: X4 XDRIVE20D, X4 XDRIVE20I, X4 XDRIVE30I, X4, X4 XDRIVE30D).",
+  "liczbaWPolsce": 12910,
+  "aktywne": 12429,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1017
+    "liczba": 1020
    },
    {
     "teryt": "04",
@@ -36,15 +36,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 703
+    "liczba": 704
    },
    {
     "teryt": "12",
-    "liczba": 1447
+    "liczba": 1449
    },
    {
     "teryt": "14",
-    "liczba": 2689
+    "liczba": 2690
    },
    {
     "teryt": "16",
@@ -56,15 +56,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 426
+    "liczba": 430
    },
    {
     "teryt": "22",
-    "liczba": 748
+    "liczba": 749
    },
    {
     "teryt": "24",
-    "liczba": 1472
+    "liczba": 1473
    },
    {
     "teryt": "26",
@@ -76,7 +76,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 1279
+    "liczba": 1283
    },
    {
     "teryt": "32",
@@ -91,15 +91,15 @@
    },
    {
     "rok": 2015,
-    "liczba": 854
+    "liczba": 855
    },
    {
     "rok": 2016,
-    "liczba": 825
+    "liczba": 828
    },
    {
     "rok": 2017,
-    "liczba": 766
+    "liczba": 767
    },
    {
     "rok": 2018,
@@ -107,11 +107,11 @@
    },
    {
     "rok": 2019,
-    "liczba": 1297
+    "liczba": 1299
    },
    {
     "rok": 2020,
-    "liczba": 1089
+    "liczba": 1090
    },
    {
     "rok": 2021,
@@ -123,33 +123,33 @@
    },
    {
     "rok": 2023,
-    "liczba": 1565
+    "liczba": 1567
    },
    {
     "rok": 2024,
-    "liczba": 1399
+    "liczba": 1401
    },
    {
     "rok": 2025,
-    "liczba": 1137
+    "liczba": 1142
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 5329
+    "liczba": 5334
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 4434
+    "liczba": 4439
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 1869
+    "liczba": 1873
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1248
+    "liczba": 1251
    },
    {
     "nazwa": "Inne / brak danych",
@@ -159,15 +159,15 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 10718
+    "liczba": 10730
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 2164
+    "liczba": 2168
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 11
+    "liczba": 12
    }
   ],
   "pochodzenie": [
@@ -181,7 +181,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2037
+    "liczba": 2054
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -195,11 +195,11 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 11118
+    "liczba": 11127
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 535
+    "liczba": 539
    },
    {
     "nazwa": "Hatchback",
@@ -207,15 +207,15 @@
    },
    {
     "nazwa": "Kombi",
-    "liczba": 402
+    "liczba": 403
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 326
+    "liczba": 329
    }
   ],
-  "noweOdPaczki": 10211,
-  "hybrydy": 3117,
+  "noweOdPaczki": 10228,
+  "hybrydy": 3124,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -248,7 +248,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 709
+    "liczba": 726
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -583,6 +583,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 61
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 34
    }
   ],
   "miejsce": 294,
@@ -594,7 +598,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "x4",

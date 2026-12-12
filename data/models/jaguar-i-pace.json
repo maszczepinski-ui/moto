@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar I-Pace – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 357 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I-PACE).",
-  "liczbaWPolsce": 357,
-  "aktywne": 357,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar I-Pace – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 360 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I-PACE).",
+  "liczbaWPolsce": 360,
+  "aktywne": 360,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -47,7 +47,7 @@
    },
    {
     "teryt": "16",
-    "liczba": 4
+    "liczba": 5
    },
    {
     "teryt": "18",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 40
+    "liczba": 42
    },
    {
     "teryt": "32",
@@ -86,11 +86,11 @@
   "roczniki": [
    {
     "rok": 2018,
-    "liczba": 49
+    "liczba": 50
    },
    {
     "rok": 2019,
-    "liczba": 110
+    "liczba": 111
    },
    {
     "rok": 2020,
@@ -98,7 +98,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 43
+    "liczba": 44
    },
    {
     "rok": 2022,
@@ -120,13 +120,13 @@
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 357
+    "liczba": 360
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 357
+    "liczba": 360
    }
   ],
   "pochodzenie": [
@@ -136,7 +136,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 132
+    "liczba": 135
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -154,7 +154,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 284
+    "liczba": 286
    },
    {
     "nazwa": "Hatchback",
@@ -170,12 +170,12 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2
+    "liczba": 3
    }
   ],
-  "noweOdPaczki": 357,
+  "noweOdPaczki": 360,
   "hybrydy": 0,
-  "elektryczne": 357,
+  "elektryczne": 360,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -207,7 +207,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 34
+    "liczba": 37
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -542,9 +542,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 11
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
-  "miejsce": 1095,
+  "miejsce": 1092,
   "miejsceWMarce": 13,
   "modeliWMarce": 18,
   "sredniRocznik": 2020.2
@@ -553,7 +557,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "jaguar",
  "modelSlug": "i-pace",
@@ -565,14 +569,14 @@
    "adres": "/marki/mazda/mx-30/"
   },
   {
-   "slug": "volkswagen-id-3",
-   "nazwa": "Volkswagen ID.3",
-   "adres": "/marki/volkswagen/id-3/"
-  },
-  {
    "slug": "skoda-enyaq",
    "nazwa": "Skoda Enyaq",
    "adres": "/marki/skoda/enyaq/"
+  },
+  {
+   "slug": "volkswagen-id-3",
+   "nazwa": "Volkswagen ID.3",
+   "adres": "/marki/volkswagen/id-3/"
   },
   {
    "slug": "volkswagen-id-4",

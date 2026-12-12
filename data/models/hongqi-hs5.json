@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hongqi HS5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 551 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: HS5, HONGQI HS5).",
-  "liczbaWPolsce": 551,
-  "aktywne": 551,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hongqi HS5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 558 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: HS5, HONGQI HS5).",
+  "liczbaWPolsce": 558,
+  "aktywne": 558,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 24
+    "liczba": 28
    },
    {
     "teryt": "04",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 80
+    "liczba": 81
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 52
+    "liczba": 53
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 48
+    "liczba": 49
    },
    {
     "teryt": "32",
@@ -93,17 +93,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 268
+    "liczba": 273
    },
    {
     "rok": 2026,
-    "liczba": 79
+    "liczba": 81
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 544
+    "liczba": 551
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -117,13 +117,13 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 551
+    "liczba": 558
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 301
+    "liczba": 308
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -141,7 +141,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 485
+    "liczba": 492
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -152,7 +152,7 @@
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 551,
+  "noweOdPaczki": 558,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -162,7 +162,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 408
+    "liczba": 415
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -497,9 +497,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 15
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 6
    }
   ],
-  "miejsce": 944,
+  "miejsce": 939,
   "miejsceWMarce": 1,
   "modeliWMarce": 2,
   "sredniRocznik": 2024.5
@@ -508,7 +512,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "hongqi",
  "modelSlug": "hs5",

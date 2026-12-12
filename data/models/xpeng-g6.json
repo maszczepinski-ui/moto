@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe XPeng G6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 272 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: G6).",
-  "liczbaWPolsce": 272,
-  "aktywne": 272,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe XPeng G6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 274 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: G6).",
+  "liczbaWPolsce": 274,
+  "aktywne": 274,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -33,11 +33,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 6
+    "liczba": 7
    },
    {
     "teryt": "12",
-    "liczba": 7
+    "liczba": 8
    },
    {
     "teryt": "14",
@@ -88,25 +88,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 117
+    "liczba": 119
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 272
+    "liczba": 274
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 272
+    "liczba": 274
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 239
+    "liczba": 241
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -124,16 +124,16 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 270
+    "liczba": 272
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 2
    }
   ],
-  "noweOdPaczki": 272,
+  "noweOdPaczki": 274,
   "hybrydy": 0,
-  "elektryczne": 272,
+  "elektryczne": 274,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -141,7 +141,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 225
+    "liczba": 227
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -476,9 +476,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 25
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 53
    }
   ],
-  "miejsce": 1181,
+  "miejsce": 1179,
   "miejsceWMarce": 2,
   "modeliWMarce": 2,
   "sredniRocznik": 2025.4
@@ -487,7 +491,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "xpeng",
  "modelSlug": "g6",

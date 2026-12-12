@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Seat Cupra – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 428 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CUPRA ATECA, CUPRA FORMENTOR, CUPRA LEON SPORTSTOURER, CUPRA LEON).",
-  "liczbaWPolsce": 428,
-  "aktywne": 428,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Seat Cupra – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 429 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CUPRA ATECA, CUPRA FORMENTOR, CUPRA LEON SPORTSTOURER, CUPRA LEON).",
+  "liczbaWPolsce": 429,
+  "aktywne": 429,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 65
+    "liczba": 66
    },
    {
     "teryt": "16",
@@ -94,7 +94,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 195
+    "liczba": 196
    },
    {
     "rok": 2021,
@@ -124,7 +124,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 348
+    "liczba": 349
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
@@ -142,7 +142,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 309
+    "liczba": 310
    },
    {
     "nazwa": "1,4 l",
@@ -156,7 +156,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 208
+    "liczba": 209
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -170,7 +170,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 380
+    "liczba": 381
    },
    {
     "nazwa": "Hatchback",
@@ -185,7 +185,7 @@
     "liczba": 5
    }
   ],
-  "noweOdPaczki": 428,
+  "noweOdPaczki": 429,
   "hybrydy": 67,
   "elektryczne": 1,
   "pierwszeRejestracje": [
@@ -219,7 +219,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 83
+    "liczba": 84
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -554,9 +554,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 12
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 5
    }
   ],
-  "miejsce": 1031,
+  "miejsce": 1030,
   "miejsceWMarce": 16,
   "modeliWMarce": 19,
   "sredniRocznik": 2020.4
@@ -565,7 +569,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "seat",
  "modelSlug": "cupra",

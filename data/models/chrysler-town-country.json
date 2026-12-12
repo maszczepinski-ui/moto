@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler Town & Country – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 545 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOWN AND COUNTRY, TOWN COUNTRY, TOWN & COUNTRY, TOWN COUNTRY 3.6 V6, TOWN&COUNTRY).",
-  "liczbaWPolsce": 7285,
-  "aktywne": 5374,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler Town & Country – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 551 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOWN AND COUNTRY, TOWN COUNTRY, TOWN & COUNTRY, TOWN COUNTRY 3.6 V6, TOWN&COUNTRY).",
+  "liczbaWPolsce": 7291,
+  "aktywne": 5380,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 425
+    "liczba": 426
    },
    {
     "teryt": "04",
-    "liczba": 242
+    "liczba": 243
    },
    {
     "teryt": "06",
@@ -38,7 +38,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 438
+    "liczba": 439
    },
    {
     "teryt": "14",
@@ -54,15 +54,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 440
+    "liczba": 441
    },
    {
     "teryt": "22",
-    "liczba": 667
+    "liczba": 668
    },
    {
     "teryt": "24",
-    "liczba": 593
+    "liczba": 594
    },
    {
     "teryt": "26",
@@ -145,11 +145,11 @@
    },
    {
     "rok": 2011,
-    "liczba": 282
+    "liczba": 283
    },
    {
     "rok": 2012,
-    "liczba": 516
+    "liczba": 517
    },
    {
     "rok": 2013,
@@ -157,11 +157,11 @@
    },
    {
     "rok": 2014,
-    "liczba": 1262
+    "liczba": 1265
    },
    {
     "rok": 2015,
-    "liczba": 1078
+    "liczba": 1079
    },
    {
     "rok": 2016,
@@ -175,7 +175,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 2153
+    "liczba": 2159
    },
    {
     "nazwa": "Inne / brak danych",
@@ -185,7 +185,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,6 l",
-    "liczba": 4873
+    "liczba": 4878
    },
    {
     "nazwa": "3,8 l",
@@ -201,7 +201,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 60
+    "liczba": 61
    }
   ],
   "pochodzenie": [
@@ -211,7 +211,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3084
+    "liczba": 3090
    },
    {
     "nazwa": "Inne / brak danych",
@@ -221,11 +221,11 @@
   "nadwozia": [
    {
     "nazwa": "Van",
-    "liczba": 4542
+    "liczba": 4544
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1351
+    "liczba": 1355
    },
    {
     "nazwa": "Kombi",
@@ -240,7 +240,7 @@
     "liczba": 339
    }
   ],
-  "noweOdPaczki": 3545,
+  "noweOdPaczki": 3551,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -274,7 +274,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 155
+    "liczba": 161
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -609,9 +609,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 11
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 17
    }
   ],
-  "miejsce": 380,
+  "miejsce": 381,
   "miejsceWMarce": 3,
   "modeliWMarce": 21,
   "sredniRocznik": 2011.0
@@ -620,7 +624,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chrysler",
  "modelSlug": "town-country",

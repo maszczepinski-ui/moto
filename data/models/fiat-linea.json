@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Linea – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 249 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LINEA).",
-  "liczbaWPolsce": 5008,
-  "aktywne": 1424,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Linea – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 250 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LINEA).",
+  "liczbaWPolsce": 5009,
+  "aktywne": 1425,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 211
+    "liczba": 212
    },
    {
     "teryt": "24",
@@ -108,7 +108,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 105
+    "liczba": 106
    }
   ],
   "paliwa": [
@@ -122,7 +122,7 @@
    },
    {
     "nazwa": "Diesel",
-    "liczba": 899
+    "liczba": 900
    }
   ],
   "pojemnosci": [
@@ -132,7 +132,7 @@
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 807
+    "liczba": 808
    },
    {
     "nazwa": "1,6 l",
@@ -154,7 +154,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 381
+    "liczba": 382
    },
    {
     "nazwa": "Inne / brak danych",
@@ -164,14 +164,14 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 4949
+    "liczba": 4950
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 59
    }
   ],
-  "noweOdPaczki": 249,
+  "noweOdPaczki": 250,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -205,7 +205,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 10
+    "liczba": 11
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -540,6 +540,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 2
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
   "miejsce": 442,
@@ -551,7 +555,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "fiat",
  "modelSlug": "linea",

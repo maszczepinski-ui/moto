@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Alfa Romeo Junior – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 751 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JUNIOR, ALFA ROMEO JUNIOR).",
-  "liczbaWPolsce": 1751,
-  "aktywne": 1751,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Alfa Romeo Junior – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 765 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JUNIOR, ALFA ROMEO JUNIOR).",
+  "liczbaWPolsce": 1765,
+  "aktywne": 1765,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,11 +25,11 @@
    },
    {
     "teryt": "06",
-    "liczba": 42
+    "liczba": 43
    },
    {
     "teryt": "08",
-    "liczba": 15
+    "liczba": 16
    },
    {
     "teryt": "10",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 701
+    "liczba": 703
    },
    {
     "teryt": "16",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 35
+    "liczba": 36
    },
    {
     "teryt": "20",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 221
+    "liczba": 229
    },
    {
     "teryt": "26",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 125
+    "liczba": 126
    },
    {
     "teryt": "32",
@@ -88,21 +88,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 1002
+    "liczba": 1003
    },
    {
     "rok": 2026,
-    "liczba": 528
+    "liczba": 541
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 794
+    "liczba": 797
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 673
+    "liczba": 684
    },
    {
     "nazwa": "Elektryczny",
@@ -112,7 +112,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 1467
+    "liczba": 1481
    },
    {
     "nazwa": "Inne / brak danych",
@@ -122,7 +122,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1600
+    "liczba": 1613
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -133,22 +133,22 @@
     "liczba": 42
    },
    {
-    "nazwa": "Inne / brak danych",
-    "liczba": 8
+    "nazwa": "Sprowadzony z zagranicy (używany)",
+    "liczba": 9
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1750
+    "liczba": 1763
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1
+    "liczba": 2
    }
   ],
-  "noweOdPaczki": 1751,
-  "hybrydy": 794,
+  "noweOdPaczki": 1765,
+  "hybrydy": 797,
   "elektryczne": 284,
   "pierwszeRejestracje": [
    {
@@ -161,7 +161,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 750
+    "liczba": 764
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -496,9 +496,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 64
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 42
    }
   ],
-  "miejsce": 664,
+  "miejsce": 661,
   "miejsceWMarce": 13,
   "modeliWMarce": 20,
   "sredniRocznik": 2025.2
@@ -507,7 +511,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "alfa-romeo",
  "modelSlug": "junior",

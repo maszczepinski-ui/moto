@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota GR86 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 206 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GR 86, GR86).",
-  "liczbaWPolsce": 206,
-  "aktywne": 206,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota GR86 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 210 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GR 86, GR86).",
+  "liczbaWPolsce": 210,
+  "aktywne": 210,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -35,7 +35,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 9
+    "liczba": 10
    },
    {
     "teryt": "12",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 55
+    "liczba": 57
    },
    {
     "teryt": "16",
@@ -67,7 +67,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "teryt": "28",
@@ -90,19 +90,19 @@
    },
    {
     "rok": 2022,
-    "liczba": 83
+    "liczba": 84
    },
    {
     "rok": 2023,
-    "liczba": 85
+    "liczba": 86
    },
    {
     "rok": 2024,
-    "liczba": 23
+    "liczba": 24
    },
    {
     "rok": 2025,
-    "liczba": 10
+    "liczba": 11
    },
    {
     "rok": 2026,
@@ -112,13 +112,13 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 206
+    "liczba": 210
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,4 l",
-    "liczba": 204
+    "liczba": 208
    },
    {
     "nazwa": "Inne / brak danych",
@@ -128,7 +128,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 112
+    "liczba": 116
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -142,7 +142,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 179
+    "liczba": 183
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -161,7 +161,7 @@
     "liczba": 6
    }
   ],
-  "noweOdPaczki": 206,
+  "noweOdPaczki": 210,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -183,7 +183,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 58
+    "liczba": 62
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -518,10 +518,14 @@
    {
     "miesiac": "2026-10",
     "liczba": 4
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 7
    }
   ],
-  "miejsce": 1273,
-  "miejsceWMarce": 44,
+  "miejsce": 1267,
+  "miejsceWMarce": 42,
   "modeliWMarce": 45,
   "sredniRocznik": 2022.8
  },
@@ -529,7 +533,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "toyota",
  "modelSlug": "gr86",

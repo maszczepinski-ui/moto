@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Bravo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 883 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BRAVO, BRAVO 1.4 KAT, BRAVO 1.6 KAT, BRAVO 1.4, BRAVO 1.9 JTD).",
-  "liczbaWPolsce": 36569,
-  "aktywne": 18872,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Bravo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 890 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BRAVO, BRAVO 1.4 KAT, BRAVO 1.6 KAT, BRAVO 1.4, BRAVO 1.9 JTD).",
+  "liczbaWPolsce": 36576,
+  "aktywne": 18879,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,7 +22,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 1475
+    "liczba": 1476
    },
    {
     "teryt": "06",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 3895
+    "liczba": 3897
    },
    {
     "teryt": "16",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 7866
+    "liczba": 7869
    },
    {
     "teryt": "26",
@@ -78,7 +78,7 @@
    },
    {
     "teryt": "32",
-    "liczba": 866
+    "liczba": 867
    }
   ],
   "bezWojewodztwa": 185,
@@ -137,19 +137,19 @@
    },
    {
     "rok": 2008,
-    "liczba": 7509
+    "liczba": 7511
    },
    {
     "rok": 2009,
-    "liczba": 5542
+    "liczba": 5543
    },
    {
     "rok": 2010,
-    "liczba": 3276
+    "liczba": 3277
    },
    {
     "rok": 2011,
-    "liczba": 1867
+    "liczba": 1869
    },
    {
     "rok": 2012,
@@ -157,7 +157,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 669
+    "liczba": 670
    },
    {
     "rok": 2014,
@@ -167,7 +167,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 16979
+    "liczba": 16986
    },
    {
     "nazwa": "Diesel",
@@ -185,7 +185,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 20616
+    "liczba": 20623
    },
    {
     "nazwa": "1,9 l",
@@ -215,7 +215,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 16148
+    "liczba": 16155
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -233,11 +233,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 19402
+    "liczba": 19404
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 15792
+    "liczba": 15797
    },
    {
     "nazwa": "Sedan",
@@ -248,7 +248,7 @@
     "liczba": 905
    }
   ],
-  "noweOdPaczki": 9883,
+  "noweOdPaczki": 9890,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -282,7 +282,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 568
+    "liczba": 575
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -617,9 +617,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 50
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 34
    }
   ],
-  "miejsce": 141,
+  "miejsce": 142,
   "miejsceWMarce": 8,
   "modeliWMarce": 61,
   "sredniRocznik": 2006.4
@@ -628,7 +632,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "fiat",
  "modelSlug": "bravo",

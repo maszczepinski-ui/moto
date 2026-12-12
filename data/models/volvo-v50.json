@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo V50 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 16 726 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: V50, V50 2.0D, V50 2.0 D, V50 1.6D, V50 2.0).",
-  "liczbaWPolsce": 39495,
-  "aktywne": 28170,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo V50 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 16 740 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: V50, V50 2.0D, V50 2.0 D, V50 1.6D, V50 2.0).",
+  "liczbaWPolsce": 39509,
+  "aktywne": 28184,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,15 +22,15 @@
    },
    {
     "teryt": "04",
-    "liczba": 1811
+    "liczba": 1812
    },
    {
     "teryt": "06",
-    "liczba": 4065
+    "liczba": 4066
    },
    {
     "teryt": "08",
-    "liczba": 900
+    "liczba": 903
    },
    {
     "teryt": "10",
@@ -38,7 +38,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 3013
+    "liczba": 3015
    },
    {
     "teryt": "14",
@@ -46,7 +46,7 @@
    },
    {
     "teryt": "16",
-    "liczba": 670
+    "liczba": 672
    },
    {
     "teryt": "18",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 3324
+    "liczba": 3328
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 3044
+    "liczba": 3045
    },
    {
     "teryt": "32",
@@ -85,53 +85,53 @@
   "roczniki": [
    {
     "rok": 2004,
-    "liczba": 4591
+    "liczba": 4593
    },
    {
     "rok": 2005,
-    "liczba": 7264
+    "liczba": 7266
    },
    {
     "rok": 2006,
-    "liczba": 6142
+    "liczba": 6143
    },
    {
     "rok": 2007,
-    "liczba": 5635
+    "liczba": 5636
    },
    {
     "rok": 2008,
-    "liczba": 5212
+    "liczba": 5214
    },
    {
     "rok": 2009,
-    "liczba": 3549
+    "liczba": 3551
    },
    {
     "rok": 2010,
-    "liczba": 2993
+    "liczba": 2995
    },
    {
     "rok": 2011,
-    "liczba": 2021
+    "liczba": 2022
    },
    {
     "rok": 2012,
-    "liczba": 1216
+    "liczba": 1217
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 31094
+    "liczba": 31104
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 5403
+    "liczba": 5406
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 2926
+    "liczba": 2927
    },
    {
     "nazwa": "Inne / brak danych",
@@ -141,19 +141,19 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 18814
+    "liczba": 18820
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 12674
+    "liczba": 12678
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 4332
+    "liczba": 4334
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 2536
+    "liczba": 2538
    },
    {
     "nazwa": "2,5 l",
@@ -167,7 +167,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 26163
+    "liczba": 26177
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -185,18 +185,18 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 35487
+    "liczba": 35498
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 3171
+    "liczba": 3174
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 837
    }
   ],
-  "noweOdPaczki": 16726,
+  "noweOdPaczki": 16740,
   "hybrydy": 2,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -230,7 +230,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 849
+    "liczba": 863
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -565,6 +565,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 69
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 54
    }
   ],
   "miejsce": 133,
@@ -576,7 +580,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volvo",
  "modelSlug": "v50",

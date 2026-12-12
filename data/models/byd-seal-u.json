@@ -10,74 +10,74 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Seal U – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 375 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD SEAL U DM-I, SEAL U DM-I, BYD SEAL U, SEAL U).",
-  "liczbaWPolsce": 8375,
-  "aktywne": 8375,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Seal U – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 657 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD SEAL U DM-I, SEAL U DM-I, BYD SEAL U, SEAL U).",
+  "liczbaWPolsce": 8657,
+  "aktywne": 8657,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 868
+    "liczba": 906
    },
    {
     "teryt": "04",
-    "liczba": 359
+    "liczba": 368
    },
    {
     "teryt": "06",
-    "liczba": 157
+    "liczba": 164
    },
    {
     "teryt": "08",
-    "liczba": 263
+    "liczba": 313
    },
    {
     "teryt": "10",
-    "liczba": 375
+    "liczba": 378
    },
    {
     "teryt": "12",
-    "liczba": 652
+    "liczba": 657
    },
    {
     "teryt": "14",
-    "liczba": 2133
+    "liczba": 2188
    },
    {
     "teryt": "16",
-    "liczba": 100
+    "liczba": 103
    },
    {
     "teryt": "18",
-    "liczba": 240
+    "liczba": 247
    },
    {
     "teryt": "20",
-    "liczba": 145
+    "liczba": 148
    },
    {
     "teryt": "22",
-    "liczba": 798
+    "liczba": 815
    },
    {
     "teryt": "24",
-    "liczba": 1053
+    "liczba": 1112
    },
    {
     "teryt": "26",
-    "liczba": 128
+    "liczba": 131
    },
    {
     "teryt": "28",
-    "liczba": 124
+    "liczba": 127
    },
    {
     "teryt": "30",
-    "liczba": 648
+    "liczba": 661
    },
    {
     "teryt": "32",
-    "liczba": 332
+    "liczba": 339
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,17 +88,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 3686
+    "liczba": 3688
    },
    {
     "rok": 2026,
-    "liczba": 3975
+    "liczba": 4255
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 8221
+    "liczba": 8503
    },
    {
     "nazwa": "Elektryczny",
@@ -112,7 +112,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 8270
+    "liczba": 8552
    },
    {
     "nazwa": "Inne / brak danych",
@@ -122,7 +122,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 7250
+    "liczba": 7527
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -130,11 +130,11 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 182
+    "liczba": 185
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 70
+    "liczba": 72
    },
    {
     "nazwa": "Inne / brak danych",
@@ -144,15 +144,15 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 8364
+    "liczba": 8646
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 11
    }
   ],
-  "noweOdPaczki": 8375,
-  "hybrydy": 8221,
+  "noweOdPaczki": 8657,
+  "hybrydy": 8503,
   "elektryczne": 105,
   "pierwszeRejestracje": [
    {
@@ -165,7 +165,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 5261
+    "liczba": 5543
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -500,9 +500,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 614
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 825
    }
   ],
-  "miejsce": 354,
+  "miejsce": 352,
   "miejsceWMarce": 1,
   "modeliWMarce": 8,
   "sredniRocznik": 2025.4
@@ -511,7 +515,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "byd",
  "modelSlug": "seal-u",

@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa G – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 219 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: G 500, G 450 D, G 400 D, G 63 AMG, G 580).",
-  "liczbaWPolsce": 3011,
-  "aktywne": 2565,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa G – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 229 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: G 500, G 450 D, G 400 D, G 63 AMG, G 580).",
+  "liczbaWPolsce": 3021,
+  "aktywne": 2575,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 77
+    "liczba": 78
    },
    {
     "teryt": "08",
@@ -39,11 +39,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 220
+    "liczba": 221
    },
    {
     "teryt": "14",
-    "liczba": 665
+    "liczba": 668
    },
    {
     "teryt": "16",
@@ -59,11 +59,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 243
+    "liczba": 245
    },
    {
     "teryt": "24",
-    "liczba": 268
+    "liczba": 269
    },
    {
     "teryt": "26",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 475
+    "liczba": 477
    },
    {
     "teryt": "32",
@@ -246,7 +246,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 94
+    "liczba": 95
    },
    {
     "rok": 2021,
@@ -270,25 +270,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 169
+    "liczba": 178
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1344
+    "liczba": 1345
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1215
+    "liczba": 1217
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 218
+    "liczba": 224
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 148
+    "liczba": 149
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -302,7 +302,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 853
+    "liczba": 861
    },
    {
     "nazwa": "4,0 l",
@@ -334,13 +334,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 367
+    "liczba": 369
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1173
+    "liczba": 1174
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -348,7 +348,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 791
+    "liczba": 800
    },
    {
     "nazwa": "Inne / brak danych",
@@ -358,7 +358,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 1909
+    "liczba": 1918
    },
    {
     "nazwa": "Terenowy",
@@ -366,7 +366,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 325
+    "liczba": 326
    },
    {
     "nazwa": "Hatchback",
@@ -385,9 +385,9 @@
     "liczba": 109
    }
   ],
-  "noweOdPaczki": 2219,
-  "hybrydy": 239,
-  "elektryczne": 148,
+  "noweOdPaczki": 2229,
+  "hybrydy": 245,
+  "elektryczne": 149,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -419,7 +419,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 439
+    "liczba": 449
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -754,6 +754,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 47
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 38
    }
   ],
   "miejsce": 534,
@@ -765,7 +769,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "klasa-g",

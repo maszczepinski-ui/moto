@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Z3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 425 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Z3, Z3 ROADSTER, Z3 1.9 KAT, Z3 M, Z3 1.9).",
-  "liczbaWPolsce": 2568,
-  "aktywne": 1753,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Z3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 427 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Z3, Z3 ROADSTER, Z3 1.9 KAT, Z3 M, Z3 1.9).",
+  "liczbaWPolsce": 2570,
+  "aktywne": 1755,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -58,11 +58,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 153
+    "liczba": 154
    },
    {
     "teryt": "24",
-    "liczba": 315
+    "liczba": 316
    },
    {
     "teryt": "26",
@@ -93,7 +93,7 @@
    },
    {
     "rok": 1997,
-    "liczba": 562
+    "liczba": 563
    },
    {
     "rok": 1998,
@@ -113,13 +113,13 @@
    },
    {
     "rok": 2002,
-    "liczba": 108
+    "liczba": 109
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2484
+    "liczba": 2486
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -133,7 +133,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,9 l",
-    "liczba": 1029
+    "liczba": 1031
    },
    {
     "nazwa": "1,8 l",
@@ -171,7 +171,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1536
+    "liczba": 1538
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -185,7 +185,7 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 2147
+    "liczba": 2149
    },
    {
     "nazwa": "Coupe",
@@ -204,7 +204,7 @@
     "liczba": 59
    }
   ],
-  "noweOdPaczki": 1425,
+  "noweOdPaczki": 1427,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 202
+    "liczba": 204
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -573,9 +573,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 22
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 8
    }
   ],
-  "miejsce": 567,
+  "miejsce": 568,
   "miejsceWMarce": 21,
   "modeliWMarce": 43,
   "sredniRocznik": 1998.2
@@ -584,7 +588,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "z3",

@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Pixo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 159 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PIXO, PIXO 1.0 KAT).",
-  "liczbaWPolsce": 2107,
-  "aktywne": 1676,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Pixo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 161 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PIXO, PIXO 1.0 KAT).",
+  "liczbaWPolsce": 2109,
+  "aktywne": 1678,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 193
+    "liczba": 194
    },
    {
     "teryt": "14",
-    "liczba": 216
+    "liczba": 217
    },
    {
     "teryt": "16",
@@ -84,11 +84,11 @@
   "roczniki": [
    {
     "rok": 2009,
-    "liczba": 944
+    "liczba": 945
    },
    {
     "rok": 2010,
-    "liczba": 625
+    "liczba": 626
    },
    {
     "rok": 2011,
@@ -106,7 +106,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2037
+    "liczba": 2039
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -120,7 +120,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 2100
+    "liczba": 2102
    },
    {
     "nazwa": "Inne / brak danych",
@@ -130,7 +130,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1658
+    "liczba": 1660
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -144,14 +144,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2070
+    "liczba": 2072
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 37
    }
   ],
-  "noweOdPaczki": 1159,
+  "noweOdPaczki": 1161,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -185,7 +185,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 92
+    "liczba": 94
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -520,9 +520,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 11
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 5
    }
   ],
-  "miejsce": 615,
+  "miejsce": 614,
   "miejsceWMarce": 18,
   "modeliWMarce": 47,
   "sredniRocznik": 2009.9
@@ -531,7 +535,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "nissan",
  "modelSlug": "pixo",

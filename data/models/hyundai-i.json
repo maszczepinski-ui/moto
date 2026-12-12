@@ -12,18 +12,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai I – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 889 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I 30N, I 30, I 20, I 10, I 40).",
-  "liczbaWPolsce": 2481,
-  "aktywne": 1563,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai I – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 892 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I 30N, I 30, I 20, I 10, I 40).",
+  "liczbaWPolsce": 2484,
+  "aktywne": 1566,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 221
+    "liczba": 222
    },
    {
     "teryt": "04",
-    "liczba": 121
+    "liczba": 122
    },
    {
     "teryt": "06",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 232
+    "liczba": 233
    },
    {
     "teryt": "32",
@@ -98,7 +98,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 266
+    "liczba": 267
    },
    {
     "rok": 2011,
@@ -134,7 +134,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 90
+    "liczba": 91
    },
    {
     "rok": 2020,
@@ -142,7 +142,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 10
+    "liczba": 11
    },
    {
     "rok": 2022,
@@ -152,7 +152,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1449
+    "liczba": 1451
    },
    {
     "nazwa": "Diesel",
@@ -164,13 +164,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 12
+    "liczba": 13
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 1049
+    "liczba": 1050
    },
    {
     "nazwa": "1,6 l",
@@ -178,7 +178,7 @@
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 204
+    "liczba": 205
    },
    {
     "nazwa": "1,2 l",
@@ -198,13 +198,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 17
+    "liczba": 18
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1566
+    "liczba": 1569
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -222,15 +222,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1584
+    "liczba": 1585
    },
    {
     "nazwa": "Kombi",
-    "liczba": 589
+    "liczba": 590
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 270
+    "liczba": 271
    },
    {
     "nazwa": "Sedan",
@@ -241,8 +241,8 @@
     "liczba": 13
    }
   ],
-  "noweOdPaczki": 889,
-  "hybrydy": 8,
+  "noweOdPaczki": 892,
+  "hybrydy": 9,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -275,7 +275,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 107
+    "liczba": 110
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -610,6 +610,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 14
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 14
    }
   ],
   "miejsce": 575,
@@ -621,7 +625,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "hyundai",
  "modelSlug": "i",
@@ -643,14 +647,14 @@
    "adres": "/marki/citroen/c3/"
   },
   {
-   "slug": "citroen-c4",
-   "nazwa": "Citroen C4",
-   "adres": "/marki/citroen/c4/"
-  },
-  {
    "slug": "mini-one-cooper",
    "nazwa": "Mini One / Cooper",
    "adres": "/marki/mini/one-cooper/"
+  },
+  {
+   "slug": "citroen-c4",
+   "nazwa": "Citroen C4",
+   "adres": "/marki/citroen/c4/"
   }
  ]
 }

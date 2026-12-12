@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 410 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M760E XDRIVE, M760LI XDRIVE, M760).",
-  "liczbaWPolsce": 410,
-  "aktywne": 410,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 416 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M760E XDRIVE, M760LI XDRIVE, M760).",
+  "liczbaWPolsce": 416,
+  "aktywne": 416,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 16
+    "liczba": 17
    },
    {
     "teryt": "12",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 96
+    "liczba": 99
    },
    {
     "teryt": "16",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 32
+    "liczba": 33
    },
    {
     "teryt": "24",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 53
+    "liczba": 54
    },
    {
     "teryt": "32",
@@ -120,13 +120,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 23
+    "liczba": 29
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 321
+    "liczba": 327
    },
    {
     "nazwa": "Benzyna",
@@ -136,7 +136,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 328
+    "liczba": 334
    },
    {
     "nazwa": "6,6 l",
@@ -150,7 +150,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 274
+    "liczba": 280
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -172,15 +172,15 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 409
+    "liczba": 415
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 410,
-  "hybrydy": 321,
+  "noweOdPaczki": 416,
+  "hybrydy": 327,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -213,7 +213,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 40
+    "liczba": 46
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -548,9 +548,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 1
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 6
    }
   ],
-  "miejsce": 1048,
+  "miejsce": 1043,
   "miejsceWMarce": 35,
   "modeliWMarce": 43,
   "sredniRocznik": 2023.1
@@ -559,7 +563,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "m7",

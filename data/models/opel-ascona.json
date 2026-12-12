@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Ascona – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 51 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ASCONA, ASCONA 1.6, ASCONA 1.6D, ASCONA 1.3, ASCONA 1.9).",
-  "liczbaWPolsce": 19848,
-  "aktywne": 90,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Ascona – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 52 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ASCONA, ASCONA 1.6, ASCONA 1.6D, ASCONA 1.3, ASCONA 1.9).",
+  "liczbaWPolsce": 19849,
+  "aktywne": 91,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 2185
+    "liczba": 2186
    },
    {
     "teryt": "16",
@@ -137,7 +137,7 @@
    },
    {
     "rok": 1986,
-    "liczba": 1306
+    "liczba": 1307
    },
    {
     "rok": 1987,
@@ -187,7 +187,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 4045
+    "liczba": 4046
    },
    {
     "nazwa": "Diesel",
@@ -209,7 +209,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 12779
+    "liczba": 12780
    },
    {
     "nazwa": "1,3 l",
@@ -247,7 +247,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 899
+    "liczba": 900
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -261,7 +261,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 4886
+    "liczba": 4887
    },
    {
     "nazwa": "Hatchback",
@@ -272,7 +272,7 @@
     "liczba": 13727
    }
   ],
-  "noweOdPaczki": 51,
+  "noweOdPaczki": 52,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -306,7 +306,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 6
+    "liczba": 7
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -641,9 +641,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 2
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 0
    }
   ],
-  "miejsce": 217,
+  "miejsce": 219,
   "miejsceWMarce": 11,
   "modeliWMarce": 33,
   "sredniRocznik": 1983.9
@@ -652,7 +656,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "opel",
  "modelSlug": "ascona",

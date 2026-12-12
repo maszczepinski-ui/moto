@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mitsubishi Rvr – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 232 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RVR).",
-  "liczbaWPolsce": 232,
-  "aktywne": 232,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mitsubishi Rvr – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 233 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RVR).",
+  "liczbaWPolsce": 233,
+  "aktywne": 233,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -40,7 +40,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 78
+    "liczba": 79
    },
    {
     "teryt": "14",
@@ -199,13 +199,13 @@
    },
    {
     "rok": 2025,
-    "liczba": 3
+    "liczba": 4
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 143
+    "liczba": 144
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -215,7 +215,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 186
+    "liczba": 187
    },
    {
     "nazwa": "2,4 l",
@@ -229,7 +229,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 118
+    "liczba": 119
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -243,7 +243,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 83
+    "liczba": 84
    },
    {
     "nazwa": "Kombi",
@@ -266,7 +266,7 @@
     "liczba": 6
    }
   ],
-  "noweOdPaczki": 232,
+  "noweOdPaczki": 233,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -300,7 +300,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 16
+    "liczba": 17
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -635,18 +635,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 0
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
-  "miejsce": 1236,
+  "miejsce": 1235,
   "miejsceWMarce": 20,
   "modeliWMarce": 21,
-  "sredniRocznik": 2018.9
+  "sredniRocznik": 2019.0
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mitsubishi",
  "modelSlug": "rvr",

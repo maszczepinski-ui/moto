@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Vauxhall Insignia – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 709 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: INSIGNIA, INSIGNIA SRI, INSIGNIA EXCLUSIV, INSIGNIA LIMOUSINE HB).",
-  "liczbaWPolsce": 1042,
-  "aktywne": 984,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Vauxhall Insignia – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 710 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: INSIGNIA, INSIGNIA SRI, INSIGNIA EXCLUSIV, INSIGNIA LIMOUSINE HB).",
+  "liczbaWPolsce": 1043,
+  "aktywne": 985,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -56,7 +56,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 29
+    "liczba": 30
    },
    {
     "teryt": "22",
@@ -131,7 +131,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 3
+    "liczba": 4
    }
   ],
   "paliwa": [
@@ -141,7 +141,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 161
+    "liczba": 162
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -166,14 +166,18 @@
     "liczba": 35
    },
    {
+    "nazwa": "1,5 l",
+    "liczba": 11
+   },
+   {
     "nazwa": "Inne / brak danych",
-    "liczba": 25
+    "liczba": 15
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 875
+    "liczba": 876
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -187,7 +191,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 710
+    "liczba": 711
    },
    {
     "nazwa": "Kombi",
@@ -206,7 +210,7 @@
     "liczba": 13
    }
   ],
-  "noweOdPaczki": 709,
+  "noweOdPaczki": 710,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -240,7 +244,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 28
+    "liczba": 29
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -575,9 +579,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 4
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 2
    }
   ],
-  "miejsce": 784,
+  "miejsce": 783,
   "miejsceWMarce": 1,
   "modeliWMarce": 4,
   "sredniRocznik": 2011.5
@@ -586,7 +594,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "vauxhall",
  "modelSlug": "insignia",

@@ -3,7 +3,7 @@
  "marka": "BMW",
  "model": "i3",
  "generacja": "",
- "lataProdukcji": "2013–2022",
+ "lataProdukcji": "2013–2026",
  "nadwozia": [
   "sedan",
   "hatchback"
@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW i3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 631 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I3, I3S, I3 REX, I3 50 XDRIVE).",
-  "liczbaWPolsce": 3037,
-  "aktywne": 3007,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW i3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 656 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I3, I3S, I3 REX, I3 50 XDRIVE, I3 40 XDRIVE).",
+  "liczbaWPolsce": 3062,
+  "aktywne": 3032,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 143
+    "liczba": 145
    },
    {
     "teryt": "04",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 110
+    "liczba": 114
    },
    {
     "teryt": "08",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 142
+    "liczba": 144
    },
    {
     "teryt": "12",
-    "liczba": 430
+    "liczba": 434
    },
    {
     "teryt": "14",
-    "liczba": 942
+    "liczba": 950
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 132
+    "liczba": 134
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 296
+    "liczba": 298
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 282
+    "liczba": 283
    },
    {
     "teryt": "32",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 249
+    "liczba": 250
    },
    {
     "rok": 2015,
@@ -97,19 +97,19 @@
    },
    {
     "rok": 2016,
-    "liczba": 258
+    "liczba": 260
    },
    {
     "rok": 2017,
-    "liczba": 319
+    "liczba": 320
    },
    {
     "rok": 2018,
-    "liczba": 535
+    "liczba": 536
    },
    {
     "rok": 2019,
-    "liczba": 484
+    "liczba": 485
    },
    {
     "rok": 2020,
@@ -117,11 +117,11 @@
    },
    {
     "rok": 2021,
-    "liczba": 315
+    "liczba": 316
    },
    {
     "rok": 2022,
-    "liczba": 205
+    "liczba": 206
    },
    {
     "rok": 2023,
@@ -137,17 +137,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 26
+    "liczba": 43
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2777
+    "liczba": 2801
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 246
+    "liczba": 247
    },
    {
     "nazwa": "Inne / brak danych",
@@ -157,17 +157,17 @@
   "pojemnosci": [
    {
     "nazwa": "0,6 l",
-    "liczba": 328
+    "liczba": 330
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2709
+    "liczba": 2732
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1305
+    "liczba": 1313
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -175,7 +175,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 469
+    "liczba": 486
    },
    {
     "nazwa": "Inne / brak danych",
@@ -185,11 +185,11 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 1612
+    "liczba": 1631
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1307
+    "liczba": 1313
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -204,9 +204,9 @@
     "liczba": 36
    }
   ],
-  "noweOdPaczki": 2631,
-  "hybrydy": 244,
-  "elektryczne": 2752,
+  "noweOdPaczki": 2656,
+  "hybrydy": 245,
+  "elektryczne": 2776,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 278
+    "liczba": 303
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -573,6 +573,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 106
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 59
    }
   ],
   "miejsce": 530,
@@ -584,7 +588,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "i3",
@@ -606,14 +610,14 @@
    "adres": "/marki/kia/ev6/"
   },
   {
-   "slug": "volkswagen-id-3",
-   "nazwa": "Volkswagen ID.3",
-   "adres": "/marki/volkswagen/id-3/"
-  },
-  {
    "slug": "dacia-spring",
    "nazwa": "Dacia Spring",
    "adres": "/marki/dacia/spring/"
+  },
+  {
+   "slug": "skoda-enyaq",
+   "nazwa": "Skoda Enyaq",
+   "adres": "/marki/skoda/enyaq/"
   }
  ]
 }

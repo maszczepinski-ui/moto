@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Classe – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 578 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CLASSE B, CLASSE A, CLASSE C, CLASSE E).",
-  "liczbaWPolsce": 578,
-  "aktywne": 578,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Classe – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 580 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CLASSE B, CLASSE A, CLASSE C, CLASSE E).",
+  "liczbaWPolsce": 580,
+  "aktywne": 580,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 39
+    "liczba": 40
    },
    {
     "teryt": "20",
@@ -80,7 +80,7 @@
    },
    {
     "teryt": "32",
-    "liczba": 7
+    "liczba": 8
    }
   ],
   "bezWojewodztwa": 0,
@@ -135,7 +135,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 47
+    "liczba": 48
    },
    {
     "rok": 2016,
@@ -151,7 +151,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 41
+    "liczba": 42
    },
    {
     "rok": 2020,
@@ -173,11 +173,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 458
+    "liczba": 459
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 109
+    "liczba": 110
    },
    {
     "nazwa": "Inne / brak danych",
@@ -203,7 +203,7 @@
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 51
+    "liczba": 53
    },
    {
     "nazwa": "1,3 l",
@@ -225,7 +225,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 416
+    "liczba": 418
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -239,7 +239,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 233
+    "liczba": 234
    },
    {
     "nazwa": "Hatchback",
@@ -247,7 +247,7 @@
    },
    {
     "nazwa": "Sedan",
-    "liczba": 82
+    "liczba": 83
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -266,7 +266,7 @@
     "liczba": 7
    }
   ],
-  "noweOdPaczki": 578,
+  "noweOdPaczki": 580,
   "hybrydy": 5,
   "elektryczne": 2,
   "pierwszeRejestracje": [
@@ -296,7 +296,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 132
+    "liczba": 134
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -631,6 +631,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 16
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 14
    }
   ],
   "miejsce": 929,
@@ -642,7 +646,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "classe",

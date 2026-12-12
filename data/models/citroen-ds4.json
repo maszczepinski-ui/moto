@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Citroen DS4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 413 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS4, DS 4, DS4 1.6 HDI, DS4 1.6I).",
-  "liczbaWPolsce": 6909,
-  "aktywne": 5538,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Citroen DS4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 417 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS4, DS 4, DS4 1.6 HDI, DS4 1.6I).",
+  "liczbaWPolsce": 6913,
+  "aktywne": 5542,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -29,7 +29,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 124
+    "liczba": 125
    },
    {
     "teryt": "10",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 991
+    "liczba": 992
    },
    {
     "teryt": "16",
@@ -65,7 +65,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 365
+    "liczba": 366
    },
    {
     "teryt": "28",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 1028
+    "liczba": 1029
    },
    {
     "teryt": "32",
@@ -84,11 +84,11 @@
   "roczniki": [
    {
     "rok": 2011,
-    "liczba": 1828
+    "liczba": 1829
    },
    {
     "rok": 2012,
-    "liczba": 1885
+    "liczba": 1886
    },
    {
     "rok": 2013,
@@ -96,7 +96,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 858
+    "liczba": 859
    },
    {
     "rok": 2015,
@@ -112,17 +112,17 @@
    },
    {
     "rok": 2018,
-    "liczba": 39
+    "liczba": 40
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 5048
+    "liczba": 5051
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1768
+    "liczba": 1769
    },
    {
     "nazwa": "Inne / brak danych",
@@ -132,11 +132,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 5142
+    "liczba": 5145
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 1589
+    "liczba": 1590
    },
    {
     "nazwa": "1,2 l",
@@ -150,7 +150,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3678
+    "liczba": 3682
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -168,14 +168,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 6735
+    "liczba": 6739
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 174
    }
   ],
-  "noweOdPaczki": 4413,
+  "noweOdPaczki": 4417,
   "hybrydy": 11,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -209,7 +209,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 378
+    "liczba": 382
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -544,6 +544,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 41
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 19
    }
   ],
   "miejsce": 386,
@@ -555,7 +559,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "citroen",
  "modelSlug": "ds4",

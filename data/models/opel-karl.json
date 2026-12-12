@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Karl – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 421 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: KARL, KARL ROCKS, KARL VIVA).",
-  "liczbaWPolsce": 2704,
-  "aktywne": 1887,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Karl – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 426 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: KARL, KARL ROCKS, KARL VIVA).",
+  "liczbaWPolsce": 2709,
+  "aktywne": 1892,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -21,7 +21,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 113
+    "liczba": 114
    },
    {
     "teryt": "06",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 238
+    "liczba": 240
    },
    {
     "teryt": "16",
@@ -69,11 +69,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 58
+    "liczba": 59
    },
    {
     "teryt": "30",
-    "liczba": 356
+    "liczba": 357
    },
    {
     "teryt": "32",
@@ -88,11 +88,11 @@
    },
    {
     "rok": 2016,
-    "liczba": 692
+    "liczba": 695
    },
    {
     "rok": 2017,
-    "liczba": 390
+    "liczba": 391
    },
    {
     "rok": 2018,
@@ -100,13 +100,13 @@
    },
    {
     "rok": 2019,
-    "liczba": 170
+    "liczba": 171
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2638
+    "liczba": 2643
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -120,7 +120,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 2697
+    "liczba": 2702
    },
    {
     "nazwa": "Inne / brak danych",
@@ -130,7 +130,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1283
+    "liczba": 1288
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -148,14 +148,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2674
+    "liczba": 2679
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 30
    }
   ],
-  "noweOdPaczki": 1421,
+  "noweOdPaczki": 1426,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -189,7 +189,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 249
+    "liczba": 254
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -524,6 +524,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 27
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 13
    }
   ],
   "miejsce": 554,
@@ -535,7 +539,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "opel",
  "modelSlug": "karl",

@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Maserati Levante – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 020 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEVANTE, LEVANTE S, LEVANTE GT HYBRID, LEVANTE DIESEL, LEVANTE TROFEO).",
-  "liczbaWPolsce": 1020,
-  "aktywne": 1020,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Maserati Levante – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 025 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEVANTE, LEVANTE S, LEVANTE GT HYBRID, LEVANTE DIESEL, LEVANTE TROFEO).",
+  "liczbaWPolsce": 1025,
+  "aktywne": 1025,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -28,7 +28,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 52
+    "liczba": 53
    },
    {
     "teryt": "08",
@@ -40,11 +40,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 125
+    "liczba": 126
    },
    {
     "teryt": "14",
-    "liczba": 231
+    "liczba": 232
    },
    {
     "teryt": "16",
@@ -64,7 +64,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 101
+    "liczba": 103
    },
    {
     "teryt": "26",
@@ -91,15 +91,15 @@
    },
    {
     "rok": 2017,
-    "liczba": 234
+    "liczba": 237
    },
    {
     "rok": 2018,
-    "liczba": 169
+    "liczba": 170
    },
    {
     "rok": 2019,
-    "liczba": 152
+    "liczba": 153
    },
    {
     "rok": 2020,
@@ -125,7 +125,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 847
+    "liczba": 852
    },
    {
     "nazwa": "Diesel",
@@ -143,7 +143,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 854
+    "liczba": 858
    },
    {
     "nazwa": "3,8 l",
@@ -155,13 +155,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 11
+    "liczba": 12
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 625
+    "liczba": 630
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -179,15 +179,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 527
+    "liczba": 529
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 261
+    "liczba": 262
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 117
+    "liczba": 119
    },
    {
     "nazwa": "Terenowy",
@@ -206,7 +206,7 @@
     "liczba": 41
    }
   ],
-  "noweOdPaczki": 1020,
+  "noweOdPaczki": 1025,
   "hybrydy": 57,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -240,7 +240,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 212
+    "liczba": 217
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -575,9 +575,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 23
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 17
    }
   ],
-  "miejsce": 792,
+  "miejsce": 790,
   "miejsceWMarce": 2,
   "modeliWMarce": 5,
   "sredniRocznik": 2019.1
@@ -586,7 +590,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "maserati",
  "modelSlug": "levante",

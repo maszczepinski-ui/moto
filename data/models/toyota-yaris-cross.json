@@ -11,111 +11,111 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Yaris Cross – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 65 011 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOYOTA YARIS CROSS, YARIS CROSS, YARIS CROSS 1.5 HYBRID).",
-  "liczbaWPolsce": 65011,
-  "aktywne": 65011,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Yaris Cross – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 65 540 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOYOTA YARIS CROSS, YARIS CROSS, YARIS CROSS 1.5 HYBRID).",
+  "liczbaWPolsce": 65540,
+  "aktywne": 65540,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 5425
+    "liczba": 5455
    },
    {
     "teryt": "04",
-    "liczba": 2624
+    "liczba": 2649
    },
    {
     "teryt": "06",
-    "liczba": 1757
+    "liczba": 1766
    },
    {
     "teryt": "08",
-    "liczba": 1362
+    "liczba": 1376
    },
    {
     "teryt": "10",
-    "liczba": 2680
+    "liczba": 2692
    },
    {
     "teryt": "12",
-    "liczba": 7080
+    "liczba": 7111
    },
    {
     "teryt": "14",
-    "liczba": 15256
+    "liczba": 15380
    },
    {
     "teryt": "16",
-    "liczba": 910
+    "liczba": 917
    },
    {
     "teryt": "18",
-    "liczba": 2668
+    "liczba": 2688
    },
    {
     "teryt": "20",
-    "liczba": 1624
+    "liczba": 1635
    },
    {
     "teryt": "22",
-    "liczba": 5225
+    "liczba": 5252
    },
    {
     "teryt": "24",
-    "liczba": 8139
+    "liczba": 8242
    },
    {
     "teryt": "26",
-    "liczba": 1273
+    "liczba": 1280
    },
    {
     "teryt": "28",
-    "liczba": 1955
+    "liczba": 1965
    },
    {
     "teryt": "30",
-    "liczba": 5051
+    "liczba": 5124
    },
    {
     "teryt": "32",
-    "liczba": 1982
+    "liczba": 2008
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2021,
-    "liczba": 1726
+    "liczba": 1727
    },
    {
     "rok": 2022,
-    "liczba": 12470
+    "liczba": 12473
    },
    {
     "rok": 2023,
-    "liczba": 12285
+    "liczba": 12287
    },
    {
     "rok": 2024,
-    "liczba": 13714
+    "liczba": 13720
    },
    {
     "rok": 2025,
-    "liczba": 15796
+    "liczba": 15799
    },
    {
     "rok": 2026,
-    "liczba": 9017
+    "liczba": 9531
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 57737
+    "liczba": 58258
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 6901
+    "liczba": 6909
    },
    {
     "nazwa": "Inne / brak danych",
@@ -125,7 +125,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 65010
+    "liczba": 65539
    },
    {
     "nazwa": "Inne / brak danych",
@@ -135,7 +135,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 55281
+    "liczba": 55792
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -143,11 +143,11 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 940
+    "liczba": 955
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 336
+    "liczba": 339
    },
    {
     "nazwa": "Inne / brak danych",
@@ -157,19 +157,19 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 35698
+    "liczba": 36218
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 29295
+    "liczba": 29304
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 18
    }
   ],
-  "noweOdPaczki": 65011,
-  "hybrydy": 57736,
+  "noweOdPaczki": 65540,
+  "hybrydy": 58257,
   "elektryczne": 5,
   "pierwszeRejestracje": [
    {
@@ -194,7 +194,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 13313
+    "liczba": 13842
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -529,6 +529,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 1818
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1544
    }
   ],
   "miejsce": 85,
@@ -540,7 +544,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "toyota",
  "modelSlug": "yaris-cross",

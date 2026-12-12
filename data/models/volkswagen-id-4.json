@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen ID.4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 360 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID.4 PURE 125KW, ID.4 PRO 150 KW, ID.4 PRO 210KW, ID.4 PRO 150KW, ID.4 PRO 128 KW).",
-  "liczbaWPolsce": 2360,
-  "aktywne": 2360,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen ID.4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 366 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID.4 PURE 125KW, ID.4 PRO 150 KW, ID.4 PRO 210KW, ID.4 PRO 150KW, ID.4 PRO 128 KW).",
+  "liczbaWPolsce": 2366,
+  "aktywne": 2366,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 125
+    "liczba": 126
    },
    {
     "teryt": "04",
@@ -33,11 +33,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 88
+    "liczba": 89
    },
    {
     "teryt": "12",
-    "liczba": 181
+    "liczba": 183
    },
    {
     "teryt": "14",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 61
+    "liczba": 62
    },
    {
     "teryt": "20",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 333
+    "liczba": 334
    },
    {
     "teryt": "32",
@@ -88,11 +88,11 @@
    },
    {
     "rok": 2021,
-    "liczba": 294
+    "liczba": 298
    },
    {
     "rok": 2022,
-    "liczba": 310
+    "liczba": 311
    },
    {
     "rok": 2023,
@@ -108,13 +108,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 384
+    "liczba": 385
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2359
+    "liczba": 2365
    },
    {
     "nazwa": "Inne / brak danych",
@@ -124,13 +124,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2360
+    "liczba": 2366
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1905
+    "liczba": 1906
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -138,7 +138,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 199
+    "liczba": 204
    },
    {
     "nazwa": "Inne / brak danych",
@@ -148,11 +148,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 2281
+    "liczba": 2284
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 37
+    "liczba": 39
    },
    {
     "nazwa": "Hatchback",
@@ -160,12 +160,12 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 10
+    "liczba": 11
    }
   ],
-  "noweOdPaczki": 2360,
+  "noweOdPaczki": 2366,
   "hybrydy": 0,
-  "elektryczne": 2359,
+  "elektryczne": 2365,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -189,7 +189,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 606
+    "liczba": 612
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -524,9 +524,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 40
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 60
    }
   ],
-  "miejsce": 584,
+  "miejsce": 583,
   "miejsceWMarce": 33,
   "modeliWMarce": 61,
   "sredniRocznik": 2023.6
@@ -535,7 +539,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "id-4",
@@ -557,14 +561,14 @@
    "adres": "/marki/mercedes-benz/eqa/"
   },
   {
-   "slug": "skoda-enyaq",
-   "nazwa": "Skoda Enyaq",
-   "adres": "/marki/skoda/enyaq/"
-  },
-  {
    "slug": "volvo-ex30",
    "nazwa": "Volvo EX30",
    "adres": "/marki/volvo/ex30/"
+  },
+  {
+   "slug": "skoda-enyaq",
+   "nazwa": "Skoda Enyaq",
+   "adres": "/marki/skoda/enyaq/"
   }
  ]
 }

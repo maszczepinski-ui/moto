@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Spark – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 060 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPARK, SPARK 1.0, SPARK 1.2 KAT, SPARK 1.2, SPARK 1.0 KAT).",
-  "liczbaWPolsce": 14215,
-  "aktywne": 7927,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Spark – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 075 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPARK, SPARK 1.0, SPARK 1.2 KAT, SPARK 1.2, SPARK 1.0 KAT).",
+  "liczbaWPolsce": 14230,
+  "aktywne": 7942,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 762
+    "liczba": 764
    },
    {
     "teryt": "04",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 1444
+    "liczba": 1448
    },
    {
     "teryt": "14",
-    "liczba": 1624
+    "liczba": 1625
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 898
+    "liczba": 899
    },
    {
     "teryt": "20",
@@ -58,15 +58,15 @@
    },
    {
     "teryt": "22",
-    "liczba": 569
+    "liczba": 571
    },
    {
     "teryt": "24",
-    "liczba": 3071
+    "liczba": 3074
    },
    {
     "teryt": "26",
-    "liczba": 323
+    "liczba": 324
    },
    {
     "teryt": "28",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 1326
+    "liczba": 1327
    },
    {
     "teryt": "32",
@@ -105,19 +105,19 @@
    },
    {
     "rok": 2010,
-    "liczba": 3128
+    "liczba": 3135
    },
    {
     "rok": 2011,
-    "liczba": 3875
+    "liczba": 3879
    },
    {
     "rok": 2012,
-    "liczba": 2401
+    "liczba": 2402
    },
    {
     "rok": 2013,
-    "liczba": 2086
+    "liczba": 2089
    },
    {
     "rok": 2014,
@@ -127,11 +127,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 12573
+    "liczba": 12587
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 1601
+    "liczba": 1602
    },
    {
     "nazwa": "Inne / brak danych",
@@ -141,11 +141,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 8192
+    "liczba": 8197
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 3910
+    "liczba": 3920
    },
    {
     "nazwa": "0,8 l",
@@ -159,7 +159,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 5999
+    "liczba": 6014
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -177,7 +177,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 11463
+    "liczba": 11478
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -188,7 +188,7 @@
     "liczba": 137
    }
   ],
-  "noweOdPaczki": 5060,
+  "noweOdPaczki": 5075,
   "hybrydy": 0,
   "elektryczne": 12,
   "pierwszeRejestracje": [
@@ -222,7 +222,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 517
+    "liczba": 532
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -557,9 +557,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 63
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 26
    }
   ],
-  "miejsce": 271,
+  "miejsce": 272,
   "miejsceWMarce": 3,
   "modeliWMarce": 24,
   "sredniRocznik": 2010.6
@@ -568,7 +572,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chevrolet",
  "modelSlug": "spark",

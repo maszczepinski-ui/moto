@@ -14,10 +14,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz 170 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 94 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 170, 170 CDI, 170 S, 170 DA, 170 SD).",
-  "liczbaWPolsce": 205,
-  "aktywne": 126,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz 170 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 95 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 170, 170 CDI, 170 S, 170 DA, 170 SD).",
+  "liczbaWPolsce": 206,
+  "aktywne": 127,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 16
+    "liczba": 17
    },
    {
     "teryt": "14",
@@ -96,7 +96,7 @@
    },
    {
     "rok": 1950,
-    "liczba": 10
+    "liczba": 11
    },
    {
     "rok": 1951,
@@ -338,7 +338,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 101
+    "liczba": 102
    },
    {
     "nazwa": "Diesel",
@@ -360,7 +360,7 @@
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 49
+    "liczba": 50
    },
    {
     "nazwa": "2,0 l",
@@ -382,7 +382,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 122
+    "liczba": 123
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -404,7 +404,7 @@
    },
    {
     "nazwa": "Sedan",
-    "liczba": 53
+    "liczba": 54
    },
    {
     "nazwa": "Kabriolet",
@@ -427,7 +427,7 @@
     "liczba": 13
    }
   ],
-  "noweOdPaczki": 94,
+  "noweOdPaczki": 95,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -461,7 +461,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 9
+    "liczba": 10
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -796,18 +796,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 3
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 2
    }
   ],
   "miejsce": 1275,
   "miejsceWMarce": 58,
   "modeliWMarce": 58,
-  "sredniRocznik": 1986.7
+  "sredniRocznik": 1986.5
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "170",

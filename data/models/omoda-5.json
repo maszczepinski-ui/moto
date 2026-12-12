@@ -10,74 +10,74 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 12 511 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA5, OMODA 5 EV, OMODA5 EV).",
-  "liczbaWPolsce": 12511,
-  "aktywne": 12511,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 12 687 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA5, OMODA 5 EV, OMODA5 EV).",
+  "liczbaWPolsce": 12687,
+  "aktywne": 12687,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1009
+    "liczba": 1017
    },
    {
     "teryt": "04",
-    "liczba": 730
+    "liczba": 767
    },
    {
     "teryt": "06",
-    "liczba": 374
+    "liczba": 376
    },
    {
     "teryt": "08",
-    "liczba": 384
+    "liczba": 386
    },
    {
     "teryt": "10",
-    "liczba": 998
+    "liczba": 1010
    },
    {
     "teryt": "12",
-    "liczba": 919
+    "liczba": 932
    },
    {
     "teryt": "14",
-    "liczba": 1641
+    "liczba": 1668
    },
    {
     "teryt": "16",
-    "liczba": 361
+    "liczba": 363
    },
    {
     "teryt": "18",
-    "liczba": 438
+    "liczba": 446
    },
    {
     "teryt": "20",
-    "liczba": 204
+    "liczba": 206
    },
    {
     "teryt": "22",
-    "liczba": 865
+    "liczba": 884
    },
    {
     "teryt": "24",
-    "liczba": 2185
+    "liczba": 2200
    },
    {
     "teryt": "26",
-    "liczba": 322
+    "liczba": 326
    },
    {
     "teryt": "28",
-    "liczba": 395
+    "liczba": 398
    },
    {
     "teryt": "30",
-    "liczba": 1142
+    "liczba": 1160
    },
    {
     "teryt": "32",
-    "liczba": 544
+    "liczba": 548
    }
   ],
   "bezWojewodztwa": 0,
@@ -92,21 +92,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 6911
+    "liczba": 6916
    },
    {
     "rok": 2026,
-    "liczba": 1584
+    "liczba": 1755
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 7571
+    "liczba": 7594
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 4237
+    "liczba": 4390
    },
    {
     "nazwa": "Elektryczny",
@@ -120,11 +120,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 7463
+    "liczba": 7483
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 4365
+    "liczba": 4521
    },
    {
     "nazwa": "Inne / brak danych",
@@ -134,7 +134,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 11233
+    "liczba": 11403
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -142,21 +142,21 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 69
+    "liczba": 75
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 12510
+    "liczba": 12686
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 12511,
-  "hybrydy": 4237,
+  "noweOdPaczki": 12687,
+  "hybrydy": 4390,
   "elektryczne": 682,
   "pierwszeRejestracje": [
    {
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 5905
+    "liczba": 6081
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -504,9 +504,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 387
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 383
    }
   ],
-  "miejsce": 300,
+  "miejsce": 297,
   "miejsceWMarce": 1,
   "modeliWMarce": 3,
   "sredniRocznik": 2024.8
@@ -515,7 +519,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "omoda",
  "modelSlug": "5",

@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M1 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 113 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M135I XDRIVE, M135 XDRIVE, M135I, M140I XDRIVE, M140I).",
-  "liczbaWPolsce": 1113,
-  "aktywne": 1113,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M1 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 118 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M135I XDRIVE, M135 XDRIVE, M135I, M140I XDRIVE, M140I).",
+  "liczbaWPolsce": 1118,
+  "aktywne": 1118,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 106
+    "liczba": 107
    },
    {
     "teryt": "04",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 178
+    "liczba": 180
    },
    {
     "teryt": "14",
-    "liczba": 242
+    "liczba": 243
    },
    {
     "teryt": "16",
@@ -78,7 +78,7 @@
    },
    {
     "teryt": "32",
-    "liczba": 28
+    "liczba": 29
    }
   ],
   "bezWojewodztwa": 0,
@@ -93,7 +93,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 42
+    "liczba": 43
    },
    {
     "rok": 2014,
@@ -105,7 +105,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 19
+    "liczba": 20
    },
    {
     "rok": 2017,
@@ -121,7 +121,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 194
+    "liczba": 195
    },
    {
     "rok": 2021,
@@ -129,7 +129,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 148
+    "liczba": 149
    },
    {
     "rok": 2023,
@@ -145,13 +145,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 49
+    "liczba": 50
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1105
+    "liczba": 1110
    },
    {
     "nazwa": "Inne / brak danych",
@@ -161,11 +161,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 925
+    "liczba": 928
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 186
+    "liczba": 188
    },
    {
     "nazwa": "Inne / brak danych",
@@ -179,11 +179,11 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 376
+    "liczba": 377
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 228
+    "liczba": 232
    },
    {
     "nazwa": "Inne / brak danych",
@@ -193,18 +193,18 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1026
+    "liczba": 1030
    },
    {
     "nazwa": "Kombi",
-    "liczba": 69
+    "liczba": 70
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 18
    }
   ],
-  "noweOdPaczki": 1113,
+  "noweOdPaczki": 1118,
   "hybrydy": 3,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 148
+    "liczba": 153
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -573,6 +573,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 10
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 14
    }
   ],
   "miejsce": 768,
@@ -584,7 +588,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "m1",

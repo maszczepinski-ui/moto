@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Lupo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 009 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LUPO, LUPO 1.0 KAT, LUPO 1.0, LUPO 1.7 SDI, LUPO 1.4 KAT).",
-  "liczbaWPolsce": 16606,
-  "aktywne": 8648,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Lupo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 011 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LUPO, LUPO 1.0 KAT, LUPO 1.0, LUPO 1.7 SDI, LUPO 1.4 KAT).",
+  "liczbaWPolsce": 16608,
+  "aktywne": 8650,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1380
+    "liczba": 1381
    },
    {
     "teryt": "04",
@@ -29,7 +29,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 656
+    "liczba": 657
    },
    {
     "teryt": "10",
@@ -84,7 +84,7 @@
   "roczniki": [
    {
     "rok": 1998,
-    "liczba": 1527
+    "liczba": 1528
    },
    {
     "rok": 1999,
@@ -104,7 +104,7 @@
    },
    {
     "rok": 2003,
-    "liczba": 1494
+    "liczba": 1495
    },
    {
     "rok": 2004,
@@ -118,7 +118,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 12194
+    "liczba": 12196
    },
    {
     "nazwa": "Diesel",
@@ -136,11 +136,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 8157
+    "liczba": 8158
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 5556
+    "liczba": 5557
    },
    {
     "nazwa": "1,7 l",
@@ -158,7 +158,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 10670
+    "liczba": 10672
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -172,14 +172,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 16102
+    "liczba": 16104
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 504
    }
   ],
-  "noweOdPaczki": 3009,
+  "noweOdPaczki": 3011,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -213,7 +213,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 131
+    "liczba": 133
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -548,6 +548,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 14
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 5
    }
   ],
   "miejsce": 247,
@@ -559,7 +563,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "lupo",

@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Leapmotor C10 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 070 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C10).",
-  "liczbaWPolsce": 1070,
-  "aktywne": 1070,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Leapmotor C10 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 078 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C10).",
+  "liczbaWPolsce": 1078,
+  "aktywne": 1078,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -21,7 +21,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 97
+    "liczba": 99
    },
    {
     "teryt": "06",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 140
+    "liczba": 142
    },
    {
     "teryt": "26",
@@ -69,15 +69,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 26
+    "liczba": 27
    },
    {
     "teryt": "30",
-    "liczba": 157
+    "liczba": 159
    },
    {
     "teryt": "32",
-    "liczba": 70
+    "liczba": 71
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,21 +88,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 782
+    "liczba": 783
    },
    {
     "rok": 2026,
-    "liczba": 260
+    "liczba": 267
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 674
+    "liczba": 681
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 392
+    "liczba": 393
    },
    {
     "nazwa": "Inne / brak danych",
@@ -112,17 +112,17 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 678
+    "liczba": 685
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 392
+    "liczba": 393
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 949
+    "liczba": 957
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -140,16 +140,16 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1069
+    "liczba": 1077
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 1070,
-  "hybrydy": 674,
-  "elektryczne": 392,
+  "noweOdPaczki": 1078,
+  "hybrydy": 681,
+  "elektryczne": 393,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -157,7 +157,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 651
+    "liczba": 659
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -492,6 +492,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 36
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 26
    }
   ],
   "miejsce": 778,
@@ -503,7 +507,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "leapmotor",
  "modelSlug": "c10",
@@ -515,14 +519,14 @@
    "adres": "/marki/mg/hs/"
   },
   {
-   "slug": "chery-tiggo-4",
-   "nazwa": "Chery Tiggo 4",
-   "adres": "/marki/chery/tiggo-4/"
-  },
-  {
    "slug": "mg-zs",
    "nazwa": "MG ZS",
    "adres": "/marki/mg/zs/"
+  },
+  {
+   "slug": "chery-tiggo-4",
+   "nazwa": "Chery Tiggo 4",
+   "adres": "/marki/chery/tiggo-4/"
   },
   {
    "slug": "omoda-5",

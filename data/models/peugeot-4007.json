@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 4007 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 806 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 4007, 4007 2.2 HDI).",
-  "liczbaWPolsce": 1900,
-  "aktywne": 1400,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 4007 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 808 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 4007, 4007 2.2 HDI).",
+  "liczbaWPolsce": 1902,
+  "aktywne": 1402,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -28,7 +28,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 172
+    "liczba": 174
    },
    {
     "teryt": "08",
@@ -87,7 +87,7 @@
   "roczniki": [
    {
     "rok": 2007,
-    "liczba": 315
+    "liczba": 316
    },
    {
     "rok": 2008,
@@ -95,7 +95,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 409
+    "liczba": 410
    },
    {
     "rok": 2010,
@@ -113,7 +113,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 1717
+    "liczba": 1718
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -121,7 +121,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 73
+    "liczba": 74
    },
    {
     "nazwa": "Inne / brak danych",
@@ -131,11 +131,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,2 l",
-    "liczba": 1719
+    "liczba": 1720
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 178
+    "liczba": 179
    },
    {
     "nazwa": "Inne / brak danych",
@@ -145,7 +145,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1205
+    "liczba": 1207
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -163,11 +163,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 837
+    "liczba": 838
    },
    {
     "nazwa": "Kombi",
-    "liczba": 597
+    "liczba": 598
    },
    {
     "nazwa": "Van",
@@ -186,7 +186,7 @@
     "liczba": 33
    }
   ],
-  "noweOdPaczki": 806,
+  "noweOdPaczki": 808,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -220,7 +220,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 41
+    "liczba": 43
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -555,9 +555,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 7
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
-  "miejsce": 639,
+  "miejsce": 642,
   "miejsceWMarce": 29,
   "modeliWMarce": 45,
   "sredniRocznik": 2008.7
@@ -566,21 +570,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "4007",
  "adres": "/marki/peugeot/4007/",
  "konkurenci": [
   {
-   "slug": "ford-transit",
-   "nazwa": "Ford Transit",
-   "adres": "/marki/ford/transit/"
-  },
-  {
    "slug": "citroen-c-crosser",
    "nazwa": "Citroen C-Crosser",
    "adres": "/marki/citroen/c-crosser/"
+  },
+  {
+   "slug": "ford-transit",
+   "nazwa": "Ford Transit",
+   "adres": "/marki/ford/transit/"
   },
   {
    "slug": "mercedes-benz-vito",

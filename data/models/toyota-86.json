@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota 86 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 73 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 86).",
-  "liczbaWPolsce": 257,
-  "aktywne": 178,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota 86 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 74 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 86).",
+  "liczbaWPolsce": 258,
+  "aktywne": 179,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 24
+    "liczba": 25
    },
    {
     "teryt": "32",
@@ -160,7 +160,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 55
+    "liczba": 56
    },
    {
     "rok": 2014,
@@ -206,7 +206,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 255
+    "liczba": 256
    },
    {
     "nazwa": "Inne / brak danych",
@@ -216,7 +216,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 249
+    "liczba": 250
    },
    {
     "nazwa": "2,4 l",
@@ -238,7 +238,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 55
+    "liczba": 56
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -248,7 +248,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 244
+    "liczba": 245
    },
    {
     "nazwa": "Hatchback",
@@ -263,7 +263,7 @@
     "liczba": 5
    }
   ],
-  "noweOdPaczki": 73,
+  "noweOdPaczki": 74,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -297,7 +297,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 18
+    "liczba": 19
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -632,9 +632,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 1
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
-  "miejsce": 1207,
+  "miejsce": 1206,
   "miejsceWMarce": 40,
   "modeliWMarce": 45,
   "sredniRocznik": 2014.3
@@ -643,7 +647,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "toyota",
  "modelSlug": "86",

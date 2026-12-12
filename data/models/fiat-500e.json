@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat 500E – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 289 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 500E).",
-  "liczbaWPolsce": 289,
-  "aktywne": 289,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat 500E – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 290 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 500E).",
+  "liczbaWPolsce": 290,
+  "aktywne": 290,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 16
+    "liczba": 17
    },
    {
     "teryt": "20",
@@ -152,13 +152,13 @@
    },
    {
     "rok": 2025,
-    "liczba": 1
+    "liczba": 2
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 288
+    "liczba": 289
    },
    {
     "nazwa": "Inne / brak danych",
@@ -168,13 +168,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 289
+    "liczba": 290
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 165
+    "liczba": 166
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -184,7 +184,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 273
+    "liczba": 274
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -199,9 +199,9 @@
     "liczba": 7
    }
   ],
-  "noweOdPaczki": 289,
+  "noweOdPaczki": 290,
   "hybrydy": 0,
-  "elektryczne": 288,
+  "elektryczne": 289,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -233,7 +233,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 39
+    "liczba": 40
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -568,9 +568,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 2
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 2
    }
   ],
-  "miejsce": 1160,
+  "miejsce": 1161,
   "miejsceWMarce": 56,
   "modeliWMarce": 61,
   "sredniRocznik": 2016.8
@@ -579,7 +583,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "fiat",
  "modelSlug": "500e",

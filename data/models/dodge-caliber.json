@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dodge Caliber – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 657 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CALIBER, CALIBER 2.0 CRD, CALIBER 2.0, CALIBER 1.8, CALIBER SRT-4).",
-  "liczbaWPolsce": 4579,
-  "aktywne": 3102,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dodge Caliber – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 660 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CALIBER, CALIBER 2.0 CRD, CALIBER 2.0, CALIBER 1.8, CALIBER SRT-4).",
+  "liczbaWPolsce": 4582,
+  "aktywne": 3105,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 332
+    "liczba": 333
    },
    {
     "teryt": "08",
@@ -39,7 +39,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 322
+    "liczba": 324
    },
    {
     "teryt": "14",
@@ -86,11 +86,11 @@
   "roczniki": [
    {
     "rok": 2006,
-    "liczba": 889
+    "liczba": 890
    },
    {
     "rok": 2007,
-    "liczba": 1782
+    "liczba": 1783
    },
    {
     "rok": 2008,
@@ -102,7 +102,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 435
+    "liczba": 436
    },
    {
     "rok": 2011,
@@ -112,11 +112,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 1779
+    "liczba": 1781
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1756
+    "liczba": 1757
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -130,7 +130,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 2714
+    "liczba": 2717
    },
    {
     "nazwa": "1,8 l",
@@ -148,7 +148,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2505
+    "liczba": 2508
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -166,11 +166,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 3818
+    "liczba": 3820
    },
    {
     "nazwa": "Kombi",
-    "liczba": 376
+    "liczba": 377
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -185,7 +185,7 @@
     "liczba": 122
    }
   ],
-  "noweOdPaczki": 1657,
+  "noweOdPaczki": 1660,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -219,7 +219,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 58
+    "liczba": 61
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -554,9 +554,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 3
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
-  "miejsce": 463,
+  "miejsce": 464,
   "miejsceWMarce": 6,
   "modeliWMarce": 12,
   "sredniRocznik": 2007.6
@@ -565,7 +569,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "dodge",
  "modelSlug": "caliber",

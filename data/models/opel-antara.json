@@ -13,26 +13,26 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Antara – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 761 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ANTARA, ANTARA 2.0 CDTI, ANTARA 2,0 CDTI, ANTARA 2.2 CDTI, ANTARA 2.0).",
-  "liczbaWPolsce": 9401,
-  "aktywne": 7546,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Antara – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 772 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ANTARA, ANTARA 2.0 CDTI, ANTARA 2,0 CDTI, ANTARA 2.2 CDTI, ANTARA 2.0).",
+  "liczbaWPolsce": 9412,
+  "aktywne": 7557,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 491
+    "liczba": 492
    },
    {
     "teryt": "04",
-    "liczba": 554
+    "liczba": 555
    },
    {
     "teryt": "06",
-    "liczba": 951
+    "liczba": 954
    },
    {
     "teryt": "08",
-    "liczba": 201
+    "liczba": 202
    },
    {
     "teryt": "10",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 1414
+    "liczba": 1416
    },
    {
     "teryt": "16",
@@ -60,7 +60,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 544
+    "liczba": 545
    },
    {
     "teryt": "24",
@@ -68,7 +68,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 390
+    "liczba": 391
    },
    {
     "teryt": "28",
@@ -76,7 +76,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 858
+    "liczba": 859
    },
    {
     "teryt": "32",
@@ -91,11 +91,11 @@
    },
    {
     "rok": 2007,
-    "liczba": 3613
+    "liczba": 3617
    },
    {
     "rok": 2008,
-    "liczba": 1647
+    "liczba": 1649
    },
    {
     "rok": 2009,
@@ -103,11 +103,11 @@
    },
    {
     "rok": 2010,
-    "liczba": 899
+    "liczba": 900
    },
    {
     "rok": 2011,
-    "liczba": 479
+    "liczba": 480
    },
    {
     "rok": 2012,
@@ -123,7 +123,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 129
+    "liczba": 131
    },
    {
     "rok": 2016,
@@ -131,13 +131,13 @@
    },
    {
     "rok": 2017,
-    "liczba": 23
+    "liczba": 24
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 8181
+    "liczba": 8190
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -145,7 +145,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 398
+    "liczba": 400
    },
    {
     "nazwa": "Inne / brak danych",
@@ -155,15 +155,15 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 6685
+    "liczba": 6693
    },
    {
     "nazwa": "2,2 l",
-    "liczba": 1514
+    "liczba": 1515
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 896
+    "liczba": 898
    },
    {
     "nazwa": "3,2 l",
@@ -177,7 +177,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 6339
+    "liczba": 6350
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -195,11 +195,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 6091
+    "liczba": 6101
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1298
+    "liczba": 1299
    },
    {
     "nazwa": "Hatchback",
@@ -218,7 +218,7 @@
     "liczba": 191
    }
   ],
-  "noweOdPaczki": 4761,
+  "noweOdPaczki": 4772,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -252,7 +252,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 332
+    "liczba": 343
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -587,6 +587,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 30
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 18
    }
   ],
   "miejsce": 335,
@@ -598,7 +602,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "opel",
  "modelSlug": "antara",
@@ -625,9 +629,9 @@
    "adres": "/marki/mazda/6/"
   },
   {
-   "slug": "volkswagen-multivan",
-   "nazwa": "Volkswagen Multivan",
-   "adres": "/marki/volkswagen/multivan/"
+   "slug": "audi-a6",
+   "nazwa": "Audi A6",
+   "adres": "/marki/audi/a6/"
   }
  ]
 }

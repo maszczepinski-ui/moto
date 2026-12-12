@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar XE – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 776 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XE, JAGUAR XE, XE 25T).",
-  "liczbaWPolsce": 2135,
-  "aktywne": 2090,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar XE – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 778 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XE, JAGUAR XE, XE 25T).",
+  "liczbaWPolsce": 2137,
+  "aktywne": 2092,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -37,7 +37,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 251
+    "liczba": 252
    },
    {
     "teryt": "14",
@@ -45,7 +45,7 @@
    },
    {
     "teryt": "16",
-    "liczba": 38
+    "liczba": 39
    },
    {
     "teryt": "18",
@@ -88,7 +88,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 458
+    "liczba": 460
    },
    {
     "rok": 2017,
@@ -126,11 +126,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 1144
+    "liczba": 1145
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 941
+    "liczba": 942
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
@@ -144,7 +144,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 2016
+    "liczba": 2018
    },
    {
     "nazwa": "3,0 l",
@@ -158,7 +158,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 988
+    "liczba": 990
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -176,7 +176,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 2049
+    "liczba": 2051
    },
    {
     "nazwa": "Hatchback",
@@ -187,7 +187,7 @@
     "liczba": 47
    }
   ],
-  "noweOdPaczki": 1776,
+  "noweOdPaczki": 1778,
   "hybrydy": 43,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -221,7 +221,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 212
+    "liczba": 214
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -556,9 +556,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 23
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 14
    }
   ],
-  "miejsce": 607,
+  "miejsce": 608,
   "miejsceWMarce": 5,
   "modeliWMarce": 18,
   "sredniRocznik": 2017.4
@@ -567,7 +571,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "jaguar",
  "modelSlug": "xe",

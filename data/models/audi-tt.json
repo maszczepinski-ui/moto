@@ -12,18 +12,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi TT – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 020 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TT, TT COUPE, TT 1.8 KAT, TT 1.8, TT COUPE QUATTRO).",
-  "liczbaWPolsce": 7835,
-  "aktywne": 5775,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi TT – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 030 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TT, TT COUPE, TT 1.8 KAT, TT 1.8, TT COUPE QUATTRO).",
+  "liczbaWPolsce": 7845,
+  "aktywne": 5785,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 669
+    "liczba": 670
    },
    {
     "teryt": "04",
-    "liczba": 320
+    "liczba": 322
    },
    {
     "teryt": "06",
@@ -51,11 +51,11 @@
    },
    {
     "teryt": "18",
-    "liczba": 380
+    "liczba": 381
    },
    {
     "teryt": "20",
-    "liczba": 170
+    "liczba": 171
    },
    {
     "teryt": "22",
@@ -63,11 +63,11 @@
    },
    {
     "teryt": "24",
-    "liczba": 990
+    "liczba": 992
    },
    {
     "teryt": "26",
-    "liczba": 245
+    "liczba": 246
    },
    {
     "teryt": "28",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 754
+    "liczba": 756
    },
    {
     "teryt": "32",
@@ -90,15 +90,15 @@
    },
    {
     "rok": 1999,
-    "liczba": 1429
+    "liczba": 1432
    },
    {
     "rok": 2000,
-    "liczba": 1075
+    "liczba": 1077
    },
    {
     "rok": 2001,
-    "liczba": 531
+    "liczba": 533
    },
    {
     "rok": 2002,
@@ -118,7 +118,7 @@
    },
    {
     "rok": 2006,
-    "liczba": 364
+    "liczba": 365
    },
    {
     "rok": 2007,
@@ -126,7 +126,7 @@
    },
    {
     "rok": 2008,
-    "liczba": 519
+    "liczba": 520
    },
    {
     "rok": 2009,
@@ -150,7 +150,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 102
+    "liczba": 103
    },
    {
     "rok": 2015,
@@ -188,7 +188,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 6475
+    "liczba": 6485
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -206,11 +206,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,8 l",
-    "liczba": 5109
+    "liczba": 5117
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 2379
+    "liczba": 2381
    },
    {
     "nazwa": "3,2 l",
@@ -224,7 +224,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4087
+    "liczba": 4097
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -242,11 +242,11 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 6395
+    "liczba": 6403
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 1015
+    "liczba": 1017
    },
    {
     "nazwa": "Hatchback",
@@ -257,7 +257,7 @@
     "liczba": 180
    }
   ],
-  "noweOdPaczki": 4020,
+  "noweOdPaczki": 4030,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -291,7 +291,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 465
+    "liczba": 475
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -626,6 +626,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 47
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 39
    }
   ],
   "miejsce": 369,
@@ -637,7 +641,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "tt",

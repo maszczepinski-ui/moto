@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Suzuki Splash – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 007 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPLASH, SPLASH 1.0 KAT).",
-  "liczbaWPolsce": 7501,
-  "aktywne": 4705,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Suzuki Splash – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 011 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPLASH, SPLASH 1.0 KAT).",
+  "liczbaWPolsce": 7505,
+  "aktywne": 4709,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -38,7 +38,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 913
+    "liczba": 914
    },
    {
     "teryt": "14",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 484
+    "liczba": 485
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 1198
+    "liczba": 1199
    },
    {
     "teryt": "26",
@@ -70,7 +70,7 @@
    },
    {
     "teryt": "28",
-    "liczba": 225
+    "liczba": 226
    },
    {
     "teryt": "30",
@@ -89,11 +89,11 @@
    },
    {
     "rok": 2009,
-    "liczba": 2435
+    "liczba": 2436
    },
    {
     "rok": 2010,
-    "liczba": 624
+    "liczba": 625
    },
    {
     "rok": 2011,
@@ -101,11 +101,11 @@
    },
    {
     "rok": 2012,
-    "liczba": 621
+    "liczba": 622
    },
    {
     "rok": 2013,
-    "liczba": 625
+    "liczba": 626
    },
    {
     "rok": 2014,
@@ -119,7 +119,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 6840
+    "liczba": 6844
    },
    {
     "nazwa": "Diesel",
@@ -137,7 +137,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 4087
+    "liczba": 4091
    },
    {
     "nazwa": "1,0 l",
@@ -151,7 +151,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4015
+    "liczba": 4019
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -169,7 +169,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4399
+    "liczba": 4403
    },
    {
     "nazwa": "Hatchback",
@@ -180,7 +180,7 @@
     "liczba": 117
    }
   ],
-  "noweOdPaczki": 3007,
+  "noweOdPaczki": 3011,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -214,7 +214,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 266
+    "liczba": 270
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -549,6 +549,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 28
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 16
    }
   ],
   "miejsce": 375,
@@ -560,7 +564,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "suzuki",
  "modelSlug": "splash",
@@ -577,6 +581,11 @@
    "adres": "/marki/citroen/c1/"
   },
   {
+   "slug": "fiat-600",
+   "nazwa": "Fiat 600",
+   "adres": "/marki/fiat/600/"
+  },
+  {
    "slug": "toyota-iq",
    "nazwa": "Toyota IQ",
    "adres": "/marki/toyota/iq/"
@@ -585,11 +594,6 @@
    "slug": "dacia-logan",
    "nazwa": "Dacia Logan",
    "adres": "/marki/dacia/logan/"
-  },
-  {
-   "slug": "renault-clio",
-   "nazwa": "Renault Clio",
-   "adres": "/marki/renault/clio/"
   }
  ]
 }

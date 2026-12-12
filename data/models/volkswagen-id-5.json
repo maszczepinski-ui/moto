@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen ID.5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 748 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID.5 PRO 150 KW, ID.5 PRO 210KW, ID.5 PURE 125KW, ID.5 PRO 128 KW, ID.5 GTX 220 KW).",
-  "liczbaWPolsce": 748,
-  "aktywne": 748,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen ID.5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 749 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID.5 PRO 150 KW, ID.5 PRO 210KW, ID.5 PURE 125KW, ID.5 PRO 128 KW, ID.5 GTX 220 KW).",
+  "liczbaWPolsce": 749,
+  "aktywne": 749,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 39
+    "liczba": 40
    },
    {
     "teryt": "04",
@@ -100,25 +100,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 86
+    "liczba": 87
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 748
+    "liczba": 749
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 748
+    "liczba": 749
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 593
+    "liczba": 594
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -136,16 +136,16 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 743
+    "liczba": 744
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 5
    }
   ],
-  "noweOdPaczki": 748,
+  "noweOdPaczki": 749,
   "hybrydy": 0,
-  "elektryczne": 748,
+  "elektryczne": 749,
   "pierwszeRejestracje": [
    {
     "rok": 2022,
@@ -165,7 +165,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 131
+    "liczba": 132
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -500,6 +500,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 30
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 18
    }
   ],
   "miejsce": 863,
@@ -511,7 +515,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "id-5",

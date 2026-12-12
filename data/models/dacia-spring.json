@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Spring – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 310 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPRING).",
-  "liczbaWPolsce": 3310,
-  "aktywne": 3310,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Spring – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 318 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPRING).",
+  "liczbaWPolsce": 3318,
+  "aktywne": 3318,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -37,15 +37,15 @@
    },
    {
     "teryt": "12",
-    "liczba": 505
+    "liczba": 506
    },
    {
     "teryt": "14",
-    "liczba": 729
+    "liczba": 730
    },
    {
     "teryt": "16",
-    "liczba": 63
+    "liczba": 64
    },
    {
     "teryt": "18",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 443
+    "liczba": 444
    },
    {
     "teryt": "26",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 394
+    "liczba": 398
    },
    {
     "teryt": "32",
@@ -84,45 +84,45 @@
   "roczniki": [
    {
     "rok": 2020,
-    "liczba": 79
+    "liczba": 80
    },
    {
     "rok": 2021,
-    "liczba": 587
+    "liczba": 589
    },
    {
     "rok": 2022,
-    "liczba": 680
+    "liczba": 681
    },
    {
     "rok": 2023,
-    "liczba": 525
+    "liczba": 526
    },
    {
     "rok": 2024,
-    "liczba": 566
+    "liczba": 567
    },
    {
     "rok": 2025,
-    "liczba": 868
+    "liczba": 870
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 3310
+    "liczba": 3318
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 3310
+    "liczba": 3318
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2123
+    "liczba": 2124
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -130,7 +130,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 446
+    "liczba": 453
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -144,16 +144,16 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 3295
+    "liczba": 3303
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 15
    }
   ],
-  "noweOdPaczki": 3310,
+  "noweOdPaczki": 3318,
   "hybrydy": 0,
-  "elektryczne": 3310,
+  "elektryczne": 3318,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -177,7 +177,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 435
+    "liczba": 443
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -512,6 +512,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 82
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 58
    }
   ],
   "miejsce": 511,
@@ -523,7 +527,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "dacia",
  "modelSlug": "spring",
@@ -540,14 +544,14 @@
    "adres": "/marki/citroen/e-c3/"
   },
   {
-   "slug": "leapmotor-t03",
-   "nazwa": "Leapmotor T03",
-   "adres": "/marki/leapmotor/t03/"
-  },
-  {
    "slug": "audi-e-tron",
    "nazwa": "Audi E-Tron",
    "adres": "/marki/audi/e-tron/"
+  },
+  {
+   "slug": "leapmotor-t03",
+   "nazwa": "Leapmotor T03",
+   "adres": "/marki/leapmotor/t03/"
   },
   {
    "slug": "bmw-ix2",

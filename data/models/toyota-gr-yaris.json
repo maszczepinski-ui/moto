@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota GR-Yaris – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 600 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOYOTA GR YARIS, GR YARIS).",
-  "liczbaWPolsce": 1600,
-  "aktywne": 1600,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota GR-Yaris – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 602 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOYOTA GR YARIS, GR YARIS).",
+  "liczbaWPolsce": 1602,
+  "aktywne": 1602,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 182
+    "liczba": 183
    },
    {
     "teryt": "04",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 449
+    "liczba": 450
    },
    {
     "teryt": "16",
@@ -108,13 +108,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 69
+    "liczba": 71
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1599
+    "liczba": 1601
    },
    {
     "nazwa": "Inne / brak danych",
@@ -124,13 +124,13 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 1600
+    "liczba": 1602
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 924
+    "liczba": 926
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -148,14 +148,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1598
+    "liczba": 1600
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 2
    }
   ],
-  "noweOdPaczki": 1600,
+  "noweOdPaczki": 1602,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -185,7 +185,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 85
+    "liczba": 87
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -520,10 +520,14 @@
    {
     "miesiac": "2026-10",
     "liczba": 8
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 2
    }
   ],
-  "miejsce": 685,
-  "miejsceWMarce": 21,
+  "miejsce": 687,
+  "miejsceWMarce": 22,
   "modeliWMarce": 45,
   "sredniRocznik": 2022.4
  },
@@ -531,7 +535,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "toyota",
  "modelSlug": "gr-yaris",

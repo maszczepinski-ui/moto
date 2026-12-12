@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Honda Fit – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 189 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FIT, FIT 1.5 KAT).",
-  "liczbaWPolsce": 538,
-  "aktywne": 316,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Honda Fit – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 191 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FIT, FIT 1.5 KAT).",
+  "liczbaWPolsce": 540,
+  "aktywne": 318,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 17
+    "liczba": 18
    },
    {
     "teryt": "04",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 89
+    "liczba": 90
    },
    {
     "teryt": "16",
@@ -100,7 +100,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 29
+    "liczba": 30
    },
    {
     "rok": 2011,
@@ -112,7 +112,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 24
+    "liczba": 25
    },
    {
     "rok": 2014,
@@ -146,7 +146,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 500
+    "liczba": 502
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -160,7 +160,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 515
+    "liczba": 517
    },
    {
     "nazwa": "1,3 l",
@@ -174,7 +174,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 393
+    "liczba": 395
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -188,7 +188,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 498
+    "liczba": 499
    },
    {
     "nazwa": "Sedan",
@@ -204,10 +204,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 8
+    "liczba": 9
    }
   ],
-  "noweOdPaczki": 189,
+  "noweOdPaczki": 191,
   "hybrydy": 3,
   "elektryczne": 2,
   "pierwszeRejestracje": [
@@ -241,7 +241,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 6
+    "liczba": 8
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -576,6 +576,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 0
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 2
    }
   ],
   "miejsce": 957,
@@ -587,7 +591,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "honda",
  "modelSlug": "fit",

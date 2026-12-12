@@ -11,38 +11,38 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Cle – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 975 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CLE 300 4MATIC, CLE 200 4MATIC, CLE 200, CLE 220D, CLE 450 4MATIC).",
-  "liczbaWPolsce": 1975,
-  "aktywne": 1975,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Cle – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 994 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CLE 300 4MATIC, CLE 200 4MATIC, CLE 200, CLE 220D, CLE 450 4MATIC).",
+  "liczbaWPolsce": 1994,
+  "aktywne": 1994,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 169
+    "liczba": 170
    },
    {
     "teryt": "04",
-    "liczba": 66
+    "liczba": 67
    },
    {
     "teryt": "06",
-    "liczba": 21
+    "liczba": 22
    },
    {
     "teryt": "08",
-    "liczba": 41
+    "liczba": 42
    },
    {
     "teryt": "10",
-    "liczba": 88
+    "liczba": 89
    },
    {
     "teryt": "12",
-    "liczba": 159
+    "liczba": 165
    },
    {
     "teryt": "14",
-    "liczba": 588
+    "liczba": 589
    },
    {
     "teryt": "16",
@@ -54,15 +54,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 33
+    "liczba": 34
    },
    {
     "teryt": "22",
-    "liczba": 157
+    "liczba": 158
    },
    {
     "teryt": "24",
-    "liczba": 179
+    "liczba": 181
    },
    {
     "teryt": "26",
@@ -74,11 +74,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 237
+    "liczba": 238
    },
    {
     "teryt": "32",
-    "liczba": 97
+    "liczba": 99
    }
   ],
   "bezWojewodztwa": 0,
@@ -89,25 +89,25 @@
    },
    {
     "rok": 2024,
-    "liczba": 842
+    "liczba": 844
    },
    {
     "rok": 2025,
-    "liczba": 655
+    "liczba": 662
    },
    {
     "rok": 2026,
-    "liczba": 277
+    "liczba": 287
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1067
+    "liczba": 1079
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 738
+    "liczba": 744
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
@@ -115,17 +115,17 @@
    },
    {
     "nazwa": "Diesel",
-    "liczba": 57
+    "liczba": 58
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 1861
+    "liczba": 1879
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 112
+    "liczba": 113
    },
    {
     "nazwa": "Inne / brak danych",
@@ -135,7 +135,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1318
+    "liczba": 1329
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -143,7 +143,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 268
+    "liczba": 276
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -157,19 +157,19 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 1682
+    "liczba": 1695
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 284
+    "liczba": 288
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 9
+    "liczba": 11
    }
   ],
-  "noweOdPaczki": 1975,
-  "hybrydy": 1180,
+  "noweOdPaczki": 1994,
+  "hybrydy": 1192,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -186,7 +186,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 584
+    "liczba": 603
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -521,9 +521,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 67
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 38
    }
   ],
-  "miejsce": 629,
+  "miejsce": 627,
   "miejsceWMarce": 34,
   "modeliWMarce": 58,
   "sredniRocznik": 2024.5
@@ -532,7 +536,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "cle",
@@ -549,14 +553,14 @@
    "adres": "/marki/mazda/cx-30/"
   },
   {
-   "slug": "subaru-crosstrek",
-   "nazwa": "Subaru Crosstrek",
-   "adres": "/marki/subaru/crosstrek/"
-  },
-  {
    "slug": "lexus-ux",
    "nazwa": "Lexus UX",
    "adres": "/marki/lexus/ux/"
+  },
+  {
+   "slug": "subaru-crosstrek",
+   "nazwa": "Subaru Crosstrek",
+   "adres": "/marki/subaru/crosstrek/"
   },
   {
    "slug": "jetour-t2",

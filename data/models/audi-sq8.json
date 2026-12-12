@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi SQ8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 679 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SQ8, SQ8 E-TRON, SQ8 SPORTBACK E-TRON).",
-  "liczbaWPolsce": 1679,
-  "aktywne": 1679,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi SQ8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 693 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SQ8, SQ8 E-TRON, SQ8 SPORTBACK E-TRON).",
+  "liczbaWPolsce": 1693,
+  "aktywne": 1693,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 145
+    "liczba": 146
    },
    {
     "teryt": "04",
-    "liczba": 73
+    "liczba": 74
    },
    {
     "teryt": "06",
@@ -34,23 +34,23 @@
    },
    {
     "teryt": "10",
-    "liczba": 89
+    "liczba": 93
    },
    {
     "teryt": "12",
-    "liczba": 149
+    "liczba": 150
    },
    {
     "teryt": "14",
-    "liczba": 349
+    "liczba": 350
    },
    {
     "teryt": "16",
-    "liczba": 37
+    "liczba": 38
    },
    {
     "teryt": "18",
-    "liczba": 52
+    "liczba": 53
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 178
+    "liczba": 179
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 226
+    "liczba": 229
    },
    {
     "teryt": "32",
@@ -93,7 +93,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 183
+    "liczba": 184
    },
    {
     "rok": 2022,
@@ -113,13 +113,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 73
+    "liczba": 86
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1217
+    "liczba": 1231
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
@@ -141,7 +141,7 @@
   "pojemnosci": [
    {
     "nazwa": "4,0 l",
-    "liczba": 1636
+    "liczba": 1650
    },
    {
     "nazwa": "Inne / brak danych",
@@ -151,7 +151,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 812
+    "liczba": 824
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -159,17 +159,17 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 129
+    "liczba": 130
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 4
+    "liczba": 5
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1572
+    "liczba": 1586
    },
    {
     "nazwa": "Kombi",
@@ -184,7 +184,7 @@
     "liczba": 13
    }
   ],
-  "noweOdPaczki": 1679,
+  "noweOdPaczki": 1693,
   "hybrydy": 273,
   "elektryczne": 42,
   "pierwszeRejestracje": [
@@ -218,7 +218,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 166
+    "liczba": 180
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -553,9 +553,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 15
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 11
    }
   ],
-  "miejsce": 672,
+  "miejsce": 671,
   "miejsceWMarce": 29,
   "modeliWMarce": 54,
   "sredniRocznik": 2022.3
@@ -564,7 +568,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "sq8",

@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lancia Musa – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 298 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MUSA, LANCIA MUSA).",
-  "liczbaWPolsce": 2129,
-  "aktywne": 1738,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lancia Musa – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 302 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MUSA, LANCIA MUSA).",
+  "liczbaWPolsce": 2133,
+  "aktywne": 1742,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -39,7 +39,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 366
+    "liczba": 369
    },
    {
     "teryt": "14",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 198
+    "liczba": 199
    },
    {
     "teryt": "26",
@@ -90,11 +90,11 @@
    },
    {
     "rok": 2005,
-    "liczba": 376
+    "liczba": 377
    },
    {
     "rok": 2006,
-    "liczba": 346
+    "liczba": 347
    },
    {
     "rok": 2007,
@@ -102,7 +102,7 @@
    },
    {
     "rok": 2008,
-    "liczba": 396
+    "liczba": 398
    },
    {
     "rok": 2009,
@@ -124,11 +124,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1019
+    "liczba": 1021
    },
    {
     "nazwa": "Diesel",
-    "liczba": 913
+    "liczba": 915
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -142,15 +142,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 1197
+    "liczba": 1198
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 624
+    "liczba": 626
    },
    {
     "nazwa": "1,9 l",
-    "liczba": 275
+    "liczba": 276
    },
    {
     "nazwa": "1,6 l",
@@ -164,7 +164,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1688
+    "liczba": 1692
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -182,11 +182,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 964
+    "liczba": 965
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 901
+    "liczba": 904
    },
    {
     "nazwa": "Van",
@@ -201,7 +201,7 @@
     "liczba": 22
    }
   ],
-  "noweOdPaczki": 1298,
+  "noweOdPaczki": 1302,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -235,7 +235,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 150
+    "liczba": 154
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -570,9 +570,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 2
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
-  "miejsce": 609,
+  "miejsce": 610,
   "miejsceWMarce": 4,
   "modeliWMarce": 15,
   "sredniRocznik": 2007.3
@@ -581,7 +585,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "lancia",
  "modelSlug": "musa",

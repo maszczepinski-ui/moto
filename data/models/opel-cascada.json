@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Cascada – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 394 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CASCADA).",
-  "liczbaWPolsce": 394,
-  "aktywne": 394,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Cascada – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 396 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CASCADA).",
+  "liczbaWPolsce": 396,
+  "aktywne": 396,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,7 +25,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 13
+    "liczba": 14
    },
    {
     "teryt": "08",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 40
+    "liczba": 41
    },
    {
     "teryt": "12",
@@ -84,7 +84,7 @@
   "roczniki": [
    {
     "rok": 2013,
-    "liczba": 142
+    "liczba": 143
    },
    {
     "rok": 2014,
@@ -96,7 +96,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 44
+    "liczba": 45
    },
    {
     "rok": 2017,
@@ -114,7 +114,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 239
+    "liczba": 241
    },
    {
     "nazwa": "Diesel",
@@ -128,7 +128,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 147
+    "liczba": 148
    },
    {
     "nazwa": "2,0 l",
@@ -136,7 +136,7 @@
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 104
+    "liczba": 105
    },
    {
     "nazwa": "Inne / brak danych",
@@ -146,7 +146,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 232
+    "liczba": 234
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -156,14 +156,14 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 387
+    "liczba": 389
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 7
    }
   ],
-  "noweOdPaczki": 394,
+  "noweOdPaczki": 396,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -197,7 +197,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 104
+    "liczba": 106
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -532,9 +532,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 12
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 7
    }
   ],
-  "miejsce": 1066,
+  "miejsce": 1063,
   "miejsceWMarce": 32,
   "modeliWMarce": 33,
   "sredniRocznik": 2014.5
@@ -543,7 +547,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "opel",
  "modelSlug": "cascada",
@@ -565,14 +569,14 @@
    "adres": "/marki/toyota/corolla/"
   },
   {
-   "slug": "skoda-octavia",
-   "nazwa": "Skoda Octavia",
-   "adres": "/marki/skoda/octavia/"
-  },
-  {
    "slug": "kia-ceed",
    "nazwa": "Kia Ceed",
    "adres": "/marki/kia/ceed/"
+  },
+  {
+   "slug": "skoda-octavia",
+   "nazwa": "Skoda Octavia",
+   "adres": "/marki/skoda/octavia/"
   }
  ]
 }

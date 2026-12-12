@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS DS7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 355 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS7, DS7 CROSSBACK).",
-  "liczbaWPolsce": 1355,
-  "aktywne": 1355,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS DS7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 362 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS7, DS7 CROSSBACK).",
+  "liczbaWPolsce": 1362,
+  "aktywne": 1362,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 84
+    "liczba": 85
    },
    {
     "teryt": "04",
-    "liczba": 35
+    "liczba": 36
    },
    {
     "teryt": "06",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 489
+    "liczba": 491
    },
    {
     "teryt": "16",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 148
+    "liczba": 150
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 117
+    "liczba": 118
    },
    {
     "teryt": "32",
@@ -93,11 +93,11 @@
    },
    {
     "rok": 2019,
-    "liczba": 109
+    "liczba": 110
    },
    {
     "rok": 2020,
-    "liczba": 89
+    "liczba": 90
    },
    {
     "rok": 2021,
@@ -109,15 +109,15 @@
    },
    {
     "rok": 2023,
-    "liczba": 208
+    "liczba": 210
    },
    {
     "rok": 2024,
-    "liczba": 216
+    "liczba": 218
    },
    {
     "rok": 2025,
-    "liczba": 261
+    "liczba": 262
    },
    {
     "rok": 2026,
@@ -127,11 +127,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 1069
+    "liczba": 1073
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 177
+    "liczba": 180
    },
    {
     "nazwa": "Benzyna",
@@ -145,15 +145,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 927
+    "liczba": 929
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 282
+    "liczba": 285
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 142
+    "liczba": 144
    },
    {
     "nazwa": "Inne / brak danych",
@@ -167,7 +167,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 436
+    "liczba": 443
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -181,23 +181,23 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 1258
+    "liczba": 1263
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 56
+    "liczba": 57
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 32
+    "liczba": 33
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 9
    }
   ],
-  "noweOdPaczki": 1355,
-  "hybrydy": 178,
+  "noweOdPaczki": 1362,
+  "hybrydy": 181,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -218,7 +218,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 516
+    "liczba": 523
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -553,9 +553,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 47
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 21
    }
   ],
-  "miejsce": 722,
+  "miejsce": 721,
   "miejsceWMarce": 3,
   "modeliWMarce": 7,
   "sredniRocznik": 2023.1
@@ -564,7 +568,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ds",
  "modelSlug": "ds7",

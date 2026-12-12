@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Seat Exeo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 552 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EXEO, EXEO ST, EXEO 2.0 TDI, EXEO ST 1.8 TSI, EXEO ST 2.0 TDI).",
-  "liczbaWPolsce": 7097,
-  "aktywne": 6003,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Seat Exeo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 561 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EXEO, EXEO ST, EXEO 2.0 TDI, EXEO ST 1.8 TSI, EXEO ST 2.0 TDI).",
+  "liczbaWPolsce": 7106,
+  "aktywne": 6012,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 773
+    "liczba": 776
    },
    {
     "teryt": "04",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 416
+    "liczba": 417
    },
    {
     "teryt": "12",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 993
+    "liczba": 995
    },
    {
     "teryt": "16",
@@ -58,11 +58,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 339
+    "liczba": 340
    },
    {
     "teryt": "24",
-    "liczba": 775
+    "liczba": 777
    },
    {
     "teryt": "26",
@@ -85,33 +85,33 @@
   "roczniki": [
    {
     "rok": 2009,
-    "liczba": 2213
+    "liczba": 2214
    },
    {
     "rok": 2010,
-    "liczba": 1903
+    "liczba": 1905
    },
    {
     "rok": 2011,
-    "liczba": 1633
+    "liczba": 1636
    },
    {
     "rok": 2012,
-    "liczba": 876
+    "liczba": 878
    },
    {
     "rok": 2013,
-    "liczba": 337
+    "liczba": 338
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 4843
+    "liczba": 4845
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1380
+    "liczba": 1387
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -125,15 +125,15 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 5137
+    "liczba": 5142
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 1624
+    "liczba": 1627
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 323
+    "liczba": 324
    },
    {
     "nazwa": "Inne / brak danych",
@@ -143,7 +143,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4677
+    "liczba": 4686
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -161,18 +161,18 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4874
+    "liczba": 4881
    },
    {
     "nazwa": "Sedan",
-    "liczba": 2081
+    "liczba": 2082
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 142
+    "liczba": 143
    }
   ],
-  "noweOdPaczki": 4552,
+  "noweOdPaczki": 4561,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -206,7 +206,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 389
+    "liczba": 398
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -541,6 +541,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 39
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 25
    }
   ],
   "miejsce": 382,
@@ -552,7 +556,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "seat",
  "modelSlug": "exeo",

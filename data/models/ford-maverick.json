@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Maverick – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 101 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MAVERICK, MAVERICK 2.7 TD, MAVERICK 2.4 KAT, MAVERICK 2,7 TD, MAVERICK 2.7 D).",
-  "liczbaWPolsce": 3436,
-  "aktywne": 1797,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Maverick – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 104 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MAVERICK, MAVERICK 2.7 TD, MAVERICK 2.4 KAT, MAVERICK 2,7 TD, MAVERICK 2.7 D).",
+  "liczbaWPolsce": 3439,
+  "aktywne": 1800,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 375
+    "liczba": 376
    },
    {
     "teryt": "16",
@@ -56,7 +56,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 152
+    "liczba": 153
    },
    {
     "teryt": "22",
@@ -64,7 +64,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 259
+    "liczba": 260
    },
    {
     "teryt": "26",
@@ -131,7 +131,7 @@
    },
    {
     "rok": 2004,
-    "liczba": 272
+    "liczba": 273
    },
    {
     "rok": 2005,
@@ -203,11 +203,11 @@
    },
    {
     "rok": 2022,
-    "liczba": 29
+    "liczba": 30
    },
    {
     "rok": 2023,
-    "liczba": 24
+    "liczba": 25
    },
    {
     "rok": 2024,
@@ -225,7 +225,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1098
+    "liczba": 1100
    },
    {
     "nazwa": "Diesel",
@@ -233,7 +233,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 39
+    "liczba": 40
    }
   ],
   "pojemnosci": [
@@ -247,7 +247,7 @@
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 748
+    "liczba": 749
    },
    {
     "nazwa": "2,4 l",
@@ -255,17 +255,17 @@
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 365
+    "liczba": 366
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 59
+    "liczba": 60
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1856
+    "liczba": 1859
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -283,11 +283,11 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 542
+    "liczba": 544
    },
    {
     "nazwa": "Terenowy",
-    "liczba": 526
+    "liczba": 527
    },
    {
     "nazwa": "Van",
@@ -306,8 +306,8 @@
     "liczba": 244
    }
   ],
-  "noweOdPaczki": 1101,
-  "hybrydy": 16,
+  "noweOdPaczki": 1104,
+  "hybrydy": 17,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -340,7 +340,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 94
+    "liczba": 97
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -675,6 +675,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 9
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 13
    }
   ],
   "miejsce": 501,
@@ -686,7 +690,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ford",
  "modelSlug": "maverick",

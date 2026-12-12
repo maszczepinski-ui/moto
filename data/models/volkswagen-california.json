@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen California – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 841 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CALIFORNIA BEACH, CALIFORNIA).",
-  "liczbaWPolsce": 2134,
-  "aktywne": 2101,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen California – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 855 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CALIFORNIA BEACH, CALIFORNIA).",
+  "liczbaWPolsce": 2148,
+  "aktywne": 2115,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 188
+    "liczba": 190
    },
    {
     "teryt": "04",
-    "liczba": 69
+    "liczba": 70
    },
    {
     "teryt": "06",
@@ -38,7 +38,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 212
+    "liczba": 213
    },
    {
     "teryt": "14",
@@ -58,11 +58,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 208
+    "liczba": 214
    },
    {
     "teryt": "24",
-    "liczba": 413
+    "liczba": 415
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 249
+    "liczba": 251
    },
    {
     "teryt": "32",
@@ -221,13 +221,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 172
+    "liczba": 186
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 1999
+    "liczba": 2011
    },
    {
     "nazwa": "Benzyna",
@@ -235,7 +235,7 @@
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 54
+    "liczba": 56
    },
    {
     "nazwa": "Inne / brak danych",
@@ -245,11 +245,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 2005
+    "liczba": 2017
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 73
+    "liczba": 75
    },
    {
     "nazwa": "2,5 l",
@@ -263,7 +263,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1484
+    "liczba": 1498
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -285,7 +285,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 528
+    "liczba": 542
    },
    {
     "nazwa": "Van",
@@ -296,8 +296,8 @@
     "liczba": 16
    }
   ],
-  "noweOdPaczki": 1841,
-  "hybrydy": 54,
+  "noweOdPaczki": 1855,
+  "hybrydy": 56,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -330,7 +330,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 278
+    "liczba": 292
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -665,9 +665,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 22
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 16
    }
   ],
-  "miejsce": 608,
+  "miejsce": 606,
   "miejsceWMarce": 34,
   "modeliWMarce": 61,
   "sredniRocznik": 2021.4
@@ -676,7 +680,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "california",

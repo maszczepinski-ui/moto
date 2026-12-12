@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Grand C-Max – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 709 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GRAND C-MAX, GRAND C-MAX 2.0 TDCI, GRAND C-MAX 1.6 TDCI).",
-  "liczbaWPolsce": 11982,
-  "aktywne": 10751,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Grand C-Max – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 732 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GRAND C-MAX, GRAND C-MAX 2.0 TDCI, GRAND C-MAX 1.6 TDCI).",
+  "liczbaWPolsce": 12005,
+  "aktywne": 10774,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1031
+    "liczba": 1033
    },
    {
     "teryt": "04",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 633
+    "liczba": 634
    },
    {
     "teryt": "08",
@@ -35,7 +35,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 557
+    "liczba": 558
    },
    {
     "teryt": "12",
@@ -43,23 +43,23 @@
    },
    {
     "teryt": "14",
-    "liczba": 1379
+    "liczba": 1383
    },
    {
     "teryt": "16",
-    "liczba": 353
+    "liczba": 356
    },
    {
     "teryt": "18",
-    "liczba": 509
+    "liczba": 511
    },
    {
     "teryt": "20",
-    "liczba": 296
+    "liczba": 299
    },
    {
     "teryt": "22",
-    "liczba": 1090
+    "liczba": 1091
    },
    {
     "teryt": "24",
@@ -67,15 +67,15 @@
    },
    {
     "teryt": "26",
-    "liczba": 324
+    "liczba": 326
    },
    {
     "teryt": "28",
-    "liczba": 390
+    "liczba": 391
    },
    {
     "teryt": "30",
-    "liczba": 1567
+    "liczba": 1570
    },
    {
     "teryt": "32",
@@ -86,39 +86,39 @@
   "roczniki": [
    {
     "rok": 2010,
-    "liczba": 775
+    "liczba": 776
    },
    {
     "rok": 2011,
-    "liczba": 3089
+    "liczba": 3093
    },
    {
     "rok": 2012,
-    "liczba": 2141
+    "liczba": 2143
    },
    {
     "rok": 2013,
-    "liczba": 1482
+    "liczba": 1484
    },
    {
     "rok": 2014,
-    "liczba": 1250
+    "liczba": 1252
    },
    {
     "rok": 2015,
-    "liczba": 1119
+    "liczba": 1124
    },
    {
     "rok": 2016,
-    "liczba": 866
+    "liczba": 868
    },
    {
     "rok": 2017,
-    "liczba": 554
+    "liczba": 557
    },
    {
     "rok": 2018,
-    "liczba": 417
+    "liczba": 419
    },
    {
     "rok": 2019,
@@ -128,11 +128,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 8099
+    "liczba": 8113
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 3696
+    "liczba": 3705
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -146,19 +146,19 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 6159
+    "liczba": 6168
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 3276
+    "liczba": 3282
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 1459
+    "liczba": 1464
    },
    {
     "nazwa": "1,0 l",
-    "liczba": 1067
+    "liczba": 1070
    },
    {
     "nazwa": "Inne / brak danych",
@@ -168,7 +168,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 8036
+    "liczba": 8059
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -186,11 +186,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 8663
+    "liczba": 8683
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1491
+    "liczba": 1493
    },
    {
     "nazwa": "Van",
@@ -198,14 +198,14 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 461
+    "liczba": 462
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 94
    }
   ],
-  "noweOdPaczki": 8709,
+  "noweOdPaczki": 8732,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -239,7 +239,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1134
+    "liczba": 1157
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -574,6 +574,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 112
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 73
    }
   ],
   "miejsce": 303,
@@ -585,7 +589,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ford",
  "modelSlug": "grand-c-max",

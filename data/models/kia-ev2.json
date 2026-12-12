@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia EV2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 329 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EV2).",
-  "liczbaWPolsce": 329,
-  "aktywne": 329,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia EV2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 345 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EV2).",
+  "liczbaWPolsce": 345,
+  "aktywne": 345,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -41,15 +41,15 @@
    },
    {
     "teryt": "14",
-    "liczba": 68
+    "liczba": 78
    },
    {
     "teryt": "16",
-    "liczba": 7
+    "liczba": 8
    },
    {
     "teryt": "18",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "teryt": "20",
@@ -57,11 +57,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 24
+    "liczba": 25
    },
    {
     "teryt": "24",
-    "liczba": 35
+    "liczba": 37
    },
    {
     "teryt": "26",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 32
+    "liczba": 33
    },
    {
     "teryt": "32",
@@ -84,25 +84,25 @@
   "roczniki": [
    {
     "rok": 2026,
-    "liczba": 329
+    "liczba": 345
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 329
+    "liczba": 345
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 329
+    "liczba": 345
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 297
+    "liczba": 313
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -116,16 +116,16 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 329
+    "liczba": 345
    }
   ],
-  "noweOdPaczki": 329,
+  "noweOdPaczki": 345,
   "hybrydy": 0,
-  "elektryczne": 329,
+  "elektryczne": 345,
   "pierwszeRejestracje": [
    {
     "rok": 2026,
-    "liczba": 329
+    "liczba": 345
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -460,10 +460,14 @@
    {
     "miesiac": "2026-10",
     "liczba": 93
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 47
    }
   ],
-  "miejsce": 1126,
-  "miejsceWMarce": 30,
+  "miejsce": 1109,
+  "miejsceWMarce": 28,
   "modeliWMarce": 33,
   "sredniRocznik": 2026.0
  },
@@ -471,7 +475,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "ev2",

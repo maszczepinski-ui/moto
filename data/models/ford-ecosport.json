@@ -12,18 +12,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Ecosport – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 10 524 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ECOSPORT, ECOSPORT TITANIUM, ECOSPORT AWD).",
-  "liczbaWPolsce": 13132,
-  "aktywne": 13103,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Ecosport – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 10 555 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ECOSPORT, ECOSPORT TITANIUM, ECOSPORT AWD).",
+  "liczbaWPolsce": 13163,
+  "aktywne": 13134,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 903
+    "liczba": 904
    },
    {
     "teryt": "04",
-    "liczba": 654
+    "liczba": 656
    },
    {
     "teryt": "06",
@@ -31,55 +31,55 @@
    },
    {
     "teryt": "08",
-    "liczba": 422
+    "liczba": 423
    },
    {
     "teryt": "10",
-    "liczba": 538
+    "liczba": 541
    },
    {
     "teryt": "12",
-    "liczba": 1231
+    "liczba": 1233
    },
    {
     "teryt": "14",
-    "liczba": 1377
+    "liczba": 1379
    },
    {
     "teryt": "16",
-    "liczba": 410
+    "liczba": 411
    },
    {
     "teryt": "18",
-    "liczba": 608
+    "liczba": 610
    },
    {
     "teryt": "20",
-    "liczba": 397
+    "liczba": 399
    },
    {
     "teryt": "22",
-    "liczba": 1062
+    "liczba": 1065
    },
    {
     "teryt": "24",
-    "liczba": 1874
+    "liczba": 1875
    },
    {
     "teryt": "26",
-    "liczba": 194
+    "liczba": 197
    },
    {
     "teryt": "28",
-    "liczba": 400
+    "liczba": 403
    },
    {
     "teryt": "30",
-    "liczba": 1911
+    "liczba": 1915
    },
    {
     "teryt": "32",
-    "liczba": 712
+    "liczba": 713
    }
   ],
   "bezWojewodztwa": 16,
@@ -90,27 +90,27 @@
    },
    {
     "rok": 2015,
-    "liczba": 804
+    "liczba": 808
    },
    {
     "rok": 2016,
-    "liczba": 928
+    "liczba": 932
    },
    {
     "rok": 2017,
-    "liczba": 915
+    "liczba": 918
    },
    {
     "rok": 2018,
-    "liczba": 3483
+    "liczba": 3494
    },
    {
     "rok": 2019,
-    "liczba": 2545
+    "liczba": 2551
    },
    {
     "rok": 2020,
-    "liczba": 1208
+    "liczba": 1210
    },
    {
     "rok": 2021,
@@ -118,17 +118,17 @@
    },
    {
     "rok": 2022,
-    "liczba": 990
+    "liczba": 991
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 11956
+    "liczba": 11981
    },
    {
     "nazwa": "Diesel",
-    "liczba": 996
+    "liczba": 1002
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -142,15 +142,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 10412
+    "liczba": 10434
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 1375
+    "liczba": 1382
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 1323
+    "liczba": 1325
    },
    {
     "nazwa": "Inne / brak danych",
@@ -160,7 +160,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 5287
+    "liczba": 5318
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -178,11 +178,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 11089
+    "liczba": 11118
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 961
+    "liczba": 963
    },
    {
     "nazwa": "Kombi",
@@ -197,7 +197,7 @@
     "liczba": 224
    }
   ],
-  "noweOdPaczki": 10524,
+  "noweOdPaczki": 10555,
   "hybrydy": 2,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -231,7 +231,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1352
+    "liczba": 1383
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -566,6 +566,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 137
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 93
    }
   ],
   "miejsce": 288,
@@ -577,7 +581,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ford",
  "modelSlug": "ecosport",
@@ -604,9 +608,9 @@
    "adres": "/marki/seat/arona/"
   },
   {
-   "slug": "peugeot-108",
-   "nazwa": "Peugeot 108",
-   "adres": "/marki/peugeot/108/"
+   "slug": "peugeot-208",
+   "nazwa": "Peugeot 208",
+   "adres": "/marki/peugeot/208/"
   }
  ]
 }

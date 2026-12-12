@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Modus – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 795 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODUS, MODUS 1.5 DCI, MODUS 1,5 DCI, MODUS 1.2 16V, MODUS 1.2 KAT).",
-  "liczbaWPolsce": 21904,
-  "aktywne": 14805,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Modus – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 801 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODUS, MODUS 1.5 DCI, MODUS 1,5 DCI, MODUS 1.2 16V, MODUS 1.2 KAT).",
+  "liczbaWPolsce": 21910,
+  "aktywne": 14811,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1377
+    "liczba": 1379
    },
    {
     "teryt": "04",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 1764
+    "liczba": 1765
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 2283
+    "liczba": 2284
    },
    {
     "teryt": "26",
@@ -70,11 +70,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 599
+    "liczba": 600
    },
    {
     "teryt": "30",
-    "liczba": 3818
+    "liczba": 3819
    },
    {
     "teryt": "32",
@@ -89,15 +89,15 @@
    },
    {
     "rok": 2005,
-    "liczba": 6894
+    "liczba": 6896
    },
    {
     "rok": 2006,
-    "liczba": 3216
+    "liczba": 3217
    },
    {
     "rok": 2007,
-    "liczba": 2164
+    "liczba": 2165
    },
    {
     "rok": 2008,
@@ -105,7 +105,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 1551
+    "liczba": 1552
    },
    {
     "rok": 2010,
@@ -113,7 +113,7 @@
    },
    {
     "rok": 2011,
-    "liczba": 719
+    "liczba": 720
    },
    {
     "rok": 2012,
@@ -123,7 +123,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 16214
+    "liczba": 16220
    },
    {
     "nazwa": "Diesel",
@@ -141,11 +141,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,1 l",
-    "liczba": 11610
+    "liczba": 11614
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 5021
+    "liczba": 5023
    },
    {
     "nazwa": "1,5 l",
@@ -163,7 +163,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 16040
+    "liczba": 16046
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -181,11 +181,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 13864
+    "liczba": 13866
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 6067
+    "liczba": 6071
    },
    {
     "nazwa": "Van",
@@ -200,7 +200,7 @@
     "liczba": 375
    }
   ],
-  "noweOdPaczki": 8795,
+  "noweOdPaczki": 8801,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -234,7 +234,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 488
+    "liczba": 494
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -569,9 +569,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 45
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 28
    }
   ],
-  "miejsce": 205,
+  "miejsce": 206,
   "miejsceWMarce": 13,
   "modeliWMarce": 48,
   "sredniRocznik": 2006.4
@@ -580,7 +584,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "renault",
  "modelSlug": "modus",

@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot Boxer – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 557 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BOXER, BOXER 2.5 D).",
-  "liczbaWPolsce": 1621,
-  "aktywne": 898,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot Boxer – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 560 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BOXER, BOXER 2.5 D).",
+  "liczbaWPolsce": 1624,
+  "aktywne": 901,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,11 +22,11 @@
    },
    {
     "teryt": "04",
-    "liczba": 81
+    "liczba": 82
    },
    {
     "teryt": "06",
-    "liczba": 109
+    "liczba": 110
    },
    {
     "teryt": "08",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 219
+    "liczba": 220
    },
    {
     "teryt": "32",
@@ -113,7 +113,7 @@
    },
    {
     "rok": 2001,
-    "liczba": 39
+    "liczba": 40
    },
    {
     "rok": 2002,
@@ -161,7 +161,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 51
+    "liczba": 52
    },
    {
     "rok": 2014,
@@ -181,7 +181,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 40
+    "liczba": 41
    },
    {
     "rok": 2019,
@@ -207,7 +207,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 1548
+    "liczba": 1551
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -225,11 +225,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,2 l",
-    "liczba": 639
+    "liczba": 640
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 359
+    "liczba": 360
    },
    {
     "nazwa": "2,4 l",
@@ -237,7 +237,7 @@
    },
    {
     "nazwa": "2,8 l",
-    "liczba": 148
+    "liczba": 149
    },
    {
     "nazwa": "3,0 l",
@@ -255,7 +255,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 764
+    "liczba": 767
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -273,7 +273,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 614
+    "liczba": 616
    },
    {
     "nazwa": "Van",
@@ -285,7 +285,7 @@
    },
    {
     "nazwa": "Furgon",
-    "liczba": 117
+    "liczba": 118
    },
    {
     "nazwa": "Hatchback",
@@ -300,7 +300,7 @@
     "liczba": 87
    }
   ],
-  "noweOdPaczki": 557,
+  "noweOdPaczki": 560,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -334,7 +334,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 64
+    "liczba": 67
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -669,9 +669,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 6
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 6
    }
   ],
-  "miejsce": 681,
+  "miejsce": 683,
   "miejsceWMarce": 33,
   "modeliWMarce": 45,
   "sredniRocznik": 2007.2
@@ -680,7 +684,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "boxer",

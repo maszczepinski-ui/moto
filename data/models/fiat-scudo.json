@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Scudo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 051 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SCUDO, SCUDO 1.9 TD, SCUDO 2.0 JTD, SCUDO 1.9 D, SCUDO 1,9 TD).",
-  "liczbaWPolsce": 5449,
-  "aktywne": 3385,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Scudo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 058 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SCUDO, SCUDO 1.9 TD, SCUDO 2.0 JTD, SCUDO 1.9 D, SCUDO 1,9 TD).",
+  "liczbaWPolsce": 5456,
+  "aktywne": 3392,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,7 +22,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 266
+    "liczba": 268
    },
    {
     "teryt": "06",
@@ -30,7 +30,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 164
+    "liczba": 165
    },
    {
     "teryt": "10",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 685
+    "liczba": 686
    },
    {
     "teryt": "16",
@@ -62,11 +62,11 @@
    },
    {
     "teryt": "24",
-    "liczba": 580
+    "liczba": 582
    },
    {
     "teryt": "26",
-    "liczba": 149
+    "liczba": 150
    },
    {
     "teryt": "28",
@@ -113,7 +113,7 @@
    },
    {
     "rok": 2003,
-    "liczba": 81
+    "liczba": 82
    },
    {
     "rok": 2004,
@@ -129,7 +129,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 818
+    "liczba": 820
    },
    {
     "rok": 2008,
@@ -141,7 +141,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 414
+    "liczba": 416
    },
    {
     "rok": 2011,
@@ -153,11 +153,11 @@
    },
    {
     "rok": 2013,
-    "liczba": 225
+    "liczba": 226
    },
    {
     "rok": 2014,
-    "liczba": 282
+    "liczba": 283
    },
    {
     "rok": 2015,
@@ -167,7 +167,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 5301
+    "liczba": 5308
    },
    {
     "nazwa": "Benzyna",
@@ -185,7 +185,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 4320
+    "liczba": 4327
    },
    {
     "nazwa": "1,9 l",
@@ -203,7 +203,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2904
+    "liczba": 2911
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -221,15 +221,15 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1928
+    "liczba": 1932
    },
    {
     "nazwa": "Kombi",
-    "liczba": 1636
+    "liczba": 1638
    },
    {
     "nazwa": "Van",
-    "liczba": 1612
+    "liczba": 1613
    },
    {
     "nazwa": "Hatchback",
@@ -244,7 +244,7 @@
     "liczba": 131
    }
   ],
-  "noweOdPaczki": 2051,
+  "noweOdPaczki": 2058,
   "hybrydy": 0,
   "elektryczne": 2,
   "pierwszeRejestracje": [
@@ -278,7 +278,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 213
+    "liczba": 220
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -613,6 +613,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 22
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 16
    }
   ],
   "miejsce": 424,
@@ -624,7 +628,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "fiat",
  "modelSlug": "scudo",

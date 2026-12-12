@@ -10,58 +10,58 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 9 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 530 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA 9, OMODA 9 PHEV).",
-  "liczbaWPolsce": 5530,
-  "aktywne": 5530,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 9 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 645 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA 9, OMODA 9 PHEV).",
+  "liczbaWPolsce": 5645,
+  "aktywne": 5645,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 448
+    "liczba": 454
    },
    {
     "teryt": "04",
-    "liczba": 281
+    "liczba": 296
    },
    {
     "teryt": "06",
-    "liczba": 181
+    "liczba": 187
    },
    {
     "teryt": "08",
-    "liczba": 206
+    "liczba": 210
    },
    {
     "teryt": "10",
-    "liczba": 355
+    "liczba": 374
    },
    {
     "teryt": "12",
-    "liczba": 413
+    "liczba": 421
    },
    {
     "teryt": "14",
-    "liczba": 984
+    "liczba": 994
    },
    {
     "teryt": "16",
-    "liczba": 127
+    "liczba": 128
    },
    {
     "teryt": "18",
-    "liczba": 189
+    "liczba": 191
    },
    {
     "teryt": "20",
-    "liczba": 73
+    "liczba": 75
    },
    {
     "teryt": "22",
-    "liczba": 559
+    "liczba": 564
    },
    {
     "teryt": "24",
-    "liczba": 759
+    "liczba": 774
    },
    {
     "teryt": "26",
@@ -69,11 +69,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 149
+    "liczba": 150
    },
    {
     "teryt": "30",
-    "liczba": 497
+    "liczba": 518
    },
    {
     "teryt": "32",
@@ -88,13 +88,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 888
+    "liczba": 1003
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 5484
+    "liczba": 5599
    },
    {
     "nazwa": "Inne / brak danych",
@@ -104,17 +104,17 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 5530
+    "liczba": 5645
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 4831
+    "liczba": 4944
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
-    "liczba": 660
+    "liczba": 662
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -128,11 +128,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 5530
+    "liczba": 5645
    }
   ],
-  "noweOdPaczki": 5530,
-  "hybrydy": 5484,
+  "noweOdPaczki": 5645,
+  "hybrydy": 5599,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -141,7 +141,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 3551
+    "liczba": 3666
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -476,9 +476,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 284
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 258
    }
   ],
-  "miejsce": 422,
+  "miejsce": 420,
   "miejsceWMarce": 2,
   "modeliWMarce": 3,
   "sredniRocznik": 2025.2
@@ -487,7 +491,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "omoda",
  "modelSlug": "9",
@@ -504,14 +508,14 @@
    "adres": "/marki/toyota/yaris-cross/"
   },
   {
-   "slug": "chery-tiggo-9",
-   "nazwa": "Chery Tiggo 9",
-   "adres": "/marki/chery/tiggo-9/"
-  },
-  {
    "slug": "chery-tiggo-8",
    "nazwa": "Chery Tiggo 8",
    "adres": "/marki/chery/tiggo-8/"
+  },
+  {
+   "slug": "chery-tiggo-9",
+   "nazwa": "Chery Tiggo 9",
+   "adres": "/marki/chery/tiggo-9/"
   },
   {
    "slug": "jaecoo-8",

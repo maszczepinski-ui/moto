@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe SsangYong (KGM) Torres – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 039 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TORRES, SSANGYONG TORRES, TORRES EVX).",
-  "liczbaWPolsce": 2039,
-  "aktywne": 2039,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe SsangYong (KGM) Torres – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 054 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TORRES, SSANGYONG TORRES, TORRES EVX).",
+  "liczbaWPolsce": 2054,
+  "aktywne": 2054,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,7 +25,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 75
+    "liczba": 76
    },
    {
     "teryt": "08",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 358
+    "liczba": 362
    },
    {
     "teryt": "16",
@@ -53,15 +53,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 45
+    "liczba": 46
    },
    {
     "teryt": "22",
-    "liczba": 192
+    "liczba": 194
    },
    {
     "teryt": "24",
-    "liczba": 288
+    "liczba": 292
    },
    {
     "teryt": "26",
@@ -73,11 +73,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 155
+    "liczba": 157
    },
    {
     "teryt": "32",
-    "liczba": 128
+    "liczba": 129
    }
   ],
   "bezWojewodztwa": 0,
@@ -92,11 +92,11 @@
    },
    {
     "rok": 2025,
-    "liczba": 533
+    "liczba": 534
    },
    {
     "rok": 2026,
-    "liczba": 218
+    "liczba": 232
    }
   ],
   "paliwa": [
@@ -106,11 +106,11 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 828
+    "liczba": 840
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 115
+    "liczba": 118
    },
    {
     "nazwa": "Elektryczny",
@@ -120,7 +120,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 1966
+    "liczba": 1981
    },
    {
     "nazwa": "Inne / brak danych",
@@ -130,7 +130,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1728
+    "liczba": 1743
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -144,15 +144,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 2038
+    "liczba": 2053
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 2039,
-  "hybrydy": 115,
+  "noweOdPaczki": 2054,
+  "hybrydy": 118,
   "elektryczne": 73,
   "pierwszeRejestracje": [
    {
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 468
+    "liczba": 483
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -504,9 +504,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 56
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 82
    }
   ],
-  "miejsce": 620,
+  "miejsce": 619,
   "miejsceWMarce": 3,
   "modeliWMarce": 10,
   "sredniRocznik": 2024.0
@@ -515,7 +519,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ssangyong-kgm",
  "modelSlug": "torres",

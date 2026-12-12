@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia EV4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 277 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EV4).",
-  "liczbaWPolsce": 277,
-  "aktywne": 277,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia EV4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 296 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EV4).",
+  "liczbaWPolsce": 296,
+  "aktywne": 296,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,7 +22,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 7
+    "liczba": 8
    },
    {
     "teryt": "06",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 17
+    "liczba": 19
    },
    {
     "teryt": "12",
-    "liczba": 25
+    "liczba": 26
    },
    {
     "teryt": "14",
-    "liczba": 113
+    "liczba": 126
    },
    {
     "teryt": "16",
@@ -62,11 +62,11 @@
    },
    {
     "teryt": "24",
-    "liczba": 27
+    "liczba": 28
    },
    {
     "teryt": "26",
-    "liczba": 2
+    "liczba": 3
    },
    {
     "teryt": "28",
@@ -85,29 +85,29 @@
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 274
+    "liczba": 281
    },
    {
     "rok": 2026,
-    "liczba": 3
+    "liczba": 15
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 277
+    "liczba": 296
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 277
+    "liczba": 296
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 259
+    "liczba": 278
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -125,16 +125,16 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 260
+    "liczba": 277
    },
    {
     "nazwa": "Sedan",
-    "liczba": 17
+    "liczba": 19
    }
   ],
-  "noweOdPaczki": 277,
+  "noweOdPaczki": 296,
   "hybrydy": 0,
-  "elektryczne": 277,
+  "elektryczne": 296,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -142,7 +142,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 247
+    "liczba": 266
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -477,18 +477,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 58
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 29
    }
   ],
-  "miejsce": 1176,
+  "miejsce": 1155,
   "miejsceWMarce": 31,
   "modeliWMarce": 33,
-  "sredniRocznik": 2025.0
+  "sredniRocznik": 2025.1
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "ev4",

@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault 19 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 97 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: R 19, 19, R 19 1.7 KAT, R 19 1.4 KAT, R 19 1.4).",
-  "liczbaWPolsce": 43584,
-  "aktywne": 324,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault 19 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 99 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: R 19, 19, R 19 1.7 KAT, R 19 1.4 KAT, R 19 1.4).",
+  "liczbaWPolsce": 43586,
+  "aktywne": 326,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -58,7 +58,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 2572
+    "liczba": 2573
    },
    {
     "teryt": "24",
@@ -66,7 +66,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 1368
+    "liczba": 1369
    },
    {
     "teryt": "28",
@@ -93,11 +93,11 @@
    },
    {
     "rok": 1991,
-    "liczba": 6832
+    "liczba": 6833
    },
    {
     "rok": 1992,
-    "liczba": 7362
+    "liczba": 7363
    },
    {
     "rok": 1993,
@@ -123,7 +123,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 18934
+    "liczba": 18936
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -145,7 +145,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,7 l",
-    "liczba": 21611
+    "liczba": 21613
    },
    {
     "nazwa": "1,4 l",
@@ -171,7 +171,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 12447
+    "liczba": 12449
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -189,7 +189,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 21227
+    "liczba": 21228
    },
    {
     "nazwa": "Sedan",
@@ -197,10 +197,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 12872
+    "liczba": 12873
    }
   ],
-  "noweOdPaczki": 97,
+  "noweOdPaczki": 99,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -234,7 +234,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 14
+    "liczba": 16
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -569,9 +569,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 2
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
-  "miejsce": 121,
+  "miejsce": 122,
   "miejsceWMarce": 6,
   "modeliWMarce": 48,
   "sredniRocznik": 1992.9
@@ -580,7 +584,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "renault",
  "modelSlug": "19",

@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia ProCeed – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 410 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PROCEED, PROCEED GT 1.6).",
-  "liczbaWPolsce": 10225,
-  "aktywne": 10225,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia ProCeed – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 419 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PROCEED, PROCEED GT 1.6).",
+  "liczbaWPolsce": 10234,
+  "aktywne": 10234,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 665
+    "liczba": 666
    },
    {
     "teryt": "12",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 2155
+    "liczba": 2158
    },
    {
     "teryt": "16",
@@ -49,11 +49,11 @@
    },
    {
     "teryt": "18",
-    "liczba": 335
+    "liczba": 336
    },
    {
     "teryt": "20",
-    "liczba": 194
+    "liczba": 195
    },
    {
     "teryt": "22",
@@ -65,7 +65,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 175
+    "liczba": 176
    },
    {
     "teryt": "28",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 907
+    "liczba": 909
    },
    {
     "teryt": "32",
@@ -120,7 +120,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 80
+    "liczba": 81
    },
    {
     "rok": 2019,
@@ -128,11 +128,11 @@
    },
    {
     "rok": 2020,
-    "liczba": 1583
+    "liczba": 1585
    },
    {
     "rok": 2021,
-    "liczba": 1656
+    "liczba": 1660
    },
    {
     "rok": 2022,
@@ -144,13 +144,13 @@
    },
    {
     "rok": 2024,
-    "liczba": 1775
+    "liczba": 1777
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 9752
+    "liczba": 9761
    },
    {
     "nazwa": "Diesel",
@@ -164,11 +164,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 4963
+    "liczba": 4969
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 4386
+    "liczba": 4389
    },
    {
     "nazwa": "1,4 l",
@@ -190,7 +190,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 998
+    "liczba": 1007
    },
    {
     "nazwa": "Inne / brak danych",
@@ -200,18 +200,18 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 9896
+    "liczba": 9904
    },
    {
     "nazwa": "Kombi",
-    "liczba": 277
+    "liczba": 278
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 52
    }
   ],
-  "noweOdPaczki": 9410,
+  "noweOdPaczki": 9419,
   "hybrydy": 46,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -245,7 +245,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 532
+    "liczba": 541
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -580,6 +580,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 53
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 44
    }
   ],
   "miejsce": 324,
@@ -591,7 +595,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "proceed",
@@ -618,9 +622,9 @@
    "adres": "/marki/toyota/c-hr/"
   },
   {
-   "slug": "mg-hs",
-   "nazwa": "MG HS",
-   "adres": "/marki/mg/hs/"
+   "slug": "jaecoo-7",
+   "nazwa": "Jaecoo 7",
+   "adres": "/marki/jaecoo/7/"
   }
  ]
 }

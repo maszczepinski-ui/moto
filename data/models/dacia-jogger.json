@@ -10,22 +10,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Jogger – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 14 272 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JOGGER).",
-  "liczbaWPolsce": 14272,
-  "aktywne": 14272,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Jogger – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 14 347 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JOGGER).",
+  "liczbaWPolsce": 14347,
+  "aktywne": 14347,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 915
+    "liczba": 920
    },
    {
     "teryt": "04",
-    "liczba": 503
+    "liczba": 506
    },
    {
     "teryt": "06",
-    "liczba": 316
+    "liczba": 317
    },
    {
     "teryt": "08",
@@ -33,106 +33,106 @@
    },
    {
     "teryt": "10",
-    "liczba": 553
+    "liczba": 556
    },
    {
     "teryt": "12",
-    "liczba": 1388
+    "liczba": 1391
    },
    {
     "teryt": "14",
-    "liczba": 4784
+    "liczba": 4820
    },
    {
     "teryt": "16",
-    "liczba": 243
+    "liczba": 244
    },
    {
     "teryt": "18",
-    "liczba": 251
+    "liczba": 252
    },
    {
     "teryt": "20",
-    "liczba": 200
+    "liczba": 201
    },
    {
     "teryt": "22",
-    "liczba": 1108
+    "liczba": 1112
    },
    {
     "teryt": "24",
-    "liczba": 1864
+    "liczba": 1876
    },
    {
     "teryt": "26",
-    "liczba": 157
+    "liczba": 158
    },
    {
     "teryt": "28",
-    "liczba": 361
+    "liczba": 362
    },
    {
     "teryt": "30",
-    "liczba": 1044
+    "liczba": 1046
    },
    {
     "teryt": "32",
-    "liczba": 376
+    "liczba": 377
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2022,
-    "liczba": 2504
+    "liczba": 2505
    },
    {
     "rok": 2023,
-    "liczba": 3574
+    "liczba": 3575
    },
    {
     "rok": 2024,
-    "liczba": 4005
+    "liczba": 4006
    },
    {
     "rok": 2025,
-    "liczba": 2650
+    "liczba": 2651
    },
    {
     "rok": 2026,
-    "liczba": 1537
+    "liczba": 1608
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 11337
+    "liczba": 11397
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1485
+    "liczba": 1498
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1450
+    "liczba": 1452
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 11519
+    "liczba": 11524
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 1204
+    "liczba": 1261
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 1006
+    "liczba": 1007
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 542
+    "liczba": 554
    },
    {
     "nazwa": "Inne / brak danych",
@@ -142,7 +142,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 11757
+    "liczba": 11828
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -150,7 +150,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 247
+    "liczba": 251
    },
    {
     "nazwa": "Inne / brak danych",
@@ -160,15 +160,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 14246
+    "liczba": 14321
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 26
    }
   ],
-  "noweOdPaczki": 14272,
-  "hybrydy": 1485,
+  "noweOdPaczki": 14347,
+  "hybrydy": 1498,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -189,7 +189,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2384
+    "liczba": 2459
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -524,9 +524,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 257
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 205
    }
   ],
-  "miejsce": 269,
+  "miejsce": 268,
   "miejsceWMarce": 7,
   "modeliWMarce": 12,
   "sredniRocznik": 2023.8
@@ -535,7 +539,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "dacia",
  "modelSlug": "jogger",

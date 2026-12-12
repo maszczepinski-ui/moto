@@ -10,22 +10,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Arkana – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 12 539 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ARKANA, ARKANA E-TECH).",
-  "liczbaWPolsce": 12539,
-  "aktywne": 12539,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Arkana – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 12 561 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ARKANA, ARKANA E-TECH).",
+  "liczbaWPolsce": 12561,
+  "aktywne": 12561,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1124
+    "liczba": 1126
    },
    {
     "teryt": "04",
-    "liczba": 446
+    "liczba": 447
    },
    {
     "teryt": "06",
-    "liczba": 381
+    "liczba": 382
    },
    {
     "teryt": "08",
@@ -33,15 +33,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 499
+    "liczba": 500
    },
    {
     "teryt": "12",
-    "liczba": 1748
+    "liczba": 1750
    },
    {
     "teryt": "14",
-    "liczba": 3720
+    "liczba": 3723
    },
    {
     "teryt": "16",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 272
+    "liczba": 274
    },
    {
     "teryt": "20",
@@ -57,64 +57,64 @@
    },
    {
     "teryt": "22",
-    "liczba": 726
+    "liczba": 728
    },
    {
     "teryt": "24",
-    "liczba": 1119
+    "liczba": 1121
    },
    {
     "teryt": "26",
-    "liczba": 181
+    "liczba": 182
    },
    {
     "teryt": "28",
-    "liczba": 307
+    "liczba": 308
    },
    {
     "teryt": "30",
-    "liczba": 1237
+    "liczba": 1240
    },
    {
     "teryt": "32",
-    "liczba": 292
+    "liczba": 293
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2021,
-    "liczba": 2939
+    "liczba": 2941
    },
    {
     "rok": 2022,
-    "liczba": 3089
+    "liczba": 3100
    },
    {
     "rok": 2023,
-    "liczba": 2179
+    "liczba": 2183
    },
    {
     "rok": 2024,
-    "liczba": 2410
+    "liczba": 2412
    },
    {
     "rok": 2025,
-    "liczba": 1602
+    "liczba": 1603
    },
    {
     "rok": 2026,
-    "liczba": 306
+    "liczba": 308
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 8441
+    "liczba": 8457
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 4078
+    "liczba": 4084
    },
    {
     "nazwa": "Inne / brak danych",
@@ -124,17 +124,17 @@
   "pojemnosci": [
    {
     "nazwa": "1,3 l",
-    "liczba": 7602
+    "liczba": 7609
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 4937
+    "liczba": 4952
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 7619
+    "liczba": 7622
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -142,7 +142,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 869
+    "liczba": 888
    },
    {
     "nazwa": "Inne / brak danych",
@@ -152,15 +152,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 12427
+    "liczba": 12448
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 112
+    "liczba": 113
    }
   ],
-  "noweOdPaczki": 12539,
-  "hybrydy": 8442,
+  "noweOdPaczki": 12561,
+  "hybrydy": 8458,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -185,7 +185,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1355
+    "liczba": 1377
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -520,9 +520,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 91
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 52
    }
   ],
-  "miejsce": 298,
+  "miejsce": 299,
   "miejsceWMarce": 14,
   "modeliWMarce": 48,
   "sredniRocznik": 2022.8
@@ -531,7 +535,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "renault",
  "modelSlug": "arkana",
@@ -553,9 +557,9 @@
    "adres": "/marki/skoda/kamiq/"
   },
   {
-   "slug": "mg-zs",
-   "nazwa": "MG ZS",
-   "adres": "/marki/mg/zs/"
+   "slug": "skoda-scala",
+   "nazwa": "Skoda Scala",
+   "adres": "/marki/skoda/scala/"
   },
   {
    "slug": "mg-hs",

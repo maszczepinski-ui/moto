@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru XV – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 176 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XV, XV CROSSTREK, XV 2.0, XV 2.0I, XV 2.0 IS AWD).",
-  "liczbaWPolsce": 4958,
-  "aktywne": 4471,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru XV – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 186 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XV, XV CROSSTREK, XV 2.0, XV 2.0I, XV 2.0 IS AWD).",
+  "liczbaWPolsce": 4968,
+  "aktywne": 4481,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 421
+    "liczba": 422
    },
    {
     "teryt": "04",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 301
+    "liczba": 302
    },
    {
     "teryt": "08",
@@ -39,11 +39,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 816
+    "liczba": 819
    },
    {
     "teryt": "14",
-    "liczba": 787
+    "liczba": 789
    },
    {
     "teryt": "16",
@@ -59,7 +59,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 367
+    "liczba": 369
    },
    {
     "teryt": "24",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 178
+    "liczba": 179
    },
    {
     "teryt": "32",
@@ -90,11 +90,11 @@
    },
    {
     "rok": 2012,
-    "liczba": 754
+    "liczba": 755
    },
    {
     "rok": 2013,
-    "liczba": 448
+    "liczba": 449
    },
    {
     "rok": 2014,
@@ -106,11 +106,11 @@
    },
    {
     "rok": 2016,
-    "liczba": 306
+    "liczba": 309
    },
    {
     "rok": 2017,
-    "liczba": 326
+    "liczba": 328
    },
    {
     "rok": 2018,
@@ -122,7 +122,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 546
+    "liczba": 548
    },
    {
     "rok": 2021,
@@ -134,25 +134,25 @@
    },
    {
     "rok": 2023,
-    "liczba": 263
+    "liczba": 264
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3475
+    "liczba": 3480
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 688
+    "liczba": 689
    },
    {
     "nazwa": "Diesel",
-    "liczba": 465
+    "liczba": 468
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 323
+    "liczba": 324
    },
    {
     "nazwa": "Inne / brak danych",
@@ -162,11 +162,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 3440
+    "liczba": 3448
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 1507
+    "liczba": 1509
    },
    {
     "nazwa": "Inne / brak danych",
@@ -184,7 +184,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1492
+    "liczba": 1502
    },
    {
     "nazwa": "Inne / brak danych",
@@ -194,11 +194,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4149
+    "liczba": 4158
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 462
+    "liczba": 463
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -209,8 +209,8 @@
     "liczba": 112
    }
   ],
-  "noweOdPaczki": 3176,
-  "hybrydy": 688,
+  "noweOdPaczki": 3186,
+  "hybrydy": 689,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -243,7 +243,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 302
+    "liczba": 312
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -578,9 +578,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 25
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 26
    }
   ],
-  "miejsce": 447,
+  "miejsce": 446,
   "miejsceWMarce": 4,
   "modeliWMarce": 13,
   "sredniRocznik": 2016.9
@@ -589,7 +593,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "subaru",
  "modelSlug": "xv",

@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia K4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 231 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: K4, K4 SPORTSWAGON).",
-  "liczbaWPolsce": 3231,
-  "aktywne": 3231,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia K4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 279 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: K4, K4 SPORTSWAGON).",
+  "liczbaWPolsce": 3279,
+  "aktywne": 3279,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,7 +22,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 91
+    "liczba": 93
    },
    {
     "teryt": "06",
@@ -30,19 +30,19 @@
    },
    {
     "teryt": "08",
-    "liczba": 52
+    "liczba": 53
    },
    {
     "teryt": "10",
-    "liczba": 228
+    "liczba": 237
    },
    {
     "teryt": "12",
-    "liczba": 177
+    "liczba": 180
    },
    {
     "teryt": "14",
-    "liczba": 1460
+    "liczba": 1476
    },
    {
     "teryt": "16",
@@ -54,15 +54,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 58
+    "liczba": 60
    },
    {
     "teryt": "22",
-    "liczba": 141
+    "liczba": 144
    },
    {
     "teryt": "24",
-    "liczba": 299
+    "liczba": 303
    },
    {
     "teryt": "26",
@@ -70,38 +70,38 @@
    },
    {
     "teryt": "28",
-    "liczba": 54
+    "liczba": 56
    },
    {
     "teryt": "30",
-    "liczba": 296
+    "liczba": 301
    },
    {
     "teryt": "32",
-    "liczba": 61
+    "liczba": 62
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 811
+    "liczba": 815
    },
    {
     "rok": 2026,
-    "liczba": 2419
+    "liczba": 2462
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3231
+    "liczba": 3279
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 3221
+    "liczba": 3269
    },
    {
     "nazwa": "Inne / brak danych",
@@ -111,7 +111,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 3144
+    "liczba": 3192
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -125,18 +125,18 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1698
+    "liczba": 1711
    },
    {
     "nazwa": "Kombi",
-    "liczba": 1532
+    "liczba": 1567
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 3231,
+  "noweOdPaczki": 3279,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -146,7 +146,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 3037
+    "liczba": 3085
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -481,9 +481,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 406
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 323
    }
   ],
-  "miejsce": 521,
+  "miejsce": 515,
   "miejsceWMarce": 16,
   "modeliWMarce": 33,
   "sredniRocznik": 2025.7
@@ -492,7 +496,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "k4",
@@ -519,9 +523,9 @@
    "adres": "/marki/omoda/5/"
   },
   {
-   "slug": "jaecoo-5",
-   "nazwa": "Jaecoo 5",
-   "adres": "/marki/jaecoo/5/"
+   "slug": "mg-hs",
+   "nazwa": "MG HS",
+   "adres": "/marki/mg/hs/"
   }
  ]
 }

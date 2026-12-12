@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo S90 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 959 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S90, S90 T8 TWIN ENGINE).",
-  "liczbaWPolsce": 4961,
-  "aktywne": 4819,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo S90 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 965 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S90, S90 T8 TWIN ENGINE).",
+  "liczbaWPolsce": 4967,
+  "aktywne": 4825,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 406
+    "liczba": 407
    },
    {
     "teryt": "04",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 1270
+    "liczba": 1271
    },
    {
     "teryt": "16",
@@ -49,11 +49,11 @@
    },
    {
     "teryt": "18",
-    "liczba": 193
+    "liczba": 194
    },
    {
     "teryt": "20",
-    "liczba": 144
+    "liczba": 145
    },
    {
     "teryt": "22",
@@ -61,11 +61,11 @@
    },
    {
     "teryt": "24",
-    "liczba": 457
+    "liczba": 458
    },
    {
     "teryt": "26",
-    "liczba": 127
+    "liczba": 128
    },
    {
     "teryt": "28",
@@ -164,19 +164,19 @@
    },
    {
     "rok": 2017,
-    "liczba": 1090
+    "liczba": 1091
    },
    {
     "rok": 2018,
-    "liczba": 923
+    "liczba": 925
    },
    {
     "rok": 2019,
-    "liczba": 479
+    "liczba": 480
    },
    {
     "rok": 2020,
-    "liczba": 555
+    "liczba": 557
    },
    {
     "rok": 2021,
@@ -202,7 +202,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1640
+    "liczba": 1646
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
@@ -224,7 +224,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 4844
+    "liczba": 4847
    },
    {
     "nazwa": "2,9 l",
@@ -232,7 +232,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 19
+    "liczba": 22
    }
   ],
   "pochodzenie": [
@@ -246,7 +246,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1406
+    "liczba": 1412
    },
    {
     "nazwa": "Inne / brak danych",
@@ -256,18 +256,18 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 4819
+    "liczba": 4821
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 56
+    "liczba": 57
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 86
+    "liczba": 89
    }
   ],
-  "noweOdPaczki": 3959,
+  "noweOdPaczki": 3965,
   "hybrydy": 1133,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -301,7 +301,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 278
+    "liczba": 284
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -636,9 +636,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 26
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 21
    }
   ],
-  "miejsce": 446,
+  "miejsce": 447,
   "miejsceWMarce": 15,
   "modeliWMarce": 34,
   "sredniRocznik": 2018.9
@@ -647,7 +651,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volvo",
  "modelSlug": "s90",

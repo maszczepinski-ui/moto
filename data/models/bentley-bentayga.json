@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Bentley Bentayga – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 251 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BENTAYGA, BENTAYGA V8, BENTAYGA S V8, BENTAYGA AZURE V8, BENTAYGA SPEED).",
-  "liczbaWPolsce": 251,
-  "aktywne": 251,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Bentley Bentayga – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 253 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BENTAYGA, BENTAYGA V8, BENTAYGA S V8, BENTAYGA AZURE V8, BENTAYGA SPEED).",
+  "liczbaWPolsce": 253,
+  "aktywne": 253,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 91
+    "liczba": 92
    },
    {
     "teryt": "16",
@@ -71,7 +71,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 30
+    "liczba": 31
    },
    {
     "teryt": "32",
@@ -94,7 +94,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 23
+    "liczba": 24
    },
    {
     "rok": 2020,
@@ -122,17 +122,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 21
+    "liczba": 22
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 230
+    "liczba": 231
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 13
+    "liczba": 14
    },
    {
     "nazwa": "Diesel",
@@ -146,7 +146,7 @@
   "pojemnosci": [
    {
     "nazwa": "4,0 l",
-    "liczba": 191
+    "liczba": 192
    },
    {
     "nazwa": "6,0 l",
@@ -154,17 +154,17 @@
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 14
+    "liczba": 15
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 98
+    "liczba": 99
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 76
+    "liczba": 77
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -178,7 +178,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 198
+    "liczba": 200
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -205,8 +205,8 @@
     "liczba": 5
    }
   ],
-  "noweOdPaczki": 251,
-  "hybrydy": 14,
+  "noweOdPaczki": 253,
+  "hybrydy": 15,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -239,7 +239,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 61
+    "liczba": 63
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -574,9 +574,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 6
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
-  "miejsce": 1220,
+  "miejsce": 1217,
   "miejsceWMarce": 2,
   "modeliWMarce": 2,
   "sredniRocznik": 2021.5
@@ -585,7 +589,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bentley",
  "modelSlug": "bentayga",

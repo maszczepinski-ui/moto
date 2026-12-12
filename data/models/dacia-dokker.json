@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Dokker – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 137 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DOKKER).",
-  "liczbaWPolsce": 14751,
-  "aktywne": 11502,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Dokker – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 148 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DOKKER).",
+  "liczbaWPolsce": 14762,
+  "aktywne": 11513,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1848
+    "liczba": 1850
    },
    {
     "teryt": "04",
-    "liczba": 332
+    "liczba": 334
    },
    {
     "teryt": "06",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 552
+    "liczba": 553
    },
    {
     "teryt": "12",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 233
+    "liczba": 234
    },
    {
     "teryt": "20",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 2371
+    "liczba": 2372
    },
    {
     "teryt": "26",
@@ -69,15 +69,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 286
+    "liczba": 287
    },
    {
     "teryt": "30",
-    "liczba": 1234
+    "liczba": 1236
    },
    {
     "teryt": "32",
-    "liczba": 248
+    "liczba": 249
    }
   ],
   "bezWojewodztwa": 17,
@@ -96,7 +96,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 1285
+    "liczba": 1289
    },
    {
     "rok": 2016,
@@ -104,11 +104,11 @@
    },
    {
     "rok": 2017,
-    "liczba": 2145
+    "liczba": 2148
    },
    {
     "rok": 2018,
-    "liczba": 2829
+    "liczba": 2830
    },
    {
     "rok": 2019,
@@ -116,21 +116,21 @@
    },
    {
     "rok": 2020,
-    "liczba": 1811
+    "liczba": 1814
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 6709
+    "liczba": 6715
    },
    {
     "nazwa": "Diesel",
-    "liczba": 5327
+    "liczba": 5331
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 2704
+    "liczba": 2705
    },
    {
     "nazwa": "Inne / brak danych",
@@ -140,19 +140,19 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 7546
+    "liczba": 7549
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 5316
+    "liczba": 5320
    },
    {
     "nazwa": "1,3 l",
-    "liczba": 1012
+    "liczba": 1013
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 830
+    "liczba": 833
    },
    {
     "nazwa": "Inne / brak danych",
@@ -170,7 +170,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1556
+    "liczba": 1567
    },
    {
     "nazwa": "Inne / brak danych",
@@ -180,7 +180,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 14329
+    "liczba": 14340
    },
    {
     "nazwa": "Van",
@@ -191,7 +191,7 @@
     "liczba": 273
    }
   ],
-  "noweOdPaczki": 4137,
+  "noweOdPaczki": 4148,
   "hybrydy": 4,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -225,7 +225,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 329
+    "liczba": 340
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -560,6 +560,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 36
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 35
    }
   ],
   "miejsce": 267,
@@ -571,7 +575,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "dacia",
  "modelSlug": "dokker",

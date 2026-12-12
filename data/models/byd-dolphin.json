@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Dolphin – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 111 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD DOLPHIN SURF, DOLPHIN G, DOLPHIN SURF, BYD DOLPHIN, BYD DOLPHIN G).",
-  "liczbaWPolsce": 3111,
-  "aktywne": 3111,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Dolphin – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 134 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD DOLPHIN SURF, DOLPHIN G, DOLPHIN SURF, BYD DOLPHIN, BYD DOLPHIN G).",
+  "liczbaWPolsce": 3134,
+  "aktywne": 3134,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 243
+    "liczba": 244
    },
    {
     "teryt": "04",
-    "liczba": 131
+    "liczba": 134
    },
    {
     "teryt": "06",
@@ -29,7 +29,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 58
+    "liczba": 59
    },
    {
     "teryt": "10",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 346
+    "liczba": 348
    },
    {
     "teryt": "14",
-    "liczba": 633
+    "liczba": 635
    },
    {
     "teryt": "16",
@@ -49,19 +49,19 @@
    },
    {
     "teryt": "18",
-    "liczba": 116
+    "liczba": 117
    },
    {
     "teryt": "20",
-    "liczba": 70
+    "liczba": 71
    },
    {
     "teryt": "22",
-    "liczba": 248
+    "liczba": 249
    },
    {
     "teryt": "24",
-    "liczba": 457
+    "liczba": 462
    },
    {
     "teryt": "26",
@@ -73,11 +73,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 329
+    "liczba": 333
    },
    {
     "teryt": "32",
-    "liczba": 100
+    "liczba": 102
    }
   ],
   "bezWojewodztwa": 0,
@@ -92,37 +92,37 @@
    },
    {
     "rok": 2025,
-    "liczba": 2736
+    "liczba": 2737
    },
    {
     "rok": 2026,
-    "liczba": 320
+    "liczba": 342
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2848
+    "liczba": 2856
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 263
+    "liczba": 278
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 263
+    "liczba": 278
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2848
+    "liczba": 2856
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 3014
+    "liczba": 3036
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -134,22 +134,22 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 11
+    "liczba": 12
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 3110
+    "liczba": 3133
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 3111,
-  "hybrydy": 263,
-  "elektryczne": 2848,
+  "noweOdPaczki": 3134,
+  "hybrydy": 278,
+  "elektryczne": 2856,
   "pierwszeRejestracje": [
    {
     "rok": 2024,
@@ -161,7 +161,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1058
+    "liczba": 1081
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -496,9 +496,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 101
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 80
    }
   ],
-  "miejsce": 527,
+  "miejsce": 526,
   "miejsceWMarce": 2,
   "modeliWMarce": 8,
   "sredniRocznik": 2025.1
@@ -507,7 +511,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "byd",
  "modelSlug": "dolphin",

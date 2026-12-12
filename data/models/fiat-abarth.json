@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Abarth – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 540 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ABARTH 500, ABARTH 124 SPIDER, ABARTH).",
-  "liczbaWPolsce": 540,
-  "aktywne": 540,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Abarth – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 541 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ABARTH 500, ABARTH 124 SPIDER, ABARTH).",
+  "liczbaWPolsce": 541,
+  "aktywne": 541,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 64
+    "liczba": 65
    },
    {
     "teryt": "26",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 1
+    "liczba": 2
    },
    {
     "rok": 2011,
@@ -151,7 +151,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 538
+    "liczba": 539
    },
    {
     "nazwa": "Inne / brak danych",
@@ -161,7 +161,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 537
+    "liczba": 538
    },
    {
     "nazwa": "Inne / brak danych",
@@ -179,7 +179,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 131
+    "liczba": 132
    },
    {
     "nazwa": "Inne / brak danych",
@@ -189,7 +189,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 495
+    "liczba": 496
    },
    {
     "nazwa": "Kabriolet",
@@ -200,7 +200,7 @@
     "liczba": 9
    }
   ],
-  "noweOdPaczki": 540,
+  "noweOdPaczki": 541,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -234,7 +234,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 46
+    "liczba": 47
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -569,9 +569,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 8
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 3
    }
   ],
-  "miejsce": 956,
+  "miejsce": 955,
   "miejsceWMarce": 48,
   "modeliWMarce": 61,
   "sredniRocznik": 2020.5
@@ -580,7 +584,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "fiat",
  "modelSlug": "abarth",

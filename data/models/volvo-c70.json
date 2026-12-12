@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo C70 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 391 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C70, C70 T5).",
-  "liczbaWPolsce": 2566,
-  "aktywne": 1904,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo C70 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 398 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C70, C70 T5).",
+  "liczbaWPolsce": 2573,
+  "aktywne": 1911,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 176
+    "liczba": 177
    },
    {
     "teryt": "04",
@@ -26,11 +26,11 @@
    },
    {
     "teryt": "06",
-    "liczba": 159
+    "liczba": 160
    },
    {
     "teryt": "08",
-    "liczba": 50
+    "liczba": 51
    },
    {
     "teryt": "10",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 685
+    "liczba": 686
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 100
+    "liczba": 101
    },
    {
     "teryt": "20",
@@ -58,11 +58,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 159
+    "liczba": 160
    },
    {
     "teryt": "24",
-    "liczba": 233
+    "liczba": 234
    },
    {
     "teryt": "26",
@@ -129,19 +129,19 @@
    },
    {
     "rok": 2008,
-    "liczba": 282
+    "liczba": 283
    },
    {
     "rok": 2009,
-    "liczba": 224
+    "liczba": 225
    },
    {
     "rok": 2010,
-    "liczba": 180
+    "liczba": 182
    },
    {
     "rok": 2011,
-    "liczba": 193
+    "liczba": 195
    },
    {
     "rok": 2012,
@@ -149,17 +149,17 @@
    },
    {
     "rok": 2013,
-    "liczba": 96
+    "liczba": 97
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1129
+    "liczba": 1132
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1091
+    "liczba": 1095
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -173,15 +173,15 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 1129
+    "liczba": 1133
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 848
+    "liczba": 849
    },
    {
     "nazwa": "2,5 l",
-    "liczba": 380
+    "liczba": 382
    },
    {
     "nazwa": "2,3 l",
@@ -195,7 +195,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1360
+    "liczba": 1367
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -213,7 +213,7 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 1805
+    "liczba": 1811
    },
    {
     "nazwa": "Coupe",
@@ -225,14 +225,14 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 30
+    "liczba": 31
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 42
    }
   ],
-  "noweOdPaczki": 1391,
+  "noweOdPaczki": 1398,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -266,7 +266,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 207
+    "liczba": 214
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -601,9 +601,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 16
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 8
    }
   ],
-  "miejsce": 568,
+  "miejsce": 567,
   "miejsceWMarce": 19,
   "modeliWMarce": 34,
   "sredniRocznik": 2005.8
@@ -612,7 +616,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volvo",
  "modelSlug": "c70",

@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler 300S – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 352 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 300S).",
-  "liczbaWPolsce": 352,
-  "aktywne": 352,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler 300S – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 353 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 300S).",
+  "liczbaWPolsce": 353,
+  "aktywne": 353,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 73
+    "liczba": 74
    },
    {
     "teryt": "16",
@@ -117,7 +117,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 50
+    "liczba": 51
    },
    {
     "rok": 2019,
@@ -143,7 +143,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 208
+    "liczba": 209
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -153,7 +153,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,6 l",
-    "liczba": 297
+    "liczba": 298
    },
    {
     "nazwa": "5,7 l",
@@ -167,7 +167,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 193
+    "liczba": 194
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -181,7 +181,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 11
+    "liczba": 12
    },
    {
     "nazwa": "Hatchback",
@@ -192,7 +192,7 @@
     "liczba": 13
    }
   ],
-  "noweOdPaczki": 352,
+  "noweOdPaczki": 353,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -226,7 +226,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 44
+    "liczba": 45
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -561,6 +561,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 4
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
   "miejsce": 1101,
@@ -572,7 +576,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chrysler",
  "modelSlug": "300s",

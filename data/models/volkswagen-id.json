@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Id. – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 341 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID. BUZZ PRO 150 KW, ID. BUZZ PRO LR 210 KW, ID. BUZZ GTX LR 250 KW, ID. BUZZ PRO KR 210 KW, ID. BUZZ GTX KR 250 KW).",
-  "liczbaWPolsce": 341,
-  "aktywne": 341,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Id. – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 346 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID. BUZZ PRO 150 KW, ID. BUZZ PRO LR 210 KW, ID. BUZZ GTX LR 250 KW, ID. BUZZ PRO KR 210 KW, ID. BUZZ GTX KR 250 KW).",
+  "liczbaWPolsce": 346,
+  "aktywne": 346,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 23
+    "liczba": 24
    },
    {
     "teryt": "12",
-    "liczba": 20
+    "liczba": 21
    },
    {
     "teryt": "14",
-    "liczba": 90
+    "liczba": 92
    },
    {
     "teryt": "16",
@@ -58,7 +58,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 34
+    "liczba": 35
    },
    {
     "teryt": "24",
@@ -97,29 +97,29 @@
    },
    {
     "rok": 2025,
-    "liczba": 66
+    "liczba": 67
    },
    {
     "rok": 2026,
-    "liczba": 63
+    "liczba": 67
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 341
+    "liczba": 346
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 341
+    "liczba": 346
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 289
+    "liczba": 293
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -127,7 +127,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 9
+    "liczba": 10
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -137,20 +137,20 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 207
+    "liczba": 208
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 132
+    "liczba": 135
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2
+    "liczba": 3
    }
   ],
-  "noweOdPaczki": 341,
+  "noweOdPaczki": 346,
   "hybrydy": 0,
-  "elektryczne": 341,
+  "elektryczne": 346,
   "pierwszeRejestracje": [
    {
     "rok": 2023,
@@ -166,7 +166,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 77
+    "liczba": 82
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -501,9 +501,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 6
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 6
    }
   ],
-  "miejsce": 1110,
+  "miejsce": 1106,
   "miejsceWMarce": 54,
   "modeliWMarce": 61,
   "sredniRocznik": 2024.0
@@ -512,7 +516,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "id",

@@ -11,46 +11,46 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Tesla Model Y – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 11 585 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODEL Y).",
-  "liczbaWPolsce": 11585,
-  "aktywne": 11585,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Tesla Model Y – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 11 708 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODEL Y).",
+  "liczbaWPolsce": 11708,
+  "aktywne": 11708,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 818
+    "liczba": 831
    },
    {
     "teryt": "04",
-    "liczba": 228
+    "liczba": 230
    },
    {
     "teryt": "06",
-    "liczba": 262
+    "liczba": 264
    },
    {
     "teryt": "08",
-    "liczba": 99
+    "liczba": 103
    },
    {
     "teryt": "10",
-    "liczba": 387
+    "liczba": 390
    },
    {
     "teryt": "12",
-    "liczba": 988
+    "liczba": 993
    },
    {
     "teryt": "14",
-    "liczba": 4256
+    "liczba": 4289
    },
    {
     "teryt": "16",
-    "liczba": 126
+    "liczba": 127
    },
    {
     "teryt": "18",
-    "liczba": 345
+    "liczba": 347
    },
    {
     "teryt": "20",
@@ -58,15 +58,15 @@
    },
    {
     "teryt": "22",
-    "liczba": 686
+    "liczba": 700
    },
    {
     "teryt": "24",
-    "liczba": 1520
+    "liczba": 1532
    },
    {
     "teryt": "26",
-    "liczba": 140
+    "liczba": 142
    },
    {
     "teryt": "28",
@@ -74,11 +74,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 1171
+    "liczba": 1196
    },
    {
     "teryt": "32",
-    "liczba": 226
+    "liczba": 231
    }
   ],
   "bezWojewodztwa": 0,
@@ -89,33 +89,33 @@
    },
    {
     "rok": 2021,
-    "liczba": 240
+    "liczba": 242
    },
    {
     "rok": 2022,
-    "liczba": 817
+    "liczba": 819
    },
    {
     "rok": 2023,
-    "liczba": 3043
+    "liczba": 3049
    },
    {
     "rok": 2024,
-    "liczba": 2226
+    "liczba": 2231
    },
    {
     "rok": 2025,
-    "liczba": 3156
+    "liczba": 3157
    },
    {
     "rok": 2026,
-    "liczba": 2074
+    "liczba": 2181
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 11583
+    "liczba": 11706
    },
    {
     "nazwa": "Inne / brak danych",
@@ -125,13 +125,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 11585
+    "liczba": 11708
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 9169
+    "liczba": 9275
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -139,7 +139,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 916
+    "liczba": 933
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -153,20 +153,20 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 11068
+    "liczba": 11186
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 383
+    "liczba": 385
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 134
+    "liczba": 137
    }
   ],
-  "noweOdPaczki": 11585,
+  "noweOdPaczki": 11708,
   "hybrydy": 0,
-  "elektryczne": 11581,
+  "elektryczne": 11704,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -190,7 +190,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2683
+    "liczba": 2806
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -525,9 +525,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 129
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 268
    }
   ],
-  "miejsce": 309,
+  "miejsce": 307,
   "miejsceWMarce": 2,
   "modeliWMarce": 4,
   "sredniRocznik": 2024.2
@@ -536,7 +540,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "tesla",
  "modelSlug": "model-y",

@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Seal 6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 681 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SEAL 6 DM-I TOURING, SEAL 6 DM-I).",
-  "liczbaWPolsce": 681,
-  "aktywne": 681,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Seal 6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 699 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SEAL 6 DM-I TOURING, SEAL 6 DM-I).",
+  "liczbaWPolsce": 699,
+  "aktywne": 699,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 38
+    "liczba": 39
    },
    {
     "teryt": "04",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 37
+    "liczba": 38
    },
    {
     "teryt": "12",
@@ -42,15 +42,15 @@
    },
    {
     "teryt": "14",
-    "liczba": 316
+    "liczba": 326
    },
    {
     "teryt": "16",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "teryt": "18",
-    "liczba": 16
+    "liczba": 17
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 56
+    "liczba": 57
    },
    {
     "teryt": "26",
@@ -74,11 +74,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 44
+    "liczba": 45
    },
    {
     "teryt": "32",
-    "liczba": 21
+    "liczba": 23
    }
   ],
   "bezWojewodztwa": 0,
@@ -93,13 +93,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 205
+    "liczba": 223
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 673
+    "liczba": 691
    },
    {
     "nazwa": "Benzyna",
@@ -109,13 +109,13 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 681
+    "liczba": 699
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 630
+    "liczba": 648
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -133,19 +133,19 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 489
+    "liczba": 503
    },
    {
     "nazwa": "Sedan",
-    "liczba": 190
+    "liczba": 194
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 2
    }
   ],
-  "noweOdPaczki": 681,
-  "hybrydy": 672,
+  "noweOdPaczki": 699,
+  "hybrydy": 690,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -154,7 +154,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 517
+    "liczba": 535
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -489,9 +489,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 83
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 31
    }
   ],
-  "miejsce": 889,
+  "miejsce": 881,
   "miejsceWMarce": 7,
   "modeliWMarce": 8,
   "sredniRocznik": 2025.3
@@ -500,7 +504,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "byd",
  "modelSlug": "seal-6",
@@ -517,14 +521,14 @@
    "adres": "/marki/chery/tiggo-4/"
   },
   {
-   "slug": "chery-tiggo-7",
-   "nazwa": "Chery Tiggo 7",
-   "adres": "/marki/chery/tiggo-7/"
-  },
-  {
    "slug": "mg-zs",
    "nazwa": "MG ZS",
    "adres": "/marki/mg/zs/"
+  },
+  {
+   "slug": "chery-tiggo-7",
+   "nazwa": "Chery Tiggo 7",
+   "adres": "/marki/chery/tiggo-7/"
   },
   {
    "slug": "dacia-bigster",

@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW IX2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 180 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX2 EDRIVE20, IX2 XDRIVE30).",
-  "liczbaWPolsce": 2180,
-  "aktywne": 2180,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW IX2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 186 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX2 EDRIVE20, IX2 XDRIVE30).",
+  "liczbaWPolsce": 2186,
+  "aktywne": 2186,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,7 +25,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 41
+    "liczba": 42
    },
    {
     "teryt": "08",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 254
+    "liczba": 255
    },
    {
     "teryt": "14",
-    "liczba": 497
+    "liczba": 500
    },
    {
     "teryt": "16",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 227
+    "liczba": 228
    },
    {
     "teryt": "32",
@@ -96,25 +96,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 780
+    "liczba": 786
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2180
+    "liczba": 2186
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2180
+    "liczba": 2186
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2103
+    "liczba": 2109
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -128,16 +128,16 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2176
+    "liczba": 2182
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 4
    }
   ],
-  "noweOdPaczki": 2180,
+  "noweOdPaczki": 2186,
   "hybrydy": 0,
-  "elektryczne": 2178,
+  "elektryczne": 2184,
   "pierwszeRejestracje": [
    {
     "rok": 2024,
@@ -149,7 +149,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 822
+    "liczba": 828
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -484,6 +484,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 19
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 15
    }
   ],
   "miejsce": 600,
@@ -495,7 +499,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "ix2",

@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Levorg – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 201 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEVORG, LEVORG 1.6 GT-S).",
-  "liczbaWPolsce": 409,
-  "aktywne": 355,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Levorg – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 204 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEVORG, LEVORG 1.6 GT-S).",
+  "liczbaWPolsce": 412,
+  "aktywne": 358,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 36
+    "liczba": 37
    },
    {
     "teryt": "04",
-    "liczba": 11
+    "liczba": 12
    },
    {
     "teryt": "06",
@@ -45,7 +45,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 16
+    "liczba": 17
    },
    {
     "teryt": "20",
@@ -120,7 +120,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 128
+    "liczba": 129
    },
    {
     "rok": 2017,
@@ -132,7 +132,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 7
+    "liczba": 9
    },
    {
     "rok": 2020,
@@ -150,7 +150,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 395
+    "liczba": 398
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -160,11 +160,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 394
+    "liczba": 395
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 13
+    "liczba": 15
    },
    {
     "nazwa": "Inne / brak danych",
@@ -182,7 +182,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 125
+    "liczba": 128
    },
    {
     "nazwa": "Inne / brak danych",
@@ -192,7 +192,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 397
+    "liczba": 400
    },
    {
     "nazwa": "Sedan",
@@ -203,7 +203,7 @@
     "liczba": 5
    }
   ],
-  "noweOdPaczki": 201,
+  "noweOdPaczki": 204,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -237,7 +237,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 26
+    "liczba": 29
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -572,9 +572,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 5
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 5
    }
   ],
-  "miejsce": 1049,
+  "miejsce": 1048,
   "miejsceWMarce": 11,
   "modeliWMarce": 13,
   "sredniRocznik": 2016.3
@@ -583,7 +587,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "subaru",
  "modelSlug": "levorg",

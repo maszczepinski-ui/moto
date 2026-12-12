@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cadillac DE-Ville – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 161 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DE VILLE, DE VILLE CONVERTIBLE).",
-  "liczbaWPolsce": 554,
-  "aktywne": 256,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cadillac DE-Ville – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 162 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DE VILLE, DE VILLE CONVERTIBLE).",
+  "liczbaWPolsce": 555,
+  "aktywne": 257,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -55,7 +55,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "teryt": "22",
@@ -126,7 +126,7 @@
    },
    {
     "rok": 1964,
-    "liczba": 12
+    "liczba": 13
    },
    {
     "rok": 1965,
@@ -296,7 +296,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 500
+    "liczba": 501
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -322,7 +322,7 @@
    },
    {
     "nazwa": "6,4 l",
-    "liczba": 72
+    "liczba": 73
    },
    {
     "nazwa": "4,1 l",
@@ -348,7 +348,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 328
+    "liczba": 329
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -366,7 +366,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 345
+    "liczba": 346
    },
    {
     "nazwa": "Coupe",
@@ -381,7 +381,7 @@
     "liczba": 42
    }
   ],
-  "noweOdPaczki": 161,
+  "noweOdPaczki": 162,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -415,7 +415,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 8
+    "liczba": 9
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -750,9 +750,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 1
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 0
    }
   ],
-  "miejsce": 942,
+  "miejsce": 943,
   "miejsceWMarce": 2,
   "modeliWMarce": 8,
   "sredniRocznik": 1976.7
@@ -761,7 +765,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "cadillac",
  "modelSlug": "de-ville",

@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Alfa Romeo Mito – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 422 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MITO, ALFA MITO, MITO 1.4TB, MITO 1.3 JTDM, MITO 1.6 JTDM).",
-  "liczbaWPolsce": 7578,
-  "aktywne": 6134,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Alfa Romeo Mito – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 430 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MITO, ALFA MITO, MITO 1.4TB, MITO 1.3 JTDM, MITO 1.6 JTDM).",
+  "liczbaWPolsce": 7586,
+  "aktywne": 6142,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 528
+    "liczba": 529
    },
    {
     "teryt": "04",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 315
+    "liczba": 316
    },
    {
     "teryt": "08",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 1025
+    "liczba": 1026
    },
    {
     "teryt": "14",
-    "liczba": 1160
+    "liczba": 1162
    },
    {
     "teryt": "16",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 1571
+    "liczba": 1574
    },
    {
     "teryt": "26",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 2633
+    "liczba": 2635
    },
    {
     "rok": 2010,
@@ -97,7 +97,7 @@
    },
    {
     "rok": 2011,
-    "liczba": 1079
+    "liczba": 1083
    },
    {
     "rok": 2012,
@@ -109,7 +109,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 208
+    "liczba": 209
    },
    {
     "rok": 2015,
@@ -125,17 +125,17 @@
    },
    {
     "rok": 2018,
-    "liczba": 49
+    "liczba": 50
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 5418
+    "liczba": 5424
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1564
+    "liczba": 1566
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -149,11 +149,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 5848
+    "liczba": 5854
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 966
+    "liczba": 968
    },
    {
     "nazwa": "1,6 l",
@@ -171,7 +171,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3890
+    "liczba": 3898
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -189,11 +189,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 3696
+    "liczba": 3700
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 3671
+    "liczba": 3675
    },
    {
     "nazwa": "Coupe",
@@ -204,7 +204,7 @@
     "liczba": 110
    }
   ],
-  "noweOdPaczki": 4422,
+  "noweOdPaczki": 4430,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 413
+    "liczba": 421
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -573,6 +573,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 30
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 29
    }
   ],
   "miejsce": 373,
@@ -584,7 +588,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "alfa-romeo",
  "modelSlug": "mito",

@@ -10,74 +10,74 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chery Tiggo 7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 268 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIGGO7, TIGGO7 HYBRID, TIGGO 7, TIGGO7 PHEV, TIGGO7 HYBIRD).",
-  "liczbaWPolsce": 4268,
-  "aktywne": 4268,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chery Tiggo 7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 466 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIGGO7, TIGGO7 HYBRID, TIGGO 7, TIGGO7 PHEV, TIGGO7 HYBIRD).",
+  "liczbaWPolsce": 4466,
+  "aktywne": 4466,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 353
+    "liczba": 376
    },
    {
     "teryt": "04",
-    "liczba": 260
+    "liczba": 279
    },
    {
     "teryt": "06",
-    "liczba": 220
+    "liczba": 226
    },
    {
     "teryt": "08",
-    "liczba": 129
+    "liczba": 134
    },
    {
     "teryt": "10",
-    "liczba": 260
+    "liczba": 277
    },
    {
     "teryt": "12",
-    "liczba": 368
+    "liczba": 377
    },
    {
     "teryt": "14",
-    "liczba": 627
+    "liczba": 664
    },
    {
     "teryt": "16",
-    "liczba": 129
+    "liczba": 130
    },
    {
     "teryt": "18",
-    "liczba": 267
+    "liczba": 273
    },
    {
     "teryt": "20",
-    "liczba": 119
+    "liczba": 125
    },
    {
     "teryt": "22",
-    "liczba": 269
+    "liczba": 280
    },
    {
     "teryt": "24",
-    "liczba": 495
+    "liczba": 535
    },
    {
     "teryt": "26",
-    "liczba": 80
+    "liczba": 82
    },
    {
     "teryt": "28",
-    "liczba": 88
+    "liczba": 94
    },
    {
     "teryt": "30",
-    "liczba": 331
+    "liczba": 339
    },
    {
     "teryt": "32",
-    "liczba": 273
+    "liczba": 275
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,17 +88,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 1663
+    "liczba": 1861
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 3378
+    "liczba": 3573
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 888
+    "liczba": 891
    },
    {
     "nazwa": "Inne / brak danych",
@@ -108,17 +108,17 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 3432
+    "liczba": 3628
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 836
+    "liczba": 838
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 3862
+    "liczba": 4060
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -132,15 +132,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 4263
+    "liczba": 4461
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 5
    }
   ],
-  "noweOdPaczki": 4268,
-  "hybrydy": 3378,
+  "noweOdPaczki": 4466,
+  "hybrydy": 3573,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -149,7 +149,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 3371
+    "liczba": 3569
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -484,9 +484,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 509
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 411
    }
   ],
-  "miejsce": 476,
+  "miejsce": 469,
   "miejsceWMarce": 1,
   "modeliWMarce": 4,
   "sredniRocznik": 2025.4
@@ -495,7 +499,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chery",
  "modelSlug": "tiggo-7",

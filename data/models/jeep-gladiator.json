@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jeep Gladiator – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 203 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GLADIATOR, GLADIATOR RUBICON).",
-  "liczbaWPolsce": 203,
-  "aktywne": 203,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jeep Gladiator – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 206 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GLADIATOR, GLADIATOR RUBICON).",
+  "liczbaWPolsce": 206,
+  "aktywne": 206,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 9
+    "liczba": 10
    },
    {
     "teryt": "08",
@@ -35,11 +35,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 16
+    "liczba": 17
    },
    {
     "teryt": "12",
-    "liczba": 20
+    "liczba": 21
    },
    {
     "teryt": "14",
@@ -86,7 +86,7 @@
   "roczniki": [
    {
     "rok": 2019,
-    "liczba": 5
+    "liczba": 6
    },
    {
     "rok": 2020,
@@ -94,7 +94,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 58
+    "liczba": 59
    },
    {
     "rok": 2022,
@@ -110,13 +110,13 @@
    },
    {
     "rok": 2025,
-    "liczba": 10
+    "liczba": 11
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 147
+    "liczba": 150
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -134,7 +134,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,6 l",
-    "liczba": 190
+    "liczba": 193
    },
    {
     "nazwa": "3,0 l",
@@ -148,7 +148,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 166
+    "liczba": 169
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -158,15 +158,15 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 97
+    "liczba": 98
    },
    {
     "nazwa": "Terenowy",
-    "liczba": 79
+    "liczba": 80
    },
    {
     "nazwa": "Kombi",
-    "liczba": 7
+    "liczba": 8
    },
    {
     "nazwa": "Hatchback",
@@ -181,7 +181,7 @@
     "liczba": 12
    }
   ],
-  "noweOdPaczki": 203,
+  "noweOdPaczki": 206,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -211,7 +211,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 70
+    "liczba": 73
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -546,9 +546,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 5
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 7
    }
   ],
-  "miejsce": 1280,
+  "miejsce": 1276,
   "miejsceWMarce": 10,
   "modeliWMarce": 10,
   "sredniRocznik": 2021.6
@@ -557,7 +561,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "jeep",
  "modelSlug": "gladiator",

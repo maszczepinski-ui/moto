@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Enyaq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 159 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ENYAQ 80, ENYAQ 85, ENYAQ 80X, ENYAQ RS, ENYAQ 60).",
-  "liczbaWPolsce": 2159,
-  "aktywne": 2159,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Enyaq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 162 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ENYAQ 80, ENYAQ 85, ENYAQ 80X, ENYAQ RS, ENYAQ 60).",
+  "liczbaWPolsce": 2162,
+  "aktywne": 2162,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 689
+    "liczba": 692
    },
    {
     "teryt": "16",
@@ -85,7 +85,7 @@
   "roczniki": [
    {
     "rok": 2021,
-    "liczba": 452
+    "liczba": 453
    },
    {
     "rok": 2022,
@@ -105,25 +105,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 260
+    "liczba": 262
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2159
+    "liczba": 2162
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2159
+    "liczba": 2162
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1702
+    "liczba": 1704
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -131,7 +131,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 108
+    "liczba": 109
    },
    {
     "nazwa": "Inne / brak danych",
@@ -141,7 +141,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 1731
+    "liczba": 1734
    },
    {
     "nazwa": "Hatchback",
@@ -152,9 +152,9 @@
     "liczba": 11
    }
   ],
-  "noweOdPaczki": 2159,
+  "noweOdPaczki": 2162,
   "hybrydy": 0,
-  "elektryczne": 2159,
+  "elektryczne": 2162,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -178,7 +178,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 335
+    "liczba": 338
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -513,6 +513,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 39
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 17
    }
   ],
   "miejsce": 603,
@@ -524,7 +528,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "skoda",
  "modelSlug": "enyaq",

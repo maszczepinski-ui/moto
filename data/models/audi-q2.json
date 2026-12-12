@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Q2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 184 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Q2, Q2 2.0 TDI QUATTRO).",
-  "liczbaWPolsce": 6505,
-  "aktywne": 6400,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Q2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 198 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Q2, Q2 2.0 TDI QUATTRO).",
+  "liczbaWPolsce": 6519,
+  "aktywne": 6414,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,11 +22,11 @@
    },
    {
     "teryt": "04",
-    "liczba": 232
+    "liczba": 233
    },
    {
     "teryt": "06",
-    "liczba": 174
+    "liczba": 175
    },
    {
     "teryt": "08",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 616
+    "liczba": 618
    },
    {
     "teryt": "14",
-    "liczba": 1206
+    "liczba": 1208
    },
    {
     "teryt": "16",
@@ -58,7 +58,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 551
+    "liczba": 553
    },
    {
     "teryt": "24",
@@ -74,11 +74,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 908
+    "liczba": 912
    },
    {
     "teryt": "32",
-    "liczba": 227
+    "liczba": 229
    }
   ],
   "bezWojewodztwa": 3,
@@ -89,11 +89,11 @@
    },
    {
     "rok": 2017,
-    "liczba": 1244
+    "liczba": 1248
    },
    {
     "rok": 2018,
-    "liczba": 664
+    "liczba": 665
    },
    {
     "rok": 2019,
@@ -101,23 +101,23 @@
    },
    {
     "rok": 2020,
-    "liczba": 777
+    "liczba": 779
    },
    {
     "rok": 2021,
-    "liczba": 489
+    "liczba": 492
    },
    {
     "rok": 2022,
-    "liczba": 503
+    "liczba": 504
    },
    {
     "rok": 2023,
-    "liczba": 566
+    "liczba": 567
    },
    {
     "rok": 2024,
-    "liczba": 894
+    "liczba": 895
    },
    {
     "rok": 2025,
@@ -125,17 +125,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 101
+    "liczba": 102
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 5541
+    "liczba": 5553
    },
    {
     "nazwa": "Diesel",
-    "liczba": 953
+    "liczba": 955
    },
    {
     "nazwa": "Inne / brak danych",
@@ -145,11 +145,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 3169
+    "liczba": 3177
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 1041
+    "liczba": 1045
    },
    {
     "nazwa": "1,0 l",
@@ -157,11 +157,11 @@
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 734
+    "liczba": 735
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 553
+    "liczba": 554
    },
    {
     "nazwa": "Inne / brak danych",
@@ -179,7 +179,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1435
+    "liczba": 1449
    },
    {
     "nazwa": "Inne / brak danych",
@@ -189,22 +189,22 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 6063
+    "liczba": 6074
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 285
+    "liczba": 287
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 118
+    "liczba": 119
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 39
    }
   ],
-  "noweOdPaczki": 5184,
+  "noweOdPaczki": 5198,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 704
+    "liczba": 718
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -573,6 +573,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 51
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 39
    }
   ],
   "miejsce": 396,
@@ -584,7 +588,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "q2",

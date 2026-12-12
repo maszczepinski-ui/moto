@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Forthing U-Tour – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 430 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: U-TOUR, U-TOUR V9, FORTHING U-TOUR 1.5T DCT 7, U-TOUR HEV, U-TOUR V9 PHEV).",
-  "liczbaWPolsce": 430,
-  "aktywne": 430,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Forthing U-Tour – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 434 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: U-TOUR, U-TOUR V9, FORTHING U-TOUR 1.5T DCT 7, U-TOUR HEV, U-TOUR V9 PHEV).",
+  "liczbaWPolsce": 434,
+  "aktywne": 434,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 12
+    "liczba": 13
    },
    {
     "teryt": "04",
-    "liczba": 24
+    "liczba": 25
    },
    {
     "teryt": "06",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 75
+    "liczba": 76
    },
    {
     "teryt": "16",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 87
+    "liczba": 88
    },
    {
     "teryt": "26",
@@ -88,17 +88,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 170
+    "liczba": 171
    },
    {
     "rok": 2026,
-    "liczba": 30
+    "liczba": 33
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 209
+    "liczba": 212
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -106,19 +106,19 @@
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 87
+    "liczba": 88
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 430
+    "liczba": 434
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 389
+    "liczba": 393
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -136,15 +136,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 426
+    "liczba": 430
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 4
    }
   ],
-  "noweOdPaczki": 430,
-  "hybrydy": 87,
+  "noweOdPaczki": 434,
+  "hybrydy": 88,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -157,7 +157,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 205
+    "liczba": 209
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -492,9 +492,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 17
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
-  "miejsce": 1029,
+  "miejsce": 1025,
   "miejsceWMarce": 1,
   "modeliWMarce": 1,
   "sredniRocznik": 2024.5
@@ -503,7 +507,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "forthing",
  "modelSlug": "u-tour",

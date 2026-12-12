@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mini Clubman – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 794 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CLUBMAN COOPER, CLUBMAN COOPER S, CLUBMAN, CLUBMAN JCW ALL4, CLUBMAN COOPER S ALL4).",
-  "liczbaWPolsce": 3352,
-  "aktywne": 3288,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mini Clubman – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 802 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CLUBMAN COOPER, CLUBMAN COOPER S, CLUBMAN, CLUBMAN JCW ALL4, CLUBMAN COOPER S ALL4).",
+  "liczbaWPolsce": 3360,
+  "aktywne": 3296,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 227
+    "liczba": 228
    },
    {
     "teryt": "04",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 289
+    "liczba": 290
    },
    {
     "teryt": "14",
-    "liczba": 943
+    "liczba": 944
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 65
+    "liczba": 66
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 485
+    "liczba": 487
    },
    {
     "teryt": "26",
@@ -74,11 +74,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 384
+    "liczba": 385
    },
    {
     "teryt": "32",
-    "liczba": 119
+    "liczba": 120
    }
   ],
   "bezWojewodztwa": 0,
@@ -117,27 +117,27 @@
    },
    {
     "rok": 2015,
-    "liczba": 83
+    "liczba": 84
    },
    {
     "rok": 2016,
-    "liczba": 383
+    "liczba": 385
    },
    {
     "rok": 2017,
-    "liczba": 298
+    "liczba": 299
    },
    {
     "rok": 2018,
-    "liczba": 232
+    "liczba": 233
    },
    {
     "rok": 2019,
-    "liczba": 348
+    "liczba": 349
    },
    {
     "rok": 2020,
-    "liczba": 425
+    "liczba": 427
    },
    {
     "rok": 2021,
@@ -159,11 +159,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2812
+    "liczba": 2819
    },
    {
     "nazwa": "Diesel",
-    "liczba": 533
+    "liczba": 534
    },
    {
     "nazwa": "Inne / brak danych",
@@ -173,11 +173,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 1575
+    "liczba": 1577
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 1500
+    "liczba": 1505
    },
    {
     "nazwa": "1,6 l",
@@ -185,7 +185,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 14
+    "liczba": 15
    }
   ],
   "pochodzenie": [
@@ -199,7 +199,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 744
+    "liczba": 752
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -213,11 +213,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 3129
+    "liczba": 3136
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 160
+    "liczba": 161
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -228,7 +228,7 @@
     "liczba": 22
    }
   ],
-  "noweOdPaczki": 2794,
+  "noweOdPaczki": 2802,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -262,7 +262,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 215
+    "liczba": 223
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -597,9 +597,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 26
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 17
    }
   ],
-  "miejsce": 507,
+  "miejsce": 506,
   "miejsceWMarce": 3,
   "modeliWMarce": 6,
   "sredniRocznik": 2018.7
@@ -608,7 +612,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mini",
  "modelSlug": "clubman",

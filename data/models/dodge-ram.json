@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dodge Ram – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 116 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RAM 1500, RAM, RAM VAN, RAM 1500 LARAMIE, RAM 2500).",
-  "liczbaWPolsce": 2419,
-  "aktywne": 2220,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dodge Ram – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 126 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RAM 1500, RAM, RAM VAN, RAM 1500 LARAMIE, RAM 2500).",
+  "liczbaWPolsce": 2429,
+  "aktywne": 2230,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 166
+    "liczba": 168
    },
    {
     "teryt": "04",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 145
+    "liczba": 148
    },
    {
     "teryt": "08",
@@ -35,7 +35,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 127
+    "liczba": 129
    },
    {
     "teryt": "12",
@@ -47,7 +47,7 @@
    },
    {
     "teryt": "16",
-    "liczba": 73
+    "liczba": 74
    },
    {
     "teryt": "18",
@@ -75,11 +75,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 232
+    "liczba": 233
    },
    {
     "teryt": "32",
-    "liczba": 105
+    "liczba": 106
    }
   ],
   "bezWojewodztwa": 12,
@@ -178,7 +178,7 @@
    },
    {
     "rok": 2008,
-    "liczba": 24
+    "liczba": 25
    },
    {
     "rok": 2009,
@@ -186,7 +186,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 72
+    "liczba": 73
    },
    {
     "rok": 2011,
@@ -210,27 +210,27 @@
    },
    {
     "rok": 2016,
-    "liczba": 188
+    "liczba": 189
    },
    {
     "rok": 2017,
-    "liczba": 230
+    "liczba": 231
    },
    {
     "rok": 2018,
-    "liczba": 122
+    "liczba": 123
    },
    {
     "rok": 2019,
-    "liczba": 275
+    "liczba": 276
    },
    {
     "rok": 2020,
-    "liczba": 192
+    "liczba": 193
    },
    {
     "rok": 2021,
-    "liczba": 164
+    "liczba": 165
    },
    {
     "rok": 2022,
@@ -242,7 +242,7 @@
    },
    {
     "rok": 2024,
-    "liczba": 19
+    "liczba": 21
    },
    {
     "rok": 2025,
@@ -252,11 +252,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 1197
+    "liczba": 1198
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1017
+    "liczba": 1024
    },
    {
     "nazwa": "Diesel",
@@ -264,13 +264,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 14
+    "liczba": 16
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "5,7 l",
-    "liczba": 1873
+    "liczba": 1880
    },
    {
     "nazwa": "2,5 l",
@@ -282,7 +282,7 @@
    },
    {
     "nazwa": "3,6 l",
-    "liczba": 85
+    "liczba": 86
    },
    {
     "nazwa": "3,0 l",
@@ -298,13 +298,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 123
+    "liczba": 125
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1397
+    "liczba": 1407
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -318,11 +318,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1191
+    "liczba": 1195
    },
    {
     "nazwa": "Terenowy",
-    "liczba": 610
+    "liczba": 613
    },
    {
     "nazwa": "Van",
@@ -334,7 +334,7 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 33
+    "liczba": 35
    },
    {
     "nazwa": "Sedan",
@@ -342,11 +342,11 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 263
+    "liczba": 264
    }
   ],
-  "noweOdPaczki": 2116,
-  "hybrydy": 2,
+  "noweOdPaczki": 2126,
+  "hybrydy": 3,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -379,7 +379,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 319
+    "liczba": 329
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -714,6 +714,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 22
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 19
    }
   ],
   "miejsce": 579,
@@ -725,7 +729,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "dodge",
  "modelSlug": "ram",

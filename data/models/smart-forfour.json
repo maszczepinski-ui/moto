@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Smart Forfour – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 560 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FORFOUR, FORFOUR 1.1, FORFOUR 1.3, FORFOUR CDI, FORFOUR 1.5).",
-  "liczbaWPolsce": 5002,
-  "aktywne": 3806,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Smart Forfour – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 566 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FORFOUR, FORFOUR 1.1, FORFOUR 1.3, FORFOUR CDI, FORFOUR 1.5).",
+  "liczbaWPolsce": 5008,
+  "aktywne": 3812,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -39,19 +39,19 @@
    },
    {
     "teryt": "12",
-    "liczba": 444
+    "liczba": 445
    },
    {
     "teryt": "14",
-    "liczba": 655
+    "liczba": 656
    },
    {
     "teryt": "16",
-    "liczba": 103
+    "liczba": 104
    },
    {
     "teryt": "18",
-    "liczba": 295
+    "liczba": 296
    },
    {
     "teryt": "20",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 616
+    "liczba": 617
    },
    {
     "teryt": "26",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 593
+    "liczba": 594
    },
    {
     "teryt": "32",
@@ -98,11 +98,11 @@
    },
    {
     "rok": 2004,
-    "liczba": 1538
+    "liczba": 1541
    },
    {
     "rok": 2005,
-    "liczba": 1543
+    "liczba": 1545
    },
    {
     "rok": 2006,
@@ -142,7 +142,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 293
+    "liczba": 294
    },
    {
     "rok": 2016,
@@ -164,7 +164,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3902
+    "liczba": 3908
    },
    {
     "nazwa": "Diesel",
@@ -186,11 +186,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,1 l",
-    "liczba": 1445
+    "liczba": 1446
    },
    {
     "nazwa": "1,3 l",
-    "liczba": 1314
+    "liczba": 1318
    },
    {
     "nazwa": "1,5 l",
@@ -198,7 +198,7 @@
    },
    {
     "nazwa": "1,0 l",
-    "liczba": 645
+    "liczba": 646
    },
    {
     "nazwa": "0,9 l",
@@ -212,7 +212,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3271
+    "liczba": 3277
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -230,7 +230,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 3848
+    "liczba": 3853
    },
    {
     "nazwa": "Sedan",
@@ -242,10 +242,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 172
+    "liczba": 173
    }
   ],
-  "noweOdPaczki": 2560,
+  "noweOdPaczki": 2566,
   "hybrydy": 0,
   "elektryczne": 99,
   "pierwszeRejestracje": [
@@ -279,7 +279,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 198
+    "liczba": 204
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -614,9 +614,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 21
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 10
    }
   ],
-  "miejsce": 444,
+  "miejsce": 443,
   "miejsceWMarce": 2,
   "modeliWMarce": 9,
   "sredniRocznik": 2007.1
@@ -625,7 +629,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "smart",
  "modelSlug": "forfour",

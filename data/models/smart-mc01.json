@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Smart MC01 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 961 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MC 01, MC01, MC01 CABRIO).",
-  "liczbaWPolsce": 2474,
-  "aktywne": 1477,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Smart MC01 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 962 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MC 01, MC01, MC01 CABRIO).",
+  "liczbaWPolsce": 2475,
+  "aktywne": 1478,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 332
+    "liczba": 333
    },
    {
     "teryt": "32",
@@ -106,7 +106,7 @@
    },
    {
     "rok": 2003,
-    "liczba": 334
+    "liczba": 335
    },
    {
     "rok": 2004,
@@ -128,7 +128,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1861
+    "liczba": 1862
    },
    {
     "nazwa": "Diesel",
@@ -150,7 +150,7 @@
    },
    {
     "nazwa": "0,7 l",
-    "liczba": 324
+    "liczba": 325
    },
    {
     "nazwa": "Inne / brak danych",
@@ -160,7 +160,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1521
+    "liczba": 1522
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -174,7 +174,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1724
+    "liczba": 1725
    },
    {
     "nazwa": "Coupe",
@@ -189,7 +189,7 @@
     "liczba": 103
    }
   ],
-  "noweOdPaczki": 961,
+  "noweOdPaczki": 962,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -223,7 +223,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 58
+    "liczba": 59
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -558,6 +558,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 4
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
   "miejsce": 576,
@@ -569,7 +573,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "smart",
  "modelSlug": "mc01",

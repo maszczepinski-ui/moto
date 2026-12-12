@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BAIC X55 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 136 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: X55).",
-  "liczbaWPolsce": 5136,
-  "aktywne": 5136,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BAIC X55 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 171 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: X55).",
+  "liczbaWPolsce": 5171,
+  "aktywne": 5171,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 398
+    "liczba": 400
    },
    {
     "teryt": "04",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 413
+    "liczba": 420
    },
    {
     "teryt": "14",
-    "liczba": 991
+    "liczba": 998
    },
    {
     "teryt": "16",
@@ -53,38 +53,38 @@
    },
    {
     "teryt": "20",
-    "liczba": 103
+    "liczba": 105
    },
    {
     "teryt": "22",
-    "liczba": 229
+    "liczba": 234
    },
    {
     "teryt": "24",
-    "liczba": 807
+    "liczba": 809
    },
    {
     "teryt": "26",
-    "liczba": 167
+    "liczba": 169
    },
    {
     "teryt": "28",
-    "liczba": 156
+    "liczba": 159
    },
    {
     "teryt": "30",
-    "liczba": 656
+    "liczba": 660
    },
    {
     "teryt": "32",
-    "liczba": 122
+    "liczba": 123
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2024,
-    "liczba": 1361
+    "liczba": 1362
    },
    {
     "rok": 2025,
@@ -92,17 +92,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 1222
+    "liczba": 1256
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2966
+    "liczba": 3000
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 2167
+    "liczba": 2168
    },
    {
     "nazwa": "Inne / brak danych",
@@ -112,13 +112,13 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 5136
+    "liczba": 5171
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 4478
+    "liczba": 4512
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -126,7 +126,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 64
+    "liczba": 65
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -136,14 +136,14 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 5127
+    "liczba": 5161
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 9
+    "liczba": 10
    }
   ],
-  "noweOdPaczki": 5136,
+  "noweOdPaczki": 5171,
   "hybrydy": 3,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2355
+    "liczba": 2390
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -504,18 +504,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 159
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 95
    }
   ],
-  "miejsce": 439,
+  "miejsce": 435,
   "miejsceWMarce": 1,
   "modeliWMarce": 4,
-  "sredniRocznik": 2024.9
+  "sredniRocznik": 2025.0
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "baic",
  "modelSlug": "x55",

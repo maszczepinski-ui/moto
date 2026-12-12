@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai IONIQ5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 423 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IONIQ5, IONIQ5 N).",
-  "liczbaWPolsce": 1423,
-  "aktywne": 1423,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai IONIQ5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 428 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IONIQ5, IONIQ5 N).",
+  "liczbaWPolsce": 1428,
+  "aktywne": 1428,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 84
+    "liczba": 87
    },
    {
     "teryt": "04",
@@ -34,11 +34,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 58
+    "liczba": 59
    },
    {
     "teryt": "12",
-    "liczba": 98
+    "liczba": 99
    },
    {
     "teryt": "14",
@@ -85,7 +85,7 @@
   "roczniki": [
    {
     "rok": 2021,
-    "liczba": 131
+    "liczba": 133
    },
    {
     "rok": 2022,
@@ -105,13 +105,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 19
+    "liczba": 22
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 1421
+    "liczba": 1426
    },
    {
     "nazwa": "Inne / brak danych",
@@ -121,13 +121,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1423
+    "liczba": 1428
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1005
+    "liczba": 1008
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -135,7 +135,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 177
+    "liczba": 179
    },
    {
     "nazwa": "Inne / brak danych",
@@ -145,7 +145,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1358
+    "liczba": 1363
    },
    {
     "nazwa": "Hatchback",
@@ -160,9 +160,9 @@
     "liczba": 6
    }
   ],
-  "noweOdPaczki": 1423,
+  "noweOdPaczki": 1428,
   "hybrydy": 1,
-  "elektryczne": 1421,
+  "elektryczne": 1426,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -186,7 +186,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 283
+    "liczba": 288
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -521,9 +521,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 20
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 18
    }
   ],
-  "miejsce": 710,
+  "miejsce": 709,
   "miejsceWMarce": 24,
   "modeliWMarce": 36,
   "sredniRocznik": 2023.6
@@ -532,7 +536,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "hyundai",
  "modelSlug": "ioniq5",

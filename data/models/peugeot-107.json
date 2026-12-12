@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 107 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 227 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 107, 107 1.0 KAT, 107 1.0 I, 107 1,0 KAT, 107 1.0).",
-  "liczbaWPolsce": 13262,
-  "aktywne": 7421,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 107 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 229 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 107, 107 1.0 KAT, 107 1.0 I, 107 1,0 KAT, 107 1.0).",
+  "liczbaWPolsce": 13264,
+  "aktywne": 7423,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -53,7 +53,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 208
+    "liczba": 209
    },
    {
     "teryt": "22",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 1862
+    "liczba": 1863
    },
    {
     "teryt": "32",
@@ -104,7 +104,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 1284
+    "liczba": 1285
    },
    {
     "rok": 2011,
@@ -120,13 +120,13 @@
    },
    {
     "rok": 2014,
-    "liczba": 128
+    "liczba": 129
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 12472
+    "liczba": 12474
    },
    {
     "nazwa": "Diesel",
@@ -144,7 +144,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 12719
+    "liczba": 12721
    },
    {
     "nazwa": "1,4 l",
@@ -158,7 +158,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 6310
+    "liczba": 6312
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -176,14 +176,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 13083
+    "liczba": 13085
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 179
    }
   ],
-  "noweOdPaczki": 4227,
+  "noweOdPaczki": 4229,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -217,7 +217,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 314
+    "liczba": 316
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -552,9 +552,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 20
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 12
    }
   ],
-  "miejsce": 284,
+  "miejsce": 286,
   "miejsceWMarce": 17,
   "modeliWMarce": 45,
   "sredniRocznik": 2008.2
@@ -563,7 +567,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "107",

@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi E-Tron – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 464 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: E-TRON GT, E-TRON SPORTBACK 55, E-TRON, E-TRON 55, E-TRON 50).",
-  "liczbaWPolsce": 1464,
-  "aktywne": 1464,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi E-Tron – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 469 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: E-TRON GT, E-TRON SPORTBACK 55, E-TRON, E-TRON 55, E-TRON 50).",
+  "liczbaWPolsce": 1469,
+  "aktywne": 1469,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -23,7 +23,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 70
+    "liczba": 71
    },
    {
     "teryt": "06",
@@ -31,7 +31,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 30
+    "liczba": 31
    },
    {
     "teryt": "10",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 271
+    "liczba": 273
    },
    {
     "teryt": "16",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 179
+    "liczba": 180
    },
    {
     "teryt": "32",
@@ -94,7 +94,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 223
+    "liczba": 224
    },
    {
     "rok": 2021,
@@ -102,7 +102,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 494
+    "liczba": 496
    },
    {
     "rok": 2023,
@@ -118,13 +118,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 26
+    "liczba": 28
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 1460
+    "liczba": 1465
    },
    {
     "nazwa": "Inne / brak danych",
@@ -134,7 +134,7 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1464
+    "liczba": 1469
    }
   ],
   "pochodzenie": [
@@ -144,11 +144,11 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 484
+    "liczba": 487
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 378
+    "liczba": 380
    },
    {
     "nazwa": "Inne / brak danych",
@@ -158,15 +158,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 857
+    "liczba": 860
    },
    {
     "nazwa": "Kombi",
-    "liczba": 484
+    "liczba": 485
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 68
+    "liczba": 69
    },
    {
     "nazwa": "Coupe",
@@ -181,9 +181,9 @@
     "liczba": 21
    }
   ],
-  "noweOdPaczki": 1464,
+  "noweOdPaczki": 1469,
   "hybrydy": 2,
-  "elektryczne": 1460,
+  "elektryczne": 1465,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -215,7 +215,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 206
+    "liczba": 211
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -550,18 +550,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 21
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 23
    }
   ],
-  "miejsce": 705,
+  "miejsce": 702,
   "miejsceWMarce": 30,
   "modeliWMarce": 54,
-  "sredniRocznik": 2021.2
+  "sredniRocznik": 2021.3
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "e-tron",
@@ -578,14 +582,14 @@
    "adres": "/marki/byd/dolphin/"
   },
   {
-   "slug": "renault-zoe",
-   "nazwa": "Renault Zoe",
-   "adres": "/marki/renault/zoe/"
-  },
-  {
    "slug": "mazda-mx-30",
    "nazwa": "Mazda MX-30",
    "adres": "/marki/mazda/mx-30/"
+  },
+  {
+   "slug": "renault-zoe",
+   "nazwa": "Renault Zoe",
+   "adres": "/marki/renault/zoe/"
   },
   {
    "slug": "leapmotor-b10",

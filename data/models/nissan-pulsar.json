@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Pulsar – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 352 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PULSAR, NISSAN PULSAR, PULSAR 1.2).",
-  "liczbaWPolsce": 4420,
-  "aktywne": 3136,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Pulsar – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 364 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PULSAR, NISSAN PULSAR, PULSAR 1.2).",
+  "liczbaWPolsce": 4432,
+  "aktywne": 3148,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 323
+    "liczba": 324
    },
    {
     "teryt": "04",
-    "liczba": 223
+    "liczba": 224
    },
    {
     "teryt": "06",
@@ -42,11 +42,11 @@
    },
    {
     "teryt": "14",
-    "liczba": 701
+    "liczba": 702
    },
    {
     "teryt": "16",
-    "liczba": 77
+    "liczba": 78
    },
    {
     "teryt": "18",
@@ -54,7 +54,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 115
+    "liczba": 117
    },
    {
     "teryt": "22",
@@ -74,11 +74,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 494
+    "liczba": 499
    },
    {
     "teryt": "32",
-    "liczba": 237
+    "liczba": 238
    }
   ],
   "bezWojewodztwa": 6,
@@ -193,29 +193,29 @@
    },
    {
     "rok": 2014,
-    "liczba": 1049
+    "liczba": 1050
    },
    {
     "rok": 2015,
-    "liczba": 1772
+    "liczba": 1777
    },
    {
     "rok": 2016,
-    "liczba": 897
+    "liczba": 898
    },
    {
     "rok": 2017,
-    "liczba": 412
+    "liczba": 415
    },
    {
     "rok": 2018,
-    "liczba": 168
+    "liczba": 170
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3412
+    "liczba": 3424
    },
    {
     "nazwa": "Diesel",
@@ -229,7 +229,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 3236
+    "liczba": 3248
    },
    {
     "nazwa": "1,5 l",
@@ -247,7 +247,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1997
+    "liczba": 2009
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -265,18 +265,18 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 3223
+    "liczba": 3232
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1082
+    "liczba": 1085
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 115
    }
   ],
-  "noweOdPaczki": 2352,
+  "noweOdPaczki": 2364,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -310,7 +310,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 404
+    "liczba": 416
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -645,9 +645,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 36
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 34
    }
   ],
-  "miejsce": 471,
+  "miejsce": 472,
   "miejsceWMarce": 13,
   "modeliWMarce": 47,
   "sredniRocznik": 2014.8
@@ -656,7 +660,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "nissan",
  "modelSlug": "pulsar",

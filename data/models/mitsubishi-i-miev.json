@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mitsubishi I-Miev – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 213 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I-MIEV).",
-  "liczbaWPolsce": 213,
-  "aktywne": 213,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mitsubishi I-Miev – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 214 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I-MIEV).",
+  "liczbaWPolsce": 214,
+  "aktywne": 214,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 20
+    "liczba": 21
    },
    {
     "teryt": "08",
@@ -105,7 +105,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 11
+    "liczba": 12
    },
    {
     "rok": 2016,
@@ -127,19 +127,19 @@
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 213
+    "liczba": 214
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 213
+    "liczba": 214
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 114
+    "liczba": 115
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -153,7 +153,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 157
+    "liczba": 158
    },
    {
     "nazwa": "Kombi",
@@ -168,9 +168,9 @@
     "liczba": 4
    }
   ],
-  "noweOdPaczki": 213,
+  "noweOdPaczki": 214,
   "hybrydy": 0,
-  "elektryczne": 213,
+  "elektryczne": 214,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -202,7 +202,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 13
+    "liczba": 14
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -537,9 +537,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 4
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
-  "miejsce": 1259,
+  "miejsce": 1257,
   "miejsceWMarce": 21,
   "modeliWMarce": 21,
   "sredniRocznik": 2012.5
@@ -548,7 +552,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mitsubishi",
  "modelSlug": "i-miev",

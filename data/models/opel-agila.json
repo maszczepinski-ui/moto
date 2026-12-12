@@ -12,22 +12,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Agila – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 817 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: AGILA, AGILA 1.2 KAT, AGILA 1.0 KAT, AGILA 1.2, AGILA 1.0).",
-  "liczbaWPolsce": 17234,
-  "aktywne": 9289,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Opel Agila – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 825 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: AGILA, AGILA 1.2 KAT, AGILA 1.0 KAT, AGILA 1.2, AGILA 1.0).",
+  "liczbaWPolsce": 17242,
+  "aktywne": 9297,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1053
+    "liczba": 1054
    },
    {
     "teryt": "04",
-    "liczba": 962
+    "liczba": 964
    },
    {
     "teryt": "06",
-    "liczba": 941
+    "liczba": 942
    },
    {
     "teryt": "08",
@@ -35,7 +35,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 1505
+    "liczba": 1506
    },
    {
     "teryt": "12",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 2168
+    "liczba": 2169
    },
    {
     "teryt": "16",
@@ -51,7 +51,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 1376
+    "liczba": 1377
    },
    {
     "teryt": "20",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 2113
+    "liczba": 2114
    },
    {
     "teryt": "26",
@@ -94,11 +94,11 @@
    },
    {
     "rok": 2002,
-    "liczba": 2383
+    "liczba": 2384
    },
    {
     "rok": 2003,
-    "liczba": 2028
+    "liczba": 2029
    },
    {
     "rok": 2004,
@@ -122,7 +122,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 1789
+    "liczba": 1792
    },
    {
     "rok": 2010,
@@ -130,7 +130,7 @@
    },
    {
     "rok": 2011,
-    "liczba": 381
+    "liczba": 383
    },
    {
     "rok": 2012,
@@ -142,17 +142,17 @@
    },
    {
     "rok": 2014,
-    "liczba": 124
+    "liczba": 125
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 15022
+    "liczba": 15029
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 1315
+    "liczba": 1316
    },
    {
     "nazwa": "Diesel",
@@ -166,11 +166,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 10932
+    "liczba": 10936
    },
    {
     "nazwa": "1,0 l",
-    "liczba": 6264
+    "liczba": 6268
    },
    {
     "nazwa": "Inne / brak danych",
@@ -180,7 +180,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 9353
+    "liczba": 9361
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -198,11 +198,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 9744
+    "liczba": 9747
    },
    {
     "nazwa": "Kombi",
-    "liczba": 3277
+    "liczba": 3282
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -221,7 +221,7 @@
     "liczba": 593
    }
   ],
-  "noweOdPaczki": 4817,
+  "noweOdPaczki": 4825,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -255,7 +255,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 367
+    "liczba": 375
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -590,9 +590,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 33
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 31
    }
   ],
-  "miejsce": 241,
+  "miejsce": 242,
   "miejsceWMarce": 13,
   "modeliWMarce": 33,
   "sredniRocznik": 2004.8
@@ -601,7 +605,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "opel",
  "modelSlug": "agila",

@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Celica – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 999 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CELICA, CELICA 1.6 KAT, CELICA 2.0 KAT, CELICA 1.8, CELICA 1.6).",
-  "liczbaWPolsce": 6253,
-  "aktywne": 2083,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Celica – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 001 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CELICA, CELICA 1.6 KAT, CELICA 2.0 KAT, CELICA 1.8, CELICA 1.6).",
+  "liczbaWPolsce": 6255,
+  "aktywne": 2085,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 352
+    "liczba": 353
    },
    {
     "teryt": "08",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 667
+    "liczba": 668
    },
    {
     "teryt": "26",
@@ -146,7 +146,7 @@
    },
    {
     "rok": 1991,
-    "liczba": 509
+    "liczba": 510
    },
    {
     "rok": 1992,
@@ -186,7 +186,7 @@
    },
    {
     "rok": 2001,
-    "liczba": 381
+    "liczba": 382
    },
    {
     "rok": 2002,
@@ -208,7 +208,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 4299
+    "liczba": 4301
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -226,11 +226,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,8 l",
-    "liczba": 2934
+    "liczba": 2935
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 1784
+    "liczba": 1785
    },
    {
     "nazwa": "1,6 l",
@@ -252,7 +252,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2352
+    "liczba": 2354
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -266,7 +266,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 3746
+    "liczba": 3748
    },
    {
     "nazwa": "Hatchback",
@@ -285,7 +285,7 @@
     "liczba": 888
    }
   ],
-  "noweOdPaczki": 999,
+  "noweOdPaczki": 1001,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -319,7 +319,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 74
+    "liczba": 76
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -654,6 +654,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 14
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 8
    }
   ],
   "miejsce": 403,
@@ -665,7 +669,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "toyota",
  "modelSlug": "celica",

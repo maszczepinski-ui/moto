@@ -13,30 +13,30 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen New Beetle – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 434 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: NEW BEETLE, NEW BEETLE CABRIOLET, NEW BEETLE 1.9 TDI, NEW BEETLE 2.0, NEW BEETLE 2.0 KAT).",
-  "liczbaWPolsce": 11964,
-  "aktywne": 7784,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen New Beetle – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 442 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: NEW BEETLE, NEW BEETLE CABRIOLET, NEW BEETLE 1.9 TDI, NEW BEETLE 2.0, NEW BEETLE 2.0 KAT).",
+  "liczbaWPolsce": 11972,
+  "aktywne": 7792,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1006
+    "liczba": 1007
    },
    {
     "teryt": "04",
-    "liczba": 750
+    "liczba": 751
    },
    {
     "teryt": "06",
-    "liczba": 527
+    "liczba": 528
    },
    {
     "teryt": "08",
-    "liczba": 431
+    "liczba": 432
    },
    {
     "teryt": "10",
-    "liczba": 723
+    "liczba": 725
    },
    {
     "teryt": "12",
@@ -48,7 +48,7 @@
    },
    {
     "teryt": "16",
-    "liczba": 389
+    "liczba": 390
    },
    {
     "teryt": "18",
@@ -64,7 +64,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 1335
+    "liczba": 1336
    },
    {
     "teryt": "26",
@@ -91,7 +91,7 @@
    },
    {
     "rok": 1999,
-    "liczba": 3165
+    "liczba": 3166
    },
    {
     "rok": 2000,
@@ -107,23 +107,23 @@
    },
    {
     "rok": 2003,
-    "liczba": 1076
+    "liczba": 1077
    },
    {
     "rok": 2004,
-    "liczba": 787
+    "liczba": 789
    },
    {
     "rok": 2005,
-    "liczba": 491
+    "liczba": 492
    },
    {
     "rok": 2006,
-    "liczba": 446
+    "liczba": 447
    },
    {
     "rok": 2007,
-    "liczba": 374
+    "liczba": 376
    },
    {
     "rok": 2008,
@@ -157,11 +157,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 5985
+    "liczba": 5992
    },
    {
     "nazwa": "Diesel",
-    "liczba": 4166
+    "liczba": 4167
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -175,23 +175,23 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 4255
+    "liczba": 4256
    },
    {
     "nazwa": "1,9 l",
-    "liczba": 4135
+    "liczba": 4136
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 2126
+    "liczba": 2129
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 739
+    "liczba": 741
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 547
+    "liczba": 548
    },
    {
     "nazwa": "Inne / brak danych",
@@ -201,7 +201,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 6878
+    "liczba": 6886
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -215,11 +215,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 8612
+    "liczba": 8617
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 1395
+    "liczba": 1398
    },
    {
     "nazwa": "Coupe",
@@ -234,7 +234,7 @@
     "liczba": 332
    }
   ],
-  "noweOdPaczki": 4434,
+  "noweOdPaczki": 4442,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -268,7 +268,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 324
+    "liczba": 332
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -603,6 +603,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 30
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 16
    }
   ],
   "miejsce": 304,
@@ -614,7 +618,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "new-beetle",

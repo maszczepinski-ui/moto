@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 224 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 5, R 5, R 5 1.1, R 5 1.4, 5 E-TECH ELECTRIC).",
-  "liczbaWPolsce": 9335,
-  "aktywne": 1289,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 234 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 5, R 5, R 5 1.1, R 5 1.4, 5 E-TECH ELECTRIC).",
+  "liczbaWPolsce": 9345,
+  "aktywne": 1299,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 426
+    "liczba": 428
    },
    {
     "teryt": "08",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 697
+    "liczba": 698
    },
    {
     "teryt": "14",
-    "liczba": 1699
+    "liczba": 1702
    },
    {
     "teryt": "16",
@@ -58,11 +58,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 576
+    "liczba": 577
    },
    {
     "teryt": "24",
-    "liczba": 792
+    "liczba": 793
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 1024
+    "liczba": 1026
    },
    {
     "teryt": "32",
@@ -129,7 +129,7 @@
    },
    {
     "rok": 1984,
-    "liczba": 309
+    "liczba": 310
    },
    {
     "rok": 1985,
@@ -293,21 +293,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 866
+    "liczba": 870
    },
    {
     "rok": 2026,
-    "liczba": 238
+    "liczba": 243
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3079
+    "liczba": 3080
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 1114
+    "liczba": 1123
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -333,7 +333,7 @@
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 1964
+    "liczba": 1965
    },
    {
     "nazwa": "1,3 l",
@@ -361,7 +361,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1359
+    "liczba": 1368
    }
   ],
   "pochodzenie": [
@@ -371,11 +371,11 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2111
+    "liczba": 2116
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 746
+    "liczba": 751
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -389,7 +389,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 3708
+    "liczba": 3718
    },
    {
     "nazwa": "Sedan",
@@ -400,9 +400,9 @@
     "liczba": 4790
    }
   ],
-  "noweOdPaczki": 1224,
+  "noweOdPaczki": 1234,
   "hybrydy": 0,
-  "elektryczne": 1113,
+  "elektryczne": 1122,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -434,7 +434,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 391
+    "liczba": 401
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -769,6 +769,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 41
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 19
    }
   ],
   "miejsce": 338,
@@ -780,7 +784,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "renault",
  "modelSlug": "5",

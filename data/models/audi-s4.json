@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi S4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 416 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S4, S4 AVANT, S4 AVANT QUATTRO, S4 QUATRO, S4 LIMOUSINE).",
-  "liczbaWPolsce": 2143,
-  "aktywne": 1781,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi S4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 424 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S4, S4 AVANT, S4 AVANT QUATTRO, S4 QUATRO, S4 LIMOUSINE).",
+  "liczbaWPolsce": 2151,
+  "aktywne": 1789,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -23,7 +23,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 68
+    "liczba": 69
    },
    {
     "teryt": "06",
@@ -35,7 +35,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 114
+    "liczba": 115
    },
    {
     "teryt": "12",
@@ -43,11 +43,11 @@
    },
    {
     "teryt": "14",
-    "liczba": 374
+    "liczba": 375
    },
    {
     "teryt": "16",
-    "liczba": 39
+    "liczba": 40
    },
    {
     "teryt": "18",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 201
+    "liczba": 202
    },
    {
     "teryt": "26",
@@ -75,11 +75,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 167
+    "liczba": 169
    },
    {
     "teryt": "32",
-    "liczba": 75
+    "liczba": 76
    }
   ],
   "bezWojewodztwa": 15,
@@ -118,7 +118,7 @@
    },
    {
     "rok": 1999,
-    "liczba": 135
+    "liczba": 136
    },
    {
     "rok": 2000,
@@ -138,7 +138,7 @@
    },
    {
     "rok": 2004,
-    "liczba": 150
+    "liczba": 151
    },
    {
     "rok": 2005,
@@ -158,7 +158,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 101
+    "liczba": 102
    },
    {
     "rok": 2010,
@@ -174,11 +174,11 @@
    },
    {
     "rok": 2013,
-    "liczba": 155
+    "liczba": 156
    },
    {
     "rok": 2014,
-    "liczba": 91
+    "liczba": 93
    },
    {
     "rok": 2015,
@@ -194,7 +194,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 146
+    "liczba": 148
    },
    {
     "rok": 2019,
@@ -224,7 +224,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1756
+    "liczba": 1763
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -232,7 +232,7 @@
    },
    {
     "nazwa": "Diesel",
-    "liczba": 81
+    "liczba": 82
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
@@ -246,15 +246,15 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 1158
+    "liczba": 1164
    },
    {
     "nazwa": "4,2 l",
-    "liczba": 510
+    "liczba": 511
    },
    {
     "nazwa": "2,7 l",
-    "liczba": 328
+    "liczba": 329
    },
    {
     "nazwa": "2,2 l",
@@ -272,7 +272,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1206
+    "liczba": 1214
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -290,11 +290,11 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 1031
+    "liczba": 1034
    },
    {
     "nazwa": "Kombi",
-    "liczba": 935
+    "liczba": 937
    },
    {
     "nazwa": "Kabriolet",
@@ -302,18 +302,18 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 37
+    "liczba": 38
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 22
+    "liczba": 24
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 49
    }
   ],
-  "noweOdPaczki": 1416,
+  "noweOdPaczki": 1424,
   "hybrydy": 74,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -347,7 +347,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 172
+    "liczba": 180
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -682,6 +682,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 16
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 18
    }
   ],
   "miejsce": 605,
@@ -693,7 +697,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "s4",

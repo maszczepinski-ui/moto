@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Citroen C8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 279 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C8, C8 2.0 HDI, C8 2.2 HDI, C8 2.0I 16V, C8 HDI).",
-  "liczbaWPolsce": 5889,
-  "aktywne": 3948,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Citroen C8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 282 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C8, C8 2.0 HDI, C8 2.2 HDI, C8 2.0I 16V, C8 HDI).",
+  "liczbaWPolsce": 5892,
+  "aktywne": 3951,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 372
+    "liczba": 373
    },
    {
     "teryt": "12",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 558
+    "liczba": 559
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 663
+    "liczba": 664
    },
    {
     "teryt": "32",
@@ -109,7 +109,7 @@
    },
    {
     "rok": 2008,
-    "liczba": 548
+    "liczba": 549
    },
    {
     "rok": 2009,
@@ -117,7 +117,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 286
+    "liczba": 287
    },
    {
     "rok": 2011,
@@ -133,13 +133,13 @@
    },
    {
     "rok": 2014,
-    "liczba": 52
+    "liczba": 53
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 3754
+    "liczba": 3756
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -147,7 +147,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 731
+    "liczba": 732
    },
    {
     "nazwa": "Inne / brak danych",
@@ -157,11 +157,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 4715
+    "liczba": 4717
    },
    {
     "nazwa": "2,2 l",
-    "liczba": 1083
+    "liczba": 1084
    },
    {
     "nazwa": "2,9 l",
@@ -175,7 +175,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3758
+    "liczba": 3761
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -197,7 +197,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 2005
+    "liczba": 2008
    },
    {
     "nazwa": "Kombi",
@@ -212,7 +212,7 @@
     "liczba": 152
    }
   ],
-  "noweOdPaczki": 2279,
+  "noweOdPaczki": 2282,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -246,7 +246,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 156
+    "liczba": 159
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -581,6 +581,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 12
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 13
    }
   ],
   "miejsce": 411,
@@ -592,7 +596,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "citroen",
  "modelSlug": "c8",

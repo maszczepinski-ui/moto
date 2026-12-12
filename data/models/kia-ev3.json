@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia EV3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 261 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EV3).",
-  "liczbaWPolsce": 1261,
-  "aktywne": 1261,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia EV3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 264 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EV3).",
+  "liczbaWPolsce": 1264,
+  "aktywne": 1264,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 62
+    "liczba": 63
    },
    {
     "teryt": "04",
@@ -37,7 +37,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 101
+    "liczba": 102
    },
    {
     "teryt": "14",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 113
+    "liczba": 114
    },
    {
     "teryt": "26",
@@ -88,7 +88,7 @@
    },
    {
     "rok": 2025,
-    "liczba": 653
+    "liczba": 656
    },
    {
     "rok": 2026,
@@ -98,19 +98,19 @@
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 1261
+    "liczba": 1264
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1261
+    "liczba": 1264
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1188
+    "liczba": 1191
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -128,12 +128,12 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1261
+    "liczba": 1264
    }
   ],
-  "noweOdPaczki": 1261,
+  "noweOdPaczki": 1264,
   "hybrydy": 0,
-  "elektryczne": 1261,
+  "elektryczne": 1264,
   "pierwszeRejestracje": [
    {
     "rok": 2024,
@@ -145,7 +145,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 289
+    "liczba": 292
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -480,9 +480,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 58
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 38
    }
   ],
-  "miejsce": 739,
+  "miejsce": 740,
   "miejsceWMarce": 22,
   "modeliWMarce": 33,
   "sredniRocznik": 2024.6
@@ -491,7 +495,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "ev3",

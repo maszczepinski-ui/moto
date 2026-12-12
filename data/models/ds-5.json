@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 579 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS 5).",
-  "liczbaWPolsce": 693,
-  "aktywne": 675,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 582 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS 5).",
+  "liczbaWPolsce": 696,
+  "aktywne": 678,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -30,7 +30,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 17
+    "liczba": 18
    },
    {
     "teryt": "10",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 83
+    "liczba": 84
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 87
+    "liczba": 88
    },
    {
     "teryt": "32",
@@ -93,7 +93,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 275
+    "liczba": 278
    },
    {
     "rok": 2017,
@@ -107,7 +107,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 615
+    "liczba": 618
    },
    {
     "nazwa": "Benzyna",
@@ -121,7 +121,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 550
+    "liczba": 553
    },
    {
     "nazwa": "1,6 l",
@@ -135,7 +135,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 377
+    "liczba": 380
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -153,7 +153,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 449
+    "liczba": 451
    },
    {
     "nazwa": "Hatchback",
@@ -161,14 +161,14 @@
    },
    {
     "nazwa": "Kombi",
-    "liczba": 18
+    "liczba": 19
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 4
    }
   ],
-  "noweOdPaczki": 579,
+  "noweOdPaczki": 582,
   "hybrydy": 32,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -202,7 +202,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 96
+    "liczba": 99
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -537,9 +537,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 12
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 9
    }
   ],
-  "miejsce": 882,
+  "miejsce": 884,
   "miejsceWMarce": 6,
   "modeliWMarce": 7,
   "sredniRocznik": 2016.0
@@ -548,7 +552,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ds",
  "modelSlug": "5",

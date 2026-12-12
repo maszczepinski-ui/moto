@@ -10,74 +10,74 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Kamiq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 43 395 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: KAMIQ).",
-  "liczbaWPolsce": 43635,
-  "aktywne": 43635,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Kamiq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 43 665 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: KAMIQ).",
+  "liczbaWPolsce": 43905,
+  "aktywne": 43905,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 4116
+    "liczba": 4142
    },
    {
     "teryt": "04",
-    "liczba": 2143
+    "liczba": 2159
    },
    {
     "teryt": "06",
-    "liczba": 1241
+    "liczba": 1243
    },
    {
     "teryt": "08",
-    "liczba": 1080
+    "liczba": 1090
    },
    {
     "teryt": "10",
-    "liczba": 2760
+    "liczba": 2777
    },
    {
     "teryt": "12",
-    "liczba": 3384
+    "liczba": 3402
    },
    {
     "teryt": "14",
-    "liczba": 8321
+    "liczba": 8365
    },
    {
     "teryt": "16",
-    "liczba": 1334
+    "liczba": 1339
    },
    {
     "teryt": "18",
-    "liczba": 1476
+    "liczba": 1496
    },
    {
     "teryt": "20",
-    "liczba": 583
+    "liczba": 585
    },
    {
     "teryt": "22",
-    "liczba": 3989
+    "liczba": 4013
    },
    {
     "teryt": "24",
-    "liczba": 5686
+    "liczba": 5723
    },
    {
     "teryt": "26",
-    "liczba": 719
+    "liczba": 729
    },
    {
     "teryt": "28",
-    "liczba": 1093
+    "liczba": 1099
    },
    {
     "teryt": "30",
-    "liczba": 4323
+    "liczba": 4349
    },
    {
     "teryt": "32",
-    "liczba": 1387
+    "liczba": 1394
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,51 +88,51 @@
    },
    {
     "rok": 2020,
-    "liczba": 4174
+    "liczba": 4179
    },
    {
     "rok": 2021,
-    "liczba": 3996
+    "liczba": 3997
    },
    {
     "rok": 2022,
-    "liczba": 5680
+    "liczba": 5683
    },
    {
     "rok": 2023,
-    "liczba": 6136
+    "liczba": 6139
    },
    {
     "rok": 2024,
-    "liczba": 8165
+    "liczba": 8168
    },
    {
     "rok": 2025,
-    "liczba": 7628
+    "liczba": 7629
    },
    {
     "rok": 2026,
-    "liczba": 5985
+    "liczba": 6239
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 43281
+    "liczba": 43550
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 354
+    "liczba": 355
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 22334
+    "liczba": 22440
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 21190
+    "liczba": 21354
    },
    {
     "nazwa": "Inne / brak danych",
@@ -142,7 +142,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 34796
+    "liczba": 35050
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -150,24 +150,24 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 842
+    "liczba": 857
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 106
+    "liczba": 107
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 43457
+    "liczba": 43724
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 178
+    "liczba": 181
    }
   ],
-  "noweOdPaczki": 43395,
+  "noweOdPaczki": 43665,
   "hybrydy": 7,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -201,7 +201,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 7345
+    "liczba": 7615
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -536,6 +536,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 846
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 753
    }
   ],
   "miejsce": 120,
@@ -547,7 +551,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "skoda",
  "modelSlug": "kamiq",

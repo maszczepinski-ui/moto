@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Brz – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 589 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BRZ).",
-  "liczbaWPolsce": 721,
-  "aktywne": 681,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Brz – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 593 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BRZ).",
+  "liczbaWPolsce": 725,
+  "aktywne": 685,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,7 +22,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 30
+    "liczba": 31
    },
    {
     "teryt": "06",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 152
+    "liczba": 153
    },
    {
     "teryt": "16",
@@ -66,7 +66,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 29
+    "liczba": 30
    },
    {
     "teryt": "28",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 60
+    "liczba": 61
    },
    {
     "teryt": "32",
@@ -89,15 +89,15 @@
    },
    {
     "rok": 2013,
-    "liczba": 125
+    "liczba": 126
    },
    {
     "rok": 2014,
-    "liczba": 52
+    "liczba": 53
    },
    {
     "rok": 2015,
-    "liczba": 64
+    "liczba": 65
    },
    {
     "rok": 2016,
@@ -129,7 +129,7 @@
    },
    {
     "rok": 2023,
-    "liczba": 122
+    "liczba": 123
    },
    {
     "rok": 2024,
@@ -143,7 +143,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 719
+    "liczba": 723
    },
    {
     "nazwa": "Inne / brak danych",
@@ -153,21 +153,21 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 566
+    "liczba": 568
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 151
+    "liczba": 152
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 4
+    "liczba": 5
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 369
+    "liczba": 373
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -189,7 +189,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 666
+    "liczba": 670
    },
    {
     "nazwa": "Hatchback",
@@ -208,7 +208,7 @@
     "liczba": 8
    }
   ],
-  "noweOdPaczki": 589,
+  "noweOdPaczki": 593,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -242,7 +242,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 113
+    "liczba": 117
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -577,9 +577,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 17
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 7
    }
   ],
-  "miejsce": 871,
+  "miejsce": 870,
   "miejsceWMarce": 9,
   "modeliWMarce": 13,
   "sredniRocznik": 2017.3
@@ -588,7 +592,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "subaru",
  "modelSlug": "brz",

@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Citroen Jumper – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 583 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JUMPER, JUMPER 2.2 HDI, JUMPER 2.0 HDI).",
-  "liczbaWPolsce": 1656,
-  "aktywne": 978,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Citroen Jumper – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 585 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JUMPER, JUMPER 2.2 HDI, JUMPER 2.0 HDI).",
+  "liczbaWPolsce": 1658,
+  "aktywne": 980,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -38,7 +38,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 130
+    "liczba": 131
    },
    {
     "teryt": "14",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 208
+    "liczba": 209
    },
    {
     "teryt": "32",
@@ -141,7 +141,7 @@
    },
    {
     "rok": 2008,
-    "liczba": 120
+    "liczba": 121
    },
    {
     "rok": 2009,
@@ -181,7 +181,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 41
+    "liczba": 42
    },
    {
     "rok": 2019,
@@ -203,7 +203,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 1602
+    "liczba": 1604
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -221,11 +221,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,2 l",
-    "liczba": 728
+    "liczba": 729
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 349
+    "liczba": 350
    },
    {
     "nazwa": "2,8 l",
@@ -251,7 +251,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 876
+    "liczba": 878
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -273,7 +273,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 573
+    "liczba": 574
    },
    {
     "nazwa": "Kombi",
@@ -285,10 +285,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 121
+    "liczba": 122
    }
   ],
-  "noweOdPaczki": 583,
+  "noweOdPaczki": 585,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -322,7 +322,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 79
+    "liczba": 81
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -657,6 +657,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 11
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 6
    }
   ],
   "miejsce": 675,
@@ -668,7 +672,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "citroen",
  "modelSlug": "jumper",
@@ -680,14 +684,14 @@
    "adres": "/marki/peugeot/boxer/"
   },
   {
-   "slug": "ford-transit",
-   "nazwa": "Ford Transit",
-   "adres": "/marki/ford/transit/"
-  },
-  {
    "slug": "opel-movano",
    "nazwa": "Opel Movano",
    "adres": "/marki/opel/movano/"
+  },
+  {
+   "slug": "ford-transit",
+   "nazwa": "Ford Transit",
+   "adres": "/marki/ford/transit/"
   },
   {
    "slug": "mercedes-benz-vito",

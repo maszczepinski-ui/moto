@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 187 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS 4, DS 4 CROSSBACK).",
-  "liczbaWPolsce": 1373,
-  "aktywne": 1324,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 192 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS 4, DS 4 CROSSBACK).",
+  "liczbaWPolsce": 1378,
+  "aktywne": 1329,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 79
+    "liczba": 81
    },
    {
     "teryt": "12",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 91
+    "liczba": 92
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 149
+    "liczba": 150
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 205
+    "liczba": 206
    },
    {
     "teryt": "32",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 417
+    "liczba": 418
    },
    {
     "rok": 2017,
@@ -113,11 +113,11 @@
    },
    {
     "rok": 2022,
-    "liczba": 450
+    "liczba": 453
    },
    {
     "rok": 2023,
-    "liczba": 57
+    "liczba": 58
    },
    {
     "rok": 2024,
@@ -131,11 +131,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 657
+    "liczba": 659
    },
    {
     "nazwa": "Diesel",
-    "liczba": 581
+    "liczba": 584
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
@@ -149,7 +149,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 804
+    "liczba": 807
    },
    {
     "nazwa": "1,2 l",
@@ -157,7 +157,7 @@
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 117
+    "liczba": 119
    },
    {
     "nazwa": "2,0 l",
@@ -171,7 +171,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 619
+    "liczba": 624
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -193,18 +193,18 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 853
+    "liczba": 857
    },
    {
     "nazwa": "Kombi",
-    "liczba": 497
+    "liczba": 498
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 23
    }
   ],
-  "noweOdPaczki": 1187,
+  "noweOdPaczki": 1192,
   "hybrydy": 132,
   "elektryczne": 2,
   "pierwszeRejestracje": [
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 220
+    "liczba": 225
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -573,9 +573,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 17
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 15
    }
   ],
-  "miejsce": 719,
+  "miejsce": 718,
   "miejsceWMarce": 2,
   "modeliWMarce": 7,
   "sredniRocznik": 2018.7
@@ -584,7 +588,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ds",
  "modelSlug": "4",

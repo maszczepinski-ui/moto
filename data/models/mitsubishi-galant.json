@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mitsubishi Galant – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 277 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GALANT, GALANT 2.0, GALANT 2.0 KAT, GALANT 1.8, GALANT 1.8D TURBO).",
-  "liczbaWPolsce": 11231,
-  "aktywne": 1272,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mitsubishi Galant – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 280 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GALANT, GALANT 2.0, GALANT 2.0 KAT, GALANT 1.8, GALANT 1.8D TURBO).",
+  "liczbaWPolsce": 11234,
+  "aktywne": 1275,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -23,7 +23,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 539
+    "liczba": 540
    },
    {
     "teryt": "06",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 1777
+    "liczba": 1778
    },
    {
     "teryt": "16",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 893
+    "liczba": 894
    },
    {
     "teryt": "32",
@@ -134,7 +134,7 @@
    },
    {
     "rok": 1990,
-    "liczba": 582
+    "liczba": 583
    },
    {
     "rok": 1991,
@@ -166,7 +166,7 @@
    },
    {
     "rok": 1998,
-    "liczba": 799
+    "liczba": 800
    },
    {
     "rok": 1999,
@@ -182,7 +182,7 @@
    },
    {
     "rok": 2002,
-    "liczba": 347
+    "liczba": 348
    },
    {
     "rok": 2003,
@@ -196,11 +196,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3678
+    "liczba": 3680
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 3285
+    "liczba": 3286
    },
    {
     "nazwa": "Diesel",
@@ -218,7 +218,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 4623
+    "liczba": 4624
    },
    {
     "nazwa": "1,8 l",
@@ -226,7 +226,7 @@
    },
    {
     "nazwa": "2,5 l",
-    "liczba": 1808
+    "liczba": 1810
    },
    {
     "nazwa": "2,4 l",
@@ -256,7 +256,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3323
+    "liczba": 3326
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -274,18 +274,18 @@
    },
    {
     "nazwa": "Kombi",
-    "liczba": 1631
+    "liczba": 1633
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1224
+    "liczba": 1225
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 3224
    }
   ],
-  "noweOdPaczki": 277,
+  "noweOdPaczki": 280,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -319,7 +319,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 12
+    "liczba": 15
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -654,9 +654,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 2
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 2
    }
   ],
-  "miejsce": 313,
+  "miejsce": 314,
   "miejsceWMarce": 8,
   "modeliWMarce": 21,
   "sredniRocznik": 1993.7
@@ -665,7 +669,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mitsubishi",
  "modelSlug": "galant",

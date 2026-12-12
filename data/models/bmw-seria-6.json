@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Seria 6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 211 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 650I, 640D XDRIVE, 630I, 635 CSI, 645CI).",
-  "liczbaWPolsce": 4225,
-  "aktywne": 3726,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Seria 6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 216 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 650I, 640D XDRIVE, 630I, 635 CSI, 645CI).",
+  "liczbaWPolsce": 4230,
+  "aktywne": 3731,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 858
+    "liczba": 860
    },
    {
     "teryt": "16",
@@ -76,11 +76,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 447
+    "liczba": 448
    },
    {
     "teryt": "32",
-    "liczba": 196
+    "liczba": 198
    }
   ],
   "bezWojewodztwa": 23,
@@ -127,11 +127,11 @@
    },
    {
     "rok": 1987,
-    "liczba": 89
+    "liczba": 90
    },
    {
     "rok": 1988,
-    "liczba": 73
+    "liczba": 74
    },
    {
     "rok": 1989,
@@ -207,7 +207,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 238
+    "liczba": 239
    },
    {
     "rok": 2008,
@@ -219,7 +219,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 85
+    "liczba": 86
    },
    {
     "rok": 2011,
@@ -235,7 +235,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 251
+    "liczba": 252
    },
    {
     "rok": 2015,
@@ -277,7 +277,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2762
+    "liczba": 2767
    },
    {
     "nazwa": "Diesel",
@@ -303,7 +303,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 1757
+    "liczba": 1759
    },
    {
     "nazwa": "4,4 l",
@@ -311,7 +311,7 @@
    },
    {
     "nazwa": "4,8 l",
-    "liczba": 543
+    "liczba": 544
    },
    {
     "nazwa": "2,0 l",
@@ -319,7 +319,7 @@
    },
    {
     "nazwa": "3,4 l",
-    "liczba": 371
+    "liczba": 373
    },
    {
     "nazwa": "3,5 l",
@@ -337,7 +337,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2161
+    "liczba": 2166
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -355,11 +355,11 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 1915
+    "liczba": 1918
    },
    {
     "nazwa": "Sedan",
-    "liczba": 1358
+    "liczba": 1359
    },
    {
     "nazwa": "Kabriolet",
@@ -371,10 +371,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 117
+    "liczba": 118
    }
   ],
-  "noweOdPaczki": 3211,
+  "noweOdPaczki": 3216,
   "hybrydy": 227,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -408,7 +408,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 361
+    "liczba": 366
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -743,6 +743,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 32
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 27
    }
   ],
   "miejsce": 478,
@@ -754,7 +758,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "seria-6",

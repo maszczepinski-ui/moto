@@ -13,14 +13,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jeep Patriot – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 104 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PATRIOT, PATRIOT 2.4, PATRIOT LIMITED CRD, PATRIOT SPORT, PATRIOT SPORT 4WD).",
-  "liczbaWPolsce": 1782,
-  "aktywne": 1475,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jeep Patriot – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 108 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PATRIOT, PATRIOT 2.4, PATRIOT LIMITED CRD, PATRIOT SPORT, PATRIOT SPORT 4WD).",
+  "liczbaWPolsce": 1786,
+  "aktywne": 1479,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 148
+    "liczba": 149
    },
    {
     "teryt": "04",
@@ -40,7 +40,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 168
+    "liczba": 170
    },
    {
     "teryt": "14",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 113
+    "liczba": 114
    },
    {
     "teryt": "20",
@@ -87,7 +87,7 @@
   "roczniki": [
    {
     "rok": 2007,
-    "liczba": 384
+    "liczba": 385
    },
    {
     "rok": 2008,
@@ -99,7 +99,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 178
+    "liczba": 180
    },
    {
     "rok": 2011,
@@ -123,7 +123,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 95
+    "liczba": 96
    },
    {
     "rok": 2017,
@@ -133,7 +133,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 918
+    "liczba": 920
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -141,7 +141,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 402
+    "liczba": 404
    },
    {
     "nazwa": "Inne / brak danych",
@@ -151,15 +151,15 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 904
+    "liczba": 905
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 764
+    "liczba": 766
    },
    {
     "nazwa": "2,1 l",
-    "liczba": 105
+    "liczba": 106
    },
    {
     "nazwa": "Inne / brak danych",
@@ -169,7 +169,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 989
+    "liczba": 993
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -187,7 +187,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 899
+    "liczba": 903
    },
    {
     "nazwa": "Kombi",
@@ -210,7 +210,7 @@
     "liczba": 43
    }
   ],
-  "noweOdPaczki": 1104,
+  "noweOdPaczki": 1108,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -244,7 +244,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 100
+    "liczba": 104
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -579,9 +579,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 7
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 6
    }
   ],
-  "miejsce": 658,
+  "miejsce": 660,
   "miejsceWMarce": 7,
   "modeliWMarce": 10,
   "sredniRocznik": 2009.5
@@ -590,7 +594,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "jeep",
  "modelSlug": "patriot",

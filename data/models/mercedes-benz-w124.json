@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz W124 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 377 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 124, 124 D, 124 200 D, 124 200D, 124 250 D).",
-  "liczbaWPolsce": 66080,
-  "aktywne": 9392,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz W124 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 382 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 124, 124 D, 124 200 D, 124 200D, 124 250 D).",
+  "liczbaWPolsce": 66085,
+  "aktywne": 9397,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -27,11 +27,11 @@
    },
    {
     "teryt": "06",
-    "liczba": 4507
+    "liczba": 4508
    },
    {
     "teryt": "08",
-    "liczba": 2516
+    "liczba": 2517
    },
    {
     "teryt": "10",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 9111
+    "liczba": 9112
    },
    {
     "teryt": "16",
@@ -67,7 +67,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 1723
+    "liczba": 1725
    },
    {
     "teryt": "28",
@@ -90,7 +90,7 @@
    },
    {
     "rok": 1986,
-    "liczba": 3671
+    "liczba": 3672
    },
    {
     "rok": 1987,
@@ -106,7 +106,7 @@
    },
    {
     "rok": 1990,
-    "liczba": 6415
+    "liczba": 6418
    },
    {
     "rok": 1991,
@@ -122,7 +122,7 @@
    },
    {
     "rok": 1994,
-    "liczba": 5070
+    "liczba": 5071
    },
    {
     "rok": 1995,
@@ -140,11 +140,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 40926
+    "liczba": 40927
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 11767
+    "liczba": 11771
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -158,11 +158,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 20893
+    "liczba": 20894
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 14827
+    "liczba": 14830
    },
    {
     "nazwa": "2,5 l",
@@ -190,7 +190,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2149
+    "liczba": 2150
    }
   ],
   "pochodzenie": [
@@ -200,7 +200,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 19877
+    "liczba": 19882
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -218,15 +218,15 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 40771
+    "liczba": 40773
    },
    {
     "nazwa": "Kombi",
-    "liczba": 7062
+    "liczba": 7063
    },
    {
     "nazwa": "Coupe",
-    "liczba": 2952
+    "liczba": 2954
    },
    {
     "nazwa": "Hatchback",
@@ -237,7 +237,7 @@
     "liczba": 14163
    }
   ],
-  "noweOdPaczki": 4377,
+  "noweOdPaczki": 4382,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -271,7 +271,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 555
+    "liczba": 560
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -606,6 +606,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 56
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 28
    }
   ],
   "miejsce": 83,
@@ -617,7 +621,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "w124",

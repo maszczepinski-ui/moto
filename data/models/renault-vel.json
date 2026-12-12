@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Vel – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 251 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: VEL SATIS, VEL SATIS 2.2 DCI, VEL SATIS 2,2 DCI, VEL SATIS 3.0 DCI).",
-  "liczbaWPolsce": 2024,
-  "aktywne": 708,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Vel – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 252 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: VEL SATIS, VEL SATIS 2.2 DCI, VEL SATIS 2,2 DCI, VEL SATIS 3.0 DCI).",
+  "liczbaWPolsce": 2025,
+  "aktywne": 709,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 313
+    "liczba": 314
    },
    {
     "teryt": "16",
@@ -107,7 +107,7 @@
    },
    {
     "rok": 2006,
-    "liczba": 160
+    "liczba": 161
    },
    {
     "rok": 2007,
@@ -133,7 +133,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 366
+    "liczba": 367
    },
    {
     "nazwa": "Inne / brak danych",
@@ -143,7 +143,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 729
+    "liczba": 730
    },
    {
     "nazwa": "2,2 l",
@@ -165,7 +165,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 989
+    "liczba": 990
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -183,7 +183,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1689
+    "liczba": 1690
    },
    {
     "nazwa": "Kombi",
@@ -206,7 +206,7 @@
     "liczba": 42
    }
   ],
-  "noweOdPaczki": 251,
+  "noweOdPaczki": 252,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -240,7 +240,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 8
+    "liczba": 9
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -575,9 +575,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 2
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 0
    }
   ],
-  "miejsce": 621,
+  "miejsce": 622,
   "miejsceWMarce": 28,
   "modeliWMarce": 48,
   "sredniRocznik": 2003.9
@@ -586,7 +590,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "renault",
  "modelSlug": "vel",

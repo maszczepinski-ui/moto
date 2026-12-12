@@ -13,26 +13,26 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Cruze – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 579 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CRUZE, CRUZE 1.8, CRUZE 2.0, CRUZE 2.0 CDI).",
-  "liczbaWPolsce": 18959,
-  "aktywne": 13869,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Cruze – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 594 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CRUZE, CRUZE 1.8, CRUZE 2.0, CRUZE 2.0 CDI).",
+  "liczbaWPolsce": 18974,
+  "aktywne": 13884,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1081
+    "liczba": 1082
    },
    {
     "teryt": "04",
-    "liczba": 849
+    "liczba": 850
    },
    {
     "teryt": "06",
-    "liczba": 902
+    "liczba": 903
    },
    {
     "teryt": "08",
-    "liczba": 403
+    "liczba": 404
    },
    {
     "teryt": "10",
@@ -40,11 +40,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 1938
+    "liczba": 1939
    },
    {
     "teryt": "14",
-    "liczba": 2941
+    "liczba": 2942
    },
    {
     "teryt": "16",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 1258
+    "liczba": 1259
    },
    {
     "teryt": "20",
@@ -60,15 +60,15 @@
    },
    {
     "teryt": "22",
-    "liczba": 800
+    "liczba": 804
    },
    {
     "teryt": "24",
-    "liczba": 2833
+    "liczba": 2836
    },
    {
     "teryt": "26",
-    "liczba": 564
+    "liczba": 565
    },
    {
     "teryt": "28",
@@ -91,15 +91,15 @@
    },
    {
     "rok": 2010,
-    "liczba": 2727
+    "liczba": 2728
    },
    {
     "rok": 2011,
-    "liczba": 4023
+    "liczba": 4026
    },
    {
     "rok": 2012,
-    "liczba": 5686
+    "liczba": 5694
    },
    {
     "rok": 2013,
@@ -107,17 +107,17 @@
    },
    {
     "rok": 2014,
-    "liczba": 336
+    "liczba": 338
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 8470
+    "liczba": 8482
    },
    {
     "nazwa": "Diesel",
-    "liczba": 5815
+    "liczba": 5818
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -131,19 +131,19 @@
   "pojemnosci": [
    {
     "nazwa": "1,8 l",
-    "liczba": 6136
+    "liczba": 6140
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 5176
+    "liczba": 5180
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 4287
+    "liczba": 4290
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 1790
+    "liczba": 1794
    },
    {
     "nazwa": "1,7 l",
@@ -157,7 +157,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 9623
+    "liczba": 9638
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -175,26 +175,26 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 8987
+    "liczba": 8992
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 4606
+    "liczba": 4611
    },
    {
     "nazwa": "Kombi",
-    "liczba": 3033
+    "liczba": 3037
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 2207
+    "liczba": 2208
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 126
    }
   ],
-  "noweOdPaczki": 9579,
+  "noweOdPaczki": 9594,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -228,7 +228,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 801
+    "liczba": 816
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -563,6 +563,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 63
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 51
    }
   ],
   "miejsce": 225,
@@ -574,7 +578,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chevrolet",
  "modelSlug": "cruze",

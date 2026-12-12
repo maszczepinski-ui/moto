@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cadillac Escalade – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 539 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ESCALADE, ESCALADE 6.2, ESCALADE ESV).",
-  "liczbaWPolsce": 699,
-  "aktywne": 605,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cadillac Escalade – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 544 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ESCALADE, ESCALADE 6.2, ESCALADE ESV).",
+  "liczbaWPolsce": 704,
+  "aktywne": 610,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -39,11 +39,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 45
+    "liczba": 46
    },
    {
     "teryt": "14",
-    "liczba": 140
+    "liczba": 143
    },
    {
     "teryt": "16",
@@ -71,7 +71,7 @@
    },
    {
     "teryt": "28",
-    "liczba": 25
+    "liczba": 26
    },
    {
     "teryt": "30",
@@ -142,7 +142,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 17
+    "liczba": 18
    },
    {
     "rok": 2014,
@@ -158,7 +158,7 @@
    },
    {
     "rok": 2017,
-    "liczba": 32
+    "liczba": 33
    },
    {
     "rok": 2018,
@@ -170,7 +170,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 17
+    "liczba": 18
    },
    {
     "rok": 2021,
@@ -178,11 +178,11 @@
    },
    {
     "rok": 2022,
-    "liczba": 31
+    "liczba": 32
    },
    {
     "rok": 2023,
-    "liczba": 27
+    "liczba": 28
    },
    {
     "rok": 2024,
@@ -200,7 +200,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 470
+    "liczba": 475
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -218,29 +218,21 @@
   "pojemnosci": [
    {
     "nazwa": "6,2 l",
-    "liczba": 571
+    "liczba": 575
    },
    {
     "nazwa": "6,0 l",
     "liczba": 97
    },
    {
-    "nazwa": "5,3 l",
-    "liczba": 7
-   },
-   {
-    "nazwa": "5,7 l",
-    "liczba": 7
-   },
-   {
     "nazwa": "Inne / brak danych",
-    "liczba": 17
+    "liczba": 32
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 408
+    "liczba": 413
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -262,11 +254,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 250
+    "liczba": 252
    },
    {
     "nazwa": "Kombi",
-    "liczba": 221
+    "liczba": 223
    },
    {
     "nazwa": "Van",
@@ -278,7 +270,7 @@
    },
    {
     "nazwa": "Sedan",
-    "liczba": 19
+    "liczba": 20
    },
    {
     "nazwa": "Hatchback",
@@ -289,7 +281,7 @@
     "liczba": 31
    }
   ],
-  "noweOdPaczki": 539,
+  "noweOdPaczki": 544,
   "hybrydy": 10,
   "elektryczne": 1,
   "pierwszeRejestracje": [
@@ -323,7 +315,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 112
+    "liczba": 117
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -658,9 +650,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 10
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 10
    }
   ],
-  "miejsce": 878,
+  "miejsce": 877,
   "miejsceWMarce": 1,
   "modeliWMarce": 8,
   "sredniRocznik": 2013.3
@@ -669,7 +665,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "cadillac",
  "modelSlug": "escalade",

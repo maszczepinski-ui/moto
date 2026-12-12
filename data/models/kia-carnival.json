@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia Carnival – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 714 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CARNIVAL, CARNIVAL 2.9 TD, CARNIVAL 2.9 CRDI, CARNIVAL 2.9 TDI, CARNIVAL 2,9 TD).",
-  "liczbaWPolsce": 5776,
-  "aktywne": 1786,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia Carnival – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 718 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CARNIVAL, CARNIVAL 2.9 TD, CARNIVAL 2.9 CRDI, CARNIVAL 2.9 TDI, CARNIVAL 2,9 TD).",
+  "liczbaWPolsce": 5780,
+  "aktywne": 1790,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 308
+    "liczba": 309
    },
    {
     "teryt": "14",
-    "liczba": 785
+    "liczba": 787
    },
    {
     "teryt": "16",
@@ -58,7 +58,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 401
+    "liczba": 402
    },
    {
     "teryt": "24",
@@ -113,7 +113,7 @@
    },
    {
     "rok": 2006,
-    "liczba": 621
+    "liczba": 622
    },
    {
     "rok": 2007,
@@ -145,7 +145,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 2
+    "liczba": 3
    },
    {
     "rok": 2015,
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 2
+    "liczba": 3
    },
    {
     "rok": 2021,
@@ -195,7 +195,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 5352
+    "liczba": 5354
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -203,17 +203,17 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 185
+    "liczba": 186
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 32
+    "liczba": 33
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,9 l",
-    "liczba": 5247
+    "liczba": 5248
    },
    {
     "nazwa": "2,5 l",
@@ -221,7 +221,7 @@
    },
    {
     "nazwa": "2,2 l",
-    "liczba": 143
+    "liczba": 144
    },
    {
     "nazwa": "3,5 l",
@@ -229,7 +229,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 88
+    "liczba": 90
    }
   ],
   "pochodzenie": [
@@ -239,7 +239,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2617
+    "liczba": 2621
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -253,15 +253,15 @@
   "nadwozia": [
    {
     "nazwa": "Van",
-    "liczba": 3497
+    "liczba": 3498
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1172
+    "liczba": 1174
    },
    {
     "nazwa": "Kombi",
-    "liczba": 769
+    "liczba": 770
    },
    {
     "nazwa": "Hatchback",
@@ -276,8 +276,8 @@
     "liczba": 115
    }
   ],
-  "noweOdPaczki": 714,
-  "hybrydy": 13,
+  "noweOdPaczki": 718,
+  "hybrydy": 14,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -310,7 +310,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 106
+    "liczba": 110
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -645,9 +645,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 14
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 19
    }
   ],
-  "miejsce": 416,
+  "miejsce": 417,
   "miejsceWMarce": 14,
   "modeliWMarce": 33,
   "sredniRocznik": 2003.8
@@ -656,7 +660,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "carnival",

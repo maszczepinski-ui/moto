@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 989 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG4 ELECTRIC, MG4 EV URBAN).",
-  "liczbaWPolsce": 989,
-  "aktywne": 989,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 996 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG4 ELECTRIC, MG4 EV URBAN).",
+  "liczbaWPolsce": 996,
+  "aktywne": 996,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,7 +25,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 44
+    "liczba": 46
    },
    {
     "teryt": "08",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 264
+    "liczba": 265
    },
    {
     "teryt": "16",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 40
+    "liczba": 41
    },
    {
     "teryt": "20",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 117
+    "liczba": 120
    },
    {
     "teryt": "32",
@@ -84,19 +84,19 @@
   "roczniki": [
    {
     "rok": 2022,
-    "liczba": 21
+    "liczba": 22
    },
    {
     "rok": 2023,
-    "liczba": 387
+    "liczba": 391
    },
    {
     "rok": 2024,
-    "liczba": 439
+    "liczba": 440
    },
    {
     "rok": 2025,
-    "liczba": 136
+    "liczba": 137
    },
    {
     "rok": 2026,
@@ -106,23 +106,23 @@
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 989
+    "liczba": 996
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 989
+    "liczba": 996
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 694
+    "liczba": 696
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 146
+    "liczba": 151
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -136,16 +136,16 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 983
+    "liczba": 990
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 6
    }
   ],
-  "noweOdPaczki": 989,
+  "noweOdPaczki": 996,
   "hybrydy": 0,
-  "elektryczne": 988,
+  "elektryczne": 995,
   "pierwszeRejestracje": [
    {
     "rok": 2023,
@@ -161,7 +161,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 268
+    "liczba": 275
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -496,9 +496,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 19
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 22
    }
   ],
-  "miejsce": 797,
+  "miejsce": 794,
   "miejsceWMarce": 4,
   "modeliWMarce": 8,
   "sredniRocznik": 2023.7
@@ -507,7 +511,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mg",
  "modelSlug": "4",

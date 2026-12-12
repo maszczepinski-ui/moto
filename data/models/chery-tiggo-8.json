@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chery Tiggo 8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 901 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIGGO8, TIGGO 8).",
-  "liczbaWPolsce": 2901,
-  "aktywne": 2901,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chery Tiggo 8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 937 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIGGO8, TIGGO 8).",
+  "liczbaWPolsce": 2937,
+  "aktywne": 2937,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 271
+    "liczba": 275
    },
    {
     "teryt": "04",
-    "liczba": 176
+    "liczba": 178
    },
    {
     "teryt": "06",
@@ -29,7 +29,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 80
+    "liczba": 81
    },
    {
     "teryt": "10",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 571
+    "liczba": 576
    },
    {
     "teryt": "16",
@@ -49,19 +49,19 @@
    },
    {
     "teryt": "18",
-    "liczba": 132
+    "liczba": 135
    },
    {
     "teryt": "20",
-    "liczba": 71
+    "liczba": 72
    },
    {
     "teryt": "22",
-    "liczba": 184
+    "liczba": 185
    },
    {
     "teryt": "24",
-    "liczba": 309
+    "liczba": 322
    },
    {
     "teryt": "26",
@@ -73,32 +73,32 @@
    },
    {
     "teryt": "30",
-    "liczba": 262
+    "liczba": 264
    },
    {
     "teryt": "32",
-    "liczba": 143
+    "liczba": 147
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 2665
+    "liczba": 2667
    },
    {
     "rok": 2026,
-    "liczba": 231
+    "liczba": 265
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 2169
+    "liczba": 2204
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 729
+    "liczba": 730
    },
    {
     "nazwa": "Inne / brak danych",
@@ -108,11 +108,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 2184
+    "liczba": 2219
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 716
+    "liczba": 717
    },
    {
     "nazwa": "Inne / brak danych",
@@ -122,7 +122,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2602
+    "liczba": 2638
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -140,15 +140,15 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 2900
+    "liczba": 2936
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 2901,
-  "hybrydy": 2169,
+  "noweOdPaczki": 2937,
+  "hybrydy": 2204,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -157,7 +157,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2129
+    "liczba": 2165
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -492,6 +492,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 93
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 76
    }
   ],
   "miejsce": 538,
@@ -503,7 +507,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chery",
  "modelSlug": "tiggo-8",

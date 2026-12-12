@@ -10,42 +10,42 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Scala – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 35 124 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SCALA, SCALA VAN).",
-  "liczbaWPolsce": 36689,
-  "aktywne": 36689,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Scala – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 35 247 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SCALA, SCALA VAN).",
+  "liczbaWPolsce": 36812,
+  "aktywne": 36812,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 3027
+    "liczba": 3047
    },
    {
     "teryt": "04",
-    "liczba": 1693
+    "liczba": 1697
    },
    {
     "teryt": "06",
-    "liczba": 825
+    "liczba": 827
    },
    {
     "teryt": "08",
-    "liczba": 465
+    "liczba": 469
    },
    {
     "teryt": "10",
-    "liczba": 1758
+    "liczba": 1762
    },
    {
     "teryt": "12",
-    "liczba": 2478
+    "liczba": 2483
    },
    {
     "teryt": "14",
-    "liczba": 11886
+    "liczba": 11932
    },
    {
     "teryt": "16",
-    "liczba": 696
+    "liczba": 697
    },
    {
     "teryt": "18",
@@ -53,15 +53,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 315
+    "liczba": 316
    },
    {
     "teryt": "22",
-    "liczba": 2657
+    "liczba": 2666
    },
    {
     "teryt": "24",
-    "liczba": 4203
+    "liczba": 4217
    },
    {
     "teryt": "26",
@@ -69,15 +69,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 632
+    "liczba": 635
    },
    {
     "teryt": "30",
-    "liczba": 3808
+    "liczba": 3815
    },
    {
     "teryt": "32",
-    "liczba": 732
+    "liczba": 735
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,15 +88,15 @@
    },
    {
     "rok": 2020,
-    "liczba": 4134
+    "liczba": 4136
    },
    {
     "rok": 2021,
-    "liczba": 3497
+    "liczba": 3498
    },
    {
     "rok": 2022,
-    "liczba": 3673
+    "liczba": 3677
    },
    {
     "rok": 2023,
@@ -112,17 +112,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 4986
+    "liczba": 5102
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 34578
+    "liczba": 34700
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1516
+    "liczba": 1517
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -136,21 +136,21 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 24700
+    "liczba": 24759
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 10470
+    "liczba": 10533
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 1519
+    "liczba": 1520
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 26532
+    "liczba": 26646
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -158,24 +158,24 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 522
+    "liczba": 529
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 142
+    "liczba": 144
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 36602
+    "liczba": 36725
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 87
    }
   ],
-  "noweOdPaczki": 35124,
+  "noweOdPaczki": 35247,
   "hybrydy": 9,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -209,7 +209,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 5839
+    "liczba": 5962
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -544,6 +544,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 652
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 463
    }
   ],
   "miejsce": 140,
@@ -555,7 +559,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "skoda",
  "modelSlug": "scala",
@@ -572,14 +576,14 @@
    "adres": "/marki/seat/arona/"
   },
   {
-   "slug": "peugeot-408",
-   "nazwa": "Peugeot 408",
-   "adres": "/marki/peugeot/408/"
-  },
-  {
    "slug": "renault-captur",
    "nazwa": "Renault Captur",
    "adres": "/marki/renault/captur/"
+  },
+  {
+   "slug": "peugeot-408",
+   "nazwa": "Peugeot 408",
+   "adres": "/marki/peugeot/408/"
   },
   {
    "slug": "renault-arkana",

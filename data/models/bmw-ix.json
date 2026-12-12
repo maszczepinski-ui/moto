@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW iX – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 981 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX XDRIVE40, IX XDRIVE50, IX M60, IX XDRIVE60, IX XDRIVE45).",
-  "liczbaWPolsce": 981,
-  "aktywne": 981,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW iX – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 985 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX XDRIVE40, IX XDRIVE50, IX M60, IX XDRIVE60, IX XDRIVE45).",
+  "liczbaWPolsce": 985,
+  "aktywne": 985,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 313
+    "liczba": 316
    },
    {
     "teryt": "16",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 69
+    "liczba": 70
    },
    {
     "teryt": "24",
@@ -100,7 +100,7 @@
    },
    {
     "rok": 2025,
-    "liczba": 136
+    "liczba": 140
    },
    {
     "rok": 2026,
@@ -110,13 +110,13 @@
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 981
+    "liczba": 985
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 981
+    "liczba": 985
    }
   ],
   "pochodzenie": [
@@ -130,7 +130,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 99
+    "liczba": 103
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -140,7 +140,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 951
+    "liczba": 955
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -155,9 +155,9 @@
     "liczba": 3
    }
   ],
-  "noweOdPaczki": 981,
+  "noweOdPaczki": 985,
   "hybrydy": 0,
-  "elektryczne": 981,
+  "elektryczne": 985,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -181,7 +181,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 97
+    "liczba": 101
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -516,6 +516,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 12
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 9
    }
   ],
   "miejsce": 799,
@@ -527,7 +531,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "ix",

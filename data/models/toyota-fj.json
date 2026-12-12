@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota FJ – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 244 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FJ CRUISER, FJ CRUISER 4.0 L).",
-  "liczbaWPolsce": 398,
-  "aktywne": 293,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota FJ – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 247 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FJ CRUISER, FJ CRUISER 4.0 L).",
+  "liczbaWPolsce": 401,
+  "aktywne": 296,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -28,7 +28,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 24
+    "liczba": 25
    },
    {
     "teryt": "08",
@@ -56,7 +56,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 20
+    "liczba": 21
    },
    {
     "teryt": "22",
@@ -64,7 +64,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 46
+    "liczba": 47
    },
    {
     "teryt": "26",
@@ -139,7 +139,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 139
+    "liczba": 140
    },
    {
     "rok": 2008,
@@ -151,7 +151,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 20
+    "liczba": 21
    },
    {
     "rok": 2011,
@@ -159,7 +159,7 @@
    },
    {
     "rok": 2012,
-    "liczba": 25
+    "liczba": 26
    },
    {
     "rok": 2013,
@@ -209,7 +209,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 241
+    "liczba": 244
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -219,7 +219,7 @@
   "pojemnosci": [
    {
     "nazwa": "4,0 l",
-    "liczba": 394
+    "liczba": 397
    },
    {
     "nazwa": "Inne / brak danych",
@@ -229,7 +229,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 250
+    "liczba": 253
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -247,7 +247,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 125
+    "liczba": 126
    },
    {
     "nazwa": "Terenowy",
@@ -255,7 +255,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 99
+    "liczba": 101
    },
    {
     "nazwa": "Van",
@@ -266,15 +266,11 @@
     "liczba": 16
    },
    {
-    "nazwa": "Furgon",
-    "liczba": 4
-   },
-   {
     "nazwa": "Inne / brak danych",
-    "liczba": 25
+    "liczba": 29
    }
   ],
-  "noweOdPaczki": 244,
+  "noweOdPaczki": 247,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -308,7 +304,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 53
+    "liczba": 56
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -643,9 +639,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 5
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 5
    }
   ],
-  "miejsce": 1059,
+  "miejsce": 1060,
   "miejsceWMarce": 36,
   "modeliWMarce": 45,
   "sredniRocznik": 2009.5
@@ -654,7 +654,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "toyota",
  "modelSlug": "fj",

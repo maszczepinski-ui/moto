@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Sedici – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 949 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SEDICI, SEDICI 1.9 JTD, FIAT SEDICI, SEDICI 1,6 4WD, SEDICI 1 6 4WD).",
-  "liczbaWPolsce": 12415,
-  "aktywne": 7879,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Sedici – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 963 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SEDICI, SEDICI 1.9 JTD, FIAT SEDICI, SEDICI 1,6 4WD, SEDICI 1 6 4WD).",
+  "liczbaWPolsce": 12429,
+  "aktywne": 7893,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 538
+    "liczba": 540
    },
    {
     "teryt": "08",
@@ -34,11 +34,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 500
+    "liczba": 501
    },
    {
     "teryt": "12",
-    "liczba": 3441
+    "liczba": 3448
    },
    {
     "teryt": "14",
@@ -50,11 +50,11 @@
    },
    {
     "teryt": "18",
-    "liczba": 1765
+    "liczba": 1767
    },
    {
     "teryt": "20",
-    "liczba": 256
+    "liczba": 257
    },
    {
     "teryt": "22",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 1820
+    "liczba": 1821
    },
    {
     "teryt": "26",
@@ -89,19 +89,19 @@
    },
    {
     "rok": 2007,
-    "liczba": 2570
+    "liczba": 2574
    },
    {
     "rok": 2008,
-    "liczba": 2144
+    "liczba": 2145
    },
    {
     "rok": 2009,
-    "liczba": 1894
+    "liczba": 1896
    },
    {
     "rok": 2010,
-    "liczba": 1349
+    "liczba": 1351
    },
    {
     "rok": 2011,
@@ -109,11 +109,11 @@
    },
    {
     "rok": 2012,
-    "liczba": 1015
+    "liczba": 1019
    },
    {
     "rok": 2013,
-    "liczba": 487
+    "liczba": 488
    },
    {
     "rok": 2014,
@@ -123,11 +123,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 7369
+    "liczba": 7382
    },
    {
     "nazwa": "Diesel",
-    "liczba": 3356
+    "liczba": 3357
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -141,11 +141,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 9033
+    "liczba": 9046
    },
    {
     "nazwa": "1,9 l",
-    "liczba": 2599
+    "liczba": 2600
    },
    {
     "nazwa": "2,0 l",
@@ -159,7 +159,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 6554
+    "liczba": 6568
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -177,11 +177,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 11305
+    "liczba": 11318
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 391
+    "liczba": 392
    },
    {
     "nazwa": "Kombi",
@@ -192,7 +192,7 @@
     "liczba": 380
    }
   ],
-  "noweOdPaczki": 4949,
+  "noweOdPaczki": 4963,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -226,7 +226,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 477
+    "liczba": 491
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -561,6 +561,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 56
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 33
    }
   ],
   "miejsce": 301,
@@ -572,7 +576,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "fiat",
  "modelSlug": "sedici",

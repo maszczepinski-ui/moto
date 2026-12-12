@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Coupe – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 178 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: COUPE, COUPE 2.3, COUPE QUATTRO, COUPE GT).",
-  "liczbaWPolsce": 769,
-  "aktywne": 246,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Coupe – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 179 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: COUPE, COUPE 2.3, COUPE QUATTRO, COUPE GT).",
+  "liczbaWPolsce": 770,
+  "aktywne": 247,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 76
+    "liczba": 77
    },
    {
     "teryt": "16",
@@ -126,7 +126,7 @@
    },
    {
     "rok": 1986,
-    "liczba": 33
+    "liczba": 34
    },
    {
     "rok": 1987,
@@ -236,7 +236,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 496
+    "liczba": 497
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -266,7 +266,7 @@
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 86
+    "liczba": 87
    },
    {
     "nazwa": "2,8 l",
@@ -296,7 +296,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 315
+    "liczba": 316
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -310,7 +310,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 581
+    "liczba": 582
    },
    {
     "nazwa": "Sedan",
@@ -325,7 +325,7 @@
     "liczba": 103
    }
   ],
-  "noweOdPaczki": 178,
+  "noweOdPaczki": 179,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -359,7 +359,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 25
+    "liczba": 26
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -694,9 +694,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 4
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 2
    }
   ],
-  "miejsce": 851,
+  "miejsce": 852,
   "miejsceWMarce": 39,
   "modeliWMarce": 54,
   "sredniRocznik": 1989.8
@@ -705,7 +709,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "coupe",

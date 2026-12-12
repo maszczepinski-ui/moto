@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler Pacyfica – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 281 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PACYFICA, PACYFICA 3.6).",
-  "liczbaWPolsce": 281,
-  "aktywne": 281,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chrysler Pacyfica – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 295 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PACYFICA, PACYFICA 3.6).",
+  "liczbaWPolsce": 295,
+  "aktywne": 295,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "teryt": "04",
-    "liczba": 9
+    "liczba": 10
    },
    {
     "teryt": "06",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 15
+    "liczba": 16
    },
    {
     "teryt": "14",
-    "liczba": 76
+    "liczba": 81
    },
    {
     "teryt": "16",
@@ -54,11 +54,11 @@
    },
    {
     "teryt": "20",
-    "liczba": 12
+    "liczba": 13
    },
    {
     "teryt": "22",
-    "liczba": 16
+    "liczba": 18
    },
    {
     "teryt": "24",
@@ -66,7 +66,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 11
+    "liczba": 12
    },
    {
     "teryt": "28",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 23
+    "liczba": 25
    },
    {
     "teryt": "32",
@@ -129,27 +129,27 @@
    },
    {
     "rok": 2016,
-    "liczba": 9
+    "liczba": 10
    },
    {
     "rok": 2017,
-    "liczba": 42
+    "liczba": 43
    },
    {
     "rok": 2018,
-    "liczba": 40
+    "liczba": 45
    },
    {
     "rok": 2019,
-    "liczba": 31
+    "liczba": 32
    },
    {
     "rok": 2020,
-    "liczba": 37
+    "liczba": 38
    },
    {
     "rok": 2021,
-    "liczba": 37
+    "liczba": 38
    },
    {
     "rok": 2022,
@@ -157,15 +157,15 @@
    },
    {
     "rok": 2023,
-    "liczba": 30
+    "liczba": 32
    },
    {
     "rok": 2024,
-    "liczba": 8
+    "liczba": 9
    },
    {
     "rok": 2025,
-    "liczba": 7
+    "liczba": 8
    },
    {
     "rok": 2026,
@@ -175,15 +175,15 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 203
+    "liczba": 214
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 53
+    "liczba": 54
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 23
+    "liczba": 25
    },
    {
     "nazwa": "Inne / brak danych",
@@ -193,21 +193,21 @@
   "pojemnosci": [
    {
     "nazwa": "3,6 l",
-    "liczba": 270
+    "liczba": 281
    },
    {
     "nazwa": "3,5 l",
-    "liczba": 4
+    "liczba": 5
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 7
+    "liczba": 9
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 243
+    "liczba": 257
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -217,27 +217,27 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 107
+    "liczba": 113
    },
    {
     "nazwa": "Van",
-    "liczba": 97
+    "liczba": 98
    },
    {
     "nazwa": "Kombi",
-    "liczba": 63
+    "liczba": 67
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 4
+    "liczba": 6
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 10
+    "liczba": 11
    }
   ],
-  "noweOdPaczki": 281,
-  "hybrydy": 24,
+  "noweOdPaczki": 295,
+  "hybrydy": 26,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -254,7 +254,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 274
+    "liczba": 288
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -589,9 +589,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 40
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 39
    }
   ],
-  "miejsce": 1170,
+  "miejsce": 1158,
   "miejsceWMarce": 20,
   "modeliWMarce": 21,
   "sredniRocznik": 2019.9
@@ -600,7 +604,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chrysler",
  "modelSlug": "pacyfica",

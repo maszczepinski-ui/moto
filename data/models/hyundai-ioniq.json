@@ -5,20 +5,19 @@
  "generacja": "",
  "lataProdukcji": "2016–2022",
  "nadwozia": [
-  "hatchback",
-  "sedan"
+  "hatchback"
  ],
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai Ioniq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 384 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IONIQ).",
-  "liczbaWPolsce": 1697,
-  "aktywne": 1671,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai Ioniq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 394 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IONIQ).",
+  "liczbaWPolsce": 1707,
+  "aktywne": 1681,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 138
+    "liczba": 140
    },
    {
     "teryt": "04",
@@ -38,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 160
+    "liczba": 161
    },
    {
     "teryt": "14",
-    "liczba": 366
+    "liczba": 368
    },
    {
     "teryt": "16",
@@ -62,11 +61,11 @@
    },
    {
     "teryt": "24",
-    "liczba": 131
+    "liczba": 132
    },
    {
     "teryt": "26",
-    "liczba": 30
+    "liczba": 31
    },
    {
     "teryt": "28",
@@ -74,22 +73,22 @@
    },
    {
     "teryt": "30",
-    "liczba": 202
+    "liczba": 204
    },
    {
     "teryt": "32",
-    "liczba": 79
+    "liczba": 80
    }
   ],
   "bezWojewodztwa": 2,
   "roczniki": [
    {
     "rok": 2016,
-    "liczba": 158
+    "liczba": 160
    },
    {
     "rok": 2017,
-    "liczba": 368
+    "liczba": 370
    },
    {
     "rok": 2018,
@@ -97,11 +96,11 @@
    },
    {
     "rok": 2019,
-    "liczba": 274
+    "liczba": 277
    },
    {
     "rok": 2020,
-    "liczba": 229
+    "liczba": 232
    },
    {
     "rok": 2021,
@@ -123,7 +122,7 @@
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1119
+    "liczba": 1128
    },
    {
     "nazwa": "Elektryczny",
@@ -131,7 +130,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 232
+    "liczba": 233
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -145,17 +144,17 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 1386
+    "liczba": 1395
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 311
+    "liczba": 312
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 873
+    "liczba": 883
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -173,7 +172,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1607
+    "liczba": 1616
    },
    {
     "nazwa": "Sedan",
@@ -181,15 +180,15 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 24
+    "liczba": 25
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 15
    }
   ],
-  "noweOdPaczki": 1384,
-  "hybrydy": 1114,
+  "noweOdPaczki": 1394,
+  "hybrydy": 1123,
   "elektryczne": 307,
   "pierwszeRejestracje": [
    {
@@ -222,7 +221,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 278
+    "liczba": 288
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -557,9 +556,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 27
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 20
    }
   ],
-  "miejsce": 670,
+  "miejsce": 668,
   "miejsceWMarce": 23,
   "modeliWMarce": 36,
   "sredniRocznik": 2018.5
@@ -568,21 +571,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "hyundai",
  "modelSlug": "ioniq",
  "adres": "/marki/hyundai/ioniq/",
  "konkurenci": [
   {
-   "slug": "ds-4",
-   "nazwa": "DS 4",
-   "adres": "/marki/ds/4/"
-  },
-  {
    "slug": "kia-proceed",
    "nazwa": "Kia ProCeed",
    "adres": "/marki/kia/proceed/"
+  },
+  {
+   "slug": "ds-4",
+   "nazwa": "DS 4",
+   "adres": "/marki/ds/4/"
   },
   {
    "slug": "suzuki-vitara",

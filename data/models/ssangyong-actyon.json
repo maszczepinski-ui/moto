@@ -13,14 +13,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe SsangYong (KGM) Actyon – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 623 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ACTYON, ACTYON SPORTS, ACTYON HEV).",
-  "liczbaWPolsce": 800,
-  "aktywne": 692,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe SsangYong (KGM) Actyon – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 639 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ACTYON, ACTYON SPORTS, ACTYON HEV).",
+  "liczbaWPolsce": 816,
+  "aktywne": 708,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 56
+    "liczba": 57
    },
    {
     "teryt": "04",
@@ -28,7 +28,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 58
+    "liczba": 60
    },
    {
     "teryt": "08",
@@ -36,15 +36,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 41
+    "liczba": 43
    },
    {
     "teryt": "12",
-    "liczba": 61
+    "liczba": 64
    },
    {
     "teryt": "14",
-    "liczba": 121
+    "liczba": 123
    },
    {
     "teryt": "16",
@@ -56,7 +56,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 14
+    "liczba": 15
    },
    {
     "teryt": "22",
@@ -64,7 +64,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 121
+    "liczba": 125
    },
    {
     "teryt": "26",
@@ -80,7 +80,7 @@
    },
    {
     "teryt": "32",
-    "liczba": 34
+    "liczba": 35
    }
   ],
   "bezWojewodztwa": 2,
@@ -167,13 +167,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 167
+    "liczba": 183
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 316
+    "liczba": 325
    },
    {
     "nazwa": "Diesel",
@@ -181,17 +181,17 @@
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 197
+    "liczba": 198
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 39
+    "liczba": 45
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 529
+    "liczba": 545
    },
    {
     "nazwa": "2,0 l",
@@ -205,7 +205,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 489
+    "liczba": 505
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
@@ -216,18 +216,14 @@
     "liczba": 151
    },
    {
-    "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 4
-   },
-   {
     "nazwa": "Inne / brak danych",
-    "liczba": 2
+    "liczba": 6
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 656
+    "liczba": 672
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -250,8 +246,8 @@
     "liczba": 7
    }
   ],
-  "noweOdPaczki": 623,
-  "hybrydy": 39,
+  "noweOdPaczki": 639,
+  "hybrydy": 45,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -284,7 +280,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 324
+    "liczba": 340
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -619,18 +615,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 37
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 45
    }
   ],
-  "miejsce": 843,
+  "miejsce": 836,
   "miejsceWMarce": 5,
   "modeliWMarce": 10,
-  "sredniRocznik": 2019.2
+  "sredniRocznik": 2019.4
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ssangyong-kgm",
  "modelSlug": "actyon",
@@ -657,9 +657,9 @@
    "adres": "/marki/mini/clubman/"
   },
   {
-   "slug": "bmw-seria-2",
-   "nazwa": "BMW Seria 2",
-   "adres": "/marki/bmw/seria-2/"
+   "slug": "seat-ateca",
+   "nazwa": "Seat Ateca",
+   "adres": "/marki/seat/ateca/"
   }
  ]
 }

@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar S-Type – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 517 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S-TYPE, S-TYPE 3.0, S-TYPE 3.0 KAT, S-TYPE 2.7D, S-TYPE 3.0 V6).",
-  "liczbaWPolsce": 2269,
-  "aktywne": 1054,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar S-Type – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 519 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S-TYPE, S-TYPE 3.0, S-TYPE 3.0 KAT, S-TYPE 2.7D, S-TYPE 3.0 V6).",
+  "liczbaWPolsce": 2271,
+  "aktywne": 1056,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,11 +25,11 @@
    },
    {
     "teryt": "06",
-    "liczba": 130
+    "liczba": 131
    },
    {
     "teryt": "08",
-    "liczba": 68
+    "liczba": 69
    },
    {
     "teryt": "10",
@@ -236,7 +236,7 @@
    },
    {
     "rok": 2005,
-    "liczba": 217
+    "liczba": 218
    },
    {
     "rok": 2006,
@@ -244,7 +244,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 142
+    "liczba": 143
    },
    {
     "rok": 2008,
@@ -254,11 +254,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1327
+    "liczba": 1328
    },
    {
     "nazwa": "Diesel",
-    "liczba": 474
+    "liczba": 475
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -276,11 +276,11 @@
    },
    {
     "nazwa": "2,7 l",
-    "liczba": 478
+    "liczba": 479
    },
    {
     "nazwa": "2,5 l",
-    "liczba": 204
+    "liczba": 205
    },
    {
     "nazwa": "4,0 l",
@@ -298,7 +298,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1165
+    "liczba": 1167
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -316,7 +316,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 2161
+    "liczba": 2163
    },
    {
     "nazwa": "Hatchback",
@@ -327,7 +327,7 @@
     "liczba": 62
    }
   ],
-  "noweOdPaczki": 517,
+  "noweOdPaczki": 519,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -361,7 +361,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 30
+    "liczba": 32
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -696,6 +696,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 6
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
   "miejsce": 591,
@@ -707,7 +711,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "jaguar",
  "modelSlug": "s-type",

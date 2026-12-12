@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaecoo 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 225 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JAECOO5, JAECOO5 HYBRID, JAECOO5 EV, JAECOO5 HEV).",
-  "liczbaWPolsce": 2225,
-  "aktywne": 2225,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaecoo 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 264 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JAECOO5, JAECOO5 HYBRID, JAECOO5 EV, JAECOO5 HEV).",
+  "liczbaWPolsce": 2264,
+  "aktywne": 2264,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -21,31 +21,31 @@
    },
    {
     "teryt": "04",
-    "liczba": 124
+    "liczba": 126
    },
    {
     "teryt": "06",
-    "liczba": 62
+    "liczba": 65
    },
    {
     "teryt": "08",
-    "liczba": 108
+    "liczba": 109
    },
    {
     "teryt": "10",
-    "liczba": 151
+    "liczba": 154
    },
    {
     "teryt": "12",
-    "liczba": 141
+    "liczba": 143
    },
    {
     "teryt": "14",
-    "liczba": 312
+    "liczba": 318
    },
    {
     "teryt": "16",
-    "liczba": 57
+    "liczba": 58
    },
    {
     "teryt": "18",
@@ -53,15 +53,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 32
+    "liczba": 33
    },
    {
     "teryt": "22",
-    "liczba": 179
+    "liczba": 183
    },
    {
     "teryt": "24",
-    "liczba": 284
+    "liczba": 288
    },
    {
     "teryt": "26",
@@ -69,36 +69,36 @@
    },
    {
     "teryt": "28",
-    "liczba": 88
+    "liczba": 90
    },
    {
     "teryt": "30",
-    "liczba": 258
+    "liczba": 264
    },
    {
     "teryt": "32",
-    "liczba": 92
+    "liczba": 96
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 1738
+    "liczba": 1739
    },
    {
     "rok": 2026,
-    "liczba": 487
+    "liczba": 525
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1616
+    "liczba": 1630
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 478
+    "liczba": 503
    },
    {
     "nazwa": "Elektryczny",
@@ -112,11 +112,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 1615
+    "liczba": 1628
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 481
+    "liczba": 507
    },
    {
     "nazwa": "Inne / brak danych",
@@ -126,7 +126,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1942
+    "liczba": 1981
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -140,11 +140,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2225
+    "liczba": 2264
    }
   ],
-  "noweOdPaczki": 2225,
-  "hybrydy": 478,
+  "noweOdPaczki": 2264,
+  "hybrydy": 503,
   "elektryczne": 129,
   "pierwszeRejestracje": [
    {
@@ -153,7 +153,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2013
+    "liczba": 2052
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -488,9 +488,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 127
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 72
    }
   ],
-  "miejsce": 595,
+  "miejsce": 592,
   "miejsceWMarce": 2,
   "modeliWMarce": 3,
   "sredniRocznik": 2025.2
@@ -499,7 +503,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "jaecoo",
  "modelSlug": "5",
@@ -511,14 +515,14 @@
    "adres": "/marki/omoda/5/"
   },
   {
-   "slug": "renault-symbioz",
-   "nazwa": "Renault Symbioz",
-   "adres": "/marki/renault/symbioz/"
-  },
-  {
    "slug": "mg-hs",
    "nazwa": "MG HS",
    "adres": "/marki/mg/hs/"
+  },
+  {
+   "slug": "renault-symbioz",
+   "nazwa": "Renault Symbioz",
+   "adres": "/marki/renault/symbioz/"
   },
   {
    "slug": "chery-tiggo-7",

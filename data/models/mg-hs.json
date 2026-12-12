@@ -10,74 +10,74 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG HS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 20 979 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG HS, MG HS HYBRID, HS, HS HYBRID, MG HS PLUG-IN HYBRID).",
-  "liczbaWPolsce": 20979,
-  "aktywne": 20979,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG HS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 21 232 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG HS, MG HS HYBRID, HS, HS HYBRID, MG HS PLUG-IN HYBRID).",
+  "liczbaWPolsce": 21232,
+  "aktywne": 21232,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1331
+    "liczba": 1340
    },
    {
     "teryt": "04",
-    "liczba": 1031
+    "liczba": 1043
    },
    {
     "teryt": "06",
-    "liczba": 738
+    "liczba": 742
    },
    {
     "teryt": "08",
-    "liczba": 547
+    "liczba": 559
    },
    {
     "teryt": "10",
-    "liczba": 972
+    "liczba": 984
    },
    {
     "teryt": "12",
-    "liczba": 1118
+    "liczba": 1144
    },
    {
     "teryt": "14",
-    "liczba": 3968
+    "liczba": 4011
    },
    {
     "teryt": "16",
-    "liczba": 346
+    "liczba": 351
    },
    {
     "teryt": "18",
-    "liczba": 840
+    "liczba": 852
    },
    {
     "teryt": "20",
-    "liczba": 728
+    "liczba": 739
    },
    {
     "teryt": "22",
-    "liczba": 1659
+    "liczba": 1675
    },
    {
     "teryt": "24",
-    "liczba": 2379
+    "liczba": 2408
    },
    {
     "teryt": "26",
-    "liczba": 440
+    "liczba": 447
    },
    {
     "teryt": "28",
-    "liczba": 1094
+    "liczba": 1106
    },
    {
     "teryt": "30",
-    "liczba": 2257
+    "liczba": 2284
    },
    {
     "teryt": "32",
-    "liczba": 1531
+    "liczba": 1547
    }
   ],
   "bezWojewodztwa": 0,
@@ -96,21 +96,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 7906
+    "liczba": 7908
    },
    {
     "rok": 2026,
-    "liczba": 4622
+    "liczba": 4873
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 10967
+    "liczba": 10972
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 9956
+    "liczba": 10204
    },
    {
     "nazwa": "Inne / brak danych",
@@ -120,13 +120,13 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 20979
+    "liczba": 21232
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 19183
+    "liczba": 19434
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -138,21 +138,21 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 61
+    "liczba": 63
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 20946
+    "liczba": 21199
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 33
    }
   ],
-  "noweOdPaczki": 20979,
-  "hybrydy": 9956,
+  "noweOdPaczki": 21232,
+  "hybrydy": 10204,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 7567
+    "liczba": 7820
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -504,18 +504,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 626
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 494
    }
   ],
   "miejsce": 211,
   "miejsceWMarce": 1,
   "modeliWMarce": 8,
-  "sredniRocznik": 2024.7
+  "sredniRocznik": 2024.8
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mg",
  "modelSlug": "hs",

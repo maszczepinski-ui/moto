@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe GAC Aion – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 386 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: AION V, AION UT, AION Y PLUS).",
-  "liczbaWPolsce": 386,
-  "aktywne": 386,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe GAC Aion – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 415 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: AION V, AION UT, AION Y PLUS).",
+  "liczbaWPolsce": 415,
+  "aktywne": 415,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,11 +22,11 @@
    },
    {
     "teryt": "04",
-    "liczba": 21
+    "liczba": 27
    },
    {
     "teryt": "06",
-    "liczba": 13
+    "liczba": 14
    },
    {
     "teryt": "08",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 20
+    "liczba": 26
    },
    {
     "teryt": "12",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 136
+    "liczba": 139
    },
    {
     "teryt": "16",
@@ -58,11 +58,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 54
+    "liczba": 61
    },
    {
     "teryt": "24",
-    "liczba": 27
+    "liczba": 29
    },
    {
     "teryt": "26",
@@ -74,40 +74,44 @@
    },
    {
     "teryt": "30",
-    "liczba": 35
+    "liczba": 37
    },
    {
     "teryt": "32",
-    "liczba": 6
+    "liczba": 8
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 204
+    "liczba": 205
    },
    {
     "rok": 2026,
-    "liczba": 182
+    "liczba": 210
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 386
+    "liczba": 414
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 386
+    "liczba": 415
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 348
+    "liczba": 376
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -116,21 +120,25 @@
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
     "liczba": 18
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 332
+    "liczba": 353
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 54
+    "liczba": 62
    }
   ],
-  "noweOdPaczki": 386,
-  "hybrydy": 0,
-  "elektryczne": 386,
+  "noweOdPaczki": 415,
+  "hybrydy": 1,
+  "elektryczne": 414,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -138,7 +146,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 300
+    "liczba": 329
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -473,9 +481,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 25
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 37
    }
   ],
-  "miejsce": 1074,
+  "miejsce": 1044,
   "miejsceWMarce": 1,
   "modeliWMarce": 1,
   "sredniRocznik": 2025.5
@@ -484,17 +496,12 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "gac",
  "modelSlug": "aion",
  "adres": "/marki/gac/aion/",
  "konkurenci": [
-  {
-   "slug": "audi-q6",
-   "nazwa": "Audi Q6",
-   "adres": "/marki/audi/q6/"
-  },
   {
    "slug": "bmw-ix1",
    "nazwa": "BMW IX1",
@@ -511,9 +518,14 @@
    "adres": "/marki/audi/q4/"
   },
   {
-   "slug": "mercedes-benz-eqa",
-   "nazwa": "Mercedes-Benz EQA",
-   "adres": "/marki/mercedes-benz/eqa/"
+   "slug": "volkswagen-id-4",
+   "nazwa": "Volkswagen ID.4",
+   "adres": "/marki/volkswagen/id-4/"
+  },
+  {
+   "slug": "byd-dolphin",
+   "nazwa": "BYD Dolphin",
+   "adres": "/marki/byd/dolphin/"
   }
  ]
 }

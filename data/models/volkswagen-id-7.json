@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen ID.7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 910 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID.7 TOURER PRO S, ID.7 PRO, ID.7 TOURER PRO, ID.7 PRO 210KW, ID.7 PRO S).",
-  "liczbaWPolsce": 910,
-  "aktywne": 910,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen ID.7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 921 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ID.7 TOURER PRO S, ID.7 PRO, ID.7 TOURER PRO, ID.7 PRO 210KW, ID.7 PRO S).",
+  "liczbaWPolsce": 921,
+  "aktywne": 921,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 54
+    "liczba": 57
    },
    {
     "teryt": "14",
-    "liczba": 410
+    "liczba": 414
    },
    {
     "teryt": "16",
@@ -54,7 +54,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 9
+    "liczba": 10
    },
    {
     "teryt": "22",
@@ -70,15 +70,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 8
+    "liczba": 9
    },
    {
     "teryt": "30",
-    "liczba": 123
+    "liczba": 124
    },
    {
     "teryt": "32",
-    "liczba": 20
+    "liczba": 21
    }
   ],
   "bezWojewodztwa": 0,
@@ -93,25 +93,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 289
+    "liczba": 300
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 910
+    "liczba": 921
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 910
+    "liczba": 921
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 873
+    "liczba": 883
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -119,7 +119,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -129,16 +129,16 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 468
+    "liczba": 473
    },
    {
     "nazwa": "Kombi",
-    "liczba": 442
+    "liczba": 448
    }
   ],
-  "noweOdPaczki": 910,
+  "noweOdPaczki": 921,
   "hybrydy": 0,
-  "elektryczne": 910,
+  "elektryczne": 921,
   "pierwszeRejestracje": [
    {
     "rok": 2024,
@@ -150,7 +150,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 352
+    "liczba": 363
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -485,9 +485,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 37
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 30
    }
   ],
-  "miejsce": 815,
+  "miejsce": 814,
   "miejsceWMarce": 43,
   "modeliWMarce": 61,
   "sredniRocznik": 2025.0
@@ -496,7 +500,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "id-7",

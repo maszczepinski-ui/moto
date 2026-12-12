@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Tts – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 221 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TTS COUPE, TTS, TTS ROADSTER).",
-  "liczbaWPolsce": 221,
-  "aktywne": 221,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Tts – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 222 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TTS COUPE, TTS, TTS ROADSTER).",
+  "liczbaWPolsce": 222,
+  "aktywne": 222,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 20
+    "liczba": 21
    },
    {
     "teryt": "26",
@@ -149,7 +149,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 20
+    "liczba": 21
    },
    {
     "rok": 2016,
@@ -187,7 +187,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 219
+    "liczba": 220
    },
    {
     "nazwa": "Inne / brak danych",
@@ -197,7 +197,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 215
+    "liczba": 216
    },
    {
     "nazwa": "1,8 l",
@@ -207,7 +207,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 112
+    "liczba": 113
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -225,7 +225,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 195
+    "liczba": 196
    },
    {
     "nazwa": "Kabriolet",
@@ -240,7 +240,7 @@
     "liczba": 3
    }
   ],
-  "noweOdPaczki": 221,
+  "noweOdPaczki": 222,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -274,7 +274,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 24
+    "liczba": 25
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -609,6 +609,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 5
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 0
    }
   ],
   "miejsce": 1252,
@@ -620,7 +624,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "tts",

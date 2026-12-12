@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lincoln Town & Country – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 142 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOWN CAR, TOWN CAR 4.6, TOWN CAR 4.9, TOWN CAR 4,6, TOWN CAR 4.6 KAT).",
-  "liczbaWPolsce": 1180,
-  "aktywne": 271,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lincoln Town & Country – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 144 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOWN CAR, TOWN CAR 4.6, TOWN CAR 4.9, TOWN CAR 4,6, TOWN CAR 4.6 KAT).",
+  "liczbaWPolsce": 1182,
+  "aktywne": 273,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,7 +25,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 69
+    "liczba": 70
    },
    {
     "teryt": "08",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 79
+    "liczba": 80
    },
    {
     "teryt": "12",
@@ -176,7 +176,7 @@
    },
    {
     "rok": 1997,
-    "liczba": 74
+    "liczba": 75
    },
    {
     "rok": 1998,
@@ -212,7 +212,7 @@
    },
    {
     "rok": 2006,
-    "liczba": 16
+    "liczba": 17
    },
    {
     "rok": 2007,
@@ -238,7 +238,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 940
+    "liczba": 942
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -252,7 +252,7 @@
   "pojemnosci": [
    {
     "nazwa": "4,6 l",
-    "liczba": 913
+    "liczba": 915
    },
    {
     "nazwa": "4,9 l",
@@ -274,7 +274,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 441
+    "liczba": 443
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -288,7 +288,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 947
+    "liczba": 949
    },
    {
     "nazwa": "Kombi",
@@ -303,7 +303,7 @@
     "liczba": 192
    }
   ],
-  "noweOdPaczki": 142,
+  "noweOdPaczki": 144,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -337,7 +337,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 16
+    "liczba": 18
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -672,6 +672,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 0
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
   "miejsce": 755,
@@ -683,7 +687,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "lincoln",
  "modelSlug": "town-country",

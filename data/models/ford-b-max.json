@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford B-Max – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 614 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: B-MAX).",
-  "liczbaWPolsce": 9438,
-  "aktywne": 6963,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford B-Max – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 629 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: B-MAX).",
+  "liczbaWPolsce": 9453,
+  "aktywne": 6978,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 699
+    "liczba": 702
    },
    {
     "teryt": "04",
@@ -35,11 +35,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 453
+    "liczba": 455
    },
    {
     "teryt": "12",
-    "liczba": 880
+    "liczba": 882
    },
    {
     "teryt": "14",
@@ -55,15 +55,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 196
+    "liczba": 197
    },
    {
     "teryt": "22",
-    "liczba": 739
+    "liczba": 741
    },
    {
     "teryt": "24",
-    "liczba": 1611
+    "liczba": 1614
    },
    {
     "teryt": "26",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 1398
+    "liczba": 1400
    },
    {
     "teryt": "32",
@@ -86,41 +86,45 @@
   "roczniki": [
    {
     "rok": 2012,
-    "liczba": 1044
+    "liczba": 1045
    },
    {
     "rok": 2013,
-    "liczba": 2829
+    "liczba": 2833
    },
    {
     "rok": 2014,
-    "liczba": 1760
+    "liczba": 1764
    },
    {
     "rok": 2015,
-    "liczba": 1480
+    "liczba": 1482
    },
    {
     "rok": 2016,
-    "liczba": 1356
+    "liczba": 1358
    },
    {
     "rok": 2017,
     "liczba": 876
+   },
+   {
+    "rok": 2018,
+    "liczba": 20
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 7431
+    "liczba": 7444
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1794
+    "liczba": 1795
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 208
+    "liczba": 209
    },
    {
     "nazwa": "Inne / brak danych",
@@ -130,15 +134,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 6060
+    "liczba": 6070
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 1685
+    "liczba": 1687
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 943
+    "liczba": 946
    },
    {
     "nazwa": "1,5 l",
@@ -152,7 +156,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4833
+    "liczba": 4848
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -170,11 +174,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 7127
+    "liczba": 7141
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1457
+    "liczba": 1458
    },
    {
     "nazwa": "Kombi",
@@ -189,7 +193,7 @@
     "liczba": 45
    }
   ],
-  "noweOdPaczki": 5614,
+  "noweOdPaczki": 5629,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -223,7 +227,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 805
+    "liczba": 820
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -558,6 +562,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 89
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 42
    }
   ],
   "miejsce": 333,
@@ -569,7 +577,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ford",
  "modelSlug": "b-max",
@@ -591,14 +599,14 @@
    "adres": "/marki/fiat/500l/"
   },
   {
-   "slug": "fiat-qubo",
-   "nazwa": "Fiat Qubo",
-   "adres": "/marki/fiat/qubo/"
-  },
-  {
    "slug": "nissan-juke",
    "nazwa": "Nissan Juke",
    "adres": "/marki/nissan/juke/"
+  },
+  {
+   "slug": "fiat-qubo",
+   "nazwa": "Fiat Qubo",
+   "adres": "/marki/fiat/qubo/"
   }
  ]
 }

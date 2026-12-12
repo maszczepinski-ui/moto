@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mcc Smart Smart – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 86 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SMART).",
-  "liczbaWPolsce": 201,
-  "aktywne": 145,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mcc Smart Smart – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 87 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SMART).",
+  "liczbaWPolsce": 202,
+  "aktywne": 146,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 31
+    "liczba": 32
    },
    {
     "teryt": "32",
@@ -90,7 +90,7 @@
    },
    {
     "rok": 1999,
-    "liczba": 27
+    "liczba": 28
    },
    {
     "rok": 2000,
@@ -116,7 +116,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 161
+    "liczba": 162
    },
    {
     "nazwa": "Diesel",
@@ -126,7 +126,7 @@
   "pojemnosci": [
    {
     "nazwa": "0,6 l",
-    "liczba": 157
+    "liczba": 158
    },
    {
     "nazwa": "0,8 l",
@@ -144,7 +144,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 130
+    "liczba": 131
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -158,7 +158,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 142
+    "liczba": 143
    },
    {
     "nazwa": "Coupe",
@@ -173,7 +173,7 @@
     "liczba": 7
    }
   ],
-  "noweOdPaczki": 86,
+  "noweOdPaczki": 87,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -207,7 +207,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 6
+    "liczba": 7
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -542,9 +542,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 0
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 0
    }
   ],
-  "miejsce": 1284,
+  "miejsce": 1283,
   "miejsceWMarce": 1,
   "modeliWMarce": 1,
   "sredniRocznik": 2000.8
@@ -553,7 +557,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mcc-smart",
  "modelSlug": "smart",

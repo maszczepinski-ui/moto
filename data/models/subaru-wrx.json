@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Wrx – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 630 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: WRX, WRX STI).",
-  "liczbaWPolsce": 807,
-  "aktywne": 763,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Wrx – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 640 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: WRX, WRX STI).",
+  "liczbaWPolsce": 817,
+  "aktywne": 773,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 71
+    "liczba": 73
    },
    {
     "teryt": "04",
@@ -39,11 +39,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 137
+    "liczba": 139
    },
    {
     "teryt": "14",
-    "liczba": 157
+    "liczba": 158
    },
    {
     "teryt": "16",
@@ -51,7 +51,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 59
+    "liczba": 60
    },
    {
     "teryt": "20",
@@ -63,15 +63,15 @@
    },
    {
     "teryt": "24",
-    "liczba": 74
+    "liczba": 75
    },
    {
     "teryt": "26",
-    "liczba": 23
+    "liczba": 24
    },
    {
     "teryt": "28",
-    "liczba": 30
+    "liczba": 31
    },
    {
     "teryt": "30",
@@ -79,7 +79,7 @@
    },
    {
     "teryt": "32",
-    "liczba": 25
+    "liczba": 26
    }
   ],
   "bezWojewodztwa": 9,
@@ -122,7 +122,7 @@
    },
    {
     "rok": 2011,
-    "liczba": 11
+    "liczba": 12
    },
    {
     "rok": 2012,
@@ -142,11 +142,11 @@
    },
    {
     "rok": 2016,
-    "liczba": 101
+    "liczba": 102
    },
    {
     "rok": 2017,
-    "liczba": 112
+    "liczba": 114
    },
    {
     "rok": 2018,
@@ -158,7 +158,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 66
+    "liczba": 68
    },
    {
     "rok": 2021,
@@ -166,7 +166,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 47
+    "liczba": 48
    },
    {
     "rok": 2023,
@@ -174,17 +174,17 @@
    },
    {
     "rok": 2024,
-    "liczba": 15
+    "liczba": 17
    },
    {
     "rok": 2025,
-    "liczba": 5
+    "liczba": 6
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 789
+    "liczba": 799
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -198,15 +198,15 @@
   "pojemnosci": [
    {
     "nazwa": "2,5 l",
-    "liczba": 364
+    "liczba": 366
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 355
+    "liczba": 359
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 81
+    "liczba": 85
    },
    {
     "nazwa": "Inne / brak danych",
@@ -216,7 +216,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 456
+    "liczba": 466
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -234,7 +234,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 697
+    "liczba": 706
    },
    {
     "nazwa": "Hatchback",
@@ -242,14 +242,14 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 31
+    "liczba": 32
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 28
    }
   ],
-  "noweOdPaczki": 630,
+  "noweOdPaczki": 640,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -283,7 +283,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 146
+    "liczba": 156
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -618,9 +618,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 17
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 9
    }
   ],
-  "miejsce": 838,
+  "miejsce": 834,
   "miejsceWMarce": 8,
   "modeliWMarce": 13,
   "sredniRocznik": 2017.6
@@ -629,7 +633,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "subaru",
  "modelSlug": "wrx",

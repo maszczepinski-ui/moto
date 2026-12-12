@@ -10,58 +10,58 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaecoo 8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 753 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JAECOO8 PHEV).",
-  "liczbaWPolsce": 1753,
-  "aktywne": 1753,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaecoo 8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 913 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JAECOO8 PHEV).",
+  "liczbaWPolsce": 1913,
+  "aktywne": 1913,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 121
+    "liczba": 126
    },
    {
     "teryt": "04",
-    "liczba": 69
+    "liczba": 107
    },
    {
     "teryt": "06",
-    "liczba": 46
+    "liczba": 51
    },
    {
     "teryt": "08",
-    "liczba": 40
+    "liczba": 47
    },
    {
     "teryt": "10",
-    "liczba": 144
+    "liczba": 177
    },
    {
     "teryt": "12",
-    "liczba": 115
+    "liczba": 128
    },
    {
     "teryt": "14",
-    "liczba": 377
+    "liczba": 396
    },
    {
     "teryt": "16",
-    "liczba": 26
+    "liczba": 27
    },
    {
     "teryt": "18",
-    "liczba": 52
+    "liczba": 53
    },
    {
     "teryt": "20",
-    "liczba": 23
+    "liczba": 24
    },
    {
     "teryt": "22",
-    "liczba": 211
+    "liczba": 214
    },
    {
     "teryt": "24",
-    "liczba": 219
+    "liczba": 230
    },
    {
     "teryt": "26",
@@ -69,15 +69,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 34
+    "liczba": 35
    },
    {
     "teryt": "30",
-    "liczba": 194
+    "liczba": 211
    },
    {
     "teryt": "32",
-    "liczba": 62
+    "liczba": 67
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,25 +88,29 @@
    },
    {
     "rok": 2026,
-    "liczba": 1554
+    "liczba": 1714
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1753
+    "liczba": 1912
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 1753
+    "liczba": 1913
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1639
+    "liczba": 1799
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -120,16 +124,16 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1753
+    "liczba": 1913
    }
   ],
-  "noweOdPaczki": 1753,
-  "hybrydy": 1753,
+  "noweOdPaczki": 1913,
+  "hybrydy": 1912,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
     "rok": 2026,
-    "liczba": 1753
+    "liczba": 1913
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -464,9 +468,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 356
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 363
    }
   ],
-  "miejsce": 663,
+  "miejsce": 639,
   "miejsceWMarce": 3,
   "modeliWMarce": 3,
   "sredniRocznik": 2025.9
@@ -475,7 +483,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "jaecoo",
  "modelSlug": "8",

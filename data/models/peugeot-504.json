@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 504 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 16 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 504, 504 1.8, 504 2.1D, 504 2.0, 504 2.3D).",
-  "liczbaWPolsce": 1461,
-  "aktywne": 25,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 504 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 17 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 504, 504 1.8, 504 2.1D, 504 2.0, 504 2.3D).",
+  "liczbaWPolsce": 1462,
+  "aktywne": 26,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 411
+    "liczba": 412
    },
    {
     "teryt": "16",
@@ -128,7 +128,7 @@
    },
    {
     "rok": 1979,
-    "liczba": 149
+    "liczba": 150
    },
    {
     "rok": 1980,
@@ -190,7 +190,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 91
+    "liczba": 92
    },
    {
     "nazwa": "Inne / brak danych",
@@ -200,7 +200,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 636
+    "liczba": 637
    },
    {
     "nazwa": "1,8 l",
@@ -242,7 +242,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 68
+    "liczba": 69
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -256,14 +256,14 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 170
+    "liczba": 171
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1291
    }
   ],
-  "noweOdPaczki": 16,
+  "noweOdPaczki": 17,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -289,7 +289,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 4
+    "liczba": 5
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -624,9 +624,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 0
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 1
    }
   ],
-  "miejsce": 707,
+  "miejsce": 706,
   "miejsceWMarce": 34,
   "modeliWMarce": 45,
   "sredniRocznik": 1976.6
@@ -635,7 +639,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "504",

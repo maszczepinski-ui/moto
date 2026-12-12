@@ -11,38 +11,38 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai i40 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 17 932 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I40, I40 1.7 CRDI, I40 2.0 GDI, I40 1.6 GDI, I40 1.6).",
-  "liczbaWPolsce": 25278,
-  "aktywne": 23153,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai i40 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 17 989 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I40, I40 1.7 CRDI, I40 2.0 GDI, I40 1.6 GDI, I40 1.6).",
+  "liczbaWPolsce": 25335,
+  "aktywne": 23210,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 2074
+    "liczba": 2081
    },
    {
     "teryt": "04",
-    "liczba": 1137
+    "liczba": 1139
    },
    {
     "teryt": "06",
-    "liczba": 1514
+    "liczba": 1518
    },
    {
     "teryt": "08",
-    "liczba": 692
+    "liczba": 695
    },
    {
     "teryt": "10",
-    "liczba": 2071
+    "liczba": 2077
    },
    {
     "teryt": "12",
-    "liczba": 1897
+    "liczba": 1902
    },
    {
     "teryt": "14",
-    "liczba": 3742
+    "liczba": 3753
    },
    {
     "teryt": "16",
@@ -54,19 +54,19 @@
    },
    {
     "teryt": "20",
-    "liczba": 712
+    "liczba": 714
    },
    {
     "teryt": "22",
-    "liczba": 1419
+    "liczba": 1422
    },
    {
     "teryt": "24",
-    "liczba": 2444
+    "liczba": 2446
    },
    {
     "teryt": "26",
-    "liczba": 969
+    "liczba": 971
    },
    {
     "teryt": "28",
@@ -74,46 +74,46 @@
    },
    {
     "teryt": "30",
-    "liczba": 2245
+    "liczba": 2251
    },
    {
     "teryt": "32",
-    "liczba": 1275
+    "liczba": 1279
    }
   ],
   "bezWojewodztwa": 97,
   "roczniki": [
    {
     "rok": 2011,
-    "liczba": 2827
+    "liczba": 2830
    },
    {
     "rok": 2012,
-    "liczba": 7361
+    "liczba": 7373
    },
    {
     "rok": 2013,
-    "liczba": 4668
+    "liczba": 4677
    },
    {
     "rok": 2014,
-    "liczba": 3190
+    "liczba": 3199
    },
    {
     "rok": 2015,
-    "liczba": 2852
+    "liczba": 2861
    },
    {
     "rok": 2016,
-    "liczba": 2012
+    "liczba": 2016
    },
    {
     "rok": 2017,
-    "liczba": 1239
+    "liczba": 1246
    },
    {
     "rok": 2018,
-    "liczba": 574
+    "liczba": 578
    },
    {
     "rok": 2019,
@@ -123,11 +123,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 19062
+    "liczba": 19098
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 5762
+    "liczba": 5783
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -141,15 +141,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,7 l",
-    "liczba": 18832
+    "liczba": 18868
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 4338
+    "liczba": 4355
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 2068
+    "liczba": 2072
    },
    {
     "nazwa": "Inne / brak danych",
@@ -159,7 +159,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 15081
+    "liczba": 15138
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -177,11 +177,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 20953
+    "liczba": 21006
    },
    {
     "nazwa": "Sedan",
-    "liczba": 3728
+    "liczba": 3732
    },
    {
     "nazwa": "Hatchback",
@@ -192,7 +192,7 @@
     "liczba": 273
    }
   ],
-  "noweOdPaczki": 17932,
+  "noweOdPaczki": 17989,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -226,7 +226,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2306
+    "liczba": 2363
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -561,6 +561,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 206
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 173
    }
   ],
   "miejsce": 186,
@@ -572,7 +576,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "hyundai",
  "modelSlug": "i40",

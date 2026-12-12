@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar F-Type – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 548 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: F-TYPE, JAGUAR F-TYPE, F-TYPE R).",
-  "liczbaWPolsce": 548,
-  "aktywne": 548,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar F-Type – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 552 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: F-TYPE, JAGUAR F-TYPE, F-TYPE R).",
+  "liczbaWPolsce": 552,
+  "aktywne": 552,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 43
+    "liczba": 44
    },
    {
     "teryt": "04",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 49
+    "liczba": 50
    },
    {
     "teryt": "14",
-    "liczba": 135
+    "liczba": 136
    },
    {
     "teryt": "16",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 85
+    "liczba": 86
    },
    {
     "teryt": "32",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 49
+    "liczba": 50
    },
    {
     "rok": 2015,
@@ -97,11 +97,11 @@
    },
    {
     "rok": 2016,
-    "liczba": 78
+    "liczba": 79
    },
    {
     "rok": 2017,
-    "liczba": 53
+    "liczba": 54
    },
    {
     "rok": 2018,
@@ -109,7 +109,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 54
+    "liczba": 55
    },
    {
     "rok": 2020,
@@ -135,7 +135,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 546
+    "liczba": 550
    },
    {
     "nazwa": "Inne / brak danych",
@@ -149,11 +149,11 @@
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 180
+    "liczba": 183
    },
    {
     "nazwa": "5,0 l",
-    "liczba": 166
+    "liczba": 167
    },
    {
     "nazwa": "Inne / brak danych",
@@ -163,7 +163,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 303
+    "liczba": 307
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -181,11 +181,11 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 376
+    "liczba": 379
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 136
+    "liczba": 137
    },
    {
     "nazwa": "Hatchback",
@@ -200,7 +200,7 @@
     "liczba": 11
    }
   ],
-  "noweOdPaczki": 548,
+  "noweOdPaczki": 552,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -234,7 +234,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 83
+    "liczba": 87
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -569,9 +569,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 8
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 11
    }
   ],
-  "miejsce": 948,
+  "miejsce": 945,
   "miejsceWMarce": 9,
   "modeliWMarce": 18,
   "sredniRocznik": 2018.2
@@ -580,7 +584,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "jaguar",
  "modelSlug": "f-type",

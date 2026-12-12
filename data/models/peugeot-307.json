@@ -13,18 +13,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 307 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 13 578 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 307, 307 SW, 307 2.0 HDI, 307 1.6 HDI, 307 CC).",
-  "liczbaWPolsce": 85889,
-  "aktywne": 38464,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 307 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 13 592 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 307, 307 SW, 307 2.0 HDI, 307 1.6 HDI, 307 CC).",
+  "liczbaWPolsce": 85903,
+  "aktywne": 38478,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 5383
+    "liczba": 5384
    },
    {
     "teryt": "04",
-    "liczba": 4514
+    "liczba": 4516
    },
    {
     "teryt": "06",
@@ -36,11 +36,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 6194
+    "liczba": 6195
    },
    {
     "teryt": "12",
-    "liczba": 7476
+    "liczba": 7477
    },
    {
     "teryt": "14",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 6062
+    "liczba": 6063
    },
    {
     "teryt": "20",
@@ -72,15 +72,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 1977
+    "liczba": 1978
    },
    {
     "teryt": "30",
-    "liczba": 13528
+    "liczba": 13531
    },
    {
     "teryt": "32",
-    "liczba": 3243
+    "liczba": 3247
    }
   ],
   "bezWojewodztwa": 444,
@@ -95,23 +95,23 @@
    },
    {
     "rok": 2003,
-    "liczba": 15941
+    "liczba": 15943
    },
    {
     "rok": 2004,
-    "liczba": 14687
+    "liczba": 14689
    },
    {
     "rok": 2005,
-    "liczba": 13962
+    "liczba": 13967
    },
    {
     "rok": 2006,
-    "liczba": 11103
+    "liczba": 11105
    },
    {
     "rok": 2007,
-    "liczba": 8821
+    "liczba": 8824
    },
    {
     "rok": 2008,
@@ -121,15 +121,15 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 44035
+    "liczba": 44038
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 30052
+    "liczba": 30062
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 11438
+    "liczba": 11439
    },
    {
     "nazwa": "Inne / brak danych",
@@ -139,11 +139,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 44960
+    "liczba": 44965
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 33502
+    "liczba": 33511
    },
    {
     "nazwa": "1,4 l",
@@ -157,7 +157,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 47590
+    "liczba": 47604
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -175,15 +175,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 41000
+    "liczba": 41005
    },
    {
     "nazwa": "Kombi",
-    "liczba": 33819
+    "liczba": 33822
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 4227
+    "liczba": 4232
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -195,10 +195,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2649
+    "liczba": 2650
    }
   ],
-  "noweOdPaczki": 13578,
+  "noweOdPaczki": 13592,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -232,7 +232,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 485
+    "liczba": 499
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -567,6 +567,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 32
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 26
    }
   ],
   "miejsce": 64,
@@ -578,7 +582,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "307",

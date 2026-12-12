@@ -12,22 +12,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Qubo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 117 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: QUBO, QUBO L).",
-  "liczbaWPolsce": 2801,
-  "aktywne": 1928,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat Qubo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 135 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: QUBO, QUBO L).",
+  "liczbaWPolsce": 2819,
+  "aktywne": 1946,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 193
+    "liczba": 195
    },
    {
     "teryt": "04",
-    "liczba": 110
+    "liczba": 111
    },
    {
     "teryt": "06",
-    "liczba": 90
+    "liczba": 91
    },
    {
     "teryt": "08",
@@ -39,23 +39,23 @@
    },
    {
     "teryt": "12",
-    "liczba": 350
+    "liczba": 352
    },
    {
     "teryt": "14",
-    "liczba": 347
+    "liczba": 353
    },
    {
     "teryt": "16",
-    "liczba": 56
+    "liczba": 58
    },
    {
     "teryt": "18",
-    "liczba": 190
+    "liczba": 191
    },
    {
     "teryt": "20",
-    "liczba": 69
+    "liczba": 70
    },
    {
     "teryt": "22",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 498
+    "liczba": 499
    },
    {
     "teryt": "26",
@@ -71,7 +71,7 @@
    },
    {
     "teryt": "28",
-    "liczba": 53
+    "liczba": 54
    },
    {
     "teryt": "30",
@@ -98,23 +98,23 @@
    },
    {
     "rok": 2011,
-    "liczba": 384
+    "liczba": 385
    },
    {
     "rok": 2012,
-    "liczba": 310
+    "liczba": 311
    },
    {
     "rok": 2013,
-    "liczba": 242
+    "liczba": 243
    },
    {
     "rok": 2014,
-    "liczba": 226
+    "liczba": 227
    },
    {
     "rok": 2015,
-    "liczba": 223
+    "liczba": 224
    },
    {
     "rok": 2016,
@@ -126,11 +126,11 @@
    },
    {
     "rok": 2018,
-    "liczba": 175
+    "liczba": 176
    },
    {
     "rok": 2019,
-    "liczba": 164
+    "liczba": 165
    },
    {
     "rok": 2020,
@@ -158,35 +158,35 @@
    },
    {
     "rok": 2026,
-    "liczba": 122
+    "liczba": 133
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1289
+    "liczba": 1292
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1077
+    "liczba": 1091
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 435
+    "liczba": 436
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 1719
+    "liczba": 1723
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 957
+    "liczba": 960
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 122
+    "liczba": 133
    },
    {
     "nazwa": "Inne / brak danych",
@@ -196,7 +196,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1175
+    "liczba": 1186
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -204,7 +204,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 797
+    "liczba": 804
    },
    {
     "nazwa": "Inne / brak danych",
@@ -214,7 +214,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 2395
+    "liczba": 2413
    },
    {
     "nazwa": "Kombi",
@@ -233,7 +233,7 @@
     "liczba": 31
    }
   ],
-  "noweOdPaczki": 1117,
+  "noweOdPaczki": 1135,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -267,7 +267,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 256
+    "liczba": 274
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -602,6 +602,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 54
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 31
    }
   ],
   "miejsce": 547,
@@ -613,7 +617,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "fiat",
  "modelSlug": "qubo",

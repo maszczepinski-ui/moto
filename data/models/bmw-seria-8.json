@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Seria 8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 609 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 840D XDRIVE, 840I XDRIVE, 850, 850I, 840I).",
-  "liczbaWPolsce": 1867,
-  "aktywne": 1672,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW Seria 8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 612 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 840D XDRIVE, 840I XDRIVE, 850, 850I, 840I).",
+  "liczbaWPolsce": 1870,
+  "aktywne": 1675,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -39,11 +39,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 180
+    "liczba": 182
    },
    {
     "teryt": "14",
-    "liczba": 404
+    "liczba": 405
    },
    {
     "teryt": "16",
@@ -90,7 +90,7 @@
    },
    {
     "rok": 1991,
-    "liczba": 239
+    "liczba": 241
    },
    {
     "rok": 1992,
@@ -218,7 +218,7 @@
    },
    {
     "rok": 2023,
-    "liczba": 144
+    "liczba": 145
    },
    {
     "rok": 2024,
@@ -232,7 +232,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1082
+    "liczba": 1084
    },
    {
     "nazwa": "Diesel",
@@ -240,7 +240,7 @@
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 295
+    "liczba": 296
    },
    {
     "nazwa": "Inne / brak danych",
@@ -250,11 +250,11 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 1196
+    "liczba": 1197
    },
    {
     "nazwa": "5,0 l",
-    "liczba": 473
+    "liczba": 475
    },
    {
     "nazwa": "4,4 l",
@@ -280,7 +280,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 576
+    "liczba": 579
    },
    {
     "nazwa": "Inne / brak danych",
@@ -290,11 +290,11 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 924
+    "liczba": 926
    },
    {
     "nazwa": "Coupe",
-    "liczba": 758
+    "liczba": 759
    },
    {
     "nazwa": "Kabriolet",
@@ -309,8 +309,8 @@
     "liczba": 60
    }
   ],
-  "noweOdPaczki": 1609,
-  "hybrydy": 297,
+  "noweOdPaczki": 1612,
+  "hybrydy": 298,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -343,7 +343,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 157
+    "liczba": 160
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -678,9 +678,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 12
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 7
    }
   ],
-  "miejsce": 644,
+  "miejsce": 646,
   "miejsceWMarce": 24,
   "modeliWMarce": 43,
   "sredniRocznik": 2012.3
@@ -689,7 +693,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "seria-8",
@@ -706,14 +710,14 @@
    "adres": "/marki/mercedes-benz/klasa-s/"
   },
   {
-   "slug": "jeep-grand-cherokee",
-   "nazwa": "Jeep Grand Cherokee",
-   "adres": "/marki/jeep/grand-cherokee/"
-  },
-  {
    "slug": "audi-s6",
    "nazwa": "Audi S6",
    "adres": "/marki/audi/s6/"
+  },
+  {
+   "slug": "jeep-grand-cherokee",
+   "nazwa": "Jeep Grand Cherokee",
+   "adres": "/marki/jeep/grand-cherokee/"
   },
   {
    "slug": "chrysler-300c",

@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi A2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 924 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: A2, A2 1.4 TDI, A2 1.4 KAT, A2 1,4 TDI, A2 1.4).",
-  "liczbaWPolsce": 10556,
-  "aktywne": 6035,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi A2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 926 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: A2, A2 1.4 TDI, A2 1.4 KAT, A2 1,4 TDI, A2 1.4).",
+  "liczbaWPolsce": 10558,
+  "aktywne": 6037,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 650
+    "liczba": 651
    },
    {
     "teryt": "12",
@@ -53,7 +53,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 458
+    "liczba": 459
    },
    {
     "teryt": "22",
@@ -92,11 +92,11 @@
    },
    {
     "rok": 2002,
-    "liczba": 2340
+    "liczba": 2341
    },
    {
     "rok": 2003,
-    "liczba": 1376
+    "liczba": 1377
    },
    {
     "rok": 2004,
@@ -110,11 +110,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 5881
+    "liczba": 5882
    },
    {
     "nazwa": "Diesel",
-    "liczba": 4236
+    "liczba": 4237
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -128,11 +128,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 9816
+    "liczba": 9817
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 514
+    "liczba": 515
    },
    {
     "nazwa": "1,2 l",
@@ -146,7 +146,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 7151
+    "liczba": 7153
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -160,7 +160,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 10055
+    "liczba": 10057
    },
    {
     "nazwa": "Sedan",
@@ -171,7 +171,7 @@
     "liczba": 386
    }
   ],
-  "noweOdPaczki": 2924,
+  "noweOdPaczki": 2926,
   "hybrydy": 0,
   "elektryczne": 2,
   "pierwszeRejestracje": [
@@ -205,7 +205,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 125
+    "liczba": 127
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -540,6 +540,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 5
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 13
    }
   ],
   "miejsce": 320,
@@ -551,7 +555,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "a2",

@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe JAC JS8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 543 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JS8 PRO).",
-  "liczbaWPolsce": 543,
-  "aktywne": 543,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe JAC JS8 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 551 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JS8 PRO).",
+  "liczbaWPolsce": 551,
+  "aktywne": 551,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 77
+    "liczba": 78
    },
    {
     "teryt": "16",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 11
+    "liczba": 12
    },
    {
     "teryt": "20",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 35
+    "liczba": 38
    },
    {
     "teryt": "24",
@@ -65,7 +65,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 11
+    "liczba": 12
    },
    {
     "teryt": "28",
@@ -77,7 +77,7 @@
    },
    {
     "teryt": "32",
-    "liczba": 59
+    "liczba": 61
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,17 +88,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 484
+    "liczba": 485
    },
    {
     "rok": 2026,
-    "liczba": 57
+    "liczba": 64
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 542
+    "liczba": 550
    },
    {
     "nazwa": "Inne / brak danych",
@@ -108,13 +108,13 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 543
+    "liczba": 551
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 516
+    "liczba": 524
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -132,10 +132,10 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 543
+    "liczba": 551
    }
   ],
-  "noweOdPaczki": 543,
+  "noweOdPaczki": 551,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -145,7 +145,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 433
+    "liczba": 441
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -480,9 +480,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 21
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 7
    }
   ],
-  "miejsce": 953,
+  "miejsce": 946,
   "miejsceWMarce": 1,
   "modeliWMarce": 3,
   "sredniRocznik": 2025.1
@@ -491,21 +495,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "jac",
  "modelSlug": "js8",
  "adres": "/marki/jac/js8/",
  "konkurenci": [
   {
-   "slug": "baic-beijing-3",
-   "nazwa": "BAIC Beijing 3",
-   "adres": "/marki/baic/beijing-3/"
-  },
-  {
    "slug": "baic-x55",
    "nazwa": "BAIC X55",
    "adres": "/marki/baic/x55/"
+  },
+  {
+   "slug": "baic-beijing-3",
+   "nazwa": "BAIC Beijing 3",
+   "adres": "/marki/baic/beijing-3/"
   },
   {
    "slug": "lexus-lbx",

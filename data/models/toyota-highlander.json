@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Highlander – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 926 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOYOTA HIGHLANDER, HIGHLANDER, HIGHLANDER HYBRID, HIGHLANDER LIMITED).",
-  "liczbaWPolsce": 6302,
-  "aktywne": 6044,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Highlander – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 933 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOYOTA HIGHLANDER, HIGHLANDER, HIGHLANDER HYBRID, HIGHLANDER LIMITED).",
+  "liczbaWPolsce": 6309,
+  "aktywne": 6051,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 595
+    "liczba": 596
    },
    {
     "teryt": "04",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 190
+    "liczba": 191
    },
    {
     "teryt": "08",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 602
+    "liczba": 603
    },
    {
     "teryt": "14",
-    "liczba": 1953
+    "liczba": 1956
    },
    {
     "teryt": "16",
@@ -58,7 +58,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 403
+    "liczba": 404
    },
    {
     "teryt": "24",
@@ -121,7 +121,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 16
+    "liczba": 17
    },
    {
     "rok": 2011,
@@ -145,7 +145,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 46
+    "liczba": 47
    },
    {
     "rok": 2017,
@@ -153,7 +153,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 41
+    "liczba": 42
    },
    {
     "rok": 2019,
@@ -165,7 +165,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 1803
+    "liczba": 1804
    },
    {
     "rok": 2022,
@@ -173,21 +173,25 @@
    },
    {
     "rok": 2023,
-    "liczba": 835
+    "liczba": 836
    },
    {
     "rok": 2024,
     "liczba": 1433
+   },
+   {
+    "rok": 2025,
+    "liczba": 14
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 5382
+    "liczba": 5384
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 627
+    "liczba": 632
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -201,11 +205,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,5 l",
-    "liczba": 5575
+    "liczba": 5578
    },
    {
     "nazwa": "3,5 l",
-    "liczba": 426
+    "liczba": 428
    },
    {
     "nazwa": "3,3 l",
@@ -217,7 +221,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 70
+    "liczba": 72
    }
   ],
   "pochodzenie": [
@@ -231,7 +235,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 630
+    "liczba": 637
    },
    {
     "nazwa": "Inne / brak danych",
@@ -241,11 +245,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 5817
+    "liczba": 5821
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 243
+    "liczba": 245
    },
    {
     "nazwa": "Van",
@@ -253,11 +257,11 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 130
+    "liczba": 131
    }
   ],
-  "noweOdPaczki": 5926,
-  "hybrydy": 5381,
+  "noweOdPaczki": 5933,
+  "hybrydy": 5383,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -290,7 +294,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 82
+    "liczba": 89
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -625,6 +629,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 13
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 7
    }
   ],
   "miejsce": 402,
@@ -636,7 +644,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "toyota",
  "modelSlug": "highlander",
@@ -658,14 +666,14 @@
    "adres": "/marki/alfa-romeo/stelvio/"
   },
   {
-   "slug": "mazda-cx-30",
-   "nazwa": "Mazda CX-30",
-   "adres": "/marki/mazda/cx-30/"
-  },
-  {
    "slug": "subaru-outback",
    "nazwa": "Subaru Outback",
    "adres": "/marki/subaru/outback/"
+  },
+  {
+   "slug": "mazda-cx-30",
+   "nazwa": "Mazda CX-30",
+   "adres": "/marki/mazda/cx-30/"
   }
  ]
 }

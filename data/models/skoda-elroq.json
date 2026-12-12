@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Elroq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 435 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ELROQ 60, ELROQ 50, ELROQ 85, ELROQ RS, ELROQ 85X).",
-  "liczbaWPolsce": 2435,
-  "aktywne": 2435,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Elroq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 448 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ELROQ 60, ELROQ 50, ELROQ 85, ELROQ RS, ELROQ 85X).",
+  "liczbaWPolsce": 2448,
+  "aktywne": 2448,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 156
+    "liczba": 157
    },
    {
     "teryt": "04",
@@ -33,15 +33,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 167
+    "liczba": 170
    },
    {
     "teryt": "12",
-    "liczba": 233
+    "liczba": 235
    },
    {
     "teryt": "14",
-    "liczba": 604
+    "liczba": 610
    },
    {
     "teryt": "16",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 464
+    "liczba": 465
    },
    {
     "teryt": "24",
@@ -88,25 +88,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 1048
+    "liczba": 1061
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2435
+    "liczba": 2448
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2435
+    "liczba": 2448
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2391
+    "liczba": 2404
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -124,12 +124,12 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2435
+    "liczba": 2448
    }
   ],
-  "noweOdPaczki": 2435,
+  "noweOdPaczki": 2448,
   "hybrydy": 0,
-  "elektryczne": 2435,
+  "elektryczne": 2448,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -137,7 +137,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1111
+    "liczba": 1124
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -472,9 +472,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 142
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 16
    }
   ],
-  "miejsce": 578,
+  "miejsce": 577,
   "miejsceWMarce": 17,
   "modeliWMarce": 27,
   "sredniRocznik": 2025.4
@@ -483,7 +487,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "skoda",
  "modelSlug": "elroq",

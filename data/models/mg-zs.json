@@ -10,82 +10,78 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG ZS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 13 830 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG ZS, ZS, MG ZS EV, ZS HYBRID, ZS EV).",
-  "liczbaWPolsce": 13830,
-  "aktywne": 13830,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG ZS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 14 024 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG ZS, ZS, MG ZS EV, ZS HYBRID, ZS EV).",
+  "liczbaWPolsce": 14024,
+  "aktywne": 14024,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 747
+    "liczba": 759
    },
    {
     "teryt": "04",
-    "liczba": 804
+    "liczba": 810
    },
    {
     "teryt": "06",
-    "liczba": 487
+    "liczba": 489
    },
    {
     "teryt": "08",
-    "liczba": 351
+    "liczba": 357
    },
    {
     "teryt": "10",
-    "liczba": 578
+    "liczba": 591
    },
    {
     "teryt": "12",
-    "liczba": 762
+    "liczba": 788
    },
    {
     "teryt": "14",
-    "liczba": 2478
+    "liczba": 2506
    },
    {
     "teryt": "16",
-    "liczba": 289
+    "liczba": 293
    },
    {
     "teryt": "18",
-    "liczba": 621
+    "liczba": 629
    },
    {
     "teryt": "20",
-    "liczba": 471
+    "liczba": 475
    },
    {
     "teryt": "22",
-    "liczba": 1122
+    "liczba": 1140
    },
    {
     "teryt": "24",
-    "liczba": 1710
+    "liczba": 1732
    },
    {
     "teryt": "26",
-    "liczba": 276
+    "liczba": 278
    },
    {
     "teryt": "28",
-    "liczba": 698
+    "liczba": 705
    },
    {
     "teryt": "30",
-    "liczba": 1563
+    "liczba": 1591
    },
    {
     "teryt": "32",
-    "liczba": 873
+    "liczba": 881
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
-   {
-    "rok": 2021,
-    "liczba": 28
-   },
    {
     "rok": 2022,
     "liczba": 119
@@ -100,31 +96,31 @@
    },
    {
     "rok": 2025,
-    "liczba": 4738
+    "liczba": 4740
    },
    {
     "rok": 2026,
-    "liczba": 4390
+    "liczba": 4581
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 9514
+    "liczba": 9656
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 4153
+    "liczba": 4204
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 163
+    "liczba": 164
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 13021
+    "liczba": 13214
    },
    {
     "nazwa": "1,0 l",
@@ -132,13 +128,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 88
+    "liczba": 89
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 12573
+    "liczba": 12764
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -146,7 +142,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 349
+    "liczba": 352
    },
    {
     "nazwa": "Inne / brak danych",
@@ -156,16 +152,16 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 13764
+    "liczba": 13958
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 66
    }
   ],
-  "noweOdPaczki": 13830,
-  "hybrydy": 9514,
-  "elektryczne": 82,
+  "noweOdPaczki": 14024,
+  "hybrydy": 9656,
+  "elektryczne": 83,
   "pierwszeRejestracje": [
    {
     "rok": 2020,
@@ -193,7 +189,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 6963
+    "liczba": 7157
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -528,32 +524,36 @@
    {
     "miesiac": "2026-10",
     "liczba": 762
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 538
    }
   ],
-  "miejsce": 277,
+  "miejsce": 274,
   "miejsceWMarce": 2,
   "modeliWMarce": 8,
-  "sredniRocznik": 2024.8
+  "sredniRocznik": 2024.9
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mg",
  "modelSlug": "zs",
  "adres": "/marki/mg/zs/",
  "konkurenci": [
   {
-   "slug": "jaecoo-7",
-   "nazwa": "Jaecoo 7",
-   "adres": "/marki/jaecoo/7/"
-  },
-  {
    "slug": "dacia-bigster",
    "nazwa": "Dacia Bigster",
    "adres": "/marki/dacia/bigster/"
+  },
+  {
+   "slug": "jaecoo-7",
+   "nazwa": "Jaecoo 7",
+   "adres": "/marki/jaecoo/7/"
   },
   {
    "slug": "chery-tiggo-4",
@@ -561,14 +561,14 @@
    "adres": "/marki/chery/tiggo-4/"
   },
   {
-   "slug": "omoda-5",
-   "nazwa": "Omoda 5",
-   "adres": "/marki/omoda/5/"
-  },
-  {
    "slug": "chery-tiggo-7",
    "nazwa": "Chery Tiggo 7",
    "adres": "/marki/chery/tiggo-7/"
+  },
+  {
+   "slug": "omoda-5",
+   "nazwa": "Omoda 5",
+   "adres": "/marki/omoda/5/"
   }
  ]
 }

@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi RS3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 495 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RS 3 SPORTBACK, RS 3 LIMOUSINE, RS3, RS3 SPORTBACK, RS3 QUATTRO).",
-  "liczbaWPolsce": 2644,
-  "aktywne": 2635,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi RS3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 506 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RS 3 SPORTBACK, RS 3 LIMOUSINE, RS3, RS3 SPORTBACK, RS3 QUATTRO).",
+  "liczbaWPolsce": 2655,
+  "aktywne": 2646,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 258
+    "liczba": 259
    },
    {
     "teryt": "04",
-    "liczba": 100
+    "liczba": 101
    },
    {
     "teryt": "06",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 865
+    "liczba": 872
    },
    {
     "teryt": "16",
@@ -58,7 +58,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 246
+    "liczba": 247
    },
    {
     "teryt": "24",
@@ -70,7 +70,7 @@
    },
    {
     "teryt": "28",
-    "liczba": 31
+    "liczba": 32
    },
    {
     "teryt": "30",
@@ -145,13 +145,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 316
+    "liczba": 327
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2643
+    "liczba": 2654
    },
    {
     "nazwa": "Inne / brak danych",
@@ -161,7 +161,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,5 l",
-    "liczba": 2642
+    "liczba": 2653
    },
    {
     "nazwa": "Inne / brak danych",
@@ -171,7 +171,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1865
+    "liczba": 1876
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -189,18 +189,18 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1396
+    "liczba": 1401
    },
    {
     "nazwa": "Sedan",
-    "liczba": 1226
+    "liczba": 1232
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 22
    }
   ],
-  "noweOdPaczki": 2495,
+  "noweOdPaczki": 2506,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -234,7 +234,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 505
+    "liczba": 516
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -569,9 +569,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 34
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 22
    }
   ],
-  "miejsce": 559,
+  "miejsce": 558,
   "miejsceWMarce": 22,
   "modeliWMarce": 54,
   "sredniRocznik": 2023.0
@@ -580,7 +584,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "rs3",

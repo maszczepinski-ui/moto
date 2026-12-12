@@ -10,22 +10,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Citigo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 350 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CITIGO).",
-  "liczbaWPolsce": 18725,
-  "aktywne": 11996,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Citigo – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 361 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CITIGO).",
+  "liczbaWPolsce": 18736,
+  "aktywne": 12007,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1439
+    "liczba": 1440
    },
    {
     "teryt": "04",
-    "liczba": 711
+    "liczba": 712
    },
    {
     "teryt": "06",
-    "liczba": 443
+    "liczba": 444
    },
    {
     "teryt": "08",
@@ -33,15 +33,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 1070
+    "liczba": 1071
    },
    {
     "teryt": "12",
-    "liczba": 1648
+    "liczba": 1649
    },
    {
     "teryt": "14",
-    "liczba": 3181
+    "liczba": 3182
    },
    {
     "teryt": "16",
@@ -57,11 +57,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 1229
+    "liczba": 1231
    },
    {
     "teryt": "24",
-    "liczba": 3542
+    "liczba": 3544
    },
    {
     "teryt": "26",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 2417
+    "liczba": 2418
    },
    {
     "teryt": "32",
@@ -84,31 +84,31 @@
   "roczniki": [
    {
     "rok": 2012,
-    "liczba": 2157
+    "liczba": 2159
    },
    {
     "rok": 2013,
-    "liczba": 3031
+    "liczba": 3033
    },
    {
     "rok": 2014,
-    "liczba": 2013
+    "liczba": 2014
    },
    {
     "rok": 2015,
-    "liczba": 1821
+    "liczba": 1823
    },
    {
     "rok": 2016,
-    "liczba": 2140
+    "liczba": 2141
    },
    {
     "rok": 2017,
-    "liczba": 2458
+    "liczba": 2459
    },
    {
     "rok": 2018,
-    "liczba": 2801
+    "liczba": 2803
    },
    {
     "rok": 2019,
@@ -122,7 +122,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 16277
+    "liczba": 16288
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -140,7 +140,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 18203
+    "liczba": 18214
    },
    {
     "nazwa": "Inne / brak danych",
@@ -158,7 +158,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2639
+    "liczba": 2650
    },
    {
     "nazwa": "Inne / brak danych",
@@ -168,14 +168,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 18606
+    "liczba": 18617
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 119
    }
   ],
-  "noweOdPaczki": 3350,
+  "noweOdPaczki": 3361,
   "hybrydy": 0,
   "elektryczne": 490,
   "pierwszeRejestracje": [
@@ -209,7 +209,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 402
+    "liczba": 413
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -544,6 +544,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 45
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 26
    }
   ],
   "miejsce": 227,
@@ -555,7 +559,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "skoda",
  "modelSlug": "citigo",

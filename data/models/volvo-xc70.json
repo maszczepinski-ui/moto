@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo XC70 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 951 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XC70, XC 70, XC70 D5, XC70 2.5T AWD, XC70 AWD).",
-  "liczbaWPolsce": 7389,
-  "aktywne": 5777,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo XC70 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 961 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XC70, XC 70, XC70 D5, XC70 2.5T AWD, XC70 AWD).",
+  "liczbaWPolsce": 7399,
+  "aktywne": 5787,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 454
+    "liczba": 456
    },
    {
     "teryt": "04",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 600
+    "liczba": 601
    },
    {
     "teryt": "08",
@@ -34,11 +34,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 398
+    "liczba": 400
    },
    {
     "teryt": "12",
-    "liczba": 548
+    "liczba": 549
    },
    {
     "teryt": "14",
@@ -58,11 +58,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 514
+    "liczba": 515
    },
    {
     "teryt": "24",
-    "liczba": 560
+    "liczba": 561
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 454
+    "liczba": 456
    },
    {
     "teryt": "32",
@@ -105,7 +105,7 @@
    },
    {
     "rok": 2005,
-    "liczba": 647
+    "liczba": 648
    },
    {
     "rok": 2006,
@@ -121,15 +121,15 @@
    },
    {
     "rok": 2009,
-    "liczba": 326
+    "liczba": 327
    },
    {
     "rok": 2010,
-    "liczba": 404
+    "liczba": 406
    },
    {
     "rok": 2011,
-    "liczba": 449
+    "liczba": 452
    },
    {
     "rok": 2012,
@@ -145,21 +145,21 @@
    },
    {
     "rok": 2015,
-    "liczba": 545
+    "liczba": 546
    },
    {
     "rok": 2016,
-    "liczba": 343
+    "liczba": 345
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 4918
+    "liczba": 4923
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1234
+    "liczba": 1239
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -173,15 +173,15 @@
   "pojemnosci": [
    {
     "nazwa": "2,4 l",
-    "liczba": 4511
+    "liczba": 4513
    },
    {
     "nazwa": "2,5 l",
-    "liczba": 1078
+    "liczba": 1080
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 669
+    "liczba": 672
    },
    {
     "nazwa": "3,2 l",
@@ -189,17 +189,17 @@
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 522
+    "liczba": 524
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 22
+    "liczba": 23
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3861
+    "liczba": 3871
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -217,11 +217,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 6843
+    "liczba": 6851
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 247
+    "liczba": 249
    },
    {
     "nazwa": "Hatchback",
@@ -232,7 +232,7 @@
     "liczba": 212
    }
   ],
-  "noweOdPaczki": 3951,
+  "noweOdPaczki": 3961,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -266,7 +266,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 416
+    "liczba": 426
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -601,6 +601,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 46
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 26
    }
   ],
   "miejsce": 378,
@@ -612,7 +616,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volvo",
  "modelSlug": "xc70",

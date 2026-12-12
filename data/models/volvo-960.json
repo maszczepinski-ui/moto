@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo 960 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 111 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 960, 960 3.0 KAT, 960 3.0).",
-  "liczbaWPolsce": 710,
-  "aktywne": 189,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo 960 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 115 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 960, 960 3.0 KAT, 960 3.0).",
+  "liczbaWPolsce": 714,
+  "aktywne": 193,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -35,7 +35,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 64
+    "liczba": 67
    },
    {
     "teryt": "12",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 51
+    "liczba": 52
    },
    {
     "teryt": "26",
@@ -90,7 +90,7 @@
    },
    {
     "rok": 1991,
-    "liczba": 90
+    "liczba": 91
    },
    {
     "rok": 1992,
@@ -98,7 +98,7 @@
    },
    {
     "rok": 1993,
-    "liczba": 42
+    "liczba": 43
    },
    {
     "rok": 1994,
@@ -110,11 +110,11 @@
    },
    {
     "rok": 1996,
-    "liczba": 148
+    "liczba": 149
    },
    {
     "rok": 1997,
-    "liczba": 16
+    "liczba": 17
    },
    {
     "rok": 1998,
@@ -128,7 +128,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 349
+    "liczba": 353
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -150,11 +150,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,9 l",
-    "liczba": 399
+    "liczba": 401
    },
    {
     "nazwa": "2,5 l",
-    "liczba": 229
+    "liczba": 231
    },
    {
     "nazwa": "2,0 l",
@@ -180,7 +180,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 267
+    "liczba": 271
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -198,11 +198,11 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 408
+    "liczba": 411
    },
    {
     "nazwa": "Kombi",
-    "liczba": 197
+    "liczba": 198
    },
    {
     "nazwa": "Hatchback",
@@ -213,7 +213,7 @@
     "liczba": 82
    }
   ],
-  "noweOdPaczki": 111,
+  "noweOdPaczki": 115,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -247,7 +247,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 11
+    "liczba": 15
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -582,9 +582,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 1
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 0
    }
   ],
-  "miejsce": 873,
+  "miejsce": 874,
   "miejsceWMarce": 26,
   "modeliWMarce": 34,
   "sredniRocznik": 1994.1
@@ -593,7 +597,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volvo",
  "modelSlug": "960",

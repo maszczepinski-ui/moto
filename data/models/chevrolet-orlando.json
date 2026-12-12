@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Orlando – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 296 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ORLANDO, ORLANDO 1.8, ORLANDO 2.0 TD).",
-  "liczbaWPolsce": 7655,
-  "aktywne": 5880,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Orlando – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 308 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ORLANDO, ORLANDO 1.8, ORLANDO 2.0 TD).",
+  "liczbaWPolsce": 7667,
+  "aktywne": 5892,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 315
+    "liczba": 316
    },
    {
     "teryt": "08",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 582
+    "liczba": 586
    },
    {
     "teryt": "12",
@@ -42,11 +42,11 @@
    },
    {
     "teryt": "14",
-    "liczba": 1081
+    "liczba": 1083
    },
    {
     "teryt": "16",
-    "liczba": 177
+    "liczba": 178
    },
    {
     "teryt": "18",
@@ -66,11 +66,11 @@
    },
    {
     "teryt": "26",
-    "liczba": 183
+    "liczba": 184
    },
    {
     "teryt": "28",
-    "liczba": 238
+    "liczba": 239
    },
    {
     "teryt": "30",
@@ -78,22 +78,22 @@
    },
    {
     "teryt": "32",
-    "liczba": 292
+    "liczba": 294
    }
   ],
   "bezWojewodztwa": 43,
   "roczniki": [
    {
     "rok": 2010,
-    "liczba": 197
+    "liczba": 198
    },
    {
     "rok": 2011,
-    "liczba": 2968
+    "liczba": 2975
    },
    {
     "rok": 2012,
-    "liczba": 2801
+    "liczba": 2804
    },
    {
     "rok": 2013,
@@ -101,21 +101,21 @@
    },
    {
     "rok": 2014,
-    "liczba": 114
+    "liczba": 115
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 3136
+    "liczba": 3140
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 2350
+    "liczba": 2351
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 2157
+    "liczba": 2164
    },
    {
     "nazwa": "Inne / brak danych",
@@ -125,11 +125,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,8 l",
-    "liczba": 3927
+    "liczba": 3935
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 3148
+    "liczba": 3152
    },
    {
     "nazwa": "1,4 l",
@@ -143,7 +143,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4053
+    "liczba": 4065
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -161,7 +161,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4939
+    "liczba": 4950
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -169,7 +169,7 @@
    },
    {
     "nazwa": "Van",
-    "liczba": 839
+    "liczba": 840
    },
    {
     "nazwa": "Hatchback",
@@ -180,7 +180,7 @@
     "liczba": 76
    }
   ],
-  "noweOdPaczki": 4296,
+  "noweOdPaczki": 4308,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -214,7 +214,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 424
+    "liczba": 436
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -549,6 +549,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 42
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 19
    }
   ],
   "miejsce": 372,
@@ -560,7 +564,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chevrolet",
  "modelSlug": "orlando",

@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 108 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 873 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 108).",
-  "liczbaWPolsce": 2164,
-  "aktywne": 2119,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 108 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 878 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 108).",
+  "liczbaWPolsce": 2169,
+  "aktywne": 2124,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,7 +25,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 71
+    "liczba": 72
    },
    {
     "teryt": "08",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 121
+    "liczba": 122
    },
    {
     "teryt": "20",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 69
+    "liczba": 70
    },
    {
     "teryt": "24",
@@ -69,11 +69,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 18
+    "liczba": 19
    },
    {
     "teryt": "30",
-    "liczba": 467
+    "liczba": 468
    },
    {
     "teryt": "32",
@@ -84,7 +84,7 @@
   "roczniki": [
    {
     "rok": 2014,
-    "liczba": 269
+    "liczba": 270
    },
    {
     "rok": 2015,
@@ -92,7 +92,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 335
+    "liczba": 337
    },
    {
     "rok": 2017,
@@ -100,7 +100,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 256
+    "liczba": 258
    },
    {
     "rok": 2019,
@@ -122,7 +122,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2107
+    "liczba": 2112
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -136,11 +136,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 1757
+    "liczba": 1760
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 401
+    "liczba": 403
    },
    {
     "nazwa": "Inne / brak danych",
@@ -150,7 +150,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1514
+    "liczba": 1519
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -164,14 +164,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2137
+    "liczba": 2142
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 27
    }
   ],
-  "noweOdPaczki": 1873,
+  "noweOdPaczki": 1878,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -205,7 +205,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 264
+    "liczba": 269
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -540,6 +540,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 27
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 19
    }
   ],
   "miejsce": 602,
@@ -551,7 +555,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "108",
@@ -573,14 +577,14 @@
    "adres": "/marki/volkswagen/up/"
   },
   {
-   "slug": "hyundai-i20",
-   "nazwa": "Hyundai i20",
-   "adres": "/marki/hyundai/i20/"
-  },
-  {
    "slug": "skoda-citigo",
    "nazwa": "Skoda Citigo",
    "adres": "/marki/skoda/citigo/"
+  },
+  {
+   "slug": "hyundai-i20",
+   "nazwa": "Hyundai i20",
+   "adres": "/marki/hyundai/i20/"
   }
  ]
 }

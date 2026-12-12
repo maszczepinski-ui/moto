@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Beetle – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 046 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BEETLE, BEETLE 2.0 KAT, BEETLE 1.9 TDI, BEETLE 2.0, BEETLE CABRIO).",
-  "liczbaWPolsce": 4116,
-  "aktywne": 3045,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Beetle – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 053 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BEETLE, BEETLE 2.0 KAT, BEETLE 1.9 TDI, BEETLE 2.0, BEETLE CABRIO).",
+  "liczbaWPolsce": 4123,
+  "aktywne": 3052,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 339
+    "liczba": 340
    },
    {
     "teryt": "04",
@@ -35,11 +35,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 224
+    "liczba": 225
    },
    {
     "teryt": "12",
-    "liczba": 307
+    "liczba": 308
    },
    {
     "teryt": "14",
@@ -55,7 +55,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 84
+    "liczba": 85
    },
    {
     "teryt": "22",
@@ -67,7 +67,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 76
+    "liczba": 77
    },
    {
     "teryt": "28",
@@ -75,11 +75,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 633
+    "liczba": 634
    },
    {
     "teryt": "32",
-    "liczba": 162
+    "liczba": 163
    }
   ],
   "bezWojewodztwa": 32,
@@ -242,11 +242,11 @@
    },
    {
     "rok": 2012,
-    "liczba": 738
+    "liczba": 740
    },
    {
     "rok": 2013,
-    "liczba": 550
+    "liczba": 553
    },
    {
     "rok": 2014,
@@ -262,7 +262,7 @@
    },
    {
     "rok": 2017,
-    "liczba": 190
+    "liczba": 191
    },
    {
     "rok": 2018,
@@ -270,17 +270,17 @@
    },
    {
     "rok": 2019,
-    "liczba": 70
+    "liczba": 71
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2801
+    "liczba": 2806
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1039
+    "liczba": 1041
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -294,19 +294,19 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 1364
+    "liczba": 1366
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 895
+    "liczba": 896
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 526
+    "liczba": 528
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 481
+    "liczba": 482
    },
    {
     "nazwa": "1,8 l",
@@ -318,7 +318,7 @@
    },
    {
     "nazwa": "2,5 l",
-    "liczba": 103
+    "liczba": 104
    },
    {
     "nazwa": "Inne / brak danych",
@@ -328,7 +328,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2122
+    "liczba": 2129
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -346,11 +346,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2973
+    "liczba": 2977
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 593
+    "liczba": 594
    },
    {
     "nazwa": "Coupe",
@@ -358,14 +358,14 @@
    },
    {
     "nazwa": "Sedan",
-    "liczba": 121
+    "liczba": 122
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 108
+    "liczba": 109
    }
   ],
-  "noweOdPaczki": 2046,
+  "noweOdPaczki": 2053,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -399,7 +399,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 313
+    "liczba": 320
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -734,9 +734,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 21
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 23
    }
   ],
-  "miejsce": 484,
+  "miejsce": 485,
   "miejsceWMarce": 28,
   "modeliWMarce": 61,
   "sredniRocznik": 2009.3
@@ -745,7 +749,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "beetle",

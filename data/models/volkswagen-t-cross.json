@@ -10,89 +10,89 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen T-Cross – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 21 936 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: T-CROSS).",
-  "liczbaWPolsce": 23153,
-  "aktywne": 23153,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen T-Cross – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 22 092 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: T-CROSS).",
+  "liczbaWPolsce": 23309,
+  "aktywne": 23309,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1751
+    "liczba": 1759
    },
    {
     "teryt": "04",
-    "liczba": 1090
+    "liczba": 1097
    },
    {
     "teryt": "06",
-    "liczba": 507
+    "liczba": 512
    },
    {
     "teryt": "08",
-    "liczba": 731
+    "liczba": 734
    },
    {
     "teryt": "10",
-    "liczba": 1542
+    "liczba": 1548
    },
    {
     "teryt": "12",
-    "liczba": 1715
+    "liczba": 1725
    },
    {
     "teryt": "14",
-    "liczba": 4128
+    "liczba": 4148
    },
    {
     "teryt": "16",
-    "liczba": 522
+    "liczba": 529
    },
    {
     "teryt": "18",
-    "liczba": 840
+    "liczba": 844
    },
    {
     "teryt": "20",
-    "liczba": 354
+    "liczba": 356
    },
    {
     "teryt": "22",
-    "liczba": 2206
+    "liczba": 2220
    },
    {
     "teryt": "24",
-    "liczba": 2721
+    "liczba": 2737
    },
    {
     "teryt": "26",
-    "liczba": 478
+    "liczba": 485
    },
    {
     "teryt": "28",
-    "liczba": 481
+    "liczba": 485
    },
    {
     "teryt": "30",
-    "liczba": 3017
+    "liczba": 3049
    },
    {
     "teryt": "32",
-    "liczba": 1070
+    "liczba": 1081
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2019,
-    "liczba": 2231
+    "liczba": 2236
    },
    {
     "rok": 2020,
-    "liczba": 2583
+    "liczba": 2584
    },
    {
     "rok": 2021,
-    "liczba": 2599
+    "liczba": 2605
    },
    {
     "rok": 2022,
@@ -104,45 +104,45 @@
    },
    {
     "rok": 2024,
-    "liczba": 3622
+    "liczba": 3623
    },
    {
     "rok": 2025,
-    "liczba": 4378
+    "liczba": 4379
    },
    {
     "rok": 2026,
-    "liczba": 3418
+    "liczba": 3560
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 23021
+    "liczba": 23176
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 132
+    "liczba": 133
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 15440
+    "liczba": 15539
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 7605
+    "liczba": 7661
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 108
+    "liczba": 109
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 18299
+    "liczba": 18441
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -150,7 +150,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 951
+    "liczba": 965
    },
    {
     "nazwa": "Inne / brak danych",
@@ -160,14 +160,14 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 22916
+    "liczba": 23071
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 237
+    "liczba": 238
    }
   ],
-  "noweOdPaczki": 21936,
+  "noweOdPaczki": 22092,
   "hybrydy": 9,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -201,7 +201,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 4677
+    "liczba": 4833
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -536,18 +536,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 529
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 426
    }
   ],
-  "miejsce": 198,
-  "miejsceWMarce": 14,
+  "miejsce": 196,
+  "miejsceWMarce": 13,
   "modeliWMarce": 61,
-  "sredniRocznik": 2022.9
+  "sredniRocznik": 2023.0
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "t-cross",

@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo C40 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 431 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C40).",
-  "liczbaWPolsce": 431,
-  "aktywne": 431,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo C40 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 432 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C40).",
+  "liczbaWPolsce": 432,
+  "aktywne": 432,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 43
+    "liczba": 44
    },
    {
     "teryt": "32",
@@ -114,13 +114,13 @@
    },
    {
     "rok": 2024,
-    "liczba": 41
+    "liczba": 42
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 430
+    "liczba": 431
    },
    {
     "nazwa": "Inne / brak danych",
@@ -130,7 +130,7 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 431
+    "liczba": 432
    }
   ],
   "pochodzenie": [
@@ -144,13 +144,13 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 66
+    "liczba": 67
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 388
+    "liczba": 389
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -165,9 +165,9 @@
     "liczba": 8
    }
   ],
-  "noweOdPaczki": 431,
+  "noweOdPaczki": 432,
   "hybrydy": 0,
-  "elektryczne": 430,
+  "elektryczne": 431,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -191,7 +191,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 37
+    "liczba": 38
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -526,9 +526,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 5
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 4
    }
   ],
-  "miejsce": 1027,
+  "miejsce": 1028,
   "miejsceWMarce": 30,
   "modeliWMarce": 34,
   "sredniRocznik": 2022.5
@@ -537,7 +541,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "volvo",
  "modelSlug": "c40",
@@ -554,14 +558,14 @@
    "adres": "/marki/audi/q6/"
   },
   {
-   "slug": "volkswagen-id-3",
-   "nazwa": "Volkswagen ID.3",
-   "adres": "/marki/volkswagen/id-3/"
-  },
-  {
    "slug": "skoda-enyaq",
    "nazwa": "Skoda Enyaq",
    "adres": "/marki/skoda/enyaq/"
+  },
+  {
+   "slug": "volkswagen-id-3",
+   "nazwa": "Volkswagen ID.3",
+   "adres": "/marki/volkswagen/id-3/"
   },
   {
    "slug": "volkswagen-id-4",

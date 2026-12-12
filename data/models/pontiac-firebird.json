@@ -13,14 +13,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Pontiac Firebird – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 240 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FIREBIRD, FIREBIRD 2.8, FIREBIRD TRANS AM, FIREBIRD FORMULA).",
-  "liczbaWPolsce": 806,
-  "aktywne": 351,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Pontiac Firebird – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 241 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FIREBIRD, FIREBIRD 2.8, FIREBIRD TRANS AM, FIREBIRD FORMULA).",
+  "liczbaWPolsce": 807,
+  "aktywne": 352,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 55
+    "liczba": 56
    },
    {
     "teryt": "04",
@@ -143,7 +143,7 @@
    },
    {
     "rok": 1981,
-    "liczba": 7
+    "liczba": 8
    },
    {
     "rok": 1982,
@@ -233,7 +233,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 560
+    "liczba": 561
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -255,7 +255,7 @@
    },
    {
     "nazwa": "5,0 l",
-    "liczba": 108
+    "liczba": 109
    },
    {
     "nazwa": "2,8 l",
@@ -289,7 +289,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 303
+    "liczba": 304
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -307,7 +307,7 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 85
+    "liczba": 86
    },
    {
     "nazwa": "Sedan",
@@ -322,7 +322,7 @@
     "liczba": 173
    }
   ],
-  "noweOdPaczki": 240,
+  "noweOdPaczki": 241,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -356,7 +356,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 45
+    "liczba": 46
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -691,9 +691,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 4
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 3
    }
   ],
-  "miejsce": 840,
+  "miejsce": 841,
   "miejsceWMarce": 2,
   "modeliWMarce": 3,
   "sredniRocznik": 1989.6
@@ -702,7 +706,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "pontiac",
  "modelSlug": "firebird",

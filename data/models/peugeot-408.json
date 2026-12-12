@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 408 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 296 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 408).",
-  "liczbaWPolsce": 7296,
-  "aktywne": 7296,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 408 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 373 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 408).",
+  "liczbaWPolsce": 7373,
+  "aktywne": 7373,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 434
+    "liczba": 440
    },
    {
     "teryt": "04",
-    "liczba": 159
+    "liczba": 160
    },
    {
     "teryt": "06",
@@ -33,19 +33,19 @@
    },
    {
     "teryt": "10",
-    "liczba": 180
+    "liczba": 181
    },
    {
     "teryt": "12",
-    "liczba": 386
+    "liczba": 393
    },
    {
     "teryt": "14",
-    "liczba": 3769
+    "liczba": 3817
    },
    {
     "teryt": "16",
-    "liczba": 46
+    "liczba": 47
    },
    {
     "teryt": "18",
@@ -53,15 +53,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 74
+    "liczba": 76
    },
    {
     "teryt": "22",
-    "liczba": 304
+    "liczba": 309
    },
    {
     "teryt": "24",
-    "liczba": 676
+    "liczba": 680
    },
    {
     "teryt": "26",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 585
+    "liczba": 587
    },
    {
     "teryt": "32",
@@ -84,7 +84,7 @@
   "roczniki": [
    {
     "rok": 2022,
-    "liczba": 67
+    "liczba": 68
    },
    {
     "rok": 2023,
@@ -96,21 +96,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 2100
+    "liczba": 2102
    },
    {
     "rok": 2026,
-    "liczba": 2233
+    "liczba": 2307
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 4609
+    "liczba": 4638
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 2678
+    "liczba": 2726
    },
    {
     "nazwa": "Inne / brak danych",
@@ -120,11 +120,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 6639
+    "liczba": 6713
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 651
+    "liczba": 654
    },
    {
     "nazwa": "Inne / brak danych",
@@ -134,7 +134,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 5905
+    "liczba": 5979
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -146,7 +146,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 144
+    "liczba": 147
    },
    {
     "nazwa": "Inne / brak danych",
@@ -156,15 +156,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 7290
+    "liczba": 7367
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 6
    }
   ],
-  "noweOdPaczki": 7296,
-  "hybrydy": 2678,
+  "noweOdPaczki": 7373,
+  "hybrydy": 2726,
   "elektryczne": 6,
   "pierwszeRejestracje": [
    {
@@ -185,7 +185,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2673
+    "liczba": 2750
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -520,18 +520,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 213
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 192
    }
   ],
   "miejsce": 379,
   "miejsceWMarce": 19,
   "modeliWMarce": 45,
-  "sredniRocznik": 2024.7
+  "sredniRocznik": 2024.8
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "408",
@@ -558,9 +562,9 @@
    "adres": "/marki/mg/zs/"
   },
   {
-   "slug": "suzuki-s-cross",
-   "nazwa": "Suzuki S-Cross",
-   "adres": "/marki/suzuki/s-cross/"
+   "slug": "mg-hs",
+   "nazwa": "MG HS",
+   "adres": "/marki/mg/hs/"
   }
  ]
 }

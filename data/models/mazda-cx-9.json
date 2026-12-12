@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda CX-9 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 698 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CX-9).",
-  "liczbaWPolsce": 1437,
-  "aktywne": 1120,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda CX-9 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 701 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CX-9).",
+  "liczbaWPolsce": 1440,
+  "aktywne": 1123,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 332
+    "liczba": 333
    },
    {
     "teryt": "16",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 67
+    "liczba": 68
    },
    {
     "teryt": "20",
@@ -72,7 +72,7 @@
    },
    {
     "teryt": "28",
-    "liczba": 39
+    "liczba": 40
    },
    {
     "teryt": "30",
@@ -87,7 +87,7 @@
   "roczniki": [
    {
     "rok": 2007,
-    "liczba": 37
+    "liczba": 38
    },
    {
     "rok": 2008,
@@ -135,11 +135,11 @@
    },
    {
     "rok": 2019,
-    "liczba": 69
+    "liczba": 70
    },
    {
     "rok": 2020,
-    "liczba": 50
+    "liczba": 51
    },
    {
     "rok": 2021,
@@ -157,7 +157,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 742
+    "liczba": 745
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -175,11 +175,11 @@
    },
    {
     "nazwa": "2,5 l",
-    "liczba": 457
+    "liczba": 459
    },
    {
     "nazwa": "3,5 l",
-    "liczba": 31
+    "liczba": 32
    },
    {
     "nazwa": "Inne / brak danych",
@@ -193,7 +193,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 591
+    "liczba": 594
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -207,11 +207,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 564
+    "liczba": 565
    },
    {
     "nazwa": "Kombi",
-    "liczba": 495
+    "liczba": 496
    },
    {
     "nazwa": "Van",
@@ -227,10 +227,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 45
+    "liczba": 46
    }
   ],
-  "noweOdPaczki": 698,
+  "noweOdPaczki": 701,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -264,7 +264,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 66
+    "liczba": 69
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -599,6 +599,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 10
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 2
    }
   ],
   "miejsce": 708,
@@ -610,7 +614,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "mazda",
  "modelSlug": "cx-9",

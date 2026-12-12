@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Camaro – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 546 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CAMARO, CAMARO SS, CAMARO COUPE, CAMARO 2.8, CAMARO 5.0).",
-  "liczbaWPolsce": 4547,
-  "aktywne": 4009,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chevrolet Camaro – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 555 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CAMARO, CAMARO SS, CAMARO COUPE, CAMARO 2.8, CAMARO 5.0).",
+  "liczbaWPolsce": 4556,
+  "aktywne": 4018,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -28,7 +28,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 214
+    "liczba": 215
    },
    {
     "teryt": "08",
@@ -40,11 +40,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 426
+    "liczba": 429
    },
    {
     "teryt": "14",
-    "liczba": 816
+    "liczba": 818
    },
    {
     "teryt": "16",
@@ -56,7 +56,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 142
+    "liczba": 143
    },
    {
     "teryt": "22",
@@ -76,19 +76,15 @@
    },
    {
     "teryt": "30",
-    "liczba": 476
+    "liczba": 477
    },
    {
     "teryt": "32",
-    "liczba": 159
+    "liczba": 160
    }
   ],
   "bezWojewodztwa": 32,
   "roczniki": [
-   {
-    "rok": 1967,
-    "liczba": 9
-   },
    {
     "rok": 1968,
     "liczba": 21
@@ -283,15 +279,15 @@
    },
    {
     "rok": 2016,
-    "liczba": 557
+    "liczba": 559
    },
    {
     "rok": 2017,
-    "liczba": 562
+    "liczba": 563
    },
    {
     "rok": 2018,
-    "liczba": 475
+    "liczba": 479
    },
    {
     "rok": 2019,
@@ -303,7 +299,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 107
+    "liczba": 109
    },
    {
     "rok": 2022,
@@ -312,16 +308,12 @@
    {
     "rok": 2023,
     "liczba": 85
-   },
-   {
-    "rok": 2024,
-    "liczba": 9
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 4264
+    "liczba": 4273
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -335,15 +327,15 @@
   "pojemnosci": [
    {
     "nazwa": "3,6 l",
-    "liczba": 1761
+    "liczba": 1763
    },
    {
     "nazwa": "6,2 l",
-    "liczba": 1349
+    "liczba": 1350
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 564
+    "liczba": 568
    },
    {
     "nazwa": "5,7 l",
@@ -367,13 +359,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 171
+    "liczba": 173
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2525
+    "liczba": 2534
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -391,7 +383,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 3474
+    "liczba": 3480
    },
    {
     "nazwa": "Kabriolet",
@@ -399,7 +391,7 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 166
+    "liczba": 167
    },
    {
     "nazwa": "Sedan",
@@ -407,14 +399,14 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 80
+    "liczba": 81
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 258
+    "liczba": 259
    }
   ],
-  "noweOdPaczki": 3546,
+  "noweOdPaczki": 3555,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -448,7 +440,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 485
+    "liczba": 494
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -783,9 +775,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 48
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 30
    }
   ],
-  "miejsce": 464,
+  "miejsce": 465,
   "miejsceWMarce": 8,
   "modeliWMarce": 24,
   "sredniRocznik": 2010.9
@@ -794,7 +790,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "chevrolet",
  "modelSlug": "camaro",

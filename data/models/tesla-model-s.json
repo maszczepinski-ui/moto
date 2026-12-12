@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Tesla Model S – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 154 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODEL S, MODEL S 85, MODEL S 90D, MODEL S 75D, MODEL S 85 D P).",
-  "liczbaWPolsce": 2154,
-  "aktywne": 2154,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Tesla Model S – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 159 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODEL S, MODEL S 85, MODEL S 90D, MODEL S 75D, MODEL S 85 D P).",
+  "liczbaWPolsce": 2159,
+  "aktywne": 2159,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 152
+    "liczba": 154
    },
    {
     "teryt": "08",
@@ -46,11 +46,11 @@
    },
    {
     "teryt": "16",
-    "liczba": 27
+    "liczba": 28
    },
    {
     "teryt": "18",
-    "liczba": 103
+    "liczba": 104
    },
    {
     "teryt": "20",
@@ -78,7 +78,7 @@
    },
    {
     "teryt": "32",
-    "liczba": 68
+    "liczba": 69
    }
   ],
   "bezWojewodztwa": 0,
@@ -93,11 +93,11 @@
    },
    {
     "rok": 2015,
-    "liczba": 331
+    "liczba": 333
    },
    {
     "rok": 2016,
-    "liczba": 317
+    "liczba": 320
    },
    {
     "rok": 2017,
@@ -143,7 +143,7 @@
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2153
+    "liczba": 2158
    },
    {
     "nazwa": "Inne / brak danych",
@@ -153,13 +153,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2154
+    "liczba": 2159
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1272
+    "liczba": 1277
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -177,11 +177,11 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1555
+    "liczba": 1558
    },
    {
     "nazwa": "Sedan",
-    "liczba": 473
+    "liczba": 475
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -196,9 +196,9 @@
     "liczba": 26
    }
   ],
-  "noweOdPaczki": 2154,
+  "noweOdPaczki": 2159,
   "hybrydy": 0,
-  "elektryczne": 2153,
+  "elektryczne": 2158,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -230,7 +230,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 503
+    "liczba": 508
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -565,6 +565,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 54
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 42
    }
   ],
   "miejsce": 604,
@@ -576,7 +580,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "tesla",
  "modelSlug": "model-s",

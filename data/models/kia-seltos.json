@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia Seltos – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 450 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SELTOS).",
-  "liczbaWPolsce": 450,
-  "aktywne": 450,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia Seltos – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 484 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SELTOS).",
+  "liczbaWPolsce": 484,
+  "aktywne": 484,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 40
+    "liczba": 43
    },
    {
     "teryt": "04",
@@ -30,19 +30,19 @@
    },
    {
     "teryt": "08",
-    "liczba": 9
+    "liczba": 11
    },
    {
     "teryt": "10",
-    "liczba": 40
+    "liczba": 41
    },
    {
     "teryt": "12",
-    "liczba": 36
+    "liczba": 41
    },
    {
     "teryt": "14",
-    "liczba": 74
+    "liczba": 80
    },
    {
     "teryt": "16",
@@ -54,15 +54,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 12
+    "liczba": 13
    },
    {
     "teryt": "22",
-    "liczba": 27
+    "liczba": 28
    },
    {
     "teryt": "24",
-    "liczba": 59
+    "liczba": 61
    },
    {
     "teryt": "26",
@@ -74,11 +74,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 48
+    "liczba": 57
    },
    {
     "teryt": "32",
-    "liczba": 14
+    "liczba": 18
    }
   ],
   "bezWojewodztwa": 0,
@@ -113,13 +113,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 408
+    "liczba": 442
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 448
+    "liczba": 475
+   },
+   {
+    "nazwa": "Hybryda (benzyna + elektryczny)",
+    "liczba": 7
    },
    {
     "nazwa": "Inne / brak danych",
@@ -129,7 +133,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 421
+    "liczba": 455
    },
    {
     "nazwa": "2,0 l",
@@ -143,7 +147,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 400
+    "liczba": 434
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
@@ -161,7 +165,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 419
+    "liczba": 453
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -176,8 +180,8 @@
     "liczba": 4
    }
   ],
-  "noweOdPaczki": 450,
-  "hybrydy": 0,
+  "noweOdPaczki": 484,
+  "hybrydy": 7,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -202,7 +206,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 422
+    "liczba": 456
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -537,9 +541,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 89
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 79
    }
   ],
-  "miejsce": 1014,
+  "miejsce": 993,
   "miejsceWMarce": 27,
   "modeliWMarce": 33,
   "sredniRocznik": 2025.6
@@ -548,21 +556,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "seltos",
  "adres": "/marki/kia/seltos/",
  "konkurenci": [
   {
-   "slug": "baic-beijing-3",
-   "nazwa": "BAIC Beijing 3",
-   "adres": "/marki/baic/beijing-3/"
-  },
-  {
    "slug": "baic-x55",
    "nazwa": "BAIC X55",
    "adres": "/marki/baic/x55/"
+  },
+  {
+   "slug": "baic-beijing-3",
+   "nazwa": "BAIC Beijing 3",
+   "adres": "/marki/baic/beijing-3/"
   },
   {
    "slug": "cupra-leon",
@@ -575,9 +583,9 @@
    "adres": "/marki/cupra/formentor/"
   },
   {
-   "slug": "cupra-terramar",
-   "nazwa": "Cupra Terramar",
-   "adres": "/marki/cupra/terramar/"
+   "slug": "lexus-lbx",
+   "nazwa": "Lexus LBX",
+   "adres": "/marki/lexus/lbx/"
   }
  ]
 }

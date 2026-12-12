@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW iX3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 933 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX3, IX3 50 XDRIVE, IX3 40).",
-  "liczbaWPolsce": 933,
-  "aktywne": 933,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW iX3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 962 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX3, IX3 50 XDRIVE, IX3 40).",
+  "liczbaWPolsce": 962,
+  "aktywne": 962,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 70
+    "liczba": 71
    },
    {
     "teryt": "04",
@@ -33,15 +33,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 46
+    "liczba": 48
    },
    {
     "teryt": "12",
-    "liczba": 73
+    "liczba": 75
    },
    {
     "teryt": "14",
-    "liczba": 302
+    "liczba": 314
    },
    {
     "teryt": "16",
@@ -61,11 +61,11 @@
    },
    {
     "teryt": "24",
-    "liczba": 93
+    "liczba": 98
    },
    {
     "teryt": "26",
-    "liczba": 19
+    "liczba": 21
    },
    {
     "teryt": "28",
@@ -73,11 +73,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 96
+    "liczba": 100
    },
    {
     "teryt": "32",
-    "liczba": 38
+    "liczba": 39
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,11 +88,11 @@
    },
    {
     "rok": 2021,
-    "liczba": 216
+    "liczba": 217
    },
    {
     "rok": 2022,
-    "liczba": 181
+    "liczba": 182
    },
    {
     "rok": 2023,
@@ -100,7 +100,7 @@
    },
    {
     "rok": 2024,
-    "liczba": 57
+    "liczba": 58
    },
    {
     "rok": 2025,
@@ -108,25 +108,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 305
+    "liczba": 331
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 933
+    "liczba": 962
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 933
+    "liczba": 962
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 627
+    "liczba": 653
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -134,7 +134,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 48
+    "liczba": 51
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -144,16 +144,16 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 922
+    "liczba": 951
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 11
    }
   ],
-  "noweOdPaczki": 933,
+  "noweOdPaczki": 962,
   "hybrydy": 0,
-  "elektryczne": 933,
+  "elektryczne": 962,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -177,7 +177,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 330
+    "liczba": 359
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -512,9 +512,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 37
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 44
    }
   ],
-  "miejsce": 811,
+  "miejsce": 804,
   "miejsceWMarce": 31,
   "modeliWMarce": 43,
   "sredniRocznik": 2023.4
@@ -523,7 +527,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "ix3",
@@ -540,6 +544,11 @@
    "adres": "/marki/skoda/enyaq/"
   },
   {
+   "slug": "volkswagen-id-3",
+   "nazwa": "Volkswagen ID.3",
+   "adres": "/marki/volkswagen/id-3/"
+  },
+  {
    "slug": "audi-q4",
    "nazwa": "Audi Q4",
    "adres": "/marki/audi/q4/"
@@ -548,11 +557,6 @@
    "slug": "mercedes-benz-eqb",
    "nazwa": "Mercedes-Benz EQB",
    "adres": "/marki/mercedes-benz/eqb/"
-  },
-  {
-   "slug": "volkswagen-id-3",
-   "nazwa": "Volkswagen ID.3",
-   "adres": "/marki/volkswagen/id-3/"
   }
  ]
 }

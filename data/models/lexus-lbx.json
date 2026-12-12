@@ -10,38 +10,38 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lexus LBX – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 244 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEXUS LBX, LBX).",
-  "liczbaWPolsce": 7244,
-  "aktywne": 7244,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lexus LBX – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 7 315 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEXUS LBX, LBX).",
+  "liczbaWPolsce": 7315,
+  "aktywne": 7315,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 543
+    "liczba": 553
    },
    {
     "teryt": "04",
-    "liczba": 213
+    "liczba": 214
    },
    {
     "teryt": "06",
-    "liczba": 230
+    "liczba": 234
    },
    {
     "teryt": "08",
-    "liczba": 55
+    "liczba": 58
    },
    {
     "teryt": "10",
-    "liczba": 314
+    "liczba": 319
    },
    {
     "teryt": "12",
-    "liczba": 920
+    "liczba": 928
    },
    {
     "teryt": "14",
-    "liczba": 1712
+    "liczba": 1727
    },
    {
     "teryt": "16",
@@ -49,35 +49,35 @@
    },
    {
     "teryt": "18",
-    "liczba": 273
+    "liczba": 274
    },
    {
     "teryt": "20",
-    "liczba": 93
+    "liczba": 94
    },
    {
     "teryt": "22",
-    "liczba": 472
+    "liczba": 476
    },
    {
     "teryt": "24",
-    "liczba": 772
+    "liczba": 777
    },
    {
     "teryt": "26",
-    "liczba": 255
+    "liczba": 257
    },
    {
     "teryt": "28",
-    "liczba": 221
+    "liczba": 222
    },
    {
     "teryt": "30",
-    "liczba": 816
+    "liczba": 823
    },
    {
     "teryt": "32",
-    "liczba": 230
+    "liczba": 234
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,25 +88,25 @@
    },
    {
     "rok": 2024,
-    "liczba": 3401
+    "liczba": 3403
    },
    {
     "rok": 2025,
-    "liczba": 2868
+    "liczba": 2869
    },
    {
     "rok": 2026,
-    "liczba": 895
+    "liczba": 963
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 6908
+    "liczba": 6977
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 335
+    "liczba": 337
    },
    {
     "nazwa": "Inne / brak danych",
@@ -116,13 +116,13 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 7244
+    "liczba": 7315
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 6598
+    "liczba": 6666
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -134,21 +134,21 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 43
+    "liczba": 46
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 7235
+    "liczba": 7304
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 9
+    "liczba": 11
    }
   ],
-  "noweOdPaczki": 7244,
-  "hybrydy": 6908,
+  "noweOdPaczki": 7315,
+  "hybrydy": 6977,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -161,7 +161,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2006
+    "liczba": 2077
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -496,9 +496,13 @@
    {
     "miesiac": "2026-10",
     "liczba": 187
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 191
    }
   ],
-  "miejsce": 381,
+  "miejsce": 380,
   "miejsceWMarce": 6,
   "modeliWMarce": 13,
   "sredniRocznik": 2024.6
@@ -507,7 +511,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "lexus",
  "modelSlug": "lbx",

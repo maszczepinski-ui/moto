@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Talisman – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 389 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TALISMAN).",
-  "liczbaWPolsce": 8083,
-  "aktywne": 7561,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Talisman – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 403 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TALISMAN).",
+  "liczbaWPolsce": 8097,
+  "aktywne": 7575,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 560
+    "liczba": 561
    },
    {
     "teryt": "04",
-    "liczba": 369
+    "liczba": 370
    },
    {
     "teryt": "06",
@@ -30,11 +30,11 @@
    },
    {
     "teryt": "08",
-    "liczba": 188
+    "liczba": 189
    },
    {
     "teryt": "10",
-    "liczba": 437
+    "liczba": 438
    },
    {
     "teryt": "12",
@@ -42,11 +42,11 @@
    },
    {
     "teryt": "14",
-    "liczba": 2084
+    "liczba": 2087
    },
    {
     "teryt": "16",
-    "liczba": 123
+    "liczba": 124
    },
    {
     "teryt": "18",
@@ -62,19 +62,19 @@
    },
    {
     "teryt": "24",
-    "liczba": 912
+    "liczba": 915
    },
    {
     "teryt": "26",
-    "liczba": 188
+    "liczba": 189
    },
    {
     "teryt": "28",
-    "liczba": 198
+    "liczba": 199
    },
    {
     "teryt": "30",
-    "liczba": 1022
+    "liczba": 1023
    },
    {
     "teryt": "32",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 2565
+    "liczba": 2573
    },
    {
     "rok": 2017,
@@ -97,19 +97,19 @@
    },
    {
     "rok": 2018,
-    "liczba": 1124
+    "liczba": 1126
    },
    {
     "rok": 2019,
-    "liczba": 1234
+    "liczba": 1236
    },
    {
     "rok": 2020,
-    "liczba": 574
+    "liczba": 575
    },
    {
     "rok": 2021,
-    "liczba": 286
+    "liczba": 287
    },
    {
     "rok": 2022,
@@ -119,11 +119,11 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 5399
+    "liczba": 5410
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 2661
+    "liczba": 2664
    },
    {
     "nazwa": "Inne / brak danych",
@@ -133,11 +133,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 5063
+    "liczba": 5072
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 862
+    "liczba": 864
    },
    {
     "nazwa": "1,3 l",
@@ -145,15 +145,15 @@
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 600
+    "liczba": 601
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 553
+    "liczba": 554
    },
    {
     "nazwa": "1,7 l",
-    "liczba": 392
+    "liczba": 393
    },
    {
     "nazwa": "Inne / brak danych",
@@ -167,7 +167,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2746
+    "liczba": 2760
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -181,18 +181,18 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4123
+    "liczba": 4133
    },
    {
     "nazwa": "Sedan",
-    "liczba": 3873
+    "liczba": 3877
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 87
    }
   ],
-  "noweOdPaczki": 5389,
+  "noweOdPaczki": 5403,
   "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -226,7 +226,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 649
+    "liczba": 663
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -561,6 +561,10 @@
    {
     "miesiac": "2026-10",
     "liczba": 58
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 61
    }
   ],
   "miejsce": 365,
@@ -572,7 +576,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "renault",
  "modelSlug": "talisman",

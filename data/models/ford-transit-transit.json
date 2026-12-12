@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-11-26",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Transit Transit – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 226 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TRANSIT).",
-  "liczbaWPolsce": 226,
-  "aktywne": 226,
+  "stanNa": "2026-12-05",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Transit Transit – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 229 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TRANSIT).",
+  "liczbaWPolsce": 229,
+  "aktywne": 229,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 23
+    "liczba": 24
    },
    {
     "teryt": "04",
@@ -37,7 +37,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 14
+    "liczba": 15
    },
    {
     "teryt": "14",
@@ -65,7 +65,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 7
+    "liczba": 8
    },
    {
     "teryt": "28",
@@ -108,25 +108,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 26
+    "liczba": 29
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 226
+    "liczba": 229
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 226
+    "liczba": 229
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 206
+    "liczba": 209
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -136,10 +136,10 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 226
+    "liczba": 229
    }
   ],
-  "noweOdPaczki": 226,
+  "noweOdPaczki": 229,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 33
+    "liczba": 36
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -504,18 +504,22 @@
    {
     "miesiac": "2026-10",
     "liczba": 4
+   },
+   {
+    "miesiac": "2026-11",
+    "liczba": 3
    }
   ],
-  "miejsce": 1245,
+  "miejsce": 1240,
   "miejsceWMarce": 1,
   "modeliWMarce": 1,
-  "sredniRocznik": 2023.2
+  "sredniRocznik": 2023.3
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-03",
+ "dataAktualizacji": "2026-12-12",
  "wszystkieGeneracje": true,
  "markaSlug": "ford-transit",
  "modelSlug": "transit",
