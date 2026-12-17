@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { ArrowRight, BellRing, ScanLine, ShieldCheck, ExternalLink, Clock, CalendarCheck, CircleCheck, Plus, BookOpenCheck, Printer } from 'lucide-react';
 import Okruszki from '@/components/Okruszki';
 import KodStrony from '@/components/KodStrony';
+import ReklamaStrony from '@/components/ReklamaStrony';
 import BlokiPoradnika from '@/components/BlokiPoradnika';
 import { AKCENT } from '@/lib/poradniki-wyglad';
 import { hreflang } from '@/lib/tlumaczenia';
@@ -214,6 +215,8 @@ export default async function PoradnikPage({ params }: { params: Promise<{ slug:
                     produkt={(pr) => linkProduktu(pr, K)}
                     karta={K.slug}
                   />
+                  {/* Reklama w środku dłuższego poradnika – między rozdziałami, nigdy w środku rozdziału */}
+                  {p.sekcje.length >= 3 && i === Math.floor(p.sekcje.length / 2) - 1 && <ReklamaStrony miejsce="slotArtykul" strona={K.slug} className="!mt-14" />}
                 </section>
               ))}
             </div>
@@ -256,6 +259,8 @@ export default async function PoradnikPage({ params }: { params: Promise<{ slug:
           {p.generator && <GeneratorDokumentu rodzaj={p.generator} />}
           {p.generator === 'umowa' && <BoksNiezbednika miejsce="umowa" />}
           {PORADNIKI_SZKODY.includes(p.slug) && <BoksPoSzkodzie />}
+
+          <ReklamaStrony miejsce="slotArtykulDol" strona={K.slug} />
 
           {/* Na telefonie porównanie OC i przypomnienie pokazujemy pod treścią */}
           {oc && (

@@ -8,7 +8,8 @@ import { marka } from '@/lib/panel';
 import { META, PORADNIKI_ADRES, SLOWNIK, type JezykObcy } from '@/lib/jezyki';
 import { wszystkieOdpowiedniki } from '@/lib/tlumaczenia';
 import { ADRESY_NARZEDZI } from '@/lib/tlumaczenia/narzedzia';
-import { SkryptyHead, SkryptyBody, wlasnyBanerZgod } from '@/components/SkryptyGlobalne';
+import { SkryptyHead, SkryptyBody, wlasnyBanerZgod, banerZgodGoogle } from '@/components/SkryptyGlobalne';
+import UstawieniaPrywatnosciGoogle from '@/components/UstawieniaPrywatnosciGoogle';
 import BanerZgod, { UstawieniaCookies } from '@/components/BanerZgod';
 import AnalitykaVercel from '@/components/AnalitykaVercel';
 import PrzelacznikJezyka from './PrzelacznikJezyka';
@@ -148,6 +149,7 @@ export default function UkladObcy({ j, children }: { j: JezykObcy; children: Rea
                     <UstawieniaCookies etykieta={t.stopka.cookies} />
                   </li>
                 )}
+                {banerZgodGoogle && <UstawieniaPrywatnosciGoogle etykieta={t.stopka.cookies} />}
               </ul>
             </div>
             <p className="rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-4 py-3 text-xs">{t.stopka.partnerzy}</p>

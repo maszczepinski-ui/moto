@@ -77,3 +77,6 @@ body {
   .leaflet-container .leaflet-bar a { background: #1e293b; color: #e2e8f0; border-color: #334155; }
   .mr-grupa { border-color: #0f172a; }
 }
+
+/* --- reklamy AdSense (components/AdSlot.tsx): gdy Google nie ma reklamy, znika całe miejsce razem z podpisem --- */
+.miejsce-reklamy:has(ins.adsbygoogle[data-ad-status='unfilled']) { display: none !important; }

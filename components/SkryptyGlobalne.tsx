@@ -18,6 +18,8 @@ gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);`;
 
 /** Własny baner zgód działa tylko dla samego GA4 (przy AdSense zgodę zbiera baner Google) */
 export const wlasnyBanerZgod = !!ga4 && !adsense;
+/** Przy AdSense link „Ustawienia cookies” w stopce otwiera okienko zgód Google */
+export const banerZgodGoogle = !!adsense;
 // zgoda zapisana przy poprzedniej wizycie – stosujemy ją od razu, zanim wczyta się Analytics
 const zapisanaZgoda = `try{if(localStorage.getItem('zgoda-analityka')==='tak')gtag('consent','update',{analytics_storage:'granted'})}catch(e){}`;
 
@@ -43,7 +45,11 @@ export function SkryptyHead() {
       {adsense && (
         <script
           dangerouslySetInnerHTML={{
-            __html: leniweLadowanie(`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense}`, "s.crossOrigin='anonymous';")
+            // Na urządzeniu admina reklam nie wczytujemy – kliknięcia we własne reklamy grożą blokadą konta AdSense.
+            __html:
+              `(function(){try{if(localStorage.getItem(${JSON.stringify(KLUCZ_ADMIN)})==='tak')return}catch(e){}` +
+              leniweLadowanie(`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense}`, "s.crossOrigin='anonymous';") +
+              '})();'
           }}
         />
       )}

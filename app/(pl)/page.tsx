@@ -14,6 +14,7 @@ import { rankingi, listaWojewodztw } from '@/lib/dane';
 import Link from 'next/link';
 import { site } from '@/config/site';
 import KodStrony from '@/components/KodStrony';
+import ReklamaStrony from '@/components/ReklamaStrony';
 import { opublikowane } from '@/lib/wpisy';
 import { rankingiNaTeraz, NAZWY_SEZONOW } from '@/lib/produkty';
 import { formatDate } from '@/lib/format';
@@ -300,6 +301,8 @@ export default function HomePage() {
             ))}
           </ul>
         </section>
+
+        <ReklamaStrony miejsce="slotGlowna" strona="strona-glowna" />
 
         {/* Porównanie OC/AC + przypomnienie o OC */}
         <SekcjaOcGlowna />

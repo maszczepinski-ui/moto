@@ -52,7 +52,7 @@ type Dane = {
     vin: { wlaczony: boolean; partner: string; url: string; urlOgolny: string; kod: string; rabat: string };
     ubezpieczenia: { wlaczony: boolean; siec: string; oc: string; ac: string; nnw: string };
     czesci: { wlaczony: boolean; allegro: string; ceneo: string; frazy: string };
-    adsense: { wlaczony: boolean; klient: string; slotGora: string; slotSpec: string; slotDol: string };
+    adsense: { wlaczony: boolean; klient: string; slotGora: string; slotSpec: string; slotDol: string; slotGlowna: string; slotArtykul: string; slotArtykulDol: string };
     ogledziny: { wlaczony: boolean; partner: string; url: string };
     finansowanie: { wlaczony: boolean; partner: string; url: string };
     opony: { wlaczony: boolean; partner: string; url: string; zimowe: string; letnie: string };
@@ -113,7 +113,7 @@ function uzupelnij(d: Partial<Dane>): Dane {
       vin: { wlaczony: true, partner: '', url: l.vin ?? '', urlOgolny: '', kod: '', rabat: '', ...m.vin },
       ubezpieczenia: { wlaczony: true, siec: '', oc: l.oc ?? '', ac: l.ac ?? '', nnw: l.nnw ?? '', ...m.ubezpieczenia },
       czesci: { wlaczony: false, allegro: '', ceneo: '', frazy: 'filtr oleju, klocki hamulcowe, olej silnikowy, wycieraczki, akumulator', ...m.czesci },
-      adsense: { wlaczony: false, klient: '', slotGora: '', slotSpec: '', slotDol: '', ...m.adsense },
+      adsense: { wlaczony: false, klient: '', slotGora: '', slotSpec: '', slotDol: '', slotGlowna: '', slotArtykul: '', slotArtykulDol: '', ...m.adsense },
       ogledziny: { wlaczony: true, partner: '', url: '', ...m.ogledziny },
       finansowanie: { wlaczony: true, partner: '', url: '', ...m.finansowanie },
       opony: { wlaczony: true, partner: '', url: '', zimowe: '', letnie: '', ...m.opony },
@@ -276,6 +276,8 @@ export default function AdminPanel({
     const zly = linki.find(([, v]) => v && !/^https:\/\//.test(v.trim()));
     if (zly) return `Link „${zly[0]}” musi zaczynać się od https://`;
     if (d.moduly.adsense.wlaczony && !/^ca-pub-\d{10,}$/.test(d.moduly.adsense.klient.trim())) return 'Identyfikator AdSense powinien wyglądać tak: ca-pub-1234567890123456';
+    const zlyBlok = (['slotGora', 'slotSpec', 'slotDol', 'slotGlowna', 'slotArtykul', 'slotArtykulDol'] as const).some((p) => d.moduly.adsense[p].trim() && !/^\d{6,}$/.test(d.moduly.adsense[p].trim()));
+    if (zlyBlok) return 'Numer bloku AdSense to same cyfry (z data-ad-slot), np. 1234567890 – bez całego kodu';
     if (d.seo.ga4 && !/^G-[A-Z0-9]+$/.test(d.seo.ga4.trim())) return 'Identyfikator GA4 powinien wyglądać tak: G-XXXXXXXXXX';
     return null;
   }
@@ -971,6 +973,17 @@ export default function AdminPanel({
                   </p>
                 </div>
                 <Pole id="ad-k" label="Identyfikator wydawcy (data-ad-client)" value={dane.moduly.adsense.klient} onChange={(v) => ustawModul('adsense', 'klient', v)} placeholder="ca-pub-1234567890123456" />
+                <p className="text-xs text-slate-500">
+                  W AdSense: Reklamy → Według jednostki reklamowej → Reklama displayowa (rozmiar elastyczny). Skopiuj sam numer z <code>data-ad-slot</code>. Puste pole = w tym miejscu nie ma reklamy.
+                  Na urządzeniu, na którym otwierasz panel, zamiast reklam widzisz szare ramki – prawdziwe reklamy i okienko zgód sprawdzisz w oknie prywatnym przeglądarki.
+                </p>
+                <p className="text-sm font-bold">Strona główna, poradniki i aktualności</p>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <Pole id="ad-4" label="Blok: strona główna" value={dane.moduly.adsense.slotGlowna} onChange={(v) => ustawModul('adsense', 'slotGlowna', v)} placeholder="data-ad-slot" />
+                  <Pole id="ad-5" label="Blok: w środku poradnika" value={dane.moduly.adsense.slotArtykul} onChange={(v) => ustawModul('adsense', 'slotArtykul', v)} placeholder="data-ad-slot" />
+                  <Pole id="ad-6" label="Blok: pod poradnikiem i wpisem" value={dane.moduly.adsense.slotArtykulDol} onChange={(v) => ustawModul('adsense', 'slotArtykulDol', v)} placeholder="data-ad-slot" />
+                </div>
+                <p className="text-sm font-bold">Karty modeli</p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <Pole id="ad-1" label="Blok: pod nagłówkiem (komputer)" value={dane.moduly.adsense.slotGora} onChange={(v) => ustawModul('adsense', 'slotGora', v)} placeholder="data-ad-slot" />
                   <Pole id="ad-2" label="Blok: w danych technicznych" value={dane.moduly.adsense.slotSpec} onChange={(v) => ustawModul('adsense', 'slotSpec', v)} placeholder="data-ad-slot" />

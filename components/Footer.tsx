@@ -2,7 +2,8 @@ import Link from 'next/link';
 import { site } from '@/config/site';
 import { menuGlowne } from '@/lib/menu';
 import { UstawieniaCookies } from '@/components/BanerZgod';
-import { wlasnyBanerZgod } from '@/components/SkryptyGlobalne';
+import UstawieniaPrywatnosciGoogle from '@/components/UstawieniaPrywatnosciGoogle';
+import { wlasnyBanerZgod, banerZgodGoogle } from '@/components/SkryptyGlobalne';
 import ZainstalujAplikacje from '@/components/ZainstalujAplikacje';
 import PrzelacznikJezyka from '@/components/obce/PrzelacznikJezyka';
 import { wszystkieOdpowiedniki } from '@/lib/tlumaczenia';
@@ -73,6 +74,7 @@ export default function Footer() {
                   <UstawieniaCookies />
                 </li>
               )}
+              {banerZgodGoogle && <UstawieniaPrywatnosciGoogle />}
             </ul>
           </nav>
         </div>

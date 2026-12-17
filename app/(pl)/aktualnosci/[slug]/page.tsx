@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ExternalLink, Car, ArrowRight, ShieldAlert, CalendarDays, Factory } from 'lucide-react';
 import Okruszki from '@/components/Okruszki';
+import ReklamaStrony from '@/components/ReklamaStrony';
 import { bezLamania, TYPY, jestTypem, aktualnoscPoSlugu, aktualnosciTypu, opublikowaneAktualnosci, type Aktualnosc, type TypAktualnosci } from '@/lib/aktualnosci';
 import { SiatkaAktualnosci, ZakladkiTypow, PustaLista, ChipTypu, STYL_TYPU } from '@/components/aktualnosci/ListaAktualnosci';
 import { getModelBySlug } from '@/lib/models';
@@ -225,6 +226,8 @@ function Wpis({ a }: { a: Aktualnosc }) {
           </p>
         </aside>
       )}
+
+      <ReklamaStrony miejsce="slotArtykulDol" strona={`aktualnosc-${a.slug}`} />
 
       <section aria-labelledby="zrodla" className="rounded-3xl bg-slate-50 dark:bg-slate-900/60 ring-1 ring-slate-200 dark:ring-slate-800 p-5 space-y-2 text-sm">
         <h2 id="zrodla" className="font-extrabold text-slate-900 dark:text-white">

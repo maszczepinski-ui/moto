@@ -41,7 +41,7 @@ export interface PanelDane {
     vin?: { wlaczony: boolean; partner: string; url: string; urlOgolny?: string; kod?: string; rabat?: string };
     ubezpieczenia?: { wlaczony: boolean; siec: string; oc: string; ac: string; nnw: string };
     czesci?: { wlaczony: boolean; allegro: string; ceneo: string; frazy: string };
-    adsense?: { wlaczony: boolean; klient: string; slotGora: string; slotSpec: string; slotDol: string };
+    adsense?: { wlaczony: boolean; klient: string; slotGora: string; slotSpec: string; slotDol: string; slotGlowna?: string; slotArtykul?: string; slotArtykulDol?: string };
     /** asystent zakupu: oględziny auta przed zakupem */
     ogledziny?: { wlaczony: boolean; partner: string; url: string };
     /** asystent zakupu: kredyt / leasing */
