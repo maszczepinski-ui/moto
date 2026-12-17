@@ -4,7 +4,7 @@ import { aktualnosciTypu } from '@/lib/aktualnosci';
 import { KartaAktualnosci } from '@/components/aktualnosci/ListaAktualnosci';
 
 // Strona główna: 3 najnowsze poradniki zakupowe („Jakie auto do X zł”) z działu Aktualności.
-// Wiadomości (akcje serwisowe, komunikaty, premiery) mają osobny dział wyżej – SekcjaNewsowGlowna.
+// Wiadomości (akcje serwisowe, komunikaty, premiery) są wyżej – components/glowna/SekcjeGlowne.
 // Bez opublikowanych poradników zakupowych sekcja się nie pokazuje.
 export default function SekcjaAktualnosciGlowna() {
   const lista = aktualnosciTypu('jakie-auto').slice(0, 3);

@@ -3,13 +3,12 @@ import { hreflang } from '@/lib/tlumaczenia';
 import { getModelSummaries } from '@/lib/models';
 import ModelFilters from '@/components/ModelFilters';
 import YouTubeIcon from '@/components/YouTubeIcon';
-import { Database, MapPin, ArrowRight, Trophy, Search } from 'lucide-react';
+import { MapPin, ArrowRight, Trophy } from 'lucide-react';
 import ZdjecieTla from '@/components/ZdjecieTla';
 import IkonaMenu from '@/components/IkonaMenu';
 import { menuGlowne } from '@/lib/menu';
 import { udzialPaliw, najpopularniejsze, rocznikiDekadami, przykladZawyzenia, udzialSprowadzonych } from '@/lib/infografiki';
 import { PasekUdzialow, SlupkiPoziome, SlupkiPionowe } from '@/components/Infografiki';
-import { ZDJECIA, type KluczZdjecia } from '@/config/zdjecia';
 import { rankingi, listaWojewodztw } from '@/lib/dane';
 import Link from 'next/link';
 import { site } from '@/config/site';
@@ -25,64 +24,11 @@ import SekcjaPoradnikowGlowna from '@/components/SekcjaPoradnikowGlowna';
 import SekcjaOcGlowna from '@/components/SekcjaOcGlowna';
 import SekcjaNajnowszyPoradnik from '@/components/SekcjaNajnowszyPoradnik';
 import SekcjaAktualnosciGlowna from '@/components/SekcjaAktualnosciGlowna';
-import SekcjaNewsowGlowna from '@/components/SekcjaNewsowGlowna';
+import { GoraGlownej, SzybkieNarzedzia, KafleGlownej, NajnowszeGlownej, PrzydatnePoradniki } from '@/components/glowna/SekcjeGlowne';
 import { PORADNIKI } from '@/lib/poradniki';
 import SekcjaNiezbednikaGlowna from '@/components/sklep/SekcjaNiezbednikaGlowna';
 import { NAZWY_KATEGORII } from '@/lib/wpisy';
 import { PlayCircle } from 'lucide-react';
-
-const KAFLE: { zdjecie: KluczZdjecia; nadtytul: string; tytul: string; opis: string; adres: string; gradient: string; linki: { nazwa: string; adres: string }[] }[] = [
-  {
-    zdjecie: 'kupujesz',
-    nadtytul: 'Zakup auta',
-    tytul: 'Kupujesz używane auto?',
-    opis: 'Typowe usterki modelu, lista do odhaczenia na oględzinach, historia VIN i formalności po zakupie.',
-    adres: '/asystent-zakupu/',
-    gradient: 'from-rust-900/95 via-rust-900/50 to-transparent',
-    linki: [
-      { nazwa: 'Asystent zakupu', adres: '/asystent-zakupu/' },
-      { nazwa: 'Sprawdź VIN', adres: '/sprawdz-vin/' },
-      { nazwa: 'Kody błędów', adres: '/kody-bledow/' }
-    ]
-  },
-  {
-    zdjecie: 'trasa',
-    nadtytul: 'W trasie',
-    tytul: 'Ruszasz w drogę?',
-    opis: 'Policz koszt paliwa na trasie dla swojego auta i podziel go na pasażerów.',
-    adres: '/koszt-trasy/',
-    gradient: 'from-steel-900/95 via-steel-900/50 to-transparent',
-    linki: [
-      { nazwa: 'Koszt przejazdu', adres: '/koszt-trasy/' },
-      { nazwa: 'Warszawa – Kraków', adres: '/koszt-trasy/warszawa-krakow/' },
-      { nazwa: 'Fotoradary', adres: '/fotoradary/' }
-    ]
-  },
-  {
-    zdjecie: 'elektryki',
-    nadtytul: 'Auta elektryczne',
-    tytul: 'Gdzie naładować elektryka?',
-    opis: 'Wpisz miejscowość i zobacz ładowarki na mapie: złącza, moc i drogę do każdej z nich.',
-    adres: '/ladowarki/',
-    gradient: 'from-emerald-950/95 via-emerald-900/50 to-transparent',
-    linki: [
-      { nazwa: 'Mapa ładowarek', adres: '/ladowarki/' },
-      { nazwa: 'Koszt trasy elektrykiem', adres: '/koszt-trasy/' }
-    ]
-  },
-  {
-    zdjecie: 'mandaty',
-    nadtytul: 'Przepisy',
-    tytul: 'Mandaty i punkty karne',
-    opis: 'Ile za przekroczenie prędkości, ile punktów zostało do limitu i kiedy zatrzymują prawo jazdy.',
-    adres: '/mandaty/',
-    gradient: 'from-slate-950/95 via-slate-900/50 to-transparent',
-    linki: [
-      { nazwa: 'Kalkulator mandatu', adres: '/mandaty/' },
-      { nazwa: 'Mapa fotoradarów', adres: '/fotoradary/' }
-    ]
-  }
-];
 
 const K_GLOWNA = { slug: 'strona-glowna', marka: '', model: '' };
 
@@ -123,109 +69,29 @@ export default function HomePage() {
   const dekady = rocznikiDekadami();
   const sumaDekad = dekady.reduce((a, d) => a + d.liczba, 0) || 1;
   const narzedzia = grupy.flatMap((g) => g.pozycje).filter((p) => !['/marki/', '/rankingi/', '/wojewodztwa/', '/metodologia/'].includes(p.adres) && !p.adres.startsWith('/poradniki/'));
-  // karty „wszystkie generacje” obejmują cały model – sumujemy tylko je, żeby nie liczyć aut dwa razy
-  const lacznie = models.reduce((s, m) => s + (m.wszystkieGeneracje ? m.cepik.liczbaWPolsce : 0), 0);
 
   return (
-    <div className="space-y-16 pb-4">
-      {/* Nagłówek: prawdziwe zdjęcie auta (na komputerze po prawej, na telefonie u góry), po lewej hasło i przyciski */}
-      <section className="relative overflow-hidden bg-slate-950 text-white">
-        {/* zdjęcie – komputer: prawa część nagłówka, lewa krawędź płynnie przechodzi w tło */}
-        <div className="absolute inset-y-0 right-0 hidden lg:block w-[58%]">
-          <ZdjecieTla klucz="toyota" priorytet className="object-[50%_70%]" />
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/30 to-transparent" aria-hidden="true" />
-          <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-slate-950 to-transparent" aria-hidden="true" />
+    <div className="space-y-16 pb-20 -mb-20 bg-steel-50 dark:bg-slate-950">
+      <div className="max-w-6xl mx-auto px-4 pt-6 space-y-14">
+        <div className="space-y-5">
+          <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white text-balance">
+            Poradniki, raporty i&nbsp;wiedza o&nbsp;autach <span className="text-rust-600 dark:text-rust-400">w&nbsp;jednym miejscu</span>
+          </h1>
+          {/* Najważniejsze wiadomości: duże zdjęcie i cztery miniatury */}
+          <GoraGlownej />
         </div>
-        {/* zdjęcie – telefon i tablet: pas u góry */}
-        <div className="relative h-56 sm:h-80 lg:hidden">
-          <ZdjecieTla klucz="toyota" priorytet className="object-[50%_75%]" />
-          <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-slate-950 to-transparent" aria-hidden="true" />
-        </div>
-        <p className="absolute right-3 top-2 z-10 text-[10px] text-white/50">Fot. {ZDJECIA.toyota.autor}</p>
-        <div className="relative max-w-6xl mx-auto px-4 -mt-10 pb-24 sm:-mt-14 sm:pb-28 lg:mt-0 lg:pt-24 lg:pb-36 lg:min-h-[36rem] flex items-center">
-          <div className="space-y-6 lg:max-w-[34rem]">
-            <div className="inline-flex items-center gap-2 pl-1.5 pr-3 py-1 rounded-full bg-white/[0.07] ring-1 ring-white/15 text-xs font-semibold text-white/90">
-              <span className="w-6 h-6 rounded-full bg-rust-600 flex items-center justify-center">
-                <Database className="w-3.5 h-3.5" aria-hidden="true" />
-              </span>
-              Dane z&nbsp;państwowej bazy CEPiK
-            </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[1.04] text-balance">
-              Poradniki, raporty i&nbsp;wiedza o&nbsp;autach{' '}
-              <span className="text-rust-400">w&nbsp;jednym miejscu</span>
-            </h1>
-            <p className="text-lg text-slate-300 leading-relaxed max-w-xl">
-              Na co uważać przy zakupie, ile jeździ danego modelu, ile kosztuje trasa i&nbsp;co zrobić po kolizji – bez szukania po dziesięciu stronach.
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <a href="#modele" className="inline-flex items-center gap-2 bg-white text-slate-900 hover:bg-slate-100 font-bold px-4 sm:px-5 py-3 rounded-xl shadow-lg shadow-black/20">
-                <Search className="w-4 h-4" aria-hidden="true" /> Znajdź swój model
-              </a>
-              <Link href="/asystent-zakupu/" className="inline-flex items-center gap-2 bg-white/[0.07] hover:bg-white/15 ring-1 ring-white/25 font-bold px-4 sm:px-5 py-3 rounded-xl">
-                Kupujesz auto? <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </Link>
-            </div>
-            <dl className="grid grid-cols-3 max-w-lg divide-x divide-white/10 rounded-2xl bg-white/[0.04] ring-1 ring-white/10">
-              <div className="px-3 sm:px-4 py-3 flex flex-col-reverse justify-end gap-0.5">
-                <dt className="text-[11px] text-slate-400 leading-tight">kart modeli</dt>
-                <dd className="text-lg sm:text-2xl font-extrabold tabular-nums whitespace-nowrap">{models.length.toLocaleString('pl-PL')}</dd>
-              </div>
-              <div className="px-3 sm:px-4 py-3 flex flex-col-reverse justify-end gap-0.5">
-                <dt className="text-[11px] text-slate-400 leading-tight">rejestracji w&nbsp;CEPiK</dt>
-                <dd className="text-lg sm:text-2xl font-extrabold tabular-nums whitespace-nowrap">{lacznie > 0 ? `${(lacznie / 1e6).toLocaleString('pl-PL', { maximumFractionDigits: 1 })} mln` : '—'}</dd>
-              </div>
-              <div className="px-3 sm:px-4 py-3 flex flex-col-reverse justify-end gap-0.5">
-                <dt className="text-[11px] text-slate-400 leading-tight">poradników</dt>
-                <dd className="text-lg sm:text-2xl font-extrabold tabular-nums whitespace-nowrap">{PORADNIKI.length}</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      {/* Newsy motoryzacyjne – zaraz pod nagłówkiem, jak na portalach (najnowsze wiadomości, akcje serwisowe, komunikaty, premiery) */}
-      <div className="max-w-6xl mx-auto px-4 w-full !-mt-6 sm:!-mt-8 empty:hidden">
-        <SekcjaNewsowGlowna />
+        {/* Koszt trasy, mandat i VIN w carVertical */}
+        <SzybkieNarzedzia />
+        <ReklamaStrony miejsce="slotGlowna" strona="strona-glowna" />
+        <KafleGlownej />
+        <NajnowszeGlownej />
       </div>
 
       {/* Raport VIN (carVertical) – widoczny, gdy w panelu jest link partnerski */}
-      {vin && (
-        <div>
-          <SekcjaVinGlowna sprowadzone={sprowadzone} />
-        </div>
-      )}
+      {vin && <SekcjaVinGlowna sprowadzone={sprowadzone} />}
 
       <div className="max-w-6xl mx-auto px-4 space-y-16">
-        {/* Co chcesz zrobić? – duże kafelki ze zdjęciami */}
-        <section className="space-y-5">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Co chcesz dziś zrobić?</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {KAFLE.map((k) => (
-              <div key={k.tytul} className="group relative overflow-hidden rounded-3xl bg-slate-800 text-white min-h-[15rem] flex">
-                <ZdjecieTla klucz={k.zdjecie} className="opacity-70 group-hover:scale-105 transition-transform duration-500" />
-                <div className={`absolute inset-0 bg-gradient-to-t ${k.gradient}`} aria-hidden="true" />
-                <div className="relative mt-auto p-6 w-full space-y-3">
-                  <span className="text-[11px] font-bold uppercase tracking-widest text-white/80">{k.nadtytul}</span>
-                  <h3 className="text-2xl font-extrabold leading-tight">
-                    <Link href={k.adres} className="after:absolute after:inset-0">
-                      {k.tytul}
-                    </Link>
-                  </h3>
-                  <p className="text-sm text-white/90 max-w-md">{k.opis}</p>
-                  <ul className="relative z-10 flex flex-wrap gap-2">
-                    {k.linki.map((l) => (
-                      <li key={l.adres}>
-                        <Link href={l.adres} className="inline-block text-xs font-bold bg-white/15 hover:bg-white/30 backdrop-blur rounded-full px-3 py-1.5">
-                          {l.nazwa}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
+        <PrzydatnePoradniki />
 
         {/* Niezbędnik – widoczny dopiero, gdy sklep działa */}
         <SekcjaNiezbednikaGlowna />
@@ -301,8 +167,6 @@ export default function HomePage() {
             ))}
           </ul>
         </section>
-
-        <ReklamaStrony miejsce="slotGlowna" strona="strona-glowna" />
 
         {/* Porównanie OC/AC + przypomnienie o OC */}
         <SekcjaOcGlowna />
