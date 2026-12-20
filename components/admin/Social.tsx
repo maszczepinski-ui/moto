@@ -16,7 +16,8 @@ const STATUSY: Record<StatusPostu, { nazwa: string; kolor: string }> = {
   szkic: { nazwa: 'Czeka na zdjęcie', kolor: 'bg-slate-100 text-slate-700' },
   gotowy: { nazwa: 'Gotowy do zaplanowania', kolor: 'bg-emerald-100 text-emerald-900' },
   zaplanowany: { nazwa: 'Zaplanowany', kolor: 'bg-sky-100 text-sky-900' },
-  opublikowany: { nazwa: 'Opublikowany', kolor: 'bg-violet-100 text-violet-900' }
+  opublikowany: { nazwa: 'Opublikowany', kolor: 'bg-violet-100 text-violet-900' },
+  pominiety: { nazwa: 'Pominięty (news się zestarzał)', kolor: 'bg-slate-100 text-slate-500' }
 };
 const SIECI: { k: Siec; nazwa: string }[] = [
   { k: 'instagram', nazwa: 'Instagram' },

@@ -1,0 +1,44 @@
+# Świeże newsy → gotowe posty na Instagram MotoFormat (układ „News”, ten sam wygląd co w panelu).
+# Uruchamia się po automacie „Zdjęcia newsów” (czyli po każdej publikacji newsa), dodatkowo raz dziennie i ręcznie.
+# Posty trafiają do social/kolejka.json jako „gotowe” – w Metricool planuje je zaplanowane zadanie Claude.
+name: Newsy na Instagram
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Zdjęcia newsów']
+    types: [completed]
+  schedule:
+    - cron: '23 7 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: social-kolejka
+  cancel-in-progress: false
+jobs:
+  posty:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          ref: social
+          path: social-wt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Narzędzia do rysowania grafik
+        run: npm install --no-save --no-audit --no-fund @napi-rs/canvas tsx
+      - name: Rysuj posty z nowych newsów
+        run: npx tsx scripts/social-z-newsow.mts social-wt
+      - name: Zapisz w kolejce (gałąź social)
+        working-directory: social-wt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add social
+          git diff --cached --quiet && { echo "Bez zmian"; exit 0; }
+          git commit -m "Social: posty z nowych newsów"
+          for i in 1 2 3; do git pull --rebase --quiet origin social && git push origin HEAD:social && break; sleep 5; done

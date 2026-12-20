@@ -9,7 +9,7 @@ export const FOLDER_MEDIOW = 'social/media';
 export type TypPostu = 'ciekawostka' | 'news' | 'pilne';
 export type Uklad = 'dol' | 'gora' | 'srodek' | 'liczba' | 'karta' | 'kartaGora' | 'tytul' | 'pasek' | 'news' | 'pilne';
 export type Format = 'post' | 'pion';
-export type StatusPostu = 'szkic' | 'gotowy' | 'zaplanowany' | 'opublikowany';
+export type StatusPostu = 'szkic' | 'gotowy' | 'zaplanowany' | 'opublikowany' | 'pominiety';
 export type Siec = 'instagram' | 'tiktok' | 'facebook' | 'youtube';
 
 export interface Media {
@@ -127,6 +127,12 @@ function obraz(src: string): Promise<HTMLImageElement> {
   });
 }
 
+/** Automat na serwerze (scripts/social-z-newsow.mts) podaje czcionkę i logo sam – rysowanie zostaje identyczne jak w panelu */
+export function ustawZasoby(z: Promise<{ logoBiale: HTMLImageElement; logoCzarne: HTMLImageElement }>) {
+  zasoby = z;
+}
+export const NAZWA_FONTU = FONT;
+
 export function zaladujZasoby() {
   if (!zasoby) {
     zasoby = (async () => {
@@ -224,6 +230,8 @@ export interface OpcjeRysowania {
   tloPodgladu?: boolean;
   /** data do układu „news” */
   data?: string;
+  /** ciemne tło w paski bez napisu-podpowiedzi (automat, gdy news nie ma zdjęcia) */
+  tloCiemne?: boolean;
 }
 
 /** Rysuje cały post na płótnie o rozmiarze wg formatu */
@@ -257,7 +265,7 @@ export async function rysujPost(canvas: HTMLCanvasElement, p: PostSocial, o: Opc
     wstaw(o.zdjecie2, o.kadr2 || KADR_DOMYSLNY, 0, granica, W, H - granica);
   } else if (o.zdjecie) {
     wstaw(o.zdjecie, o.kadr || KADR_DOMYSLNY, 0, 0, W, H);
-  } else if (o.tloPodgladu) {
+  } else if (o.tloPodgladu || o.tloCiemne) {
     c.fillStyle = '#2a2a2a';
     c.fillRect(0, 0, W, H);
     c.strokeStyle = 'rgba(255,255,255,.04)';
@@ -268,7 +276,7 @@ export async function rysujPost(canvas: HTMLCanvasElement, p: PostSocial, o: Opc
       c.lineTo(i + H, 0);
       c.stroke();
     }
-    if (p.wskazowka) {
+    if (p.wskazowka && !o.tloCiemne) {
       c.fillStyle = '#777';
       font(c, 500, 22);
       c.textAlign = 'center';
