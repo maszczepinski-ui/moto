@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import { CarModel, RefKarty } from '@/types/car-model';
+import { seoZPanelu } from '@/lib/seo-tytuly';
 import { getAllModels, getModelBySlug } from '@/lib/models';
 import { filmyDlaModelu, youtubeId, KontekstKarty, pokazModul, cenyPaliw } from '@/lib/panel';
 import { opisZatwierdzony, Markdown } from '@/lib/opisy';
@@ -76,15 +77,24 @@ export function metadaneKarty(m: CarModel): Metadata {
       rokTeraz ? ` (${fmt(rokTeraz.liczba)} w ${rokTeraz.rok} r.)` : ''
     }${pal ? `, najczęściej ${pal.nazwa.toLowerCase()}` : ''}${pojemnosc ? ` ${pojemnosc.nazwa}` : ''}. Rejestracje miesiąc po miesiącu i województwa.`;
   }
+  // Karta z opisanymi usterkami: ludzie najczęściej szukają „<model> usterki”, „jaki silnik”, „na co uważać”
+  const maUsterki = Boolean(m.usterki?.length || opisZatwierdzony(m.slug));
+  if (maUsterki) {
+    title = wersjeSilnikow > 0 ? `${name} – usterki, silniki, na co uważać` : `${name} – usterki, opinie, na co uważać`;
+  }
   // Stare auta bez tabeli silników – ludzie szukają, ile ich jeszcze zostało (np. Opel Ascona)
   const ostatniRok = Number((m.lataProdukcji || '').slice(-4)) || 0;
-  if (wersjeSilnikow === 0 && ostatniRok > 0 && ostatniRok < 2000) {
+  if (!maUsterki && wersjeSilnikow === 0 && ostatniRok > 0 && ostatniRok < 2000) {
     title = `${name} – ile zostało w Polsce, roczniki, województwa`;
   }
   // Ręcznie dopracowany tytuł i opis z zatwierdzonego opisu modelu (data/opisy/<slug>.json) mają pierwszeństwo
   const opis = opisZatwierdzony(m.slug);
   if (opis?.seoTytul) title = opis.seoTytul;
   if (opis?.seoOpis) description = opis.seoOpis;
+  // Tytuł poprawiony w panelu (raport „Strony do poprawy”) ma najwyższy priorytet
+  const zPanelu = seoZPanelu(m.adres);
+  if (zPanelu.tytul) title = zPanelu.tytul;
+  if (zPanelu.opis) description = zPanelu.opis;
   return {
     title,
     description,

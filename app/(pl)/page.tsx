@@ -3,41 +3,32 @@ import { hreflang } from '@/lib/tlumaczenia';
 import { getModelSummaries } from '@/lib/models';
 import ModelFilters from '@/components/ModelFilters';
 import YouTubeIcon from '@/components/YouTubeIcon';
-import { MapPin, ArrowRight, Trophy } from 'lucide-react';
 import ZdjecieTla from '@/components/ZdjecieTla';
 import IkonaMenu from '@/components/IkonaMenu';
+import { ArrowRight } from 'lucide-react';
+import { udzialSprowadzonych } from '@/lib/infografiki';
 import { menuGlowne } from '@/lib/menu';
-import { udzialPaliw, najpopularniejsze, rocznikiDekadami, przykladZawyzenia, udzialSprowadzonych } from '@/lib/infografiki';
-import { PasekUdzialow, SlupkiPoziome, SlupkiPionowe } from '@/components/Infografiki';
-import { rankingi, listaWojewodztw } from '@/lib/dane';
 import Link from 'next/link';
 import { site } from '@/config/site';
 import KodStrony from '@/components/KodStrony';
+import ZapisNewslettera from '@/components/ZapisNewslettera';
+import { newsletterWlaczony } from '@/lib/newsletter';
 import ReklamaStrony from '@/components/ReklamaStrony';
-import { opublikowane } from '@/lib/wpisy';
-import { rankingiNaTeraz, NAZWY_SEZONOW } from '@/lib/produkty';
-import { formatDate } from '@/lib/format';
 import { pokazModul } from '@/lib/panel';
 import SekcjaVinGlowna from '@/components/SekcjaVinGlowna';
-import SekcjaOponGlowna from '@/components/SekcjaOponGlowna';
-import SekcjaPoradnikowGlowna from '@/components/SekcjaPoradnikowGlowna';
-import SekcjaOcGlowna from '@/components/SekcjaOcGlowna';
-import SekcjaNajnowszyPoradnik from '@/components/SekcjaNajnowszyPoradnik';
-import SekcjaAktualnosciGlowna from '@/components/SekcjaAktualnosciGlowna';
 import { GoraGlownej, SzybkieNarzedzia, KafleGlownej, NajnowszeGlownej, PrzydatnePoradniki } from '@/components/glowna/SekcjeGlowne';
 import { PORADNIKI } from '@/lib/poradniki';
 import SekcjaNiezbednikaGlowna from '@/components/sklep/SekcjaNiezbednikaGlowna';
-import { NAZWY_KATEGORII } from '@/lib/wpisy';
-import { PlayCircle } from 'lucide-react';
 
 const K_GLOWNA = { slug: 'strona-glowna', marka: '', model: '' };
 
 // Tytuł i opis strony głównej dla Google (ustawione tylko tutaj – podstrony mają własne).
 // „absolute” = bez dopisku „ | MotoRaport”, bo nazwa jest już w tytule.
-const TYTUL_GLOWNEJ = 'MotoRaport.pl – Poradniki, Raporty i Wiedza Motoryzacyjna';
-// Opis ma 148 znaków – mieści się w limicie ok. 155–160, więc Google nie utnie końcówki
+// Tytuł mówi, co człowiek tu załatwi – tak jak ludzie szukają w Google (57 znaków, nie zostanie ucięty)
+const TYTUL_GLOWNEJ = 'Sprawdź auto przed zakupem: VIN, usterki, OC | MotoRaport';
+// Opis ok. 150 znaków – mieści się w limicie ok. 155–160, więc Google nie utnie końcówki
 const OPIS_GLOWNEJ =
-  'Kupujesz samochód? Porady motoryzacyjne, raporty, informacje o modelach i silnikach oraz narzędzia dla kierowców. Decyduj świadomie z MotoRaport.pl!';
+  'Kupujesz używane auto? Sprawdź VIN, typowe usterki i silniki modelu, porównaj OC i policz koszty. Darmowe narzędzia, poradniki i newsy motoryzacyjne.';
 
 // Strona główna ma wersje /uk/ i /en/ – informujemy o nich Google (hreflang)
 export const metadata: Metadata = {
@@ -57,17 +48,11 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   const models = getModelSummaries();
-  const filmy = opublikowane().slice(0, 6);
   const vin = pokazModul('vin', K_GLOWNA);
+  const newsletter = process.env.NEXT_PUBLIC_STATYCZNA !== '1' && newsletterWlaczony();
   const sprowadzone = Math.round(udzialSprowadzonych() * 100);
-  const sezon = rankingiNaTeraz().teraz.slice(0, 2);
 
   const grupy = menuGlowne();
-  const paliwa = udzialPaliw();
-  const top = najpopularniejsze(6);
-  const zawyzenie = przykladZawyzenia();
-  const dekady = rocznikiDekadami();
-  const sumaDekad = dekady.reduce((a, d) => a + d.liczba, 0) || 1;
   const narzedzia = grupy.flatMap((g) => g.pozycje).filter((p) => !['/marki/', '/rankingi/', '/wojewodztwa/', '/metodologia/'].includes(p.adres) && !p.adres.startsWith('/poradniki/'));
 
   return (
@@ -85,6 +70,8 @@ export default function HomePage() {
         <ReklamaStrony miejsce="slotGlowna" strona="strona-glowna" />
         <KafleGlownej />
         <NajnowszeGlownej />
+        {/* Newsletter – widoczny, gdy wysyłka e-maili jest skonfigurowana */}
+        {newsletter && <ZapisNewslettera zrodlo="strona-glowna" />}
       </div>
 
       {/* Raport VIN (carVertical) – widoczny, gdy w panelu jest link partnerski */}
@@ -96,63 +83,15 @@ export default function HomePage() {
         {/* Niezbędnik – widoczny dopiero, gdy sklep działa */}
         <SekcjaNiezbednikaGlowna />
 
-        {/* Opony */}
-        <SekcjaOponGlowna />
-
-        {/* Najnowsze artykuły z filmów */}
-        {filmy.length > 0 && (
-          <section className="space-y-4">
-            <div className="flex items-end justify-between gap-3">
-              <div>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Najnowsze z kanału {site.youtubeChannelName}</h2>
-                <p className="text-sm text-slate-500">Film i artykuł z najważniejszymi informacjami, danymi z CEPiK i poradami.</p>
-              </div>
-              <Link href="/filmy/" className="text-sm font-semibold text-steel-700 dark:text-steel-300 hover:underline flex-shrink-0">
-                Wszystkie artykuły →
-              </Link>
-            </div>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {filmy.map((w, i) => (
-                <li key={w.slug} className={i === 0 ? 'sm:col-span-2 lg:col-span-1' : ''}>
-                  <Link
-                    href={`/filmy/${w.slug}/`}
-                    className="group flex flex-col h-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden hover:border-rust-400 hover:shadow-md transition"
-                  >
-                    <span className="relative block aspect-video bg-slate-800">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={`https://i.ytimg.com/vi/${w.youtubeId}/hqdefault.jpg`}
-                        alt=""
-                        loading="lazy"
-                        className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                      <span className="absolute inset-0 flex items-center justify-center bg-black/10 group-hover:bg-black/25 transition" aria-hidden="true">
-                        <PlayCircle className="w-12 h-12 text-white drop-shadow" />
-                      </span>
-                      <span className="absolute top-2 left-2 text-[10px] font-bold uppercase tracking-wider bg-white/90 text-slate-900 rounded px-1.5 py-0.5">
-                        {NAZWY_KATEGORII[w.kategoria] || 'Artykuł'}
-                      </span>
-                    </span>
-                    <span className="flex-1 p-4 space-y-1">
-                      <span className="block text-xs text-slate-500">{formatDate(w.opublikowano)}</span>
-                      <span className="block font-bold text-slate-900 dark:text-white leading-snug">{w.tytul}</span>
-                      <span className="block text-sm text-slate-600 dark:text-slate-400 line-clamp-2">{w.lead}</span>
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
         {/* Wszystkie narzędzia */}
         <section className="space-y-4">
           <div className="flex items-end justify-between gap-3">
             <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Narzędzia dla kierowcy</h2>
             <span className="text-xs text-slate-500">za darmo, bez rejestracji</span>
           </div>
+          {/* Na start 8 najważniejszych narzędzi, reszta po kliknięciu (linki są w kodzie strony, więc Google je widzi) */}
           <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-            {narzedzia.map((p) => (
+            {narzedzia.slice(0, 8).map((p) => (
               <li key={p.adres}>
                 <Link href={p.adres} className="flex items-start gap-3 h-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-steel-400 hover:shadow-md rounded-2xl p-4 transition">
                   <span className="w-10 h-10 flex-shrink-0 rounded-xl bg-steel-50 dark:bg-slate-800 text-steel-600 dark:text-steel-300 flex items-center justify-center">
@@ -166,60 +105,28 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-        </section>
-
-        {/* Porównanie OC/AC + przypomnienie o OC */}
-        <SekcjaOcGlowna />
-
-        {/* Najnowszy poradnik (nowy co tydzień) */}
-        <SekcjaNajnowszyPoradnik />
-
-        {/* Aktualności: akcje serwisowe, komunikaty, premiery (tylko opublikowane) */}
-        <SekcjaAktualnosciGlowna />
-
-        {/* Poradniki: kolizja i wzory dokumentów */}
-        <SekcjaPoradnikowGlowna />
-
-        {/* Infografiki: polska motoryzacja w liczbach */}
-        <section className="space-y-5">
-          <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Polskie auta w liczbach</h2>
-            <p className="text-sm text-slate-500">
-              Na podstawie bazy CEPiK – wszystkie auta z kart modeli w atlasie.{' '}
-              <Link href="/metodologia/" className="underline">
-                Jak liczymy
-              </Link>
-            </p>
-          </div>
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-            <div className="lg:col-span-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 space-y-3">
-              <h3 className="font-bold text-slate-900 dark:text-white">Czym jeżdżą Polacy? Udział paliw</h3>
-              <PasekUdzialow dane={paliwa} opis="Udział rodzajów paliwa wśród zarejestrowanych aut" />
-            </div>
-            <div className="lg:col-span-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 space-y-3">
-              <h3 className="font-bold text-slate-900 dark:text-white">Najpopularniejsze modele w użyciu</h3>
-              <SlupkiPoziome
-                opis="Modele z największą liczbą aut w użyciu w Polsce"
-                dane={top.map((t) => ({ nazwa: t.nazwa, wartosc: t.liczba, etykieta: t.liczba.toLocaleString('pl-PL'), adres: t.adres }))}
-              />
-              <p className="text-xs text-slate-500">
-                Auta, które od 2017 r. zmieniły właściciela, zostały sprowadzone albo kupione w salonie – czyli na pewno jeżdżą.
-                {zawyzenie &&
-                  ` Samych rejestracji jest więcej, bo w bazie zostają też auta dawno niejeżdżące: ${zawyzenie.nazwa} ma ${zawyzenie.wszystkie.toLocaleString('pl-PL')} rejestracji, a w użyciu ${zawyzenie.aktywne.toLocaleString('pl-PL')}.`}
-              </p>
-              <Link href="/rankingi/" className="inline-flex items-center gap-1 text-sm font-semibold text-steel-700 dark:text-steel-300 hover:underline">
-                Wszystkie rankingi <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-              </Link>
-            </div>
-            <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 space-y-3">
-              <h3 className="font-bold text-slate-900 dark:text-white">Z których lat są auta?</h3>
-              <SlupkiPionowe
-                opis="Liczba aut według dekady produkcji"
-                dane={dekady.map((d) => ({ nazwa: d.nazwa.replace(/^(\d{2})(\d{2})–\d{2}(\d{2})$/, "'$2"), wartosc: d.liczba, etykieta: `${Math.round((d.liczba / sumaDekad) * 100)}%` }))}
-              />
-              <p className="text-xs text-slate-500">Rok produkcji według dekad (’80 = lata 1980–1989), ze wszystkich rejestracji – starsze roczniki są zawyżone przez auta, których nikt nie wyrejestrował.</p>
-            </div>
-          </div>
+          {narzedzia.length > 8 && (
+            <details className="group">
+              <summary className="cursor-pointer list-none inline-flex items-center gap-1 text-sm font-semibold text-steel-700 dark:text-steel-300 hover:underline">
+                Pokaż wszystkie narzędzia ({narzedzia.length}) <ArrowRight className="w-3.5 h-3.5 group-open:rotate-90 transition-transform" aria-hidden="true" />
+              </summary>
+              <ul className="mt-3 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+                {narzedzia.slice(8).map((p) => (
+              <li key={p.adres}>
+                <Link href={p.adres} className="flex items-start gap-3 h-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-steel-400 hover:shadow-md rounded-2xl p-4 transition">
+                  <span className="w-10 h-10 flex-shrink-0 rounded-xl bg-steel-50 dark:bg-slate-800 text-steel-600 dark:text-steel-300 flex items-center justify-center">
+                    <IkonaMenu ikona={p.ikona} />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block font-bold text-sm text-slate-900 dark:text-white">{p.nazwa}</span>
+                    <span className="block text-xs text-slate-500">{p.opis}</span>
+                  </span>
+                </Link>
+              </li>
+                ))}
+              </ul>
+            </details>
+          )}
         </section>
 
       <section id="modele" className="scroll-mt-20">
@@ -261,61 +168,23 @@ export default function HomePage() {
         </nav>
       </section>
 
-      <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 space-y-3">
-          <h2 className="flex items-center gap-2 text-xl font-bold text-slate-900 dark:text-white">
-            <Trophy className="w-5 h-5 text-rust-600" aria-hidden="true" /> Rankingi
-          </h2>
-          <ul className="space-y-1.5 text-sm">
-            {rankingi.map((r) => (
-              <li key={r.id}>
-                <Link href={`/rankingi/${r.id}/`} className="text-steel-700 dark:text-steel-300 hover:underline">
-                  {r.tytul}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 space-y-3">
-          <h2 className="flex items-center gap-2 text-xl font-bold text-slate-900 dark:text-white">
-            <MapPin className="w-5 h-5 text-steel-600" aria-hidden="true" /> Co jeździ w Twoim województwie?
-          </h2>
-          <div className="flex flex-wrap gap-2">
-            {listaWojewodztw.map((w) => (
-              <Link
-                key={w.teryt}
-                href={`/wojewodztwa/${w.slug}/`}
-                className="px-2.5 py-1 rounded-lg text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-steel-400"
-              >
-                {w.nazwa}
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-
-      {sezon.length > 0 && (
-        <section className="space-y-4">
-          <div className="flex items-end justify-between gap-3">
-            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Polecane na sezon</h2>
-            <Link href="/polecane/" className="text-sm font-semibold text-steel-700 dark:text-steel-300 hover:underline flex-shrink-0">
-              Wszystkie rankingi →
-            </Link>
-          </div>
-          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {sezon.map((r) => (
-              <li key={r.id}>
-                <Link href={`/polecane/${r.id}/`} className="block bg-emerald-600 hover:bg-emerald-700 text-white rounded-2xl p-5 h-full">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-100">{NAZWY_SEZONOW[r.sezon]}</span>
-                  <span className="block text-lg font-extrabold mt-1">{r.tytul}</span>
-                  <span className="block text-sm text-emerald-50 mt-1">{r.opis}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      {/* Krótko: rankingi, województwa i polecane na sezon – zamiast trzech dużych sekcji */}
+      <nav aria-label="Więcej zestawień" className="flex flex-wrap items-center gap-2 text-sm">
+        <span className="font-semibold text-slate-700 dark:text-slate-300 mr-1">Zobacz też:</span>
+        {[
+          { adres: '/rankingi/', nazwa: 'Rankingi aut' },
+          { adres: '/wojewodztwa/', nazwa: 'Co jeździ w Twoim województwie' },
+          { adres: '/polecane/', nazwa: 'Polecane na sezon' },
+          { adres: '/opony/', nazwa: 'Dobór opon' },
+          { adres: '/ubezpieczenie-oc/', nazwa: 'Porównaj OC' },
+          { adres: '/poradniki/', nazwa: 'Wszystkie poradniki' },
+          { adres: '/filmy/', nazwa: `Artykuły z kanału ${site.youtubeChannelName}` }
+        ].map((l) => (
+          <Link key={l.adres} href={l.adres} className="px-3 py-1.5 rounded-full bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 hover:ring-steel-400 text-steel-700 dark:text-steel-300 font-semibold">
+            {l.nazwa}
+          </Link>
+        ))}
+      </nav>
 
       <section className="relative overflow-hidden rounded-3xl bg-slate-900 text-white">
         <ZdjecieTla klucz="filmy" className="opacity-50" />

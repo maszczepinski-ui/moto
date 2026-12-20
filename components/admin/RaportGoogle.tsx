@@ -3,7 +3,8 @@
 // Dane pobiera serwer strony (konto techniczne Google) – nic nie trafia do firm trzecich.
 import { useCallback, useEffect, useState } from 'react';
 import { RefreshCw, Search, TrendingDown, TrendingUp, ScanSearch } from 'lucide-react';
-import { karta, przyciskD } from './wspolne';
+import { karta, przyciskD, type ApiPelne } from './wspolne';
+import StronyDoPoprawy from './StronyDoPoprawy';
 import { Problem } from './MapaStrony';
 import type { RaportWyszukiwania, StanIndeksu, WierszGsc } from '@/lib/search-console';
 
@@ -69,7 +70,7 @@ const WERDYKT: Record<string, { tekst: string; kolor: string }> = {
   BLAD: { tekst: 'Nie udało się sprawdzić', kolor: 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300' }
 };
 
-export default function RaportGoogle({ token }: { token: string }) {
+export default function RaportGoogle({ token, api, branch }: { token: string; api?: ApiPelne; branch?: string }) {
   const [dni, setDni] = useState(28);
   const [raport, setRaport] = useState<RaportWyszukiwania | null>(null);
   const [indeks, setIndeks] = useState<StanIndeksu[] | null>(null);
@@ -173,6 +174,7 @@ export default function RaportGoogle({ token }: { token: string }) {
             </div>
           )}
 
+          <StronyDoPoprawy strony={raport.doPoprawy || []} api={api} branch={branch} />
           <Tabela tytul="Frazy, na które pojawia się strona" wiersze={raport.frazy} nazwa="Fraza" />
           <Tabela tytul="Najczęściej klikane strony" wiersze={raport.strony} nazwa="Adres" />
           <Tabela

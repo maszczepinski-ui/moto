@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { seoZPanelu } from '@/lib/seo-tytuly';
 import { notFound } from 'next/navigation';
 import { ArrowRight, BellRing, ScanLine, ShieldCheck, ExternalLink, Clock, CalendarCheck, CircleCheck, Plus, BookOpenCheck, Printer } from 'lucide-react';
 import Okruszki from '@/components/Okruszki';
@@ -41,8 +42,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = poradnik(slug);
   if (!p) return {};
-  const seo = seoPoradnika(p);
   const adres = `/poradniki/${p.slug}/`;
+  const zPanelu = seoZPanelu(adres);
+  const auto = seoPoradnika(p);
+  const seo = { tytul: zPanelu.tytul || auto.tytul, opis: zPanelu.opis || auto.opis };
   return {
     title: seo.tytul,
     description: seo.opis,

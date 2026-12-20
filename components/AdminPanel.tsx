@@ -962,7 +962,7 @@ export default function AdminPanel({
               </section>
 
               <MapaStrony token={token} />
-              <RaportGoogle token={token} />
+              <RaportGoogle token={token} api={api} branch={branch} />
 
               <section className={karta}>
                 <Przelacznik label="Reklamy Google AdSense" wlaczony={dane.moduly.adsense.wlaczony} onChange={(v) => ustawModul('adsense', 'wlaczony', v)} />

@@ -110,6 +110,20 @@ export default function PrywatnoscPage() {
           </section>
         )}
 
+        {przypomnienia && (
+          <section id="newsletter" className="space-y-2 scroll-mt-20">
+            <h2 className="text-lg font-bold text-slate-900 dark:text-white">Newsletter „Tydzień w motoryzacji”</h2>
+            <p>
+              Jeśli zapiszesz się na newsletter, przechowujemy wyłącznie Twój adres e-mail i datę zapisu. Podstawą jest Twoja zgoda (art. 6 ust. 1 lit. a RODO). Celem jest wysyłka jednego e-maila tygodniowo
+              (w piątek) z przeglądem wpisów z działu Aktualności.
+            </p>
+            <p>
+              Zapis działa dopiero po kliknięciu linku potwierdzającego; niepotwierdzone zapisy usuwamy automatycznie po 7 dniach. Każdy e-mail ma link „wypisz się” – jedno kliknięcie cofa zgodę i od razu usuwa
+              adres. Dane przechowuje Upstash (serwery w UE), e-maile wysyła Resend Inc. (USA) na podstawie umowy powierzenia ze standardowymi klauzulami umownymi UE. Adresów nie przekazujemy nikomu innemu.
+            </p>
+          </section>
+        )}
+
         <section className="space-y-2">
           <h2 className="text-lg font-bold text-slate-900 dark:text-white">Mapy: ładowarki i fotoradary</h2>
           <p>

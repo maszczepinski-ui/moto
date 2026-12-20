@@ -1,5 +1,8 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import ZapisNewslettera from '@/components/ZapisNewslettera';
+import { newsletterWlaczony } from '@/lib/newsletter';
+import { seoZPanelu } from '@/lib/seo-tytuly';
 import Link from 'next/link';
 import { ExternalLink, Car, ArrowRight, ShieldAlert, CalendarDays, Factory } from 'lucide-react';
 import Okruszki from '@/components/Okruszki';
@@ -37,9 +40,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   const a = aktualnoscPoSlugu(slug);
   if (!a) return { robots: { index: false } };
+  const zPanelu = seoZPanelu(`/aktualnosci/${a.slug}/`);
   return {
-    title: a.seoTytul || a.tytul,
-    description: a.lead,
+    title: zPanelu.tytul || a.seoTytul || a.tytul,
+    description: zPanelu.opis || a.lead,
     alternates: { canonical: `/aktualnosci/${a.slug}/` },
     robots: { index: true, follow: true, 'max-image-preview': 'large' },
     openGraph: {
@@ -208,6 +212,21 @@ function Wpis({ a }: { a: Aktualnosc }) {
           {a.zdjecie.podpis && <figcaption className="px-4 sm:px-0 text-xs text-slate-500">{a.zdjecie.podpis}</figcaption>}
         </figure>
       )}
+      {/* Wpis bez zdjęcia prasowego: pokazujemy naszą grafikę 1200×630 (tytuł na tle w kolorze działu).
+          Google Discover pokazuje kafelek tylko z dużym obrazkiem, który jest widoczny na stronie. */}
+      {!a.zdjecie && (
+        <figure className="-mx-4 sm:mx-0">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={`/aktualnosci/${a.slug}/miniatura/`}
+            alt={a.tytul}
+            width={1200}
+            height={630}
+            fetchPriority="high"
+            className="w-full h-auto sm:rounded-3xl bg-slate-200 dark:bg-slate-800"
+          />
+        </figure>
+      )}
 
       {a.zakupowy ? (
         <TrescZakupowa a={a} wstep={a.tresc.trim() ? <ArtykulMarkdown tekst={a.tresc} linki={linki} /> : null} />
@@ -228,6 +247,7 @@ function Wpis({ a }: { a: Aktualnosc }) {
       )}
 
       <ReklamaStrony miejsce="slotArtykulDol" strona={`aktualnosc-${a.slug}`} />
+      {process.env.NEXT_PUBLIC_STATYCZNA !== '1' && newsletterWlaczony() && <ZapisNewslettera zrodlo="aktualnosc" kompakt />}
 
       <section aria-labelledby="zrodla" className="rounded-3xl bg-slate-50 dark:bg-slate-900/60 ring-1 ring-slate-200 dark:ring-slate-800 p-5 space-y-2 text-sm">
         <h2 id="zrodla" className="font-extrabold text-slate-900 dark:text-white">
