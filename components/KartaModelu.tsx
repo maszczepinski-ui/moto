@@ -65,7 +65,7 @@ export function metadaneKarty(m: CarModel): Metadata {
   let title = `${name} – dane techniczne, rejestracje w Polsce, opinie`;
   let description = `${name}${m.lataProdukcji ? ` (${m.lataProdukcji})` : ''}: ${fmt(c.liczbaWPolsce)} ${sztuk(c.liczbaWPolsce)} zarejestrowanych w Polsce wg CEPiK${
     pal ? `, najczęściej ${pal.nazwa.toLowerCase()}` : ''
-  }${silniki}. Mapa województw, roczniki, wymiary.`;
+  }${silniki}. Mapa województw, roczniki${m.wymiary ? ', wymiary' : ' i pochodzenie aut'}.`;
   if (wersjeSilnikow > 0) {
     title = `${name} – specyfikacja, dane techniczne, wersje`;
     description = `Specyfikacja ${name}${m.lataProdukcji ? ` (${m.lataProdukcji})` : ''}: ${wersjeSilnikow} ${odmianaLiczby(wersjeSilnikow, 'wersja silnikowa', 'wersje silnikowe', 'wersji silnikowych')}${silniki.replace(', silniki', ' –')}${
@@ -556,12 +556,12 @@ export default function KartaModelu({ m }: { m: CarModel }) {
       )}
 
       <div id="film" className="scroll-mt-32 empty:hidden">
-      {/* Film */}
+      {/* Film – sekcja pojawia się dopiero, gdy jest film o tym modelu */}
+      {filmy.length > 0 && (
       <section className="space-y-4">
         <Naglowek ikona={<Film className="w-6 h-6 text-steel-600 dark:text-steel-400" aria-hidden="true" />}>
           {filmy.length > 1 ? 'Filmy o tym modelu' : 'Film o tym modelu'}
         </Naglowek>
-        {filmy.length === 0 && <YouTubeLazyEmbed videoId="" title={name} />}
         {filmy.map((f, i) => (
           <div key={`${f.id}-${i}`} className="space-y-2">
             {i === 0 ? <YouTubeLazyEmbed videoId={f.id} title={f.tytul} /> : null}
@@ -582,6 +582,7 @@ export default function KartaModelu({ m }: { m: CarModel }) {
           </div>
         ))}
       </section>
+      )}
       </div>
 
       <div id="statystyki" className="scroll-mt-32 empty:hidden">
