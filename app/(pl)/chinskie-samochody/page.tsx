@@ -128,6 +128,34 @@ export default function ChinskiePage() {
         </div>
       </section>
 
+      {r.pozycje.some((p) => p.podpis) && (
+        <details className="text-xs text-slate-500">
+          <summary className="cursor-pointer font-semibold">Autorzy zdjęć i licencje</summary>
+          <p className="mt-2">Zdjęcia z Wikimedia Commons, przycięte i zmniejszone. Auta na zdjęciach mogą się różnić wyposażeniem od wersji sprzedawanych w Polsce.</p>
+          <ul className="mt-2 grid sm:grid-cols-2 gap-x-6 gap-y-1">
+            {r.pozycje.map(
+              (p) =>
+                p.podpis && (
+                  <li key={p.slug}>
+                    {p.nazwa}:{' '}
+                    <a href={p.podpis.strona} rel="noopener" target="_blank" className="underline">
+                      {p.podpis.autor}
+                    </a>
+                    ,{' '}
+                    {p.podpis.licencjaUrl ? (
+                      <a href={p.podpis.licencjaUrl} rel="noopener" target="_blank" className="underline">
+                        {p.podpis.licencja}
+                      </a>
+                    ) : (
+                      p.podpis.licencja
+                    )}
+                  </li>
+                )
+            )}
+          </ul>
+        </details>
+      )}
+
       <p className="text-xs text-slate-500">
         Dane: CEPiK – pierwsze rejestracje samochodów osobowych w Polsce, stan na {formatDate(r.stanNa)} (nieliczne auta sprowadzone jako używane też się wliczają). Liczymy wszystkie wersje
         modelu razem. Ranking obejmuje modele z co najmniej 200 autami w Polsce i 10 rejestracjami w {r.rok} r. Statystyki rynku nowych aut wg IBRM Samar znajdziesz w dziale{' '}

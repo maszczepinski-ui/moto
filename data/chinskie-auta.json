@@ -5,7 +5,8 @@
     "zdjecie – ścieżka do pliku w folderze public, np. '/chinskie/mg-hs.webp'. Puste = estetyczny placeholder.",
     "publikuj – false ukrywa model w rankingu.",
     "Nowe modele pojawią się w rankingu same (gdy w CEPiK przekroczą 200 aut) – nie musisz ich tu dopisywać.",
-    "marki – które marki liczymy jako chińskie (slug marki z atlasu)."
+    "marki – które marki liczymy jako chińskie (slug marki z atlasu).",
+    "podpis – autor i licencja zdjęcia z Wikimedia Commons (lista pod rankingiem). Po wgraniu własnego zdjęcia w panelu podpis sam przestaje się pokazywać."
   ],
   "marki": [
     "mg",
@@ -44,208 +45,495 @@
     },
     "baic-x55": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/baic-x55.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/baic-x55.webp?v=1a2a22b6884",
+        "autor": "Alexander-93",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Baic_X55_Automesse_Ludwigsburg_2023_1X7A0062.jpg"
+      }
     },
     "bestune-b70": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/bestune-b70.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/bestune-b70.webp?v=1a2a22b6884",
+        "autor": "JustAnotherCarDesigner",
+        "licencja": "CC0",
+        "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "strona": "https://commons.wikimedia.org/wiki/File:Bestune_B70_III_013.jpg"
+      }
     },
     "bestune-t77": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/bestune-t77.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/bestune-t77.webp?v=1a2a22b6884",
+        "autor": "User3204",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:2018_FAW_Bestune_T77.jpg"
+      }
     },
     "byd-atto-2": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/byd-atto-2.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/byd-atto-2.webp?v=1a2a22b6884",
+        "autor": "Alexander-93",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:BYD_Atto_2_IAA_2025_DSC_2131.jpg"
+      }
     },
     "byd-dolphin": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/byd-dolphin.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/byd-dolphin.webp?v=1a2a22b6884",
+        "autor": "Alexander-93",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:BYD_Dolphin_IAA_2023_1X7A0634.jpg"
+      }
     },
     "byd-seal-5": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/byd-seal-5.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/byd-seal-5.webp?v=1a2a22b6884",
+        "autor": "Ethan Llamas",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:BYD_Seal_5_DM-i_Premium_Harbour_Grey_02.jpg"
+      }
     },
     "byd-seal-6": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/byd-seal-6.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/byd-seal-6.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:BYD_Seal_6_DM-i_Touring_IAA_2025_DSC_2119.jpg"
+      }
     },
     "byd-seal-u": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/byd-seal-u.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/byd-seal-u.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:BYD_Seal_U_DM-i_DSC_9307.jpg"
+      }
     },
     "byd-seal": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/byd-seal.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/byd-seal.webp?v=1a2a22b6884",
+        "autor": "Alexander-93",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:BYD_Seal_IAA_2023_1X7A0501.jpg"
+      }
     },
     "byd-sealion-5": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/byd-sealion-5.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/byd-sealion-5.webp?v=1a2a22b6884",
+        "autor": "Ethan Llamas",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_5_DM-i_Aurora_White_03.jpg"
+      }
     },
     "byd-sealion-7": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/byd-sealion-7.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/byd-sealion-7.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:BYD_Sealion_07_EV_DSC_8264.jpg"
+      }
     },
     "chery-tiggo-4": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/chery-tiggo-4.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/chery-tiggo-4.webp?v=1a2a22b6884",
+        "autor": "Throwawayacc222",
+        "licencja": "CC0",
+        "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "strona": "https://commons.wikimedia.org/wiki/File:2025_Chery_Tiggo_4_silver_front.jpg"
+      }
     },
     "chery-tiggo-7": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/chery-tiggo-7.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/chery-tiggo-7.webp?v=1a2a22b6884",
+        "autor": "Aethonatic",
+        "licencja": "CC0",
+        "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "strona": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_7_-_21_June_2026.jpg"
+      }
     },
     "chery-tiggo-8": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/chery-tiggo-8.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/chery-tiggo-8.webp?v=1a2a22b6884",
+        "autor": "Calreyn88",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_8_1.jpg"
+      }
     },
     "chery-tiggo-9": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/chery-tiggo-9.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/chery-tiggo-9.webp?v=1a2a22b6884",
+        "autor": "Make Chiffon great again",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Chery_Tiggo_9_01.jpg"
+      }
     },
     "dfsk-seres": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/dfsk-seres.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/dfsk-seres.webp?v=1a2a22b6884",
+        "autor": "Rutger van der Maar",
+        "licencja": "CC BY 2.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by/2.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:2021_Seres_3_front_view_02.jpg"
+      }
     },
     "dongfeng-mage": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/dongfeng-mage.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/dongfeng-mage.webp?v=1a2a22b6884",
+        "autor": "Retired electrician",
+        "licencja": "CC0",
+        "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "strona": "https://commons.wikimedia.org/wiki/File:Moscow,_Dongfeng_Aeolus_Mage_320_(Aeolus_Haohan)_Dec_2025_05.jpg"
+      }
     },
     "forthing-u-tour": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/forthing-u-tour.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/forthing-u-tour.webp?v=1a2a22b6884",
+        "autor": "Alexander-93",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:DFSK_Forthing_4_U-Tour_IMG_8159.jpg"
+      }
     },
     "gac-aion": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/gac-aion.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/gac-aion.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:GAC_Aion_V_(second_generation)_IAA_2025_DSC_1406.jpg"
+      }
     },
     "geely-ex5": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/geely-ex5.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/geely-ex5.webp?v=1a2a22b6884",
+        "autor": "LuvsMG481",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:2025_Geely_EX5_Inspire_front.jpg"
+      }
     },
     "geely-starray": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/geely-starray.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/geely-starray.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Geely_Starray_EM-i_Auto_Zuerich_2026_IMG_8743.jpg"
+      }
     },
     "hongqi-hs3": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/hongqi-hs3.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/hongqi-hs3.webp?v=1a2a22b6884",
+        "autor": "Ethan Llamas",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:2024_Hongqi_HS3,_front_right.jpg"
+      }
     },
     "hongqi-hs5": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/hongqi-hs5.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/hongqi-hs5.webp?v=1a2a22b6884",
+        "autor": "Quzhouliulian",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Hongqi_HS5_facelift_007.jpg"
+      }
     },
     "jac-j7": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/jac-j7.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/jac-j7.webp?v=1a2a22b6884",
+        "autor": "Peżot",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:JAC_J7_Plus_Pozna%C5%84_Motor_Show_2026.jpg"
+      }
     },
     "jac-js6": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/jac-js6.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/jac-js6.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:JAC_JS6_PHEV_Auto_Zuerich_2025_DSC_3013.jpg"
+      }
     },
     "jac-js8": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/jac-js8.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/jac-js8.webp?v=1a2a22b6884",
+        "autor": "RL GNZLZ",
+        "licencja": "CC BY-SA 2.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:2022_JAC_JS8_1.5_TGDi_Luxury.jpg"
+      }
     },
     "jaecoo-5": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/jaecoo-5.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/jaecoo-5.webp?v=1a2a22b6884",
+        "autor": "CarsofGlasgow",
+        "licencja": "CC BY 3.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:2025_Jaecoo_5_1.6_Luxury_(United_Kingdom)_front_view.jpg"
+      }
     },
     "jaecoo-7": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/jaecoo-7.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/jaecoo-7.webp?v=1a2a22b6884",
+        "autor": "Calreyn88",
+        "licencja": "CC0",
+        "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "strona": "https://commons.wikimedia.org/wiki/File:Jaecoo_7_Luxury_PHEV_Auto_2025.jpg"
+      }
     },
     "jaecoo-8": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/jaecoo-8.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/jaecoo-8.webp?v=1a2a22b6884",
+        "autor": "Jaime Sainz de la Maza",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:JAECOO_8_SHS_hibrido_enchufable.jpg"
+      }
     },
     "jetour-dashing": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/jetour-dashing.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/jetour-dashing.webp?v=1a2a22b6884",
+        "autor": "RL GNZLZ from Chile",
+        "licencja": "CC BY-SA 2.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Jetour_Dashing_1.5T_Lux_2023_(53286194790).jpg"
+      }
     },
     "jetour-t2": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/jetour-t2.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/jetour-t2.webp?v=1a2a22b6884",
+        "autor": "Ethan Llamas",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Jetour_T2_Lightning_i-DM_Panda_White.jpg"
+      }
     },
     "jetour-x70": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/jetour-x70.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/jetour-x70.webp?v=1a2a22b6884",
+        "autor": "Throwawayacc222",
+        "licencja": "CC0",
+        "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "strona": "https://commons.wikimedia.org/wiki/File:2025_Jetour_X70_Plus_1.6T_DCT_Comfort_white_front.jpg"
+      }
     },
     "leapmotor-b10": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/leapmotor-b10.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/leapmotor-b10.webp?v=1a2a22b6884",
+        "autor": "Corvettec6r",
+        "licencja": "CC BY 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:2026_Leapmotor_B10.jpg"
+      }
     },
     "leapmotor-c10": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/leapmotor-c10.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/leapmotor-c10.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Leapmotor_C10_Leonberg_2026_IMG_8600.jpg"
+      }
     },
     "leapmotor-t03": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/leapmotor-t03.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/leapmotor-t03.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Leapmotor_T03_DSC_8024.jpg"
+      }
     },
     "mg-3": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/mg-3.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/mg-3.webp?v=1a2a22b6884",
+        "autor": "Alexander-93",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:MG_3_(3rd_generation)_Automesse_Ludwigsburg_2024_IMG_1571_(cropped).jpg"
+      }
     },
     "mg-4": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/mg-4.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/mg-4.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:MG4_EV_DSC_7237.jpg"
+      }
     },
     "mg-ehs": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/mg-ehs.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/mg-ehs.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:MG_EHS_1X7A0322.jpg"
+      }
     },
     "mg-hs": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/mg-hs.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/mg-hs.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:MG_HS_(second_generation)_DSC_7229.jpg"
+      }
     },
     "mg-s5": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/mg-s5.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/mg-s5.webp?v=1a2a22b6884",
+        "autor": "JustAnotherCarDesigner",
+        "licencja": "CC0",
+        "licencjaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "strona": "https://commons.wikimedia.org/wiki/File:MG_S5_EV_001.jpg"
+      }
     },
     "mg-s9": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/mg-s9.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/mg-s9.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:MG_S9_PHEV_IMG_6935.jpg"
+      }
     },
     "mg-zr": {
       "cenaOd": null,
@@ -254,33 +542,87 @@
     },
     "mg-zs": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/mg-zs.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/mg-zs.webp?v=1a2a22b6884",
+        "autor": "M 93",
+        "licencja": "CC BY-SA 3.0 de",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "strona": "https://commons.wikimedia.org/wiki/File:MG_ZS_Hybrid%2B_Luxury_(II)_%E2%80%93_f_01012025.jpg"
+      }
     },
     "omoda-5": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/omoda-5.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/omoda-5.webp?v=1a2a22b6884",
+        "autor": "Calreyn88",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:2024_Omoda_5_Comfort_290T.jpg"
+      }
     },
     "omoda-7": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/omoda-7.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/omoda-7.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Omoda_7_SHS_IAA_2025_DSC_2186.jpg"
+      }
     },
     "omoda-9": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/omoda-9.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/omoda-9.webp?v=1a2a22b6884",
+        "autor": "Rutger van der Maar",
+        "licencja": "CC BY 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:2025_Omoda_9_SHS-P_1.5T_GDi_black_front.jpg"
+      }
     },
     "xpeng-g6": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/xpeng-g6.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/xpeng-g6.webp?v=1a2a22b6884",
+        "autor": "Alexander-93",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:XPeng_G6_(2025)_IAA_2025_DSC_2057.jpg"
+      }
     },
     "xpeng-g9": {
       "cenaOd": null,
-      "zdjecie": "",
-      "publikuj": true
+      "zdjecie": "/chinskie/xpeng-g9.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/xpeng-g9.webp?v=1a2a22b6884",
+        "autor": "Alexander-93",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:XPeng_G9_IAA_2023_1X7A0606.jpg"
+      }
+    },
+    "geely-e5": {
+      "cenaOd": null,
+      "zdjecie": "/chinskie/geely-e5.webp?v=1a2a22b6884",
+      "publikuj": true,
+      "podpis": {
+        "plik": "/chinskie/geely-e5.webp?v=1a2a22b6884",
+        "autor": "Alexander Migl",
+        "licencja": "CC BY-SA 4.0",
+        "licencjaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "strona": "https://commons.wikimedia.org/wiki/File:Geely_E5_Auto_Zuerich_2026_IMG_8567.jpg"
+      }
     }
   }
 }

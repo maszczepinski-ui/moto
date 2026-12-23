@@ -9,7 +9,9 @@ import { getAllModels } from '@/lib/models';
 import { tlo } from '@/lib/dane';
 import { linkUbezpieczenia, panelDane, pokazModul, wypelnij } from '@/lib/panel';
 
-type Reczne = { cenaOd: number | null; zdjecie: string; publikuj: boolean };
+/** Autor i licencja zdjęcia z Wikimedia Commons. „plik” musi zgadzać się z polem zdjecie – po podmianie zdjęcia w panelu stary podpis sam znika */
+export type PodpisZdjecia = { plik: string; autor: string; licencja: string; licencjaUrl: string; strona: string };
+type Reczne = { cenaOd: number | null; zdjecie: string; publikuj: boolean; podpis?: PodpisZdjecia };
 const RECZNE = reczne as unknown as { marki: string[]; modele: Record<string, Reczne> };
 
 /** Minimalna liczba rejestracji w roku, żeby model trafił do rankingu */
@@ -40,6 +42,7 @@ export interface PozycjaRankingu {
   trend: Trend;
   cenaOd: number | null;
   zdjecie: string | null;
+  podpis: PodpisZdjecia | null;
   linkFinansowanie: string;
   linkOc: string;
 }
@@ -152,6 +155,7 @@ export function rankingChinskich(): RankingChinskich {
       trend,
       cenaOd: x.r?.cenaOd ?? null,
       zdjecie: x.r?.zdjecie && istniejePlik(x.r.zdjecie) ? x.r.zdjecie : null,
+      podpis: x.r?.podpis && x.r.podpis.plik === x.r.zdjecie && istniejePlik(x.r.zdjecie) ? x.r.podpis : null,
       linkFinansowanie: x.linkFinansowanie,
       linkOc: x.linkOc
     };
