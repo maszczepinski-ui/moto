@@ -106,6 +106,8 @@ export interface RaportWyszukiwania {
   szanse: WierszGsc[];
   /** strony, które Google często pokazuje, ale ludzie rzadko w nie klikają – do poprawy tytułu */
   doPoprawy: StronaDoPoprawy[];
+  /** strony na średniej pozycji 8–20 – najbliżej (lub tuż za) pierwszą stroną wyników; tu opłaca się dopracować treść */
+  blisko: (WierszGsc & { frazy: string[] })[];
 }
 
 export interface StronaDoPoprawy extends WierszGsc {
@@ -127,8 +129,8 @@ export function typowyCtr(pozycja: number): number {
 
 type OdpWiele = { rows?: { keys?: string[]; clicks: number; impressions: number; ctr: number; position: number }[] };
 
-/** Strony z dużą liczbą wyświetleń i współczynnikiem kliknięć wyraźnie niższym niż typowy dla ich pozycji */
-function wybierzDoPoprawy(strony: WierszGsc[], paryStronaFraza: OdpWiele | null): StronaDoPoprawy[] {
+/** Frazy z Google dla każdej strony (adres bez domeny → frazy z liczbą wyświetleń) */
+function frazyWedlugStron(paryStronaFraza: OdpWiele | null) {
   const frazyStron = new Map<string, { f: string; w: number }[]>();
   for (const r of paryStronaFraza?.rows || []) {
     const [strona, fraza] = r.keys || [];
@@ -136,12 +138,31 @@ function wybierzDoPoprawy(strony: WierszGsc[], paryStronaFraza: OdpWiele | null)
     const a = strona.replace(site.url, '') || '/';
     frazyStron.set(a, [...(frazyStron.get(a) || []), { f: fraza, w: r.impressions }]);
   }
+  return (adres: string) => (frazyStron.get(adres) || []).sort((a, b) => b.w - a.w).slice(0, 4).map((x) => x.f);
+}
+
+/** Strony na pozycjach 8–20, od najczęściej wyświetlanych */
+function wybierzBlisko(strony: WierszGsc[], paryStronaFraza: OdpWiele | null) {
+  const frazy = frazyWedlugStron(paryStronaFraza);
+  return strony
+    .filter((s) => s.pozycja >= 8 && s.pozycja <= 20 && s.wyswietlenia >= 5)
+    .sort((a, b) => b.wyswietlenia - a.wyswietlenia)
+    .slice(0, 40)
+    .map((s) => {
+      const klucz = s.klucz.replace(site.url, '') || '/';
+      return { ...s, klucz, frazy: frazy(klucz) };
+    });
+}
+
+/** Strony z dużą liczbą wyświetleń i współczynnikiem kliknięć wyraźnie niższym niż typowy dla ich pozycji */
+function wybierzDoPoprawy(strony: WierszGsc[], paryStronaFraza: OdpWiele | null): StronaDoPoprawy[] {
+  const frazyStrony = frazyWedlugStron(paryStronaFraza);
   return strony
     .map((s) => {
       const klucz = s.klucz.replace(site.url, '') || '/';
       const oczekiwanyCtr = typowyCtr(s.pozycja);
       const utracone = Math.max(0, s.wyswietlenia * oczekiwanyCtr - s.klikniecia);
-      const frazy = (frazyStron.get(klucz) || []).sort((a, b) => b.w - a.w).slice(0, 4).map((x) => x.f);
+      const frazy = frazyStrony(klucz);
       return { ...s, klucz, oczekiwanyCtr, utracone, frazy };
     })
     .filter((s) => s.wyswietlenia >= 40 && s.pozycja <= 20 && s.ctr < s.oczekiwanyCtr * 0.6 && s.utracone >= 2)
@@ -184,7 +205,7 @@ export async function raportWyszukiwania(dni: number): Promise<RaportWyszukiwani
     analityka(usluga, od, do_, 'query', 25),
     analityka(usluga, od, do_, 'page', 25),
     analityka(usluga, od, do_, 'query', 500),
-    analityka(usluga, od, do_, 'page', 1000),
+    analityka(usluga, od, do_, 'page', 5000),
     zapytaj(`/sites/${encodeURIComponent(usluga)}/searchAnalytics/query`, 'POST', {
       startDate: od,
       endDate: do_,
@@ -206,7 +227,8 @@ export async function raportWyszukiwania(dni: number): Promise<RaportWyszukiwani
       .filter((f) => f.pozycja >= 5 && f.pozycja <= 20 && f.wyswietlenia >= 20)
       .sort((a, b) => b.wyswietlenia - a.wyswietlenia)
       .slice(0, 15),
-    doPoprawy: wybierzDoPoprawy(wszystkieStrony, pary)
+    doPoprawy: wybierzDoPoprawy(wszystkieStrony, pary),
+    blisko: wybierzBlisko(wszystkieStrony, pary)
   };
 }
 

@@ -2,7 +2,7 @@
 // Panel → SEO → „Raport z Google (Search Console)”: ruch z wyszukiwarki i stan indeksowania najważniejszych kart.
 // Dane pobiera serwer strony (konto techniczne Google) – nic nie trafia do firm trzecich.
 import { useCallback, useEffect, useState } from 'react';
-import { RefreshCw, Search, TrendingDown, TrendingUp, ScanSearch } from 'lucide-react';
+import { Check, Copy, RefreshCw, Search, TrendingDown, TrendingUp, ScanSearch } from 'lucide-react';
 import { karta, przyciskD, type ApiPelne } from './wspolne';
 import StronyDoPoprawy from './StronyDoPoprawy';
 import { Problem } from './MapaStrony';
@@ -62,6 +62,24 @@ function Tabela({ tytul, opis, wiersze, nazwa }: { tytul: string; opis?: string;
   );
 }
 
+/** Cały raport jako zwykły tekst – do wklejenia w czacie z Claude */
+function raportJakoTekst(r: RaportWyszukiwania): string {
+  const linia = (w: WierszGsc & { frazy?: string[] }) =>
+    `${w.klucz} | klik. ${fmt(w.klikniecia)} | wyśw. ${fmt(w.wyswietlenia)} | poz. ${poz(w.pozycja)}${w.frazy?.length ? ` | frazy: ${w.frazy.join('; ')}` : ''}`;
+  const suma = (x: RaportWyszukiwania['suma']) => `kliknięcia ${fmt(x.klikniecia)}, wyświetlenia ${fmt(x.wyswietlenia)}, CTR ${proc(x.ctr)}, śr. pozycja ${poz(x.pozycja)}`;
+  const czesc = (tytul: string, w: (WierszGsc & { frazy?: string[] })[]) => `\n${tytul}\n${w.length ? w.map(linia).join('\n') : 'brak'}`;
+  return [
+    `RAPORT Z GOOGLE moto-raport.pl, ${r.od} – ${r.do}`,
+    `Teraz: ${suma(r.suma)}`,
+    `Poprzedni okres: ${suma(r.poprzednio)}`,
+    czesc('STRONY NA POZYCJACH 8–20', r.blisko || []),
+    czesc('STRONY DO POPRAWY TYTUŁU', r.doPoprawy || []),
+    czesc('SZANSE (FRAZY)', r.szanse),
+    czesc('NAJCZĘŚCIEJ KLIKANE STRONY', r.strony),
+    czesc('FRAZY', r.frazy)
+  ].join('\n');
+}
+
 const WERDYKT: Record<string, { tekst: string; kolor: string }> = {
   PASS: { tekst: 'W indeksie', kolor: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300' },
   PARTIAL: { tekst: 'W indeksie, z uwagami', kolor: 'bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300' },
@@ -77,6 +95,18 @@ export default function RaportGoogle({ token, api, branch }: { token: string; ap
   const [blad, setBlad] = useState('');
   const [laduje, setLaduje] = useState(false);
   const [sprawdza, setSprawdza] = useState(false);
+  const [kopia, setKopia] = useState<'' | 'ok' | 'recznie'>('');
+
+  async function kopiuj() {
+    if (!raport) return;
+    try {
+      await navigator.clipboard.writeText(raportJakoTekst(raport));
+      setKopia('ok');
+      setTimeout(() => setKopia(''), 4000);
+    } catch {
+      setKopia('recznie'); // przeglądarka nie pozwala kopiować – pokazujemy tekst do zaznaczenia
+    }
+  }
 
   const pobierz = useCallback(
     async (okres: number) => {
@@ -143,6 +173,15 @@ export default function RaportGoogle({ token, api, branch }: { token: string; ap
           <p className="text-xs text-slate-500">
             Okres: {data(raport.od)} – {data(raport.do)}
           </p>
+          <div className="space-y-2">
+            <button type="button" className={przyciskD} onClick={kopiuj} disabled={laduje}>
+              {kopia === 'ok' ? <Check className="w-4 h-4" aria-hidden="true" /> : <Copy className="w-4 h-4" aria-hidden="true" />}
+              <span aria-live="polite">{kopia === 'ok' ? 'Skopiowano – wklej w czacie' : 'Kopiuj raport dla Claude'}</span>
+            </button>
+            {kopia === 'recznie' && (
+              <textarea readOnly rows={6} value={raportJakoTekst(raport)} onFocus={(e) => e.target.select()} aria-label="Tekst raportu do skopiowania" className="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 p-2 text-xs" />
+            )}
+          </div>
           <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {(
               [
@@ -175,6 +214,12 @@ export default function RaportGoogle({ token, api, branch }: { token: string; ap
           )}
 
           <StronyDoPoprawy strony={raport.doPoprawy || []} api={api} branch={branch} />
+          <Tabela
+            tytul="Strony blisko pierwszej strony Google (pozycje 8–20)"
+            opis="Te strony najbardziej opłaca się dopracować: mają już wyświetlenia i brakuje im niewiele do czołówki."
+            wiersze={raport.blisko || []}
+            nazwa="Adres"
+          />
           <Tabela tytul="Frazy, na które pojawia się strona" wiersze={raport.frazy} nazwa="Fraza" />
           <Tabela tytul="Najczęściej klikane strony" wiersze={raport.strony} nazwa="Adres" />
           <Tabela
