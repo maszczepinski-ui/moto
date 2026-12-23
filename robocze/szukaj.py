@@ -17,6 +17,16 @@ def api(**p):
         print(d.get('error',{}).get('code'),flush=True); time.sleep(12)
     return {}
 out=json.load(open('robocze/kand.json'))
+import os
+os.makedirs('robocze/pelne',exist_ok=True)
+W=json.load(open('robocze/wybor.json')); L=list(W.items())
+for a in range(0,len(L),25):
+    cz=L[a:a+25]; d=api(titles='|'.join('File:'+x['t'] for _,x in cz),prop='imageinfo',iiprop='url',iiurlwidth=1280)
+    m={p['title'][5:]:p['imageinfo'][0]['thumburl'] for p in d.get('query',{}).get('pages',{}).values() if 'imageinfo' in p}
+    for s,x in cz:
+        b=get(m[x['t']]) if x['t'] in m else None
+        print(s,bool(b),flush=True); time.sleep(1)
+        if b: open(f'robocze/pelne/{s}.img','wb').write(b)
 for s,q in json.load(open('robocze/q.json')).items():
     d=api(generator='search',gsrnamespace=6,gsrlimit=18,gsrsearch=q+' filetype:bitmap',prop='imageinfo',iiprop='url|size|extmetadata',iiurlwidth=330,iiextmetadatafilter='LicenseShortName|Artist|LicenseUrl|DateTimeOriginal')
     r=[]
