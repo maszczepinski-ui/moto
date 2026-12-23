@@ -1,0 +1,19 @@
+name: Robocze – kandydaci zdjęć
+on:
+  push:
+    branches: [robocza-zdjecia-chinskie]
+    paths: ['robocze/q.json']
+permissions:
+  contents: write
+jobs:
+  szukaj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install --quiet pillow
+          python robocze/szukaj.py || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add robocze && git commit -m "Kandydaci zdjęć (robocze)" && git push
