@@ -23,6 +23,7 @@ export interface OpisModelu {
 }
 
 const KATALOG = path.join(process.cwd(), 'data/opisy');
+const KATALOG_POPRZEDNIE = path.join(process.cwd(), 'data/opisy-poprzednie');
 
 export function wszystkieSzkice(): OpisModelu[] {
   if (!fs.existsSync(KATALOG)) return [];
@@ -33,8 +34,10 @@ export function wszystkieSzkice(): OpisModelu[] {
 }
 
 export function opisZatwierdzony(slug: string): OpisModelu | null {
-  if (!(panelDane.opisyZatwierdzone || []).includes(slug)) return null;
-  const plik = path.join(KATALOG, `${slug}.json`);
+  // Gdy nowa wersja opisu czeka na zatwierdzenie w panelu, karta pokazuje poprzednią, już zatwierdzoną wersję
+  // (data/opisy-poprzednie/<slug>.json) – dzięki temu strona nie zostaje bez opisu.
+  const zatwierdzony = (panelDane.opisyZatwierdzone || []).includes(slug);
+  const plik = path.join(zatwierdzony ? KATALOG : KATALOG_POPRZEDNIE, `${slug}.json`);
   return fs.existsSync(plik) ? (JSON.parse(fs.readFileSync(plik, 'utf8')) as OpisModelu) : null;
 }
 
