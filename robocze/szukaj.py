@@ -21,7 +21,7 @@ import os
 os.makedirs('robocze/pelne',exist_ok=True)
 W=json.load(open('robocze/wybor.json')); L=list(W.items())
 for a in range(0,len(L),25):
-    cz=L[a:a+25]; d=api(titles='|'.join('File:'+x['t'] for _,x in cz),prop='imageinfo',iiprop='url',iiurlwidth=1280)
+    cz=L[a:a+25]; d=api(titles='|'.join('File:'+x['t'] for _,x in cz),prop='imageinfo',iiprop='url',iiurlwidth=1920)
     m={p['title'][5:]:p['imageinfo'][0]['thumburl'] for p in d.get('query',{}).get('pages',{}).values() if 'imageinfo' in p}
     for s,x in cz:
         b=get(m[x['t']]) if x['t'] in m else None
