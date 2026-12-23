@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW SERIE1 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 311 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SERIE1).",
-  "liczbaWPolsce": 311,
-  "aktywne": 311,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW SERIE1 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 312 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SERIE1).",
+  "liczbaWPolsce": 312,
+  "aktywne": 312,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 46
+    "liczba": 47
    },
    {
     "teryt": "16",
@@ -166,7 +166,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 35
+    "liczba": 36
    },
    {
     "rok": 2016,
@@ -196,7 +196,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 240
+    "liczba": 241
    },
    {
     "nazwa": "Benzyna",
@@ -214,7 +214,7 @@
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 67
+    "liczba": 68
    },
    {
     "nazwa": "1,6 l",
@@ -232,7 +232,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 201
+    "liczba": 202
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -242,7 +242,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 186
+    "liczba": 187
    },
    {
     "nazwa": "Kombi",
@@ -265,7 +265,7 @@
     "liczba": 3
    }
   ],
-  "noweOdPaczki": 311,
+  "noweOdPaczki": 312,
   "hybrydy": 0,
   "elektryczne": 1,
   "pierwszeRejestracje": [
@@ -287,7 +287,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 37
+    "liczba": 38
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -628,7 +628,7 @@
     "liczba": 2
    }
   ],
-  "miejsce": 1137,
+  "miejsce": 1139,
   "miejsceWMarce": 38,
   "modeliWMarce": 43,
   "sredniRocznik": 2012.9
@@ -637,7 +637,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "serie1",
@@ -659,14 +659,14 @@
    "adres": "/marki/citroen/c4/"
   },
   {
-   "slug": "opel-insignia",
-   "nazwa": "Opel Insignia",
-   "adres": "/marki/opel/insignia/"
-  },
-  {
    "slug": "volkswagen-caddy",
    "nazwa": "Volkswagen Caddy",
    "adres": "/marki/volkswagen/caddy/"
+  },
+  {
+   "slug": "opel-insignia",
+   "nazwa": "Opel Insignia",
+   "adres": "/marki/opel/insignia/"
   }
  ]
 }

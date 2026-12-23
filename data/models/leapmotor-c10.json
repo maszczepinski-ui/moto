@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Leapmotor C10 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 078 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C10).",
-  "liczbaWPolsce": 1078,
-  "aktywne": 1078,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Leapmotor C10 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 088 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C10).",
+  "liczbaWPolsce": 1088,
+  "aktywne": 1088,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 77
+    "liczba": 78
    },
    {
     "teryt": "04",
-    "liczba": 99
+    "liczba": 101
    },
    {
     "teryt": "06",
@@ -29,7 +29,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 24
+    "liczba": 25
    },
    {
     "teryt": "10",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 203
+    "liczba": 204
    },
    {
     "teryt": "16",
@@ -53,7 +53,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 52
+    "liczba": 54
    },
    {
     "teryt": "22",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 142
+    "liczba": 145
    },
    {
     "teryt": "26",
@@ -88,21 +88,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 783
+    "liczba": 784
    },
    {
     "rok": 2026,
-    "liczba": 267
+    "liczba": 276
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 681
+    "liczba": 690
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 393
+    "liczba": 394
    },
    {
     "nazwa": "Inne / brak danych",
@@ -112,17 +112,17 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 685
+    "liczba": 694
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 393
+    "liczba": 394
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 957
+    "liczba": 966
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -134,22 +134,22 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 4
+    "liczba": 5
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1077
+    "liczba": 1087
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 1078,
-  "hybrydy": 681,
-  "elektryczne": 393,
+  "noweOdPaczki": 1088,
+  "hybrydy": 690,
+  "elektryczne": 394,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -157,7 +157,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 659
+    "liczba": 669
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -498,7 +498,7 @@
     "liczba": 26
    }
   ],
-  "miejsce": 778,
+  "miejsce": 776,
   "miejsceWMarce": 3,
   "modeliWMarce": 3,
   "sredniRocznik": 2025.2
@@ -507,7 +507,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "leapmotor",
  "modelSlug": "c10",

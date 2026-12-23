@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe SsangYong (KGM) Actyon – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 639 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ACTYON, ACTYON SPORTS, ACTYON HEV).",
-  "liczbaWPolsce": 816,
-  "aktywne": 708,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe SsangYong (KGM) Actyon – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 649 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ACTYON, ACTYON SPORTS, ACTYON HEV).",
+  "liczbaWPolsce": 826,
+  "aktywne": 718,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -24,7 +24,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 20
+    "liczba": 21
    },
    {
     "teryt": "06",
@@ -32,7 +32,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 35
+    "liczba": 36
    },
    {
     "teryt": "10",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 123
+    "liczba": 126
    },
    {
     "teryt": "16",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 44
+    "liczba": 45
    },
    {
     "teryt": "20",
@@ -64,11 +64,11 @@
    },
    {
     "teryt": "24",
-    "liczba": 125
+    "liczba": 127
    },
    {
     "teryt": "26",
-    "liczba": 34
+    "liczba": 35
    },
    {
     "teryt": "28",
@@ -76,7 +76,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 70
+    "liczba": 71
    },
    {
     "teryt": "32",
@@ -167,13 +167,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 183
+    "liczba": 193
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 325
+    "liczba": 333
    },
    {
     "nazwa": "Diesel",
@@ -185,13 +185,13 @@
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 45
+    "liczba": 47
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 545
+    "liczba": 555
    },
    {
     "nazwa": "2,0 l",
@@ -205,7 +205,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 505
+    "liczba": 515
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
@@ -223,7 +223,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 672
+    "liczba": 682
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -246,8 +246,8 @@
     "liczba": 7
    }
   ],
-  "noweOdPaczki": 639,
-  "hybrydy": 45,
+  "noweOdPaczki": 649,
+  "hybrydy": 47,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -280,7 +280,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 340
+    "liczba": 350
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -621,16 +621,16 @@
     "liczba": 45
    }
   ],
-  "miejsce": 836,
+  "miejsce": 834,
   "miejsceWMarce": 5,
   "modeliWMarce": 10,
-  "sredniRocznik": 2019.4
+  "sredniRocznik": 2019.5
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "ssangyong-kgm",
  "modelSlug": "actyon",
@@ -652,14 +652,14 @@
    "adres": "/marki/ds/7/"
   },
   {
-   "slug": "mini-clubman",
-   "nazwa": "Mini Clubman",
-   "adres": "/marki/mini/clubman/"
-  },
-  {
    "slug": "seat-ateca",
    "nazwa": "Seat Ateca",
    "adres": "/marki/seat/ateca/"
+  },
+  {
+   "slug": "mini-clubman",
+   "nazwa": "Mini Clubman",
+   "adres": "/marki/mini/clubman/"
   }
  ]
 }

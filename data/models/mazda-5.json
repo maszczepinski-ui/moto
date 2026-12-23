@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 223 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 5, 5 2.0, MAZDA 5, 5 1.8, 5 2.0 D).",
-  "liczbaWPolsce": 21920,
-  "aktywne": 15841,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 9 249 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 5, 5 2.0, MAZDA 5, 5 1.8, 5 2.0 D).",
+  "liczbaWPolsce": 21946,
+  "aktywne": 15867,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 2154
+    "liczba": 2155
    },
    {
     "teryt": "04",
@@ -27,23 +27,23 @@
    },
    {
     "teryt": "06",
-    "liczba": 1030
+    "liczba": 1031
    },
    {
     "teryt": "08",
-    "liczba": 896
+    "liczba": 898
    },
    {
     "teryt": "10",
-    "liczba": 1411
+    "liczba": 1412
    },
    {
     "teryt": "12",
-    "liczba": 1732
+    "liczba": 1736
    },
    {
     "teryt": "14",
-    "liczba": 2751
+    "liczba": 2755
    },
    {
     "teryt": "16",
@@ -51,7 +51,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 1096
+    "liczba": 1097
    },
    {
     "teryt": "20",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 2082
+    "liczba": 2087
    },
    {
     "teryt": "26",
@@ -71,15 +71,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 756
+    "liczba": 757
    },
    {
     "teryt": "30",
-    "liczba": 2558
+    "liczba": 2562
    },
    {
     "teryt": "32",
-    "liczba": 1118
+    "liczba": 1120
    }
   ],
   "bezWojewodztwa": 154,
@@ -90,39 +90,39 @@
    },
    {
     "rok": 2006,
-    "liczba": 4998
+    "liczba": 4999
    },
    {
     "rok": 2007,
-    "liczba": 3977
+    "liczba": 3979
    },
    {
     "rok": 2008,
-    "liczba": 2864
+    "liczba": 2867
    },
    {
     "rok": 2009,
-    "liczba": 1897
+    "liczba": 1899
    },
    {
     "rok": 2010,
-    "liczba": 1694
+    "liczba": 1698
    },
    {
     "rok": 2011,
-    "liczba": 1571
+    "liczba": 1577
    },
    {
     "rok": 2012,
-    "liczba": 764
+    "liczba": 767
    },
    {
     "rok": 2013,
-    "liczba": 384
+    "liczba": 386
    },
    {
     "rok": 2014,
-    "liczba": 268
+    "liczba": 271
    },
    {
     "rok": 2015,
@@ -132,11 +132,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 9025
+    "liczba": 9046
    },
    {
     "nazwa": "Diesel",
-    "liczba": 8444
+    "liczba": 8449
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -150,15 +150,15 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 14560
+    "liczba": 14575
    },
    {
     "nazwa": "1,8 l",
-    "liczba": 5670
+    "liczba": 5678
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 1338
+    "liczba": 1341
    },
    {
     "nazwa": "2,3 l",
@@ -172,7 +172,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 16038
+    "liczba": 16064
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -190,15 +190,15 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 8712
+    "liczba": 8731
    },
    {
     "nazwa": "Van",
-    "liczba": 8174
+    "liczba": 8178
    },
    {
     "nazwa": "Kombi",
-    "liczba": 3700
+    "liczba": 3703
    },
    {
     "nazwa": "Hatchback",
@@ -209,7 +209,7 @@
     "liczba": 423
    }
   ],
-  "noweOdPaczki": 9223,
+  "noweOdPaczki": 9249,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -243,7 +243,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 691
+    "liczba": 717
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -593,7 +593,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "mazda",
  "modelSlug": "5",

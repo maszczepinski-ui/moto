@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault 21 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 21, R 21, R 21 1.7, R 21 1.7 KAT, R 21 2.1D).",
-  "liczbaWPolsce": 5426,
-  "aktywne": 13,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault 21 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 6 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 21, R 21, R 21 1.7, R 21 1.7 KAT, R 21 2.1D).",
+  "liczbaWPolsce": 5427,
+  "aktywne": 14,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 591
+    "liczba": 592
    },
    {
     "teryt": "32",
@@ -106,7 +106,7 @@
    },
    {
     "rok": 1991,
-    "liczba": 615
+    "liczba": 616
    },
    {
     "rok": 1992,
@@ -136,7 +136,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1420
+    "liczba": 1421
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -166,7 +166,7 @@
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 451
+    "liczba": 452
    },
    {
     "nazwa": "2,2 l",
@@ -188,7 +188,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 884
+    "liczba": 885
    },
    {
     "nazwa": "Nowy z polskiego salonu",
@@ -206,7 +206,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 1268
+    "liczba": 1269
    },
    {
     "nazwa": "Hatchback",
@@ -221,7 +221,7 @@
     "liczba": 2756
    }
   ],
-  "noweOdPaczki": 5,
+  "noweOdPaczki": 6,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -231,6 +231,10 @@
    },
    {
     "rok": 2025,
+    "liczba": 1
+   },
+   {
+    "rok": 2026,
     "liczba": 1
    }
   ],
@@ -572,7 +576,7 @@
     "liczba": 0
    }
   ],
-  "miejsce": 427,
+  "miejsce": 429,
   "miejsceWMarce": 20,
   "modeliWMarce": 48,
   "sredniRocznik": 1991.3
@@ -581,7 +585,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "renault",
  "modelSlug": "21",

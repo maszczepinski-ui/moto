@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS DS3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 299 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS3 CROSSBACK, DS3).",
-  "liczbaWPolsce": 299,
-  "aktywne": 299,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS DS3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 303 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS3 CROSSBACK, DS3).",
+  "liczbaWPolsce": 303,
+  "aktywne": 303,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 46
+    "liczba": 47
    },
    {
     "teryt": "14",
-    "liczba": 60
+    "liczba": 61
    },
    {
     "teryt": "16",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 54
+    "liczba": 56
    },
    {
     "teryt": "32",
@@ -101,11 +101,11 @@
    },
    {
     "rok": 2019,
-    "liczba": 51
+    "liczba": 52
    },
    {
     "rok": 2020,
-    "liczba": 32
+    "liczba": 33
    },
    {
     "rok": 2021,
@@ -113,11 +113,11 @@
    },
    {
     "rok": 2022,
-    "liczba": 41
+    "liczba": 42
    },
    {
     "rok": 2023,
-    "liczba": 31
+    "liczba": 32
    },
    {
     "rok": 2024,
@@ -131,15 +131,15 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 163
+    "liczba": 164
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 67
+    "liczba": 69
    },
    {
     "nazwa": "Diesel",
-    "liczba": 59
+    "liczba": 60
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
@@ -153,7 +153,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 168
+    "liczba": 169
    },
    {
     "nazwa": "1,6 l",
@@ -161,17 +161,17 @@
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 31
+    "liczba": 32
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 67
+    "liczba": 69
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 139
+    "liczba": 143
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -185,7 +185,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 224
+    "liczba": 228
    },
    {
     "nazwa": "Hatchback",
@@ -200,9 +200,9 @@
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 299,
+  "noweOdPaczki": 303,
   "hybrydy": 9,
-  "elektryczne": 67,
+  "elektryczne": 69,
   "pierwszeRejestracje": [
    {
     "rok": 2020,
@@ -230,7 +230,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 89
+    "liczba": 93
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -571,7 +571,7 @@
     "liczba": 7
    }
   ],
-  "miejsce": 1152,
+  "miejsce": 1150,
   "miejsceWMarce": 7,
   "modeliWMarce": 7,
   "sredniRocznik": 2020.4
@@ -580,9 +580,36 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "ds",
  "modelSlug": "ds3",
- "adres": "/marki/ds/ds3/"
+ "adres": "/marki/ds/ds3/",
+ "konkurenci": [
+  {
+   "slug": "dacia-duster",
+   "nazwa": "Dacia Duster",
+   "adres": "/marki/dacia/duster/"
+  },
+  {
+   "slug": "peugeot-2008",
+   "nazwa": "Peugeot 2008",
+   "adres": "/marki/peugeot/2008/"
+  },
+  {
+   "slug": "audi-q2",
+   "nazwa": "Audi Q2",
+   "adres": "/marki/audi/q2/"
+  },
+  {
+   "slug": "kia-stonic",
+   "nazwa": "Kia Stonic",
+   "adres": "/marki/kia/stonic/"
+  },
+  {
+   "slug": "renault-kadjar",
+   "nazwa": "Renault Kadjar",
+   "adres": "/marki/renault/kadjar/"
+  }
+ ]
 }

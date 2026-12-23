@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Eos – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 403 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EOS, EOS 2.0T, EOS 2.0 TDI, EOS 2.0 FSI).",
-  "liczbaWPolsce": 3366,
-  "aktywne": 2924,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Eos – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 412 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EOS, EOS 2.0T, EOS 2.0 TDI, EOS 2.0 FSI).",
+  "liczbaWPolsce": 3375,
+  "aktywne": 2933,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 340
+    "liczba": 344
    },
    {
     "teryt": "04",
-    "liczba": 170
+    "liczba": 171
    },
    {
     "teryt": "06",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 386
+    "liczba": 387
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 113
+    "liczba": 114
    },
    {
     "teryt": "20",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 395
+    "liczba": 397
    },
    {
     "teryt": "32",
@@ -85,23 +85,23 @@
   "roczniki": [
    {
     "rok": 2006,
-    "liczba": 767
+    "liczba": 768
    },
    {
     "rok": 2007,
-    "liczba": 918
+    "liczba": 920
    },
    {
     "rok": 2008,
-    "liczba": 638
+    "liczba": 640
    },
    {
     "rok": 2009,
-    "liczba": 342
+    "liczba": 343
    },
    {
     "rok": 2010,
-    "liczba": 203
+    "liczba": 204
    },
    {
     "rok": 2011,
@@ -109,11 +109,11 @@
    },
    {
     "rok": 2012,
-    "liczba": 114
+    "liczba": 115
    },
    {
     "rok": 2013,
-    "liczba": 34
+    "liczba": 35
    },
    {
     "rok": 2014,
@@ -127,11 +127,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1828
+    "liczba": 1832
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1501
+    "liczba": 1506
    },
    {
     "nazwa": "Inne / brak danych",
@@ -141,11 +141,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 2509
+    "liczba": 2517
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 579
+    "liczba": 580
    },
    {
     "nazwa": "1,6 l",
@@ -159,7 +159,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2139
+    "liczba": 2148
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -177,7 +177,7 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 3151
+    "liczba": 3160
    },
    {
     "nazwa": "Coupe",
@@ -192,7 +192,7 @@
     "liczba": 50
    }
   ],
-  "noweOdPaczki": 2403,
+  "noweOdPaczki": 2412,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -226,7 +226,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 373
+    "liczba": 382
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -567,7 +567,7 @@
     "liczba": 18
    }
   ],
-  "miejsce": 505,
+  "miejsce": 506,
   "miejsceWMarce": 30,
   "modeliWMarce": 61,
   "sredniRocznik": 2008.0
@@ -576,7 +576,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "eos",
@@ -593,6 +593,11 @@
    "adres": "/marki/mazda/5/"
   },
   {
+   "slug": "mercedes-benz-klasa-c",
+   "nazwa": "Mercedes-Benz Klasa C",
+   "adres": "/marki/mercedes-benz/klasa-c/"
+  },
+  {
    "slug": "volvo-v40",
    "nazwa": "Volvo V40",
    "adres": "/marki/volvo/v40/"
@@ -601,11 +606,6 @@
    "slug": "toyota-avensis",
    "nazwa": "Toyota Avensis",
    "adres": "/marki/toyota/avensis/"
-  },
-  {
-   "slug": "mercedes-benz-klasa-c",
-   "nazwa": "Mercedes-Benz Klasa C",
-   "adres": "/marki/mercedes-benz/klasa-c/"
   }
  ]
 }

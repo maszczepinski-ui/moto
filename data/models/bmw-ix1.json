@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW IX1 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 643 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX1 EDRIVE20, IX1 XDRIVE30).",
-  "liczbaWPolsce": 2643,
-  "aktywne": 2643,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW IX1 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 668 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX1 EDRIVE20, IX1 XDRIVE30).",
+  "liczbaWPolsce": 2668,
+  "aktywne": 2668,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -21,7 +21,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 92
+    "liczba": 93
    },
    {
     "teryt": "06",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 368
+    "liczba": 372
    },
    {
     "teryt": "14",
-    "liczba": 649
+    "liczba": 659
    },
    {
     "teryt": "16",
@@ -57,11 +57,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 130
+    "liczba": 132
    },
    {
     "teryt": "24",
-    "liczba": 435
+    "liczba": 441
    },
    {
     "teryt": "26",
@@ -69,11 +69,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 26
+    "liczba": 27
    },
    {
     "teryt": "30",
-    "liczba": 295
+    "liczba": 296
    },
    {
     "teryt": "32",
@@ -96,17 +96,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 895
+    "liczba": 899
    },
    {
     "rok": 2026,
-    "liczba": 924
+    "liczba": 945
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2642
+    "liczba": 2667
    },
    {
     "nazwa": "Inne / brak danych",
@@ -116,13 +116,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2643
+    "liczba": 2668
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2275
+    "liczba": 2296
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -130,7 +130,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 94
+    "liczba": 98
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -140,16 +140,16 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 2632
+    "liczba": 2657
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 11
    }
   ],
-  "noweOdPaczki": 2643,
+  "noweOdPaczki": 2668,
   "hybrydy": 0,
-  "elektryczne": 2642,
+  "elektryczne": 2667,
   "pierwszeRejestracje": [
    {
     "rok": 2022,
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1013
+    "liczba": 1038
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -510,7 +510,7 @@
     "liczba": 21
    }
   ],
-  "miejsce": 560,
+  "miejsce": 558,
   "miejsceWMarce": 20,
   "modeliWMarce": 43,
   "sredniRocznik": 2024.8
@@ -519,7 +519,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "ix1",

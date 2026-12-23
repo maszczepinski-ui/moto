@@ -13,14 +13,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dodge Journey – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 055 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JOURNEY, JOURNEY CROSSROAD, JOURNEY 2.0 CRD, JOURNEY GT, JOURNEY 3.6).",
-  "liczbaWPolsce": 5323,
-  "aktywne": 4927,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dodge Journey – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 065 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JOURNEY, JOURNEY CROSSROAD, JOURNEY 2.0 CRD, JOURNEY GT, JOURNEY 3.6).",
+  "liczbaWPolsce": 5333,
+  "aktywne": 4937,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 321
+    "liczba": 322
    },
    {
     "teryt": "04",
@@ -28,7 +28,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 411
+    "liczba": 412
    },
    {
     "teryt": "08",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 910
+    "liczba": 914
    },
    {
     "teryt": "16",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 337
+    "liczba": 339
    },
    {
     "teryt": "20",
@@ -64,7 +64,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 495
+    "liczba": 496
    },
    {
     "teryt": "26",
@@ -76,7 +76,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 451
+    "liczba": 452
    },
    {
     "teryt": "32",
@@ -87,7 +87,7 @@
   "roczniki": [
    {
     "rok": 2008,
-    "liczba": 779
+    "liczba": 780
    },
    {
     "rok": 2009,
@@ -95,7 +95,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 557
+    "liczba": 558
    },
    {
     "rok": 2011,
@@ -115,7 +115,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 450
+    "liczba": 452
    },
    {
     "rok": 2016,
@@ -127,11 +127,11 @@
    },
    {
     "rok": 2018,
-    "liczba": 615
+    "liczba": 618
    },
    {
     "rok": 2019,
-    "liczba": 391
+    "liczba": 394
    },
    {
     "rok": 2020,
@@ -141,15 +141,15 @@
   "paliwa": [
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 2446
+    "liczba": 2447
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1641
+    "liczba": 1642
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1222
+    "liczba": 1230
    },
    {
     "nazwa": "Inne / brak danych",
@@ -159,15 +159,15 @@
   "pojemnosci": [
    {
     "nazwa": "3,6 l",
-    "liczba": 2692
+    "liczba": 2700
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 1648
+    "liczba": 1649
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 776
+    "liczba": 777
    },
    {
     "nazwa": "2,7 l",
@@ -185,7 +185,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3066
+    "liczba": 3076
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -203,11 +203,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 2360
+    "liczba": 2367
    },
    {
     "nazwa": "Kombi",
-    "liczba": 1442
+    "liczba": 1443
    },
    {
     "nazwa": "Van",
@@ -219,14 +219,14 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 172
+    "liczba": 173
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 135
+    "liczba": 136
    }
   ],
-  "noweOdPaczki": 4055,
+  "noweOdPaczki": 4065,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -260,7 +260,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 363
+    "liczba": 373
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -601,7 +601,7 @@
     "liczba": 16
    }
   ],
-  "miejsce": 432,
+  "miejsce": 433,
   "miejsceWMarce": 4,
   "modeliWMarce": 12,
   "sredniRocznik": 2013.1
@@ -610,7 +610,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "dodge",
  "modelSlug": "journey",

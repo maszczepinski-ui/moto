@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Alfa Romeo Spider – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 380 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPIDER, SPIDER 2.0, ALFA SPIDER, SPIDER VELOCE, SPIDER 2.0 VELOCE).",
-  "liczbaWPolsce": 780,
-  "aktywne": 483,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Alfa Romeo Spider – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 384 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPIDER, SPIDER 2.0, ALFA SPIDER, SPIDER VELOCE, SPIDER 2.0 VELOCE).",
+  "liczbaWPolsce": 784,
+  "aktywne": 487,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 32
+    "liczba": 33
    },
    {
     "teryt": "08",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 96
+    "liczba": 97
    },
    {
     "teryt": "14",
-    "liczba": 143
+    "liczba": 145
    },
    {
     "teryt": "16",
@@ -197,7 +197,7 @@
    },
    {
     "rok": 1990,
-    "liczba": 22
+    "liczba": 23
    },
    {
     "rok": 1991,
@@ -217,7 +217,7 @@
    },
    {
     "rok": 1995,
-    "liczba": 31
+    "liczba": 32
    },
    {
     "rok": 1996,
@@ -249,7 +249,7 @@
    },
    {
     "rok": 2003,
-    "liczba": 11
+    "liczba": 12
    },
    {
     "rok": 2004,
@@ -269,7 +269,7 @@
    },
    {
     "rok": 2008,
-    "liczba": 17
+    "liczba": 18
    },
    {
     "rok": 2009,
@@ -307,7 +307,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 712
+    "liczba": 716
    },
    {
     "nazwa": "Diesel",
@@ -325,7 +325,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 453
+    "liczba": 454
    },
    {
     "nazwa": "1,9 l",
@@ -336,12 +336,12 @@
     "liczba": 51
    },
    {
-    "nazwa": "2,4 l",
+    "nazwa": "3,0 l",
     "liczba": 48
    },
    {
-    "nazwa": "3,0 l",
-    "liczba": 46
+    "nazwa": "2,4 l",
+    "liczba": 48
    },
    {
     "nazwa": "1,7 l",
@@ -349,7 +349,7 @@
    },
    {
     "nazwa": "2,2 l",
-    "liczba": 32
+    "liczba": 33
    },
    {
     "nazwa": "3,2 l",
@@ -363,7 +363,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 502
+    "liczba": 506
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -377,7 +377,7 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 702
+    "liczba": 705
    },
    {
     "nazwa": "Coupe",
@@ -393,10 +393,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 15
+    "liczba": 16
    }
   ],
-  "noweOdPaczki": 380,
+  "noweOdPaczki": 384,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -430,7 +430,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 64
+    "liczba": 68
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -780,7 +780,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "alfa-romeo",
  "modelSlug": "spider",
@@ -802,14 +802,14 @@
    "adres": "/marki/opel/omega/"
   },
   {
-   "slug": "opel-calibra",
-   "nazwa": "Opel Calibra",
-   "adres": "/marki/opel/calibra/"
-  },
-  {
    "slug": "bmw-z3",
    "nazwa": "BMW Z3",
    "adres": "/marki/bmw/z3/"
+  },
+  {
+   "slug": "opel-calibra",
+   "nazwa": "Opel Calibra",
+   "adres": "/marki/opel/calibra/"
   }
  ]
 }

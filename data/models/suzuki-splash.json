@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Suzuki Splash – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 011 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPLASH, SPLASH 1.0 KAT).",
-  "liczbaWPolsce": 7505,
-  "aktywne": 4709,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Suzuki Splash – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 026 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPLASH, SPLASH 1.0 KAT).",
+  "liczbaWPolsce": 7520,
+  "aktywne": 4724,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 526
+    "liczba": 529
    },
    {
     "teryt": "12",
-    "liczba": 914
+    "liczba": 916
    },
    {
     "teryt": "14",
-    "liczba": 895
+    "liczba": 896
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 485
+    "liczba": 487
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 1199
+    "liczba": 1202
    },
    {
     "teryt": "26",
@@ -70,30 +70,30 @@
    },
    {
     "teryt": "28",
-    "liczba": 226
+    "liczba": 227
    },
    {
     "teryt": "30",
-    "liczba": 765
+    "liczba": 766
    },
    {
     "teryt": "32",
-    "liczba": 205
+    "liczba": 207
    }
   ],
   "bezWojewodztwa": 37,
   "roczniki": [
    {
     "rok": 2008,
-    "liczba": 1857
+    "liczba": 1861
    },
    {
     "rok": 2009,
-    "liczba": 2436
+    "liczba": 2440
    },
    {
     "rok": 2010,
-    "liczba": 625
+    "liczba": 627
    },
    {
     "rok": 2011,
@@ -101,11 +101,11 @@
    },
    {
     "rok": 2012,
-    "liczba": 622
+    "liczba": 624
    },
    {
     "rok": 2013,
-    "liczba": 626
+    "liczba": 629
    },
    {
     "rok": 2014,
@@ -119,7 +119,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 6844
+    "liczba": 6859
    },
    {
     "nazwa": "Diesel",
@@ -137,11 +137,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 4091
+    "liczba": 4100
    },
    {
     "nazwa": "1,0 l",
-    "liczba": 3398
+    "liczba": 3404
    },
    {
     "nazwa": "Inne / brak danych",
@@ -151,7 +151,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4019
+    "liczba": 4034
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -169,18 +169,18 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4403
+    "liczba": 4415
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 2985
+    "liczba": 2988
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 117
    }
   ],
-  "noweOdPaczki": 3011,
+  "noweOdPaczki": 3026,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -214,7 +214,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 270
+    "liczba": 285
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -555,7 +555,7 @@
     "liczba": 16
    }
   ],
-  "miejsce": 375,
+  "miejsce": 376,
   "miejsceWMarce": 9,
   "modeliWMarce": 21,
   "sredniRocznik": 2009.8
@@ -564,7 +564,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "suzuki",
  "modelSlug": "splash",
@@ -576,14 +576,14 @@
    "adres": "/marki/fiat/panda/"
   },
   {
-   "slug": "citroen-c1",
-   "nazwa": "Citroen C1",
-   "adres": "/marki/citroen/c1/"
-  },
-  {
    "slug": "fiat-600",
    "nazwa": "Fiat 600",
    "adres": "/marki/fiat/600/"
+  },
+  {
+   "slug": "citroen-c1",
+   "nazwa": "Citroen C1",
+   "adres": "/marki/citroen/c1/"
   },
   {
    "slug": "toyota-iq",

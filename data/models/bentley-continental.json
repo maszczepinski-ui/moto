@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Bentley Continental – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 858 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CONTINENTAL GT, CONTINENTAL, CONTINENTAL GT SPEED, CONTINENTAL GT V8, CONTINENTAL GTC).",
-  "liczbaWPolsce": 965,
-  "aktywne": 931,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Bentley Continental – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 862 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CONTINENTAL GT, CONTINENTAL, CONTINENTAL GT SPEED, CONTINENTAL GT V8, CONTINENTAL GTC).",
+  "liczbaWPolsce": 969,
+  "aktywne": 935,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 27
+    "liczba": 28
    },
    {
     "teryt": "08",
@@ -59,11 +59,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 60
+    "liczba": 61
    },
    {
     "teryt": "24",
-    "liczba": 113
+    "liczba": 114
    },
    {
     "teryt": "26",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 118
+    "liczba": 119
    },
    {
     "teryt": "32",
@@ -86,7 +86,7 @@
   "roczniki": [
    {
     "rok": 2004,
-    "liczba": 21
+    "liczba": 22
    },
    {
     "rok": 2005,
@@ -130,7 +130,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 34
+    "liczba": 36
    },
    {
     "rok": 2016,
@@ -174,17 +174,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 32
+    "liczba": 33
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 878
+    "liczba": 881
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 82
+    "liczba": 83
    },
    {
     "nazwa": "Inne / brak danych",
@@ -194,11 +194,11 @@
   "pojemnosci": [
    {
     "nazwa": "6,0 l",
-    "liczba": 561
+    "liczba": 562
    },
    {
     "nazwa": "4,0 l",
-    "liczba": 391
+    "liczba": 394
    },
    {
     "nazwa": "Inne / brak danych",
@@ -208,7 +208,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 435
+    "liczba": 438
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -216,7 +216,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 216
+    "liczba": 217
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -230,7 +230,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 642
+    "liczba": 644
    },
    {
     "nazwa": "Kabriolet",
@@ -238,7 +238,7 @@
    },
    {
     "nazwa": "Sedan",
-    "liczba": 91
+    "liczba": 93
    },
    {
     "nazwa": "Hatchback",
@@ -253,8 +253,8 @@
     "liczba": 13
    }
   ],
-  "noweOdPaczki": 858,
-  "hybrydy": 82,
+  "noweOdPaczki": 862,
+  "hybrydy": 83,
   "elektryczne": 1,
   "pierwszeRejestracje": [
    {
@@ -287,7 +287,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 197
+    "liczba": 201
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -628,7 +628,7 @@
     "liczba": 11
    }
   ],
-  "miejsce": 803,
+  "miejsce": 805,
   "miejsceWMarce": 1,
   "modeliWMarce": 2,
   "sredniRocznik": 2016.0
@@ -637,7 +637,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "bentley",
  "modelSlug": "continental",

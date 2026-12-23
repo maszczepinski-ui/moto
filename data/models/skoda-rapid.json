@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Rapid – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 059 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RAPID, RAPID 136, RAPID 1.3, RAPID 1.6 TDI).",
-  "liczbaWPolsce": 35338,
-  "aktywne": 22541,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Rapid – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 077 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RAPID, RAPID 136, RAPID 1.3, RAPID 1.6 TDI).",
+  "liczbaWPolsce": 35356,
+  "aktywne": 22559,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 3232
+    "liczba": 3235
    },
    {
     "teryt": "04",
@@ -26,11 +26,11 @@
    },
    {
     "teryt": "06",
-    "liczba": 989
+    "liczba": 990
    },
    {
     "teryt": "08",
-    "liczba": 656
+    "liczba": 657
    },
    {
     "teryt": "10",
@@ -42,11 +42,11 @@
    },
    {
     "teryt": "14",
-    "liczba": 7375
+    "liczba": 7378
    },
    {
     "teryt": "16",
-    "liczba": 1152
+    "liczba": 1153
    },
    {
     "teryt": "18",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 5239
+    "liczba": 5244
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 2871
+    "liczba": 2875
    },
    {
     "teryt": "32",
@@ -181,41 +181,41 @@
    },
    {
     "rok": 2013,
-    "liczba": 3494
+    "liczba": 3496
    },
    {
     "rok": 2014,
-    "liczba": 5734
+    "liczba": 5737
    },
    {
     "rok": 2015,
-    "liczba": 5851
+    "liczba": 5853
    },
    {
     "rok": 2016,
-    "liczba": 4874
+    "liczba": 4878
    },
    {
     "rok": 2017,
-    "liczba": 5095
+    "liczba": 5097
    },
    {
     "rok": 2018,
-    "liczba": 6063
+    "liczba": 6066
    },
    {
     "rok": 2019,
-    "liczba": 2662
+    "liczba": 2663
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 26281
+    "liczba": 26292
    },
    {
     "nazwa": "Diesel",
-    "liczba": 7360
+    "liczba": 7367
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -229,15 +229,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 16111
+    "liczba": 16117
    },
    {
     "nazwa": "1,0 l",
-    "liczba": 10408
+    "liczba": 10413
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 5752
+    "liczba": 5759
    },
    {
     "nazwa": "1,4 l",
@@ -259,7 +259,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2590
+    "liczba": 2608
    },
    {
     "nazwa": "Inne / brak danych",
@@ -269,18 +269,18 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 17972
+    "liczba": 17974
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 16668
+    "liczba": 16683
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 698
+    "liczba": 699
    }
   ],
-  "noweOdPaczki": 3059,
+  "noweOdPaczki": 3077,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -314,7 +314,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 562
+    "liczba": 580
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -664,7 +664,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "skoda",
  "modelSlug": "rapid",

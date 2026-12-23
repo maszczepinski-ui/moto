@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cupra Born – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 589 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BORN 170 KW 58/62 KWH, BORN 170 KW 77/82 KWH, BORN 150 KW 58/62 KWH, BORN 150 KW 60/63 KWH, BORN).",
-  "liczbaWPolsce": 589,
-  "aktywne": 589,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cupra Born – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 597 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BORN 170 KW 58/62 KWH, BORN 170 KW 77/82 KWH, BORN 150 KW 58/62 KWH, BORN 150 KW 60/63 KWH, BORN).",
+  "liczbaWPolsce": 597,
+  "aktywne": 597,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 41
+    "liczba": 42
    },
    {
     "teryt": "12",
-    "liczba": 77
+    "liczba": 80
    },
    {
     "teryt": "14",
-    "liczba": 140
+    "liczba": 141
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 13
+    "liczba": 14
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 62
+    "liczba": 63
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 81
+    "liczba": 82
    },
    {
     "teryt": "32",
@@ -93,37 +93,37 @@
    },
    {
     "rok": 2023,
-    "liczba": 205
+    "liczba": 208
    },
    {
     "rok": 2024,
-    "liczba": 79
+    "liczba": 81
    },
    {
     "rok": 2025,
-    "liczba": 26
+    "liczba": 27
    },
    {
     "rok": 2026,
-    "liczba": 72
+    "liczba": 74
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 589
+    "liczba": 597
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 589
+    "liczba": 597
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 375
+    "liczba": 377
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -131,7 +131,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 90
+    "liczba": 96
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -145,20 +145,20 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 560
+    "liczba": 566
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 24
+    "liczba": 25
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 5
+    "liczba": 6
    }
   ],
-  "noweOdPaczki": 589,
+  "noweOdPaczki": 597,
   "hybrydy": 0,
-  "elektryczne": 589,
+  "elektryczne": 597,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -182,7 +182,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 119
+    "liczba": 127
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -523,7 +523,7 @@
     "liczba": 3
    }
   ],
-  "miejsce": 923,
+  "miejsce": 922,
   "miejsceWMarce": 6,
   "modeliWMarce": 6,
   "sredniRocznik": 2023.2
@@ -532,7 +532,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "cupra",
  "modelSlug": "born",
@@ -554,14 +554,14 @@
    "adres": "/marki/volkswagen/id-4/"
   },
   {
-   "slug": "audi-q4",
-   "nazwa": "Audi Q4",
-   "adres": "/marki/audi/q4/"
-  },
-  {
    "slug": "mercedes-benz-eqb",
    "nazwa": "Mercedes-Benz EQB",
    "adres": "/marki/mercedes-benz/eqb/"
+  },
+  {
+   "slug": "audi-q4",
+   "nazwa": "Audi Q4",
+   "adres": "/marki/audi/q4/"
   }
  ]
 }

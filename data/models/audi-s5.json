@@ -14,18 +14,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi S5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 616 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S5, S5 SPORTBACK, S5 LIMOUSINE, S5 AVANT, S5 COUPE).",
-  "liczbaWPolsce": 2890,
-  "aktywne": 2778,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi S5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 636 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S5, S5 SPORTBACK, S5 LIMOUSINE, S5 AVANT, S5 COUPE).",
+  "liczbaWPolsce": 2910,
+  "aktywne": 2798,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 231
+    "liczba": 233
    },
    {
     "teryt": "04",
-    "liczba": 121
+    "liczba": 123
    },
    {
     "teryt": "06",
@@ -33,19 +33,19 @@
    },
    {
     "teryt": "08",
-    "liczba": 57
+    "liczba": 58
    },
    {
     "teryt": "10",
-    "liczba": 141
+    "liczba": 143
    },
    {
     "teryt": "12",
-    "liczba": 328
+    "liczba": 332
    },
    {
     "teryt": "14",
-    "liczba": 556
+    "liczba": 561
    },
    {
     "teryt": "16",
@@ -53,7 +53,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 148
+    "liczba": 149
    },
    {
     "teryt": "20",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 172
+    "liczba": 175
    },
    {
     "teryt": "24",
@@ -100,7 +100,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 140
+    "liczba": 141
    },
    {
     "rok": 2011,
@@ -132,7 +132,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 454
+    "liczba": 461
    },
    {
     "rok": 2019,
@@ -148,7 +148,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 109
+    "liczba": 110
    },
    {
     "rok": 2023,
@@ -156,29 +156,29 @@
    },
    {
     "rok": 2024,
-    "liczba": 215
+    "liczba": 217
    },
    {
     "rok": 2025,
-    "liczba": 296
+    "liczba": 299
    },
    {
     "rok": 2026,
-    "liczba": 85
+    "liczba": 91
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2302
+    "liczba": 2313
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 275
+    "liczba": 283
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 198
+    "liczba": 199
    },
    {
     "nazwa": "Diesel",
@@ -192,7 +192,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 2445
+    "liczba": 2465
    },
    {
     "nazwa": "4,2 l",
@@ -206,7 +206,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1335
+    "liczba": 1350
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -214,7 +214,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 543
+    "liczba": 548
    },
    {
     "nazwa": "Inne / brak danych",
@@ -224,19 +224,19 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1130
+    "liczba": 1139
    },
    {
     "nazwa": "Coupe",
-    "liczba": 1026
+    "liczba": 1028
    },
    {
     "nazwa": "Sedan",
-    "liczba": 263
+    "liczba": 266
    },
    {
     "nazwa": "Kombi",
-    "liczba": 197
+    "liczba": 202
    },
    {
     "nazwa": "Kabriolet",
@@ -244,15 +244,15 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 70
+    "liczba": 71
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 33
    }
   ],
-  "noweOdPaczki": 2616,
-  "hybrydy": 473,
+  "noweOdPaczki": 2636,
+  "hybrydy": 482,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -285,7 +285,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 562
+    "liczba": 582
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -635,7 +635,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "s5",

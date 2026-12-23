@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cupra Ateca – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 114 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CUPRA ATECA).",
-  "liczbaWPolsce": 2114,
-  "aktywne": 2114,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cupra Ateca – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 117 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CUPRA ATECA).",
+  "liczbaWPolsce": 2117,
+  "aktywne": 2117,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 144
+    "liczba": 145
    },
    {
     "teryt": "12",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 245
+    "liczba": 246
    },
    {
     "teryt": "24",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 207
+    "liczba": 208
    },
    {
     "teryt": "32",
@@ -88,11 +88,11 @@
    },
    {
     "rok": 2023,
-    "liczba": 228
+    "liczba": 229
    },
    {
     "rok": 2024,
-    "liczba": 1426
+    "liczba": 1428
    },
    {
     "rok": 2025,
@@ -106,7 +106,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2112
+    "liczba": 2115
    },
    {
     "nazwa": "Inne / brak danych",
@@ -120,7 +120,7 @@
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 695
+    "liczba": 698
    }
   ],
   "pochodzenie": [
@@ -134,7 +134,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 106
+    "liczba": 109
    },
    {
     "nazwa": "Inne / brak danych",
@@ -144,14 +144,14 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 2113
+    "liczba": 2116
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 2114,
+  "noweOdPaczki": 2117,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -173,7 +173,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 226
+    "liczba": 229
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -514,7 +514,7 @@
     "liczba": 9
    }
   ],
-  "miejsce": 612,
+  "miejsce": 613,
   "miejsceWMarce": 4,
   "modeliWMarce": 6,
   "sredniRocznik": 2024.0
@@ -523,21 +523,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "cupra",
  "modelSlug": "ateca",
  "adres": "/marki/cupra/ateca/",
  "konkurenci": [
   {
-   "slug": "lexus-lbx",
-   "nazwa": "Lexus LBX",
-   "adres": "/marki/lexus/lbx/"
-  },
-  {
    "slug": "volkswagen-t-roc",
    "nazwa": "Volkswagen T-Roc",
    "adres": "/marki/volkswagen/t-roc/"
+  },
+  {
+   "slug": "lexus-lbx",
+   "nazwa": "Lexus LBX",
+   "adres": "/marki/lexus/lbx/"
   },
   {
    "slug": "ssangyong-torres",

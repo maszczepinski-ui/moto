@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Smart Forfour – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 566 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FORFOUR, FORFOUR 1.1, FORFOUR 1.3, FORFOUR CDI, FORFOUR 1.5).",
-  "liczbaWPolsce": 5008,
-  "aktywne": 3812,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Smart Forfour – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 571 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: FORFOUR, FORFOUR 1.1, FORFOUR 1.3, FORFOUR CDI, FORFOUR 1.5).",
+  "liczbaWPolsce": 5013,
+  "aktywne": 3817,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 441
+    "liczba": 442
    },
    {
     "teryt": "04",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 197
+    "liczba": 198
    },
    {
     "teryt": "08",
@@ -39,7 +39,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 445
+    "liczba": 446
    },
    {
     "teryt": "14",
@@ -75,11 +75,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 594
+    "liczba": 595
    },
    {
     "teryt": "32",
-    "liczba": 257
+    "liczba": 258
    }
   ],
   "bezWojewodztwa": 53,
@@ -102,11 +102,11 @@
    },
    {
     "rok": 2005,
-    "liczba": 1545
+    "liczba": 1546
    },
    {
     "rok": 2006,
-    "liczba": 758
+    "liczba": 759
    },
    {
     "rok": 2007,
@@ -138,7 +138,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 62
+    "liczba": 63
    },
    {
     "rok": 2015,
@@ -154,7 +154,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 159
+    "liczba": 160
    },
    {
     "rok": 2019,
@@ -164,7 +164,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3908
+    "liczba": 3912
    },
    {
     "nazwa": "Diesel",
@@ -176,7 +176,7 @@
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 99
+    "liczba": 100
    },
    {
     "nazwa": "Inne / brak danych",
@@ -186,7 +186,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,1 l",
-    "liczba": 1446
+    "liczba": 1448
    },
    {
     "nazwa": "1,3 l",
@@ -198,21 +198,21 @@
    },
    {
     "nazwa": "1,0 l",
-    "liczba": 646
+    "liczba": 647
    },
    {
     "nazwa": "0,9 l",
-    "liczba": 251
+    "liczba": 252
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 135
+    "liczba": 136
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 3277
+    "liczba": 3282
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -230,24 +230,24 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 3853
+    "liczba": 3854
    },
    {
     "nazwa": "Sedan",
-    "liczba": 576
+    "liczba": 579
    },
    {
     "nazwa": "Kombi",
-    "liczba": 406
+    "liczba": 407
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 173
    }
   ],
-  "noweOdPaczki": 2566,
+  "noweOdPaczki": 2571,
   "hybrydy": 0,
-  "elektryczne": 99,
+  "elektryczne": 100,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -279,7 +279,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 204
+    "liczba": 209
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -620,7 +620,7 @@
     "liczba": 10
    }
   ],
-  "miejsce": 443,
+  "miejsce": 442,
   "miejsceWMarce": 2,
   "modeliWMarce": 9,
   "sredniRocznik": 2007.1
@@ -629,7 +629,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "smart",
  "modelSlug": "forfour",
@@ -646,14 +646,14 @@
    "adres": "/marki/ford/ka/"
   },
   {
-   "slug": "volkswagen-fox",
-   "nazwa": "Volkswagen Fox",
-   "adres": "/marki/volkswagen/fox/"
-  },
-  {
    "slug": "renault-clio",
    "nazwa": "Renault Clio",
    "adres": "/marki/renault/clio/"
+  },
+  {
+   "slug": "volkswagen-fox",
+   "nazwa": "Volkswagen Fox",
+   "adres": "/marki/volkswagen/fox/"
   },
   {
    "slug": "hyundai-getz",

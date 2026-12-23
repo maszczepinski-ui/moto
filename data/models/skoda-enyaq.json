@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Enyaq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 162 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ENYAQ 80, ENYAQ 85, ENYAQ 80X, ENYAQ RS, ENYAQ 60).",
-  "liczbaWPolsce": 2162,
-  "aktywne": 2162,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Skoda Enyaq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 170 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ENYAQ 80, ENYAQ 85, ENYAQ 80X, ENYAQ RS, ENYAQ 60).",
+  "liczbaWPolsce": 2170,
+  "aktywne": 2170,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 240
+    "liczba": 241
    },
    {
     "teryt": "14",
-    "liczba": 692
+    "liczba": 697
    },
    {
     "teryt": "16",
@@ -54,7 +54,7 @@
    },
    {
     "teryt": "20",
-    "liczba": 43
+    "liczba": 45
    },
    {
     "teryt": "22",
@@ -105,25 +105,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 262
+    "liczba": 270
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2162
+    "liczba": 2170
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2162
+    "liczba": 2170
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1704
+    "liczba": 1711
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -131,7 +131,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 109
+    "liczba": 110
    },
    {
     "nazwa": "Inne / brak danych",
@@ -141,20 +141,20 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 1734
+    "liczba": 1739
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 417
+    "liczba": 420
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 11
    }
   ],
-  "noweOdPaczki": 2162,
+  "noweOdPaczki": 2170,
   "hybrydy": 0,
-  "elektryczne": 2162,
+  "elektryczne": 2170,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -178,7 +178,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 338
+    "liczba": 346
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -519,7 +519,7 @@
     "liczba": 17
    }
   ],
-  "miejsce": 603,
+  "miejsce": 605,
   "miejsceWMarce": 18,
   "modeliWMarce": 27,
   "sredniRocznik": 2023.0
@@ -528,7 +528,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "skoda",
  "modelSlug": "enyaq",
@@ -545,14 +545,14 @@
    "adres": "/marki/volkswagen/id-4/"
   },
   {
-   "slug": "audi-q4",
-   "nazwa": "Audi Q4",
-   "adres": "/marki/audi/q4/"
-  },
-  {
    "slug": "mercedes-benz-eqb",
    "nazwa": "Mercedes-Benz EQB",
    "adres": "/marki/mercedes-benz/eqb/"
+  },
+  {
+   "slug": "audi-q4",
+   "nazwa": "Audi Q4",
+   "adres": "/marki/audi/q4/"
   },
   {
    "slug": "mercedes-benz-eqa",

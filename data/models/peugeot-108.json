@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 108 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 878 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 108).",
-  "liczbaWPolsce": 2169,
-  "aktywne": 2124,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot 108 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 889 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 108).",
+  "liczbaWPolsce": 2180,
+  "aktywne": 2135,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,11 +25,11 @@
    },
    {
     "teryt": "06",
-    "liczba": 72
+    "liczba": 73
    },
    {
     "teryt": "08",
-    "liczba": 51
+    "liczba": 52
    },
    {
     "teryt": "10",
@@ -53,11 +53,11 @@
    },
    {
     "teryt": "20",
-    "liczba": 28
+    "liczba": 29
    },
    {
     "teryt": "22",
-    "liczba": 70
+    "liczba": 71
    },
    {
     "teryt": "24",
@@ -73,11 +73,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 468
+    "liczba": 474
    },
    {
     "teryt": "32",
-    "liczba": 66
+    "liczba": 67
    }
   ],
   "bezWojewodztwa": 13,
@@ -88,7 +88,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 448
+    "liczba": 451
    },
    {
     "rok": 2016,
@@ -96,19 +96,19 @@
    },
    {
     "rok": 2017,
-    "liczba": 291
+    "liczba": 292
    },
    {
     "rok": 2018,
-    "liczba": 258
+    "liczba": 260
    },
    {
     "rok": 2019,
-    "liczba": 242
+    "liczba": 245
    },
    {
     "rok": 2020,
-    "liczba": 175
+    "liczba": 177
    },
    {
     "rok": 2021,
@@ -122,7 +122,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 2112
+    "liczba": 2123
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -136,11 +136,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 1760
+    "liczba": 1770
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 403
+    "liczba": 404
    },
    {
     "nazwa": "Inne / brak danych",
@@ -150,7 +150,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1519
+    "liczba": 1530
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -164,14 +164,14 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2142
+    "liczba": 2153
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 27
    }
   ],
-  "noweOdPaczki": 1878,
+  "noweOdPaczki": 1889,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -205,7 +205,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 269
+    "liczba": 280
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -546,7 +546,7 @@
     "liczba": 19
    }
   ],
-  "miejsce": 602,
+  "miejsce": 603,
   "miejsceWMarce": 28,
   "modeliWMarce": 45,
   "sredniRocznik": 2016.8
@@ -555,21 +555,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "108",
  "adres": "/marki/peugeot/108/",
  "konkurenci": [
   {
-   "slug": "dacia-sandero",
-   "nazwa": "Dacia Sandero",
-   "adres": "/marki/dacia/sandero/"
-  },
-  {
    "slug": "suzuki-celerio",
    "nazwa": "Suzuki Celerio",
    "adres": "/marki/suzuki/celerio/"
+  },
+  {
+   "slug": "dacia-sandero",
+   "nazwa": "Dacia Sandero",
+   "adres": "/marki/dacia/sandero/"
   },
   {
    "slug": "volkswagen-up",

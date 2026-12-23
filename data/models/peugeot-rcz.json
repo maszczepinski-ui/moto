@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot Rcz – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 082 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RCZ, RCZ GT HDI).",
-  "liczbaWPolsce": 1666,
-  "aktywne": 1441,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot Rcz – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 088 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RCZ, RCZ GT HDI).",
+  "liczbaWPolsce": 1672,
+  "aktywne": 1447,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 108
+    "liczba": 109
    },
    {
     "teryt": "12",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 230
+    "liczba": 231
    },
    {
     "teryt": "16",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 250
+    "liczba": 251
    },
    {
     "teryt": "26",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 239
+    "liczba": 242
    },
    {
     "teryt": "32",
@@ -116,15 +116,15 @@
    },
    {
     "rok": 2011,
-    "liczba": 470
+    "liczba": 473
    },
    {
     "rok": 2012,
-    "liczba": 331
+    "liczba": 332
    },
    {
     "rok": 2013,
-    "liczba": 173
+    "liczba": 175
    },
    {
     "rok": 2014,
@@ -138,11 +138,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 915
+    "liczba": 918
    },
    {
     "nazwa": "Diesel",
-    "liczba": 742
+    "liczba": 745
    },
    {
     "nazwa": "Inne / brak danych",
@@ -152,11 +152,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 921
+    "liczba": 924
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 731
+    "liczba": 734
    },
    {
     "nazwa": "Inne / brak danych",
@@ -166,7 +166,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 846
+    "liczba": 852
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -184,18 +184,18 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 1588
+    "liczba": 1593
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 34
+    "liczba": 35
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 44
    }
   ],
-  "noweOdPaczki": 1082,
+  "noweOdPaczki": 1088,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -229,7 +229,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 145
+    "liczba": 151
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -570,16 +570,16 @@
     "liczba": 7
    }
   ],
-  "miejsce": 674,
+  "miejsce": 675,
   "miejsceWMarce": 30,
   "modeliWMarce": 45,
-  "sredniRocznik": 2011.4
+  "sredniRocznik": 2011.5
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "rcz",
@@ -596,14 +596,14 @@
    "adres": "/marki/hyundai/ix35/"
   },
   {
-   "slug": "volvo-c30",
-   "nazwa": "Volvo C30",
-   "adres": "/marki/volvo/c30/"
-  },
-  {
    "slug": "chevrolet-cruze",
    "nazwa": "Chevrolet Cruze",
    "adres": "/marki/chevrolet/cruze/"
+  },
+  {
+   "slug": "volvo-c30",
+   "nazwa": "Volvo C30",
+   "adres": "/marki/volvo/c30/"
   },
   {
    "slug": "toyota-verso",

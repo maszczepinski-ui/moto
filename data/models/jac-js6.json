@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe JAC JS6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 259 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JS6).",
-  "liczbaWPolsce": 259,
-  "aktywne": 259,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe JAC JS6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 272 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JS6).",
+  "liczbaWPolsce": 272,
+  "aktywne": 272,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -25,7 +25,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 9
+    "liczba": 10
    },
    {
     "teryt": "08",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 12
+    "liczba": 13
    },
    {
     "teryt": "14",
-    "liczba": 21
+    "liczba": 23
    },
    {
     "teryt": "16",
@@ -53,27 +53,27 @@
    },
    {
     "teryt": "20",
-    "liczba": 14
+    "liczba": 15
    },
    {
     "teryt": "22",
-    "liczba": 12
+    "liczba": 14
    },
    {
     "teryt": "24",
-    "liczba": 23
+    "liczba": 24
    },
    {
     "teryt": "26",
-    "liczba": 10
+    "liczba": 11
    },
    {
     "teryt": "28",
-    "liczba": 4
+    "liczba": 5
    },
    {
     "teryt": "30",
-    "liczba": 66
+    "liczba": 69
    },
    {
     "teryt": "32",
@@ -128,25 +128,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 257
+    "liczba": 270
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 259
+    "liczba": 272
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 259
+    "liczba": 272
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 257
+    "liczba": 270
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -156,10 +156,10 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 259
+    "liczba": 272
    }
   ],
-  "noweOdPaczki": 259,
+  "noweOdPaczki": 272,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 258
+    "liczba": 271
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -510,7 +510,7 @@
     "liczba": 22
    }
   ],
-  "miejsce": 1205,
+  "miejsce": 1185,
   "miejsceWMarce": 3,
   "modeliWMarce": 3,
   "sredniRocznik": 2026.0
@@ -519,7 +519,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "jac",
  "modelSlug": "js6",

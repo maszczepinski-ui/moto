@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Porsche Boxster – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 648 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BOXSTER, BOXSTER S, BOXSTER GTS, BOXSTER SPYDER, BOXSTER 986 2.7 KAT).",
-  "liczbaWPolsce": 1071,
-  "aktywne": 773,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Porsche Boxster – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 655 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BOXSTER, BOXSTER S, BOXSTER GTS, BOXSTER SPYDER, BOXSTER 986 2.7 KAT).",
+  "liczbaWPolsce": 1078,
+  "aktywne": 780,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 65
+    "liczba": 67
    },
    {
     "teryt": "12",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 225
+    "liczba": 227
    },
    {
     "teryt": "16",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 127
+    "liczba": 128
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 115
+    "liczba": 117
    },
    {
     "teryt": "32",
@@ -121,7 +121,7 @@
    },
    {
     "rok": 2005,
-    "liczba": 76
+    "liczba": 77
    },
    {
     "rok": 2006,
@@ -149,11 +149,11 @@
    },
    {
     "rok": 2012,
-    "liczba": 28
+    "liczba": 29
    },
    {
     "rok": 2013,
-    "liczba": 36
+    "liczba": 39
    },
    {
     "rok": 2014,
@@ -165,7 +165,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 16
+    "liczba": 17
    },
    {
     "rok": 2017,
@@ -177,7 +177,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 7
+    "liczba": 8
    },
    {
     "rok": 2020,
@@ -203,7 +203,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1059
+    "liczba": 1066
    },
    {
     "nazwa": "Inne / brak danych",
@@ -225,7 +225,7 @@
    },
    {
     "nazwa": "3,4 l",
-    "liczba": 81
+    "liczba": 86
    },
    {
     "nazwa": "2,9 l",
@@ -233,17 +233,17 @@
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 33
+    "liczba": 34
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 20
+    "liczba": 21
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 621
+    "liczba": 628
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -261,7 +261,7 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 936
+    "liczba": 941
    },
    {
     "nazwa": "Coupe",
@@ -269,14 +269,14 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 16
+    "liczba": 17
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 43
+    "liczba": 44
    }
   ],
-  "noweOdPaczki": 648,
+  "noweOdPaczki": 655,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -310,7 +310,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 104
+    "liczba": 111
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -654,13 +654,13 @@
   "miejsce": 779,
   "miejsceWMarce": 7,
   "modeliWMarce": 12,
-  "sredniRocznik": 2004.4
+  "sredniRocznik": 2004.5
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "porsche",
  "modelSlug": "boxster",
@@ -672,14 +672,14 @@
    "adres": "/marki/mercedes-benz/klasa-slk/"
   },
   {
-   "slug": "toyota-supra",
-   "nazwa": "Toyota Supra",
-   "adres": "/marki/toyota/supra/"
-  },
-  {
    "slug": "volvo-c70",
    "nazwa": "Volvo C70",
    "adres": "/marki/volvo/c70/"
+  },
+  {
+   "slug": "toyota-supra",
+   "nazwa": "Toyota Supra",
+   "adres": "/marki/toyota/supra/"
   },
   {
    "slug": "mazda-mx-5",

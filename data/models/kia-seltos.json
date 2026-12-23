@@ -11,38 +11,38 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia Seltos – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 484 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SELTOS).",
-  "liczbaWPolsce": 484,
-  "aktywne": 484,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia Seltos – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 531 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SELTOS).",
+  "liczbaWPolsce": 531,
+  "aktywne": 531,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 43
+    "liczba": 50
    },
    {
     "teryt": "04",
-    "liczba": 19
+    "liczba": 21
    },
    {
     "teryt": "06",
-    "liczba": 9
-   },
-   {
-    "teryt": "08",
     "liczba": 11
    },
    {
+    "teryt": "08",
+    "liczba": 13
+   },
+   {
     "teryt": "10",
-    "liczba": 41
+    "liczba": 43
    },
    {
     "teryt": "12",
-    "liczba": 41
+    "liczba": 48
    },
    {
     "teryt": "14",
-    "liczba": 80
+    "liczba": 83
    },
    {
     "teryt": "16",
@@ -50,19 +50,19 @@
    },
    {
     "teryt": "18",
-    "liczba": 26
+    "liczba": 30
    },
    {
     "teryt": "20",
-    "liczba": 13
+    "liczba": 14
    },
    {
     "teryt": "22",
-    "liczba": 28
+    "liczba": 31
    },
    {
     "teryt": "24",
-    "liczba": 61
+    "liczba": 67
    },
    {
     "teryt": "26",
@@ -70,11 +70,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 18
+    "liczba": 20
    },
    {
     "teryt": "30",
-    "liczba": 57
+    "liczba": 63
    },
    {
     "teryt": "32",
@@ -105,7 +105,7 @@
    },
    {
     "rok": 2024,
-    "liczba": 6
+    "liczba": 7
    },
    {
     "rok": 2025,
@@ -113,31 +113,31 @@
    },
    {
     "rok": 2026,
-    "liczba": 442
+    "liczba": 488
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 475
+    "liczba": 515
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 7
+    "liczba": 13
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2
+    "liczba": 3
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 455
+    "liczba": 500
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 27
+    "liczba": 29
    },
    {
     "nazwa": "Inne / brak danych",
@@ -147,11 +147,11 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 434
+    "liczba": 478
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 33
+    "liczba": 35
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -159,29 +159,29 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 4
+    "liczba": 5
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 453
+    "liczba": 498
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 21
+    "liczba": 22
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 6
+    "liczba": 7
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 4
    }
   ],
-  "noweOdPaczki": 484,
-  "hybrydy": 7,
+  "noweOdPaczki": 531,
+  "hybrydy": 13,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -206,7 +206,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 456
+    "liczba": 503
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -547,16 +547,16 @@
     "liczba": 79
    }
   ],
-  "miejsce": 993,
+  "miejsce": 961,
   "miejsceWMarce": 27,
   "modeliWMarce": 33,
-  "sredniRocznik": 2025.6
+  "sredniRocznik": 2025.7
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "seltos",

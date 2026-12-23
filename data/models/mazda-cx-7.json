@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda CX-7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 519 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CX-7, CX7, CX-7 2.2 D).",
-  "liczbaWPolsce": 4154,
-  "aktywne": 2817,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda CX-7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 521 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CX-7, CX7, CX-7 2.2 D).",
+  "liczbaWPolsce": 4156,
+  "aktywne": 2819,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -40,7 +40,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 363
+    "liczba": 364
    },
    {
     "teryt": "14",
@@ -64,7 +64,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 399
+    "liczba": 400
    },
    {
     "teryt": "26",
@@ -91,7 +91,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 755
+    "liczba": 756
    },
    {
     "rok": 2008,
@@ -99,7 +99,7 @@
    },
    {
     "rok": 2009,
-    "liczba": 517
+    "liczba": 518
    },
    {
     "rok": 2010,
@@ -125,11 +125,11 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1409
+    "liczba": 1410
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 685
+    "liczba": 686
    },
    {
     "nazwa": "Inne / brak danych",
@@ -143,7 +143,7 @@
    },
    {
     "nazwa": "2,3 l",
-    "liczba": 2015
+    "liczba": 2017
    },
    {
     "nazwa": "2,5 l",
@@ -157,7 +157,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2076
+    "liczba": 2078
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -175,7 +175,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 2919
+    "liczba": 2920
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -187,7 +187,7 @@
    },
    {
     "nazwa": "Van",
-    "liczba": 287
+    "liczba": 288
    },
    {
     "nazwa": "Terenowy",
@@ -198,7 +198,7 @@
     "liczba": 107
    }
   ],
-  "noweOdPaczki": 1519,
+  "noweOdPaczki": 1521,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -232,7 +232,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 102
+    "liczba": 104
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -573,7 +573,7 @@
     "liczba": 9
    }
   ],
-  "miejsce": 483,
+  "miejsce": 484,
   "miejsceWMarce": 14,
   "modeliWMarce": 33,
   "sredniRocznik": 2009.1
@@ -582,7 +582,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "mazda",
  "modelSlug": "cx-7",
@@ -594,14 +594,14 @@
    "adres": "/marki/audi/a6/"
   },
   {
-   "slug": "volvo-xc70",
-   "nazwa": "Volvo XC70",
-   "adres": "/marki/volvo/xc70/"
-  },
-  {
    "slug": "mitsubishi-grandis",
    "nazwa": "Mitsubishi Grandis",
    "adres": "/marki/mitsubishi/grandis/"
+  },
+  {
+   "slug": "volvo-xc70",
+   "nazwa": "Volvo XC70",
+   "adres": "/marki/volvo/xc70/"
   },
   {
    "slug": "bmw-x",

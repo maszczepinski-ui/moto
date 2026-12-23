@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford F – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 561 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: F 150, F 150 XL).",
-  "liczbaWPolsce": 561,
-  "aktywne": 561,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford F – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 564 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: F 150, F 150 XL).",
+  "liczbaWPolsce": 564,
+  "aktywne": 564,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 33
+    "liczba": 34
    },
    {
     "teryt": "08",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 46
+    "liczba": 47
    },
    {
     "teryt": "14",
-    "liczba": 73
+    "liczba": 74
    },
    {
     "teryt": "16",
@@ -173,7 +173,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 8
+    "liczba": 9
    },
    {
     "rok": 2008,
@@ -197,7 +197,7 @@
    },
    {
     "rok": 2013,
-    "liczba": 32
+    "liczba": 33
    },
    {
     "rok": 2014,
@@ -221,7 +221,7 @@
    },
    {
     "rok": 2019,
-    "liczba": 40
+    "liczba": 41
    },
    {
     "rok": 2020,
@@ -247,7 +247,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 363
+    "liczba": 366
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -273,11 +273,11 @@
    },
    {
     "nazwa": "5,4 l",
-    "liczba": 85
+    "liczba": 86
    },
    {
     "nazwa": "5,0 l",
-    "liczba": 65
+    "liczba": 66
    },
    {
     "nazwa": "2,7 l",
@@ -293,13 +293,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 23
+    "liczba": 24
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 351
+    "liczba": 354
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -313,7 +313,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 299
+    "liczba": 301
    },
    {
     "nazwa": "Terenowy",
@@ -337,10 +337,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 56
+    "liczba": 57
    }
   ],
-  "noweOdPaczki": 561,
+  "noweOdPaczki": 564,
   "hybrydy": 9,
   "elektryczne": 2,
   "pierwszeRejestracje": [
@@ -374,7 +374,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 35
+    "liczba": 38
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -716,7 +716,7 @@
    }
   ],
   "miejsce": 935,
-  "miejsceWMarce": 35,
+  "miejsceWMarce": 34,
   "modeliWMarce": 47,
   "sredniRocznik": 2014.1
  },
@@ -724,7 +724,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "ford",
  "modelSlug": "f",

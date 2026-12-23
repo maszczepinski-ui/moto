@@ -10,58 +10,58 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Aygo X – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 19 562 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOYOTA AYGO X, AYGO X).",
-  "liczbaWPolsce": 19562,
-  "aktywne": 19562,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Aygo X – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 19 688 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TOYOTA AYGO X, AYGO X).",
+  "liczbaWPolsce": 19688,
+  "aktywne": 19688,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1586
+    "liczba": 1592
    },
    {
     "teryt": "04",
-    "liczba": 816
+    "liczba": 823
    },
    {
     "teryt": "06",
-    "liczba": 480
+    "liczba": 487
    },
    {
     "teryt": "08",
-    "liczba": 472
+    "liczba": 473
    },
    {
     "teryt": "10",
-    "liczba": 870
+    "liczba": 873
    },
    {
     "teryt": "12",
-    "liczba": 2120
+    "liczba": 2137
    },
    {
     "teryt": "14",
-    "liczba": 3317
+    "liczba": 3336
    },
    {
     "teryt": "16",
-    "liczba": 394
+    "liczba": 396
    },
    {
     "teryt": "18",
-    "liczba": 716
+    "liczba": 721
    },
    {
     "teryt": "20",
-    "liczba": 341
+    "liczba": 343
    },
    {
     "teryt": "22",
-    "liczba": 1452
+    "liczba": 1464
    },
    {
     "teryt": "24",
-    "liczba": 3677
+    "liczba": 3706
    },
    {
     "teryt": "26",
@@ -73,22 +73,22 @@
    },
    {
     "teryt": "30",
-    "liczba": 1806
+    "liczba": 1819
    },
    {
     "teryt": "32",
-    "liczba": 727
+    "liczba": 730
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2022,
-    "liczba": 3768
+    "liczba": 3772
    },
    {
     "rok": 2023,
-    "liczba": 2914
+    "liczba": 2917
    },
    {
     "rok": 2024,
@@ -100,17 +100,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 2511
+    "liczba": 2630
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 16410
+    "liczba": 16419
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 3044
+    "liczba": 3161
    },
    {
     "nazwa": "Inne / brak danych",
@@ -120,11 +120,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,0 l",
-    "liczba": 16415
+    "liczba": 16422
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 3146
+    "liczba": 3265
    },
    {
     "nazwa": "Inne / brak danych",
@@ -134,7 +134,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 16634
+    "liczba": 16753
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -142,7 +142,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 318
+    "liczba": 325
    },
    {
     "nazwa": "Inne / brak danych",
@@ -152,15 +152,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 19554
+    "liczba": 19680
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 8
    }
   ],
-  "noweOdPaczki": 19562,
-  "hybrydy": 3044,
+  "noweOdPaczki": 19688,
+  "hybrydy": 3161,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -181,7 +181,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 4324
+    "liczba": 4450
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -522,7 +522,7 @@
     "liczba": 312
    }
   ],
-  "miejsce": 222,
+  "miejsce": 220,
   "miejsceWMarce": 13,
   "modeliWMarce": 45,
   "sredniRocznik": 2024.0
@@ -531,7 +531,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "toyota",
  "modelSlug": "aygo-x",

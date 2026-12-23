@@ -12,10 +12,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Vauxhall Vectra – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 140 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: VECTRA, VECTRA SRI, VECTRA EXCLUSIV).",
-  "liczbaWPolsce": 780,
-  "aktywne": 420,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Vauxhall Vectra – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 141 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: VECTRA, VECTRA SRI, VECTRA EXCLUSIV).",
+  "liczbaWPolsce": 781,
+  "aktywne": 421,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -35,7 +35,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 57
+    "liczba": 58
    },
    {
     "teryt": "12",
@@ -130,7 +130,7 @@
    },
    {
     "rok": 2006,
-    "liczba": 115
+    "liczba": 116
    },
    {
     "rok": 2007,
@@ -148,7 +148,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 266
+    "liczba": 267
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -174,7 +174,7 @@
    },
    {
     "nazwa": "2,2 l",
-    "liczba": 36
+    "liczba": 37
    },
    {
     "nazwa": "1,6 l",
@@ -188,7 +188,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 580
+    "liczba": 581
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -202,7 +202,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 559
+    "liczba": 560
    },
    {
     "nazwa": "Sedan",
@@ -217,7 +217,7 @@
     "liczba": 13
    }
   ],
-  "noweOdPaczki": 140,
+  "noweOdPaczki": 141,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -248,6 +248,10 @@
    {
     "rok": 2025,
     "liczba": 4
+   },
+   {
+    "rok": 2026,
+    "liczba": 1
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -588,7 +592,7 @@
     "liczba": 0
    }
   ],
-  "miejsce": 849,
+  "miejsce": 851,
   "miejsceWMarce": 2,
   "modeliWMarce": 4,
   "sredniRocznik": 2004.0
@@ -597,7 +601,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "vauxhall",
  "modelSlug": "vectra",

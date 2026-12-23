@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaecoo 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 264 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JAECOO5, JAECOO5 HYBRID, JAECOO5 EV, JAECOO5 HEV).",
-  "liczbaWPolsce": 2264,
-  "aktywne": 2264,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaecoo 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 332 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JAECOO5, JAECOO5 HYBRID, JAECOO5 EV, JAECOO5 HEV).",
+  "liczbaWPolsce": 2332,
+  "aktywne": 2332,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 221
+    "liczba": 229
    },
    {
     "teryt": "04",
-    "liczba": 126
+    "liczba": 128
    },
    {
     "teryt": "06",
@@ -29,19 +29,19 @@
    },
    {
     "teryt": "08",
-    "liczba": 109
+    "liczba": 111
    },
    {
     "teryt": "10",
-    "liczba": 154
+    "liczba": 155
    },
    {
     "teryt": "12",
-    "liczba": 143
+    "liczba": 145
    },
    {
     "teryt": "14",
-    "liczba": 318
+    "liczba": 332
    },
    {
     "teryt": "16",
@@ -49,19 +49,19 @@
    },
    {
     "teryt": "18",
-    "liczba": 84
+    "liczba": 90
    },
    {
     "teryt": "20",
-    "liczba": 33
+    "liczba": 34
    },
    {
     "teryt": "22",
-    "liczba": 183
+    "liczba": 190
    },
    {
     "teryt": "24",
-    "liczba": 288
+    "liczba": 300
    },
    {
     "teryt": "26",
@@ -69,40 +69,40 @@
    },
    {
     "teryt": "28",
-    "liczba": 90
+    "liczba": 94
    },
    {
     "teryt": "30",
-    "liczba": 264
+    "liczba": 267
    },
    {
     "teryt": "32",
-    "liczba": 96
+    "liczba": 102
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 1739
+    "liczba": 1741
    },
    {
     "rok": 2026,
-    "liczba": 525
+    "liczba": 591
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1630
+    "liczba": 1656
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 503
+    "liczba": 531
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 129
+    "liczba": 143
    },
    {
     "nazwa": "Inne / brak danych",
@@ -112,21 +112,21 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 1628
+    "liczba": 1652
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 507
+    "liczba": 537
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 129
+    "liczba": 143
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1981
+    "liczba": 2048
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -134,18 +134,18 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 18
+    "liczba": 19
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2264
+    "liczba": 2332
    }
   ],
-  "noweOdPaczki": 2264,
-  "hybrydy": 503,
-  "elektryczne": 129,
+  "noweOdPaczki": 2332,
+  "hybrydy": 531,
+  "elektryczne": 143,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -153,7 +153,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2052
+    "liczba": 2120
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -494,16 +494,16 @@
     "liczba": 72
    }
   ],
-  "miejsce": 592,
+  "miejsce": 588,
   "miejsceWMarce": 2,
   "modeliWMarce": 3,
-  "sredniRocznik": 2025.2
+  "sredniRocznik": 2025.3
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "jaecoo",
  "modelSlug": "5",
@@ -515,6 +515,11 @@
    "adres": "/marki/omoda/5/"
   },
   {
+   "slug": "chery-tiggo-7",
+   "nazwa": "Chery Tiggo 7",
+   "adres": "/marki/chery/tiggo-7/"
+  },
+  {
    "slug": "mg-hs",
    "nazwa": "MG HS",
    "adres": "/marki/mg/hs/"
@@ -523,11 +528,6 @@
    "slug": "renault-symbioz",
    "nazwa": "Renault Symbioz",
    "adres": "/marki/renault/symbioz/"
-  },
-  {
-   "slug": "chery-tiggo-7",
-   "nazwa": "Chery Tiggo 7",
-   "adres": "/marki/chery/tiggo-7/"
   },
   {
    "slug": "kia-k4",

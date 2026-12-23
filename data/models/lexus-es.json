@@ -10,22 +10,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lexus ES – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 659 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ES300H, LEXUS ES300H, ES 300H, ES 350, ES).",
-  "liczbaWPolsce": 9092,
-  "aktywne": 8901,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lexus ES – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 778 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ES300H, LEXUS ES300H, ES 300H, ES 350, ES).",
+  "liczbaWPolsce": 9211,
+  "aktywne": 9020,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 790
+    "liczba": 794
    },
    {
     "teryt": "04",
-    "liczba": 250
+    "liczba": 251
    },
    {
     "teryt": "06",
-    "liczba": 302
+    "liczba": 305
    },
    {
     "teryt": "08",
@@ -33,51 +33,51 @@
    },
    {
     "teryt": "10",
-    "liczba": 360
+    "liczba": 363
    },
    {
     "teryt": "12",
-    "liczba": 707
+    "liczba": 714
    },
    {
     "teryt": "14",
-    "liczba": 3231
+    "liczba": 3298
    },
    {
     "teryt": "16",
-    "liczba": 120
+    "liczba": 121
    },
    {
     "teryt": "18",
-    "liczba": 258
+    "liczba": 260
    },
    {
     "teryt": "20",
-    "liczba": 222
+    "liczba": 223
    },
    {
     "teryt": "22",
-    "liczba": 507
+    "liczba": 511
    },
    {
     "teryt": "24",
-    "liczba": 758
+    "liczba": 765
    },
    {
     "teryt": "26",
-    "liczba": 219
+    "liczba": 220
    },
    {
     "teryt": "28",
-    "liczba": 207
+    "liczba": 210
    },
    {
     "teryt": "30",
-    "liczba": 744
+    "liczba": 752
    },
    {
     "teryt": "32",
-    "liczba": 318
+    "liczba": 325
    }
   ],
   "bezWojewodztwa": 1,
@@ -164,11 +164,11 @@
    },
    {
     "rok": 2022,
-    "liczba": 683
+    "liczba": 685
    },
    {
     "rok": 2023,
-    "liczba": 1445
+    "liczba": 1446
    },
    {
     "rok": 2024,
@@ -176,35 +176,39 @@
    },
    {
     "rok": 2025,
-    "liczba": 1862
+    "liczba": 1915
    },
    {
     "rok": 2026,
-    "liczba": 815
+    "liczba": 878
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 7672
+    "liczba": 7732
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1148
+    "liczba": 1203
    },
    {
     "nazwa": "Benzyna + LPG",
     "liczba": 180
    },
    {
+    "nazwa": "Elektryczny",
+    "liczba": 93
+   },
+   {
     "nazwa": "Inne / brak danych",
-    "liczba": 92
+    "liczba": 3
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,5 l",
-    "liczba": 8620
+    "liczba": 8734
    },
    {
     "nazwa": "3,5 l",
@@ -212,13 +216,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 255
+    "liczba": 260
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 6175
+    "liczba": 6290
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -226,7 +230,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 559
+    "liczba": 563
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -240,16 +244,16 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 9044
+    "liczba": 9162
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 48
+    "liczba": 49
    }
   ],
-  "noweOdPaczki": 8659,
-  "hybrydy": 7655,
-  "elektryczne": 89,
+  "noweOdPaczki": 8778,
+  "hybrydy": 7715,
+  "elektryczne": 93,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -281,7 +285,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1988
+    "liczba": 2107
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -631,7 +635,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "lexus",
  "modelSlug": "es",
@@ -648,11 +652,6 @@
    "adres": "/marki/toyota/highlander/"
   },
   {
-   "slug": "porsche-718",
-   "nazwa": "Porsche 718",
-   "adres": "/marki/porsche/718/"
-  },
-  {
    "slug": "mercedes-benz-amg",
    "nazwa": "Mercedes-Benz Amg",
    "adres": "/marki/mercedes-benz/amg/"
@@ -661,6 +660,11 @@
    "slug": "toyota-camry",
    "nazwa": "Toyota Camry",
    "adres": "/marki/toyota/camry/"
+  },
+  {
+   "slug": "porsche-718",
+   "nazwa": "Porsche 718",
+   "adres": "/marki/porsche/718/"
   }
  ]
 }

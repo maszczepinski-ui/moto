@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa SLK – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 161 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SLK 200, SLK 200 KOMPRESSOR, SLK 230, SLK, SLK 230 KOMPRESSOR).",
-  "liczbaWPolsce": 6855,
-  "aktywne": 5283,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mercedes-Benz Klasa SLK – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 175 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SLK 200, SLK 200 KOMPRESSOR, SLK 230, SLK, SLK 230 KOMPRESSOR).",
+  "liczbaWPolsce": 6869,
+  "aktywne": 5297,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 573
+    "liczba": 574
    },
    {
     "teryt": "04",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 254
+    "liczba": 255
    },
    {
     "teryt": "08",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 389
+    "liczba": 390
    },
    {
     "teryt": "12",
-    "liczba": 609
+    "liczba": 610
    },
    {
     "teryt": "14",
-    "liczba": 1050
+    "liczba": 1053
    },
    {
     "teryt": "16",
@@ -66,15 +66,15 @@
    },
    {
     "teryt": "26",
-    "liczba": 218
+    "liczba": 219
    },
    {
     "teryt": "28",
-    "liczba": 191
+    "liczba": 192
    },
    {
     "teryt": "30",
-    "liczba": 769
+    "liczba": 774
    },
    {
     "teryt": "32",
@@ -93,15 +93,15 @@
    },
    {
     "rok": 1998,
-    "liczba": 639
+    "liczba": 640
    },
    {
     "rok": 1999,
-    "liczba": 705
+    "liczba": 706
    },
    {
     "rok": 2000,
-    "liczba": 570
+    "liczba": 571
    },
    {
     "rok": 2001,
@@ -117,7 +117,7 @@
    },
    {
     "rok": 2004,
-    "liczba": 665
+    "liczba": 666
    },
    {
     "rok": 2005,
@@ -125,19 +125,19 @@
    },
    {
     "rok": 2006,
-    "liczba": 497
+    "liczba": 498
    },
    {
     "rok": 2007,
-    "liczba": 311
+    "liczba": 313
    },
    {
     "rok": 2008,
-    "liczba": 225
+    "liczba": 227
    },
    {
     "rok": 2009,
-    "liczba": 145
+    "liczba": 146
    },
    {
     "rok": 2010,
@@ -145,11 +145,11 @@
    },
    {
     "rok": 2011,
-    "liczba": 221
+    "liczba": 223
    },
    {
     "rok": 2012,
-    "liczba": 151
+    "liczba": 152
    },
    {
     "rok": 2013,
@@ -165,13 +165,13 @@
    },
    {
     "rok": 2016,
-    "liczba": 28
+    "liczba": 29
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 6372
+    "liczba": 6386
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -185,11 +185,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,8 l",
-    "liczba": 2537
+    "liczba": 2544
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 2389
+    "liczba": 2393
    },
    {
     "nazwa": "2,3 l",
@@ -197,7 +197,7 @@
    },
    {
     "nazwa": "3,5 l",
-    "liczba": 275
+    "liczba": 276
    },
    {
     "nazwa": "3,0 l",
@@ -209,13 +209,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 140
+    "liczba": 142
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 4099
+    "liczba": 4113
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -233,7 +233,7 @@
   "nadwozia": [
    {
     "nazwa": "Kabriolet",
-    "liczba": 5855
+    "liczba": 5868
    },
    {
     "nazwa": "Coupe",
@@ -245,10 +245,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 139
+    "liczba": 140
    }
   ],
-  "noweOdPaczki": 4161,
+  "noweOdPaczki": 4175,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -282,7 +282,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 764
+    "liczba": 778
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -632,7 +632,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "mercedes-benz",
  "modelSlug": "klasa-slk",

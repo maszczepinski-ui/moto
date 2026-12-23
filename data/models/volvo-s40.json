@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo S40 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 921 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S40, S40 2.0D, S40 2.0 D, S40 1.8, S40 1.9 TD).",
-  "liczbaWPolsce": 23792,
-  "aktywne": 11030,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volvo S40 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 924 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: S40, S40 2.0D, S40 2.0 D, S40 1.8, S40 1.9 TD).",
+  "liczbaWPolsce": 23795,
+  "aktywne": 11033,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 1902
+    "liczba": 1903
    },
    {
     "teryt": "12",
@@ -53,11 +53,11 @@
    },
    {
     "teryt": "20",
-    "liczba": 1013
+    "liczba": 1014
    },
    {
     "teryt": "22",
-    "liczba": 1147
+    "liczba": 1148
    },
    {
     "teryt": "24",
@@ -128,7 +128,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 2148
+    "liczba": 2149
    },
    {
     "rok": 2008,
@@ -144,17 +144,17 @@
    },
    {
     "rok": 2011,
-    "liczba": 782
+    "liczba": 783
    },
    {
     "rok": 2012,
-    "liczba": 393
+    "liczba": 394
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 13283
+    "liczba": 13286
    },
    {
     "nazwa": "Benzyna",
@@ -172,11 +172,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 6826
+    "liczba": 6827
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 5227
+    "liczba": 5229
    },
    {
     "nazwa": "1,9 l",
@@ -206,7 +206,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 11873
+    "liczba": 11876
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -224,7 +224,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 22794
+    "liczba": 22797
    },
    {
     "nazwa": "Hatchback",
@@ -235,7 +235,7 @@
     "liczba": 578
    }
   ],
-  "noweOdPaczki": 4921,
+  "noweOdPaczki": 4924,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -269,7 +269,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 270
+    "liczba": 273
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -610,7 +610,7 @@
     "liczba": 8
    }
   ],
-  "miejsce": 192,
+  "miejsce": 193,
   "miejsceWMarce": 9,
   "modeliWMarce": 34,
   "sredniRocznik": 2004.3
@@ -619,7 +619,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "volvo",
  "modelSlug": "s40",
@@ -641,14 +641,14 @@
    "adres": "/marki/saab/93/"
   },
   {
-   "slug": "mercedes-benz-klasa-c",
-   "nazwa": "Mercedes-Benz Klasa C",
-   "adres": "/marki/mercedes-benz/klasa-c/"
-  },
-  {
    "slug": "subaru-impreza",
    "nazwa": "Subaru Impreza",
    "adres": "/marki/subaru/impreza/"
+  },
+  {
+   "slug": "mitsubishi-lancer",
+   "nazwa": "Mitsubishi Lancer",
+   "adres": "/marki/mitsubishi/lancer/"
   }
  ]
 }

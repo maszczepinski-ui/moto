@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS DS4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 715 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS4).",
-  "liczbaWPolsce": 715,
-  "aktywne": 715,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS DS4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 723 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS4).",
+  "liczbaWPolsce": 723,
+  "aktywne": 723,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 84
+    "liczba": 85
    },
    {
     "teryt": "14",
-    "liczba": 242
+    "liczba": 247
    },
    {
     "teryt": "16",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 76
+    "liczba": 77
    },
    {
     "teryt": "26",
@@ -69,7 +69,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 42
+    "liczba": 43
    },
    {
     "teryt": "32",
@@ -84,15 +84,15 @@
    },
    {
     "rok": 2023,
-    "liczba": 390
+    "liczba": 391
    },
    {
     "rok": 2024,
-    "liczba": 146
+    "liczba": 148
    },
    {
     "rok": 2025,
-    "liczba": 154
+    "liczba": 159
    },
    {
     "rok": 2026,
@@ -106,11 +106,11 @@
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 167
+    "liczba": 169
    },
    {
     "nazwa": "Diesel",
-    "liczba": 152
+    "liczba": 158
    }
   ],
   "pojemnosci": [
@@ -120,17 +120,17 @@
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 151
+    "liczba": 157
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 118
+    "liczba": 120
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 405
+    "liczba": 410
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -138,7 +138,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 48
+    "liczba": 51
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -152,15 +152,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 714
+    "liczba": 722
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 715,
-  "hybrydy": 167,
+  "noweOdPaczki": 723,
+  "hybrydy": 169,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -181,7 +181,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 69
+    "liczba": 77
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -522,7 +522,7 @@
     "liczba": 4
    }
   ],
-  "miejsce": 873,
+  "miejsce": 875,
   "miejsceWMarce": 5,
   "modeliWMarce": 7,
   "sredniRocznik": 2023.6
@@ -531,7 +531,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "ds",
  "modelSlug": "ds4",
@@ -543,14 +543,14 @@
    "adres": "/marki/renault/austral/"
   },
   {
-   "slug": "volkswagen-t-cross",
-   "nazwa": "Volkswagen T-Cross",
-   "adres": "/marki/volkswagen/t-cross/"
-  },
-  {
    "slug": "volkswagen-t-roc",
    "nazwa": "Volkswagen T-Roc",
    "adres": "/marki/volkswagen/t-roc/"
+  },
+  {
+   "slug": "volkswagen-t-cross",
+   "nazwa": "Volkswagen T-Cross",
+   "adres": "/marki/volkswagen/t-cross/"
   },
   {
    "slug": "dacia-duster",

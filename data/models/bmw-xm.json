@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW XM – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 461 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XM, XM 50E, XM LABEL).",
-  "liczbaWPolsce": 461,
-  "aktywne": 461,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW XM – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 468 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XM, XM 50E, XM LABEL).",
+  "liczbaWPolsce": 468,
+  "aktywne": 468,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 33
+    "liczba": 35
    },
    {
     "teryt": "04",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 38
+    "liczba": 40
    },
    {
     "teryt": "14",
-    "liczba": 98
+    "liczba": 101
    },
    {
     "teryt": "16",
@@ -96,13 +96,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 40
+    "liczba": 47
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 449
+    "liczba": 456
    },
    {
     "nazwa": "Benzyna",
@@ -116,11 +116,11 @@
   "pojemnosci": [
    {
     "nazwa": "4,4 l",
-    "liczba": 267
+    "liczba": 268
    },
    {
     "nazwa": "3,0 l",
-    "liczba": 192
+    "liczba": 198
    },
    {
     "nazwa": "Inne / brak danych",
@@ -130,7 +130,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 310
+    "liczba": 316
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -141,14 +141,14 @@
     "liczba": 32
    },
    {
-    "nazwa": "Inne / brak danych",
-    "liczba": 2
+    "nazwa": "Sprowadzony z zagranicy jako nowy",
+    "liczba": 3
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 451
+    "liczba": 458
    },
    {
     "nazwa": "Kombi",
@@ -159,8 +159,8 @@
     "liczba": 4
    }
   ],
-  "noweOdPaczki": 461,
-  "hybrydy": 449,
+  "noweOdPaczki": 468,
+  "hybrydy": 456,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -177,7 +177,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 81
+    "liczba": 88
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -518,7 +518,7 @@
     "liczba": 5
    }
   ],
-  "miejsce": 1008,
+  "miejsce": 1003,
   "miejsceWMarce": 33,
   "modeliWMarce": 43,
   "sredniRocznik": 2024.0
@@ -527,7 +527,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "xm",

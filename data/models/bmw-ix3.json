@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW iX3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 962 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX3, IX3 50 XDRIVE, IX3 40).",
-  "liczbaWPolsce": 962,
-  "aktywne": 962,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW iX3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 993 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IX3, IX3 50 XDRIVE, IX3 40).",
+  "liczbaWPolsce": 993,
+  "aktywne": 993,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 71
+    "liczba": 72
    },
    {
     "teryt": "04",
-    "liczba": 34
+    "liczba": 35
    },
    {
     "teryt": "06",
@@ -33,15 +33,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 48
+    "liczba": 50
    },
    {
     "teryt": "12",
-    "liczba": 75
+    "liczba": 81
    },
    {
     "teryt": "14",
-    "liczba": 314
+    "liczba": 321
    },
    {
     "teryt": "16",
@@ -53,15 +53,15 @@
    },
    {
     "teryt": "20",
-    "liczba": 23
+    "liczba": 24
    },
    {
     "teryt": "22",
-    "liczba": 52
+    "liczba": 54
    },
    {
     "teryt": "24",
-    "liczba": 98
+    "liczba": 102
    },
    {
     "teryt": "26",
@@ -73,11 +73,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 100
+    "liczba": 105
    },
    {
     "teryt": "32",
-    "liczba": 39
+    "liczba": 41
    }
   ],
   "bezWojewodztwa": 0,
@@ -92,7 +92,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 182
+    "liczba": 183
    },
    {
     "rok": 2023,
@@ -108,25 +108,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 331
+    "liczba": 361
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 962
+    "liczba": 993
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 962
+    "liczba": 993
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 653
+    "liczba": 683
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -134,7 +134,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 51
+    "liczba": 52
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -144,16 +144,16 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 951
+    "liczba": 982
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 11
    }
   ],
-  "noweOdPaczki": 962,
+  "noweOdPaczki": 993,
   "hybrydy": 0,
-  "elektryczne": 962,
+  "elektryczne": 993,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -177,7 +177,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 359
+    "liczba": 390
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -518,16 +518,16 @@
     "liczba": 44
    }
   ],
-  "miejsce": 804,
-  "miejsceWMarce": 31,
+  "miejsce": 800,
+  "miejsceWMarce": 30,
   "modeliWMarce": 43,
-  "sredniRocznik": 2023.4
+  "sredniRocznik": 2023.5
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "ix3",
@@ -539,14 +539,9 @@
    "adres": "/marki/volkswagen/id-4/"
   },
   {
-   "slug": "skoda-enyaq",
-   "nazwa": "Skoda Enyaq",
-   "adres": "/marki/skoda/enyaq/"
-  },
-  {
-   "slug": "volkswagen-id-3",
-   "nazwa": "Volkswagen ID.3",
-   "adres": "/marki/volkswagen/id-3/"
+   "slug": "mercedes-benz-eqb",
+   "nazwa": "Mercedes-Benz EQB",
+   "adres": "/marki/mercedes-benz/eqb/"
   },
   {
    "slug": "audi-q4",
@@ -554,9 +549,14 @@
    "adres": "/marki/audi/q4/"
   },
   {
-   "slug": "mercedes-benz-eqb",
-   "nazwa": "Mercedes-Benz EQB",
-   "adres": "/marki/mercedes-benz/eqb/"
+   "slug": "mercedes-benz-eqa",
+   "nazwa": "Mercedes-Benz EQA",
+   "adres": "/marki/mercedes-benz/eqa/"
+  },
+  {
+   "slug": "skoda-enyaq",
+   "nazwa": "Skoda Enyaq",
+   "adres": "/marki/skoda/enyaq/"
   }
  ]
 }

@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat 600 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 143 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 600, 600 D).",
-  "liczbaWPolsce": 4134,
-  "aktywne": 3157,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Fiat 600 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 194 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 600, 600 D).",
+  "liczbaWPolsce": 4185,
+  "aktywne": 3208,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 201
+    "liczba": 202
    },
    {
     "teryt": "04",
-    "liczba": 161
+    "liczba": 162
    },
    {
     "teryt": "06",
@@ -29,19 +29,19 @@
    },
    {
     "teryt": "08",
-    "liczba": 143
+    "liczba": 148
    },
    {
     "teryt": "10",
-    "liczba": 219
+    "liczba": 222
    },
    {
     "teryt": "12",
-    "liczba": 423
+    "liczba": 433
    },
    {
     "teryt": "14",
-    "liczba": 659
+    "liczba": 669
    },
    {
     "teryt": "16",
@@ -49,19 +49,19 @@
    },
    {
     "teryt": "18",
-    "liczba": 185
+    "liczba": 188
    },
    {
     "teryt": "20",
-    "liczba": 58
+    "liczba": 59
    },
    {
     "teryt": "22",
-    "liczba": 304
+    "liczba": 307
    },
    {
     "teryt": "24",
-    "liczba": 825
+    "liczba": 836
    },
    {
     "teryt": "26",
@@ -69,11 +69,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 95
+    "liczba": 96
    },
    {
     "teryt": "30",
-    "liczba": 492
+    "liczba": 494
    },
    {
     "teryt": "32",
@@ -360,25 +360,25 @@
    },
    {
     "rok": 2025,
-    "liczba": 1117
+    "liczba": 1119
    },
    {
     "rok": 2026,
-    "liczba": 934
+    "liczba": 983
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1981
+    "liczba": 2010
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1034
+    "liczba": 1055
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 255
+    "liczba": 256
    },
    {
     "nazwa": "Diesel",
@@ -392,7 +392,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,2 l",
-    "liczba": 2856
+    "liczba": 2906
    },
    {
     "nazwa": "0,6 l",
@@ -404,13 +404,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 315
+    "liczba": 316
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 3059
+    "liczba": 3108
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -418,11 +418,11 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 99
+    "liczba": 100
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 40
+    "liczba": 41
    },
    {
     "nazwa": "Inne / brak danych",
@@ -432,7 +432,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 3109
+    "liczba": 3159
    },
    {
     "nazwa": "Sedan",
@@ -440,16 +440,16 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 51
+    "liczba": 52
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 877
    }
   ],
-  "noweOdPaczki": 3143,
-  "hybrydy": 1034,
-  "elektryczne": 255,
+  "noweOdPaczki": 3194,
+  "hybrydy": 1055,
+  "elektryczne": 256,
   "pierwszeRejestracje": [
    {
     "rok": 2020,
@@ -477,7 +477,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1268
+    "liczba": 1319
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -818,16 +818,16 @@
     "liczba": 215
    }
   ],
-  "miejsce": 484,
+  "miejsce": 483,
   "miejsceWMarce": 28,
   "modeliWMarce": 61,
-  "sredniRocznik": 2009.6
+  "sredniRocznik": 2009.8
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "fiat",
  "modelSlug": "600",
@@ -849,14 +849,14 @@
    "adres": "/marki/citroen/c1/"
   },
   {
-   "slug": "toyota-iq",
-   "nazwa": "Toyota IQ",
-   "adres": "/marki/toyota/iq/"
-  },
-  {
    "slug": "chevrolet-spark",
    "nazwa": "Chevrolet Spark",
    "adres": "/marki/chevrolet/spark/"
+  },
+  {
+   "slug": "toyota-iq",
+   "nazwa": "Toyota IQ",
+   "adres": "/marki/toyota/iq/"
   }
  ]
 }

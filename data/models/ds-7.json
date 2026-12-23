@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS 7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 455 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS 7 CROSSBACK, DS 7).",
-  "liczbaWPolsce": 4455,
-  "aktywne": 4455,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS 7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 487 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS 7 CROSSBACK, DS 7).",
+  "liczbaWPolsce": 4487,
+  "aktywne": 4487,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 321
+    "liczba": 325
    },
    {
     "teryt": "04",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 137
+    "liczba": 138
    },
    {
     "teryt": "08",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 255
+    "liczba": 258
    },
    {
     "teryt": "12",
-    "liczba": 453
+    "liczba": 456
    },
    {
     "teryt": "14",
-    "liczba": 944
+    "liczba": 950
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 189
+    "liczba": 190
    },
    {
     "teryt": "20",
@@ -58,58 +58,58 @@
    },
    {
     "teryt": "22",
-    "liczba": 255
+    "liczba": 256
    },
    {
     "teryt": "24",
-    "liczba": 445
+    "liczba": 447
    },
    {
     "teryt": "26",
-    "liczba": 99
+    "liczba": 101
    },
    {
     "teryt": "28",
-    "liczba": 86
+    "liczba": 87
    },
    {
     "teryt": "30",
-    "liczba": 639
+    "liczba": 645
    },
    {
     "teryt": "32",
-    "liczba": 186
+    "liczba": 188
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2017,
-    "liczba": 20
+    "liczba": 21
    },
    {
     "rok": 2018,
-    "liczba": 763
+    "liczba": 770
    },
    {
     "rok": 2019,
-    "liczba": 892
+    "liczba": 900
    },
    {
     "rok": 2020,
-    "liczba": 866
+    "liczba": 870
    },
    {
     "rok": 2021,
-    "liczba": 769
+    "liczba": 777
    },
    {
     "rok": 2022,
-    "liczba": 706
+    "liczba": 709
    },
    {
     "rok": 2023,
-    "liczba": 160
+    "liczba": 161
    },
    {
     "rok": 2024,
@@ -123,15 +123,15 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 1802
+    "liczba": 1817
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 1337
+    "liczba": 1348
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1305
+    "liczba": 1311
    },
    {
     "nazwa": "Inne / brak danych",
@@ -141,15 +141,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 2620
+    "liczba": 2637
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 1247
+    "liczba": 1253
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 557
+    "liczba": 566
    },
    {
     "nazwa": "Inne / brak danych",
@@ -159,7 +159,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2274
+    "liczba": 2306
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -181,11 +181,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4107
+    "liczba": 4135
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 196
+    "liczba": 200
    },
    {
     "nazwa": "Hatchback",
@@ -196,8 +196,8 @@
     "liczba": 45
    }
   ],
-  "noweOdPaczki": 4455,
-  "hybrydy": 1306,
+  "noweOdPaczki": 4487,
+  "hybrydy": 1312,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -230,7 +230,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1063
+    "liczba": 1095
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -580,21 +580,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "ds",
  "modelSlug": "7",
  "adres": "/marki/ds/7/",
  "konkurenci": [
   {
-   "slug": "audi-q3",
-   "nazwa": "Audi Q3",
-   "adres": "/marki/audi/q3/"
-  },
-  {
    "slug": "mercedes-benz-klasa-gla",
    "nazwa": "Mercedes-Benz Klasa GLA",
    "adres": "/marki/mercedes-benz/klasa-gla/"
+  },
+  {
+   "slug": "audi-q3",
+   "nazwa": "Audi Q3",
+   "adres": "/marki/audi/q3/"
   },
   {
    "slug": "ssangyong-korando",

@@ -10,74 +10,74 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 12 687 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA5, OMODA 5 EV, OMODA5 EV).",
-  "liczbaWPolsce": 12687,
-  "aktywne": 12687,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Omoda 5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 12 827 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OMODA5, OMODA 5 EV, OMODA5 EV).",
+  "liczbaWPolsce": 12827,
+  "aktywne": 12827,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1017
+    "liczba": 1035
    },
    {
     "teryt": "04",
-    "liczba": 767
+    "liczba": 773
    },
    {
     "teryt": "06",
-    "liczba": 376
+    "liczba": 381
    },
    {
     "teryt": "08",
-    "liczba": 386
+    "liczba": 389
    },
    {
     "teryt": "10",
-    "liczba": 1010
+    "liczba": 1018
    },
    {
     "teryt": "12",
-    "liczba": 932
+    "liczba": 936
    },
    {
     "teryt": "14",
-    "liczba": 1668
+    "liczba": 1692
    },
    {
     "teryt": "16",
-    "liczba": 363
+    "liczba": 367
    },
    {
     "teryt": "18",
-    "liczba": 446
+    "liczba": 453
    },
    {
     "teryt": "20",
-    "liczba": 206
+    "liczba": 210
    },
    {
     "teryt": "22",
-    "liczba": 884
+    "liczba": 908
    },
    {
     "teryt": "24",
-    "liczba": 2200
+    "liczba": 2217
    },
    {
     "teryt": "26",
-    "liczba": 326
+    "liczba": 331
    },
    {
     "teryt": "28",
-    "liczba": 398
+    "liczba": 400
    },
    {
     "teryt": "30",
-    "liczba": 1160
+    "liczba": 1166
    },
    {
     "teryt": "32",
-    "liczba": 548
+    "liczba": 551
    }
   ],
   "bezWojewodztwa": 0,
@@ -92,21 +92,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 6916
+    "liczba": 6919
    },
    {
     "rok": 2026,
-    "liczba": 1755
+    "liczba": 1892
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 7594
+    "liczba": 7619
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 4390
+    "liczba": 4505
    },
    {
     "nazwa": "Elektryczny",
@@ -120,11 +120,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 7483
+    "liczba": 7507
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 4521
+    "liczba": 4637
    },
    {
     "nazwa": "Inne / brak danych",
@@ -134,7 +134,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 11403
+    "liczba": 11542
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -142,21 +142,21 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 75
+    "liczba": 76
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 12686
+    "liczba": 12826
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 12687,
-  "hybrydy": 4390,
+  "noweOdPaczki": 12827,
+  "hybrydy": 4505,
   "elektryczne": 682,
   "pierwszeRejestracje": [
    {
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 6081
+    "liczba": 6221
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -510,7 +510,7 @@
     "liczba": 383
    }
   ],
-  "miejsce": 297,
+  "miejsce": 296,
   "miejsceWMarce": 1,
   "modeliWMarce": 3,
   "sredniRocznik": 2024.8
@@ -519,7 +519,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "omoda",
  "modelSlug": "5",
@@ -536,14 +536,14 @@
    "adres": "/marki/mg/hs/"
   },
   {
-   "slug": "jaecoo-5",
-   "nazwa": "Jaecoo 5",
-   "adres": "/marki/jaecoo/5/"
-  },
-  {
    "slug": "mg-zs",
    "nazwa": "MG ZS",
    "adres": "/marki/mg/zs/"
+  },
+  {
+   "slug": "jaecoo-5",
+   "nazwa": "Jaecoo 5",
+   "adres": "/marki/jaecoo/5/"
   },
   {
    "slug": "mg-3",

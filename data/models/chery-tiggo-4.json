@@ -10,74 +10,74 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chery Tiggo 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 025 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIGGO 4 HYBRID).",
-  "liczbaWPolsce": 3025,
-  "aktywne": 3025,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chery Tiggo 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 108 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIGGO 4 HYBRID).",
+  "liczbaWPolsce": 3108,
+  "aktywne": 3108,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 216
+    "liczba": 224
    },
    {
     "teryt": "04",
-    "liczba": 203
+    "liczba": 207
    },
    {
     "teryt": "06",
-    "liczba": 128
+    "liczba": 130
    },
    {
     "teryt": "08",
-    "liczba": 78
+    "liczba": 85
    },
    {
     "teryt": "10",
-    "liczba": 203
+    "liczba": 205
    },
    {
     "teryt": "12",
-    "liczba": 291
+    "liczba": 301
    },
    {
     "teryt": "14",
-    "liczba": 453
+    "liczba": 463
    },
    {
     "teryt": "16",
-    "liczba": 101
+    "liczba": 103
    },
    {
     "teryt": "18",
-    "liczba": 155
+    "liczba": 160
    },
    {
     "teryt": "20",
-    "liczba": 73
+    "liczba": 75
    },
    {
     "teryt": "22",
-    "liczba": 179
+    "liczba": 186
    },
    {
     "teryt": "24",
-    "liczba": 383
+    "liczba": 387
    },
    {
     "teryt": "26",
-    "liczba": 40
+    "liczba": 41
    },
    {
     "teryt": "28",
-    "liczba": 72
+    "liczba": 74
    },
    {
     "teryt": "30",
-    "liczba": 285
+    "liczba": 295
    },
    {
     "teryt": "32",
-    "liczba": 165
+    "liczba": 172
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,13 +88,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 629
+    "liczba": 712
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 2938
+    "liczba": 3021
    },
    {
     "nazwa": "Benzyna",
@@ -108,7 +108,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 3024
+    "liczba": 3107
    },
    {
     "nazwa": "Inne / brak danych",
@@ -118,7 +118,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2777
+    "liczba": 2860
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -136,15 +136,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 3023
+    "liczba": 3106
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 2
    }
   ],
-  "noweOdPaczki": 3025,
-  "hybrydy": 2938,
+  "noweOdPaczki": 3108,
+  "hybrydy": 3021,
   "elektryczne": 1,
   "pierwszeRejestracje": [
    {
@@ -153,7 +153,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2587
+    "liczba": 2670
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -494,7 +494,7 @@
     "liczba": 174
    }
   ],
-  "miejsce": 532,
+  "miejsce": 529,
   "miejsceWMarce": 2,
   "modeliWMarce": 4,
   "sredniRocznik": 2025.2
@@ -503,7 +503,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "chery",
  "modelSlug": "tiggo-4",
@@ -520,6 +520,11 @@
    "adres": "/marki/mg/zs/"
   },
   {
+   "slug": "jaecoo-7",
+   "nazwa": "Jaecoo 7",
+   "adres": "/marki/jaecoo/7/"
+  },
+  {
    "slug": "mg-3",
    "nazwa": "MG 3",
    "adres": "/marki/mg/3/"
@@ -528,11 +533,6 @@
    "slug": "dacia-bigster",
    "nazwa": "Dacia Bigster",
    "adres": "/marki/dacia/bigster/"
-  },
-  {
-   "slug": "jaecoo-7",
-   "nazwa": "Jaecoo 7",
-   "adres": "/marki/jaecoo/7/"
   }
  ]
 }

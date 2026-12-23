@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Tesla Model X – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 633 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODEL X, MODEL X 100D).",
-  "liczbaWPolsce": 633,
-  "aktywne": 633,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Tesla Model X – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 640 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MODEL X, MODEL X 100D).",
+  "liczbaWPolsce": 640,
+  "aktywne": 640,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 43
+    "liczba": 44
    },
    {
     "teryt": "04",
@@ -27,7 +27,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 28
+    "liczba": 29
    },
    {
     "teryt": "08",
@@ -51,7 +51,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 33
+    "liczba": 34
    },
    {
     "teryt": "20",
@@ -59,7 +59,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 44
+    "liczba": 45
    },
    {
     "teryt": "24",
@@ -75,22 +75,22 @@
    },
    {
     "teryt": "30",
-    "liczba": 69
+    "liczba": 71
    },
    {
     "teryt": "32",
-    "liczba": 16
+    "liczba": 17
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2016,
-    "liczba": 61
+    "liczba": 63
    },
    {
     "rok": 2017,
-    "liczba": 132
+    "liczba": 134
    },
    {
     "rok": 2018,
@@ -98,11 +98,11 @@
    },
    {
     "rok": 2019,
-    "liczba": 55
+    "liczba": 57
    },
    {
     "rok": 2020,
-    "liczba": 54
+    "liczba": 55
    },
    {
     "rok": 2021,
@@ -132,19 +132,23 @@
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 633
+    "liczba": 639
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 633
+    "liczba": 640
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 302
+    "liczba": 309
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -162,11 +166,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 381
+    "liczba": 384
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 163
+    "liczba": 166
    },
    {
     "nazwa": "Kombi",
@@ -182,12 +186,12 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 4
+    "liczba": 5
    }
   ],
-  "noweOdPaczki": 633,
+  "noweOdPaczki": 640,
   "hybrydy": 0,
-  "elektryczne": 633,
+  "elektryczne": 639,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -219,7 +223,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 112
+    "liczba": 119
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -560,7 +564,7 @@
     "liczba": 10
    }
   ],
-  "miejsce": 910,
+  "miejsce": 906,
   "miejsceWMarce": 4,
   "modeliWMarce": 4,
   "sredniRocznik": 2019.7
@@ -569,7 +573,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "tesla",
  "modelSlug": "model-x",

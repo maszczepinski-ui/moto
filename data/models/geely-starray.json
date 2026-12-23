@@ -10,38 +10,38 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Geely Starray – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 102 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: STARRAY EM-I, STARRAY).",
-  "liczbaWPolsce": 2102,
-  "aktywne": 2102,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Geely Starray – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 470 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: STARRAY EM-I, STARRAY).",
+  "liczbaWPolsce": 2470,
+  "aktywne": 2470,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 172
+    "liczba": 182
    },
    {
     "teryt": "04",
-    "liczba": 92
+    "liczba": 104
    },
    {
     "teryt": "06",
-    "liczba": 71
+    "liczba": 78
    },
    {
     "teryt": "08",
-    "liczba": 19
+    "liczba": 22
    },
    {
     "teryt": "10",
-    "liczba": 116
+    "liczba": 117
    },
    {
     "teryt": "12",
-    "liczba": 133
+    "liczba": 134
    },
    {
     "teryt": "14",
-    "liczba": 698
+    "liczba": 992
    },
    {
     "teryt": "16",
@@ -49,35 +49,35 @@
    },
    {
     "teryt": "18",
-    "liczba": 23
+    "liczba": 41
    },
    {
     "teryt": "20",
-    "liczba": 83
+    "liczba": 86
    },
    {
     "teryt": "22",
-    "liczba": 226
+    "liczba": 235
    },
    {
     "teryt": "24",
-    "liczba": 158
+    "liczba": 160
    },
    {
     "teryt": "26",
-    "liczba": 13
+    "liczba": 15
    },
    {
     "teryt": "28",
-    "liczba": 50
+    "liczba": 51
    },
    {
     "teryt": "30",
-    "liczba": 151
+    "liczba": 153
    },
    {
     "teryt": "32",
-    "liczba": 63
+    "liczba": 66
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,13 +88,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 1152
+    "liczba": 1520
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 2091
+    "liczba": 2459
    },
    {
     "nazwa": "Inne / brak danych",
@@ -104,7 +104,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 2101
+    "liczba": 2469
    },
    {
     "nazwa": "Inne / brak danych",
@@ -114,7 +114,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1923
+    "liczba": 2268
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -122,7 +122,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 48
+    "liczba": 71
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
@@ -132,15 +132,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 2095
+    "liczba": 2463
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 7
    }
   ],
-  "noweOdPaczki": 2102,
-  "hybrydy": 2091,
+  "noweOdPaczki": 2470,
+  "hybrydy": 2459,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -149,7 +149,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2035
+    "liczba": 2403
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -490,16 +490,16 @@
     "liczba": 446
    }
   ],
-  "miejsce": 617,
+  "miejsce": 578,
   "miejsceWMarce": 1,
   "modeliWMarce": 3,
-  "sredniRocznik": 2025.5
+  "sredniRocznik": 2025.6
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "geely",
  "modelSlug": "starray",
@@ -516,14 +516,14 @@
    "adres": "/marki/chery/tiggo-7/"
   },
   {
-   "slug": "dacia-bigster",
-   "nazwa": "Dacia Bigster",
-   "adres": "/marki/dacia/bigster/"
-  },
-  {
    "slug": "chery-tiggo-4",
    "nazwa": "Chery Tiggo 4",
    "adres": "/marki/chery/tiggo-4/"
+  },
+  {
+   "slug": "dacia-bigster",
+   "nazwa": "Dacia Bigster",
+   "adres": "/marki/dacia/bigster/"
   },
   {
    "slug": "mg-zs",

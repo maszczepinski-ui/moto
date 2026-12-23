@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Suzuki Ignis – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 582 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IGNIS, IGNIS 1.3 KAT, IGNIS 1.3, IGNIS 1,3 KAT, IGNIS 1.3 DDIS).",
-  "liczbaWPolsce": 13003,
-  "aktywne": 9202,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Suzuki Ignis – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 594 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IGNIS, IGNIS 1.3 KAT, IGNIS 1.3, IGNIS 1,3 KAT, IGNIS 1.3 DDIS).",
+  "liczbaWPolsce": 13015,
+  "aktywne": 9214,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 880
+    "liczba": 881
    },
    {
     "teryt": "04",
@@ -39,11 +39,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 2101
+    "liczba": 2104
    },
    {
     "teryt": "14",
-    "liczba": 1532
+    "liczba": 1534
    },
    {
     "teryt": "16",
@@ -51,7 +51,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 987
+    "liczba": 989
    },
    {
     "teryt": "20",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 1487
+    "liczba": 1489
    },
    {
     "teryt": "26",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 1032
+    "liczba": 1034
    },
    {
     "teryt": "32",
@@ -94,11 +94,11 @@
    },
    {
     "rok": 2002,
-    "liczba": 890
+    "liczba": 891
    },
    {
     "rok": 2003,
-    "liczba": 1106
+    "liczba": 1107
    },
    {
     "rok": 2004,
@@ -106,7 +106,7 @@
    },
    {
     "rok": 2005,
-    "liczba": 1857
+    "liczba": 1859
    },
    {
     "rok": 2006,
@@ -114,7 +114,7 @@
    },
    {
     "rok": 2007,
-    "liczba": 1099
+    "liczba": 1101
    },
    {
     "rok": 2008,
@@ -154,7 +154,7 @@
    },
    {
     "rok": 2017,
-    "liczba": 762
+    "liczba": 764
    },
    {
     "rok": 2018,
@@ -162,11 +162,11 @@
    },
    {
     "rok": 2019,
-    "liczba": 497
+    "liczba": 498
    },
    {
     "rok": 2020,
-    "liczba": 582
+    "liczba": 583
    },
    {
     "rok": 2021,
@@ -182,13 +182,13 @@
    },
    {
     "rok": 2024,
-    "liczba": 324
+    "liczba": 326
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 10289
+    "liczba": 10298
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -200,7 +200,7 @@
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 685
+    "liczba": 688
    },
    {
     "nazwa": "Inne / brak danych",
@@ -210,15 +210,15 @@
   "pojemnosci": [
    {
     "nazwa": "1,3 l",
-    "liczba": 7146
+    "liczba": 7150
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 4543
+    "liczba": 4549
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 1297
+    "liczba": 1299
    },
    {
     "nazwa": "Inne / brak danych",
@@ -228,7 +228,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 7114
+    "liczba": 7126
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -246,15 +246,15 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 9150
+    "liczba": 9158
    },
    {
     "nazwa": "Kombi",
-    "liczba": 2831
+    "liczba": 2833
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 457
+    "liczba": 458
    },
    {
     "nazwa": "Van",
@@ -262,11 +262,11 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 315
+    "liczba": 316
    }
   ],
-  "noweOdPaczki": 5582,
-  "hybrydy": 684,
+  "noweOdPaczki": 5594,
+  "hybrydy": 687,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -299,7 +299,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 451
+    "liczba": 463
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -649,7 +649,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "suzuki",
  "modelSlug": "ignis",

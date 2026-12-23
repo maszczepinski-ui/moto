@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Maserati Ghibli – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 303 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GHIBLI, GHIBLI S Q4, GHIBLI S, GHIBLI DIESEL, GHIBLI HYBRID).",
-  "liczbaWPolsce": 1416,
-  "aktywne": 1391,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Maserati Ghibli – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 317 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: GHIBLI, GHIBLI S Q4, GHIBLI S, GHIBLI DIESEL, GHIBLI HYBRID).",
+  "liczbaWPolsce": 1430,
+  "aktywne": 1405,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -22,11 +22,11 @@
    },
    {
     "teryt": "04",
-    "liczba": 45
+    "liczba": 46
    },
    {
     "teryt": "06",
-    "liczba": 91
+    "liczba": 92
    },
    {
     "teryt": "08",
@@ -34,15 +34,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 94
+    "liczba": 97
    },
    {
     "teryt": "12",
-    "liczba": 172
+    "liczba": 175
    },
    {
     "teryt": "14",
-    "liczba": 317
+    "liczba": 318
    },
    {
     "teryt": "16",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 123
+    "liczba": 124
    },
    {
     "teryt": "26",
@@ -70,11 +70,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 30
+    "liczba": 31
    },
    {
     "teryt": "30",
-    "liczba": 123
+    "liczba": 126
    },
    {
     "teryt": "32",
@@ -169,31 +169,31 @@
    },
    {
     "rok": 2014,
-    "liczba": 251
+    "liczba": 253
    },
    {
     "rok": 2015,
-    "liczba": 258
+    "liczba": 259
    },
    {
     "rok": 2016,
-    "liczba": 180
+    "liczba": 181
    },
    {
     "rok": 2017,
-    "liczba": 209
+    "liczba": 211
    },
    {
     "rok": 2018,
-    "liczba": 169
+    "liczba": 170
    },
    {
     "rok": 2019,
-    "liczba": 113
+    "liczba": 115
    },
    {
     "rok": 2020,
-    "liczba": 64
+    "liczba": 66
    },
    {
     "rok": 2021,
@@ -201,17 +201,17 @@
    },
    {
     "rok": 2022,
-    "liczba": 48
+    "liczba": 50
    },
    {
     "rok": 2023,
-    "liczba": 13
+    "liczba": 14
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1279
+    "liczba": 1293
    },
    {
     "nazwa": "Diesel",
@@ -229,7 +229,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 1337
+    "liczba": 1349
    },
    {
     "nazwa": "2,0 l",
@@ -237,13 +237,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 33
+    "liczba": 35
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 866
+    "liczba": 880
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -261,11 +261,11 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 1240
+    "liczba": 1251
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 67
+    "liczba": 69
    },
    {
     "nazwa": "Coupe",
@@ -273,14 +273,14 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 36
+    "liczba": 37
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 35
    }
   ],
-  "noweOdPaczki": 1303,
+  "noweOdPaczki": 1317,
   "hybrydy": 25,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -314,7 +314,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 224
+    "liczba": 238
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -664,7 +664,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "maserati",
  "modelSlug": "ghibli",

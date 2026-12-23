@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW i3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 656 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I3, I3S, I3 REX, I3 50 XDRIVE, I3 40 XDRIVE).",
-  "liczbaWPolsce": 3062,
-  "aktywne": 3032,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW i3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 665 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I3, I3S, I3 REX, I3 50 XDRIVE, I3 40 XDRIVE).",
+  "liczbaWPolsce": 3071,
+  "aktywne": 3041,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 144
+    "liczba": 145
    },
    {
     "teryt": "12",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 950
+    "liczba": 954
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 134
+    "liczba": 135
    },
    {
     "teryt": "20",
@@ -58,7 +58,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 128
+    "liczba": 130
    },
    {
     "teryt": "24",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 283
+    "liczba": 284
    },
    {
     "teryt": "32",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 250
+    "liczba": 251
    },
    {
     "rok": 2015,
@@ -101,7 +101,7 @@
    },
    {
     "rok": 2017,
-    "liczba": 320
+    "liczba": 322
    },
    {
     "rok": 2018,
@@ -137,13 +137,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 43
+    "liczba": 49
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 2801
+    "liczba": 2810
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
@@ -161,13 +161,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2732
+    "liczba": 2741
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1313
+    "liczba": 1316
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -175,7 +175,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 486
+    "liczba": 492
    },
    {
     "nazwa": "Inne / brak danych",
@@ -185,11 +185,11 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 1631
+    "liczba": 1638
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1313
+    "liczba": 1314
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
@@ -201,12 +201,12 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 36
+    "liczba": 37
    }
   ],
-  "noweOdPaczki": 2656,
+  "noweOdPaczki": 2665,
   "hybrydy": 245,
-  "elektryczne": 2776,
+  "elektryczne": 2785,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 303
+    "liczba": 312
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -579,7 +579,7 @@
     "liczba": 59
    }
   ],
-  "miejsce": 530,
+  "miejsce": 532,
   "miejsceWMarce": 18,
   "modeliWMarce": 43,
   "sredniRocznik": 2018.1
@@ -588,7 +588,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "i3",

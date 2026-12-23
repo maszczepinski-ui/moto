@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Seat Tarraco – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 313 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TARRACO).",
-  "liczbaWPolsce": 2652,
-  "aktywne": 2652,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Seat Tarraco – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 324 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TARRACO).",
+  "liczbaWPolsce": 2663,
+  "aktywne": 2663,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -29,27 +29,27 @@
    },
    {
     "teryt": "08",
-    "liczba": 90
+    "liczba": 92
    },
    {
     "teryt": "10",
-    "liczba": 128
+    "liczba": 129
    },
    {
     "teryt": "12",
-    "liczba": 276
+    "liczba": 277
    },
    {
     "teryt": "14",
-    "liczba": 394
+    "liczba": 395
    },
    {
     "teryt": "16",
-    "liczba": 101
+    "liczba": 102
    },
    {
     "teryt": "18",
-    "liczba": 92
+    "liczba": 94
    },
    {
     "teryt": "20",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 254
+    "liczba": 255
    },
    {
     "teryt": "24",
@@ -73,11 +73,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 310
+    "liczba": 311
    },
    {
     "teryt": "32",
-    "liczba": 137
+    "liczba": 138
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,37 +88,37 @@
    },
    {
     "rok": 2019,
-    "liczba": 861
+    "liczba": 865
    },
    {
     "rok": 2020,
-    "liczba": 418
+    "liczba": 419
    },
    {
     "rok": 2021,
-    "liczba": 524
+    "liczba": 526
    },
    {
     "rok": 2022,
-    "liczba": 274
+    "liczba": 275
    },
    {
     "rok": 2023,
-    "liczba": 379
+    "liczba": 381
    },
    {
     "rok": 2024,
-    "liczba": 102
+    "liczba": 103
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1411
+    "liczba": 1416
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1192
+    "liczba": 1198
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
@@ -132,11 +132,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 1960
+    "liczba": 1969
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 651
+    "liczba": 653
    },
    {
     "nazwa": "1,4 l",
@@ -154,7 +154,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 611
+    "liczba": 622
    },
    {
     "nazwa": "Inne / brak danych",
@@ -164,18 +164,18 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 2561
+    "liczba": 2571
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 54
+    "liczba": 55
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 37
    }
   ],
-  "noweOdPaczki": 2313,
+  "noweOdPaczki": 2324,
   "hybrydy": 41,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -209,7 +209,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 240
+    "liczba": 251
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -559,7 +559,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "seat",
  "modelSlug": "tarraco",
@@ -586,9 +586,9 @@
    "adres": "/marki/mercedes-benz/klasa-glc/"
   },
   {
-   "slug": "bmw-x2",
-   "nazwa": "BMW X2",
-   "adres": "/marki/bmw/x2/"
+   "slug": "jaguar-e-pace",
+   "nazwa": "Jaguar E-Pace",
+   "adres": "/marki/jaguar/e-pace/"
   }
  ]
 }

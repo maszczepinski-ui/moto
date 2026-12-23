@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda MX-30 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 371 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MX-30, MAZDA MX-30).",
-  "liczbaWPolsce": 1371,
-  "aktywne": 1371,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda MX-30 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 372 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MX-30, MAZDA MX-30).",
+  "liczbaWPolsce": 1372,
+  "aktywne": 1372,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 233
+    "liczba": 234
    },
    {
     "teryt": "26",
@@ -97,7 +97,7 @@
    },
    {
     "rok": 2023,
-    "liczba": 292
+    "liczba": 293
    },
    {
     "rok": 2024,
@@ -111,7 +111,7 @@
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 59
+    "liczba": 60
    },
    {
     "nazwa": "Inne / brak danych",
@@ -121,7 +121,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,7 l",
-    "liczba": 100
+    "liczba": 101
    },
    {
     "nazwa": "Inne / brak danych",
@@ -139,7 +139,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 176
+    "liczba": 177
    },
    {
     "nazwa": "Inne / brak danych",
@@ -149,7 +149,7 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 1312
+    "liczba": 1313
    },
    {
     "nazwa": "Hatchback",
@@ -160,8 +160,8 @@
     "liczba": 13
    }
   ],
-  "noweOdPaczki": 1371,
-  "hybrydy": 59,
+  "noweOdPaczki": 1372,
+  "hybrydy": 60,
   "elektryczne": 1306,
   "pierwszeRejestracje": [
    {
@@ -190,7 +190,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 59
+    "liczba": 60
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -540,7 +540,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "mazda",
  "modelSlug": "mx-30",
@@ -562,14 +562,14 @@
    "adres": "/marki/volkswagen/id-4/"
   },
   {
-   "slug": "audi-q4",
-   "nazwa": "Audi Q4",
-   "adres": "/marki/audi/q4/"
-  },
-  {
    "slug": "mercedes-benz-eqb",
    "nazwa": "Mercedes-Benz EQB",
    "adres": "/marki/mercedes-benz/eqb/"
+  },
+  {
+   "slug": "audi-q4",
+   "nazwa": "Audi Q4",
+   "adres": "/marki/audi/q4/"
   }
  ]
 }

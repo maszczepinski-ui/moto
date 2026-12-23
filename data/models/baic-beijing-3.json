@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BAIC Beijing 3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 377 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BEIJING 3).",
-  "liczbaWPolsce": 3377,
-  "aktywne": 3377,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BAIC Beijing 3 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 434 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BEIJING 3).",
+  "liczbaWPolsce": 3434,
+  "aktywne": 3434,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 293
+    "liczba": 300
    },
    {
     "teryt": "04",
@@ -25,23 +25,23 @@
    },
    {
     "teryt": "06",
-    "liczba": 129
+    "liczba": 132
    },
    {
     "teryt": "08",
-    "liczba": 156
+    "liczba": 159
    },
    {
     "teryt": "10",
-    "liczba": 202
+    "liczba": 205
    },
    {
     "teryt": "12",
-    "liczba": 331
+    "liczba": 335
    },
    {
     "teryt": "14",
-    "liczba": 496
+    "liczba": 507
    },
    {
     "teryt": "16",
@@ -57,27 +57,27 @@
    },
    {
     "teryt": "22",
-    "liczba": 129
+    "liczba": 131
    },
    {
     "teryt": "24",
-    "liczba": 537
+    "liczba": 550
    },
    {
     "teryt": "26",
-    "liczba": 146
+    "liczba": 147
    },
    {
     "teryt": "28",
-    "liczba": 100
+    "liczba": 104
    },
    {
     "teryt": "30",
-    "liczba": 320
+    "liczba": 325
    },
    {
     "teryt": "32",
-    "liczba": 95
+    "liczba": 96
    }
   ],
   "bezWojewodztwa": 0,
@@ -92,13 +92,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 1005
+    "liczba": 1062
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3133
+    "liczba": 3189
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -106,19 +106,19 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1
+    "liczba": 2
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 3377
+    "liczba": 3434
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 3246
+    "liczba": 3303
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -132,15 +132,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 3375
+    "liczba": 3432
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 2
    }
   ],
-  "noweOdPaczki": 3377,
-  "hybrydy": 1,
+  "noweOdPaczki": 3434,
+  "hybrydy": 2,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -153,7 +153,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1495
+    "liczba": 1552
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -494,7 +494,7 @@
     "liczba": 84
    }
   ],
-  "miejsce": 504,
+  "miejsce": 503,
   "miejsceWMarce": 2,
   "modeliWMarce": 4,
   "sredniRocznik": 2025.1
@@ -503,7 +503,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "baic",
  "modelSlug": "beijing-3",

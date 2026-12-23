@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DFSK Seres – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 212 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SERES 3, SERES 5).",
-  "liczbaWPolsce": 212,
-  "aktywne": 212,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DFSK Seres – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 214 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SERES 3, SERES 5).",
+  "liczbaWPolsce": 214,
+  "aktywne": 214,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 64
+    "liczba": 66
    },
    {
     "teryt": "16",
@@ -97,23 +97,27 @@
    },
    {
     "rok": 2024,
-    "liczba": 0
+    "liczba": 1
    },
    {
     "rok": 2025,
-    "liczba": 1
+    "liczba": 2
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 212
+    "liczba": 213
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 212
+    "liczba": 214
    }
   ],
   "pochodzenie": [
@@ -127,7 +131,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 11
+    "liczba": 13
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -141,16 +145,16 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 7
+    "liczba": 8
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2
+    "liczba": 3
    }
   ],
-  "noweOdPaczki": 212,
-  "hybrydy": 0,
-  "elektryczne": 212,
+  "noweOdPaczki": 214,
+  "hybrydy": 1,
+  "elektryczne": 213,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -174,7 +178,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 12
+    "liczba": 14
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -515,7 +519,7 @@
     "liczba": 1
    }
   ],
-  "miejsce": 1264,
+  "miejsce": 1259,
   "miejsceWMarce": 1,
   "modeliWMarce": 1,
   "sredniRocznik": 2022.0
@@ -524,7 +528,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "dfsk",
  "modelSlug": "seres",

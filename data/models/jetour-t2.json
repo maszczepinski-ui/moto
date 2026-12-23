@@ -10,22 +10,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jetour T2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 629 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JETOUR T2, T2).",
-  "liczbaWPolsce": 1629,
-  "aktywne": 1629,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jetour T2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 718 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JETOUR T2, T2).",
+  "liczbaWPolsce": 1718,
+  "aktywne": 1718,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 105
+    "liczba": 112
    },
    {
     "teryt": "04",
-    "liczba": 39
+    "liczba": 44
    },
    {
     "teryt": "06",
-    "liczba": 47
+    "liczba": 50
    },
    {
     "teryt": "08",
@@ -33,47 +33,47 @@
    },
    {
     "teryt": "10",
-    "liczba": 86
+    "liczba": 88
    },
    {
     "teryt": "12",
-    "liczba": 232
+    "liczba": 241
    },
    {
     "teryt": "14",
-    "liczba": 311
+    "liczba": 328
    },
    {
     "teryt": "16",
-    "liczba": 44
+    "liczba": 45
    },
    {
     "teryt": "18",
-    "liczba": 80
+    "liczba": 86
    },
    {
     "teryt": "20",
-    "liczba": 21
+    "liczba": 25
    },
    {
     "teryt": "22",
-    "liczba": 172
+    "liczba": 186
    },
    {
     "teryt": "24",
-    "liczba": 257
+    "liczba": 263
    },
    {
     "teryt": "26",
-    "liczba": 42
+    "liczba": 43
    },
    {
     "teryt": "28",
-    "liczba": 55
+    "liczba": 60
    },
    {
     "teryt": "30",
-    "liczba": 114
+    "liczba": 123
    },
    {
     "teryt": "32",
@@ -88,25 +88,25 @@
    },
    {
     "rok": 2025,
-    "liczba": 321
+    "liczba": 322
    },
    {
     "rok": 2026,
-    "liczba": 1293
+    "liczba": 1381
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1458
+    "liczba": 1543
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 142
+    "liczba": 145
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 26
+    "liczba": 27
    },
    {
     "nazwa": "Inne / brak danych",
@@ -116,25 +116,25 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 1602
+    "liczba": 1690
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 27
+    "liczba": 28
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1460
+    "liczba": 1546
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 120
+    "liczba": 122
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 25
+    "liczba": 26
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -144,15 +144,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 1605
+    "liczba": 1693
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 24
+    "liczba": 25
    }
   ],
-  "noweOdPaczki": 1629,
-  "hybrydy": 26,
+  "noweOdPaczki": 1718,
+  "hybrydy": 27,
   "elektryczne": 1,
   "pierwszeRejestracje": [
    {
@@ -161,7 +161,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1609
+    "liczba": 1698
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -502,7 +502,7 @@
     "liczba": 109
    }
   ],
-  "miejsce": 682,
+  "miejsce": 669,
   "miejsceWMarce": 1,
   "modeliWMarce": 3,
   "sredniRocznik": 2025.8
@@ -511,7 +511,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "jetour",
  "modelSlug": "t2",

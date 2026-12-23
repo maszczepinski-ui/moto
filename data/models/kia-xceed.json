@@ -10,123 +10,123 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia XCeed – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 28 316 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XCEED, XCEED GPL).",
-  "liczbaWPolsce": 28437,
-  "aktywne": 28437,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia XCeed – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 28 421 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: XCEED, XCEED GPL).",
+  "liczbaWPolsce": 28542,
+  "aktywne": 28542,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1704
+    "liczba": 1710
    },
    {
     "teryt": "04",
-    "liczba": 1235
+    "liczba": 1240
    },
    {
     "teryt": "06",
-    "liczba": 1264
+    "liczba": 1268
    },
    {
     "teryt": "08",
-    "liczba": 480
+    "liczba": 486
    },
    {
     "teryt": "10",
-    "liczba": 2165
+    "liczba": 2175
    },
    {
     "teryt": "12",
-    "liczba": 3310
+    "liczba": 3324
    },
    {
     "teryt": "14",
-    "liczba": 5616
+    "liczba": 5632
    },
    {
     "teryt": "16",
-    "liczba": 446
+    "liczba": 447
    },
    {
     "teryt": "18",
-    "liczba": 1202
+    "liczba": 1208
    },
    {
     "teryt": "20",
-    "liczba": 801
+    "liczba": 806
    },
    {
     "teryt": "22",
-    "liczba": 1766
+    "liczba": 1769
    },
    {
     "teryt": "24",
-    "liczba": 4089
+    "liczba": 4105
    },
    {
     "teryt": "26",
-    "liczba": 655
+    "liczba": 657
    },
    {
     "teryt": "28",
-    "liczba": 703
+    "liczba": 705
    },
    {
     "teryt": "30",
-    "liczba": 2127
+    "liczba": 2134
    },
    {
     "teryt": "32",
-    "liczba": 874
+    "liczba": 876
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2019,
-    "liczba": 929
+    "liczba": 930
    },
    {
     "rok": 2020,
-    "liczba": 3157
+    "liczba": 3164
    },
    {
     "rok": 2021,
-    "liczba": 5173
+    "liczba": 5176
    },
    {
     "rok": 2022,
-    "liczba": 4313
+    "liczba": 4318
    },
    {
     "rok": 2023,
-    "liczba": 4316
+    "liczba": 4320
    },
    {
     "rok": 2024,
-    "liczba": 4680
+    "liczba": 4681
    },
    {
     "rok": 2025,
-    "liczba": 3538
+    "liczba": 3539
    },
    {
     "rok": 2026,
-    "liczba": 2234
+    "liczba": 2317
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 25882
+    "liczba": 25980
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1966
+    "liczba": 1971
    },
    {
     "nazwa": "Diesel",
-    "liczba": 403
+    "liczba": 405
    },
    {
     "nazwa": "Inne / brak danych",
@@ -136,19 +136,19 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 17237
+    "liczba": 17245
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 8181
+    "liczba": 8273
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 2627
+    "liczba": 2631
    },
    {
     "nazwa": "1,0 l",
-    "liczba": 391
+    "liczba": 392
    },
    {
     "nazwa": "Inne / brak danych",
@@ -158,7 +158,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 18597
+    "liczba": 18678
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -166,25 +166,25 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1258
+    "liczba": 1281
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 49
+    "liczba": 50
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 28342
+    "liczba": 28447
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 95
    }
   ],
-  "noweOdPaczki": 28316,
-  "hybrydy": 2069,
+  "noweOdPaczki": 28421,
+  "hybrydy": 2074,
   "elektryczne": 2,
   "pierwszeRejestracje": [
    {
@@ -217,7 +217,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 3926
+    "liczba": 4031
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -567,7 +567,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "xceed",

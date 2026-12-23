@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Expedition – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 224 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EXPEDITION).",
-  "liczbaWPolsce": 334,
-  "aktywne": 261,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Ford Expedition – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 225 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: EXPEDITION).",
+  "liczbaWPolsce": 335,
+  "aktywne": 262,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 66
+    "liczba": 67
    },
    {
     "teryt": "16",
@@ -187,7 +187,7 @@
    },
    {
     "rok": 2021,
-    "liczba": 7
+    "liczba": 8
    },
    {
     "rok": 2022,
@@ -209,7 +209,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 186
+    "liczba": 187
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -227,7 +227,7 @@
    },
    {
     "nazwa": "3,5 l",
-    "liczba": 91
+    "liczba": 92
    },
    {
     "nazwa": "4,6 l",
@@ -241,7 +241,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 188
+    "liczba": 189
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -259,7 +259,7 @@
    },
    {
     "nazwa": "Van",
-    "liczba": 45
+    "liczba": 46
    },
    {
     "nazwa": "Terenowy",
@@ -278,7 +278,7 @@
     "liczba": 17
    }
   ],
-  "noweOdPaczki": 224,
+  "noweOdPaczki": 225,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -312,7 +312,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 47
+    "liczba": 48
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -656,27 +656,27 @@
   "miejsce": 1119,
   "miejsceWMarce": 41,
   "modeliWMarce": 47,
-  "sredniRocznik": 2009.4
+  "sredniRocznik": 2009.5
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "ford",
  "modelSlug": "expedition",
  "adres": "/marki/ford/expedition/",
  "konkurenci": [
   {
-   "slug": "nissan-murano",
-   "nazwa": "Nissan Murano",
-   "adres": "/marki/nissan/murano/"
-  },
-  {
    "slug": "jeep-grand-cherokee",
    "nazwa": "Jeep Grand Cherokee",
    "adres": "/marki/jeep/grand-cherokee/"
+  },
+  {
+   "slug": "nissan-murano",
+   "nazwa": "Nissan Murano",
+   "adres": "/marki/nissan/murano/"
   },
   {
    "slug": "mercedes-benz-klasa-gl",

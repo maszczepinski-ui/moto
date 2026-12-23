@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG S5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 300 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG S5 EV, MGS5 EV).",
-  "liczbaWPolsce": 300,
-  "aktywne": 300,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG S5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 309 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG S5 EV, MGS5 EV).",
+  "liczbaWPolsce": 309,
+  "aktywne": 309,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 13
+    "liczba": 14
    },
    {
     "teryt": "04",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 19
+    "liczba": 20
    },
    {
     "teryt": "14",
-    "liczba": 74
+    "liczba": 76
    },
    {
     "teryt": "16",
@@ -57,11 +57,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 30
+    "liczba": 31
    },
    {
     "teryt": "24",
-    "liczba": 45
+    "liczba": 46
    },
    {
     "teryt": "26",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 22
+    "liczba": 25
    },
    {
     "teryt": "32",
@@ -84,52 +84,52 @@
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 254
+    "liczba": 255
    },
    {
     "rok": 2026,
-    "liczba": 46
+    "liczba": 54
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 300
+    "liczba": 309
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 300
+    "liczba": 309
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 277
+    "liczba": 285
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
     "liczba": 22
    },
    {
-    "nazwa": "Inne / brak danych",
-    "liczba": 1
+    "nazwa": "Sprowadzony z zagranicy (używany)",
+    "liczba": 2
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 294
+    "liczba": 303
    },
    {
     "nazwa": "Kombi",
     "liczba": 6
    }
   ],
-  "noweOdPaczki": 300,
+  "noweOdPaczki": 309,
   "hybrydy": 0,
-  "elektryczne": 300,
+  "elektryczne": 309,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -137,7 +137,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 187
+    "liczba": 196
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -478,7 +478,7 @@
     "liczba": 13
    }
   ],
-  "miejsce": 1149,
+  "miejsce": 1141,
   "miejsceWMarce": 7,
   "modeliWMarce": 8,
   "sredniRocznik": 2025.2
@@ -487,7 +487,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "mg",
  "modelSlug": "s5",

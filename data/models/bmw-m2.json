@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 113 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M2, M240I XDRIVE, M235I XDRIVE, M2 COMPETITION, M240I).",
-  "liczbaWPolsce": 3222,
-  "aktywne": 3204,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW M2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 129 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: M2, M240I XDRIVE, M235I XDRIVE, M2 COMPETITION, M240I).",
+  "liczbaWPolsce": 3238,
+  "aktywne": 3220,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,27 +26,27 @@
    },
    {
     "teryt": "06",
-    "liczba": 117
+    "liczba": 119
    },
    {
     "teryt": "08",
-    "liczba": 49
+    "liczba": 51
    },
    {
     "teryt": "10",
-    "liczba": 159
+    "liczba": 160
    },
    {
     "teryt": "12",
-    "liczba": 440
+    "liczba": 441
    },
    {
     "teryt": "14",
-    "liczba": 728
+    "liczba": 731
    },
    {
     "teryt": "16",
-    "liczba": 45
+    "liczba": 46
    },
    {
     "teryt": "18",
@@ -58,11 +58,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 176
+    "liczba": 177
    },
    {
     "teryt": "24",
-    "liczba": 401
+    "liczba": 403
    },
    {
     "teryt": "26",
@@ -74,11 +74,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 333
+    "liczba": 334
    },
    {
     "teryt": "32",
-    "liczba": 127
+    "liczba": 129
    }
   ],
   "bezWojewodztwa": 2,
@@ -93,7 +93,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 129
+    "liczba": 130
    },
    {
     "rok": 2017,
@@ -101,7 +101,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 134
+    "liczba": 135
    },
    {
     "rok": 2019,
@@ -125,7 +125,7 @@
    },
    {
     "rok": 2024,
-    "liczba": 412
+    "liczba": 413
    },
    {
     "rok": 2025,
@@ -133,17 +133,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 217
+    "liczba": 230
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3177
+    "liczba": 3190
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 41
+    "liczba": 44
    },
    {
     "nazwa": "Inne / brak danych",
@@ -153,7 +153,7 @@
   "pojemnosci": [
    {
     "nazwa": "3,0 l",
-    "liczba": 2561
+    "liczba": 2577
    },
    {
     "nazwa": "2,0 l",
@@ -167,7 +167,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1498
+    "liczba": 1511
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -175,7 +175,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 653
+    "liczba": 656
    },
    {
     "nazwa": "Inne / brak danych",
@@ -185,7 +185,7 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 2424
+    "liczba": 2440
    },
    {
     "nazwa": "Sedan",
@@ -204,8 +204,8 @@
     "liczba": 35
    }
   ],
-  "noweOdPaczki": 3113,
-  "hybrydy": 41,
+  "noweOdPaczki": 3129,
+  "hybrydy": 44,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 633
+    "liczba": 649
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -579,7 +579,7 @@
     "liczba": 67
    }
   ],
-  "miejsce": 524,
+  "miejsce": 523,
   "miejsceWMarce": 17,
   "modeliWMarce": 43,
   "sredniRocznik": 2021.5
@@ -588,7 +588,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "m2",

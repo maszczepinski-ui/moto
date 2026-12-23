@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi RS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 930 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RS Q8, RS Q3 SPORTBACK, RS E-TRON GT, RS Q3, RS E-TRON GT PERFORMANCE).",
-  "liczbaWPolsce": 1930,
-  "aktywne": 1930,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi RS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 939 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RS Q8, RS Q3 SPORTBACK, RS E-TRON GT, RS Q3, RS E-TRON GT PERFORMANCE).",
+  "liczbaWPolsce": 1939,
+  "aktywne": 1939,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 44
+    "liczba": 45
    },
    {
     "teryt": "08",
@@ -34,7 +34,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 100
+    "liczba": 101
    },
    {
     "teryt": "12",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 549
+    "liczba": 553
    },
    {
     "teryt": "16",
@@ -70,11 +70,11 @@
    },
    {
     "teryt": "28",
-    "liczba": 27
+    "liczba": 28
    },
    {
     "teryt": "30",
-    "liczba": 221
+    "liczba": 223
    },
    {
     "teryt": "32",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2015,
-    "liczba": 5
+    "liczba": 6
    },
    {
     "rok": 2016,
@@ -109,7 +109,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 254
+    "liczba": 255
    },
    {
     "rok": 2021,
@@ -125,49 +125,49 @@
    },
    {
     "rok": 2024,
-    "liczba": 269
+    "liczba": 271
    },
    {
     "rok": 2025,
-    "liczba": 214
+    "liczba": 215
    },
    {
     "rok": 2026,
-    "liczba": 91
+    "liczba": 95
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1280
+    "liczba": 1284
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 446
+    "liczba": 449
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 204
+    "liczba": 206
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,5 l",
-    "liczba": 938
+    "liczba": 939
    },
    {
     "nazwa": "4,0 l",
-    "liczba": 783
+    "liczba": 789
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 209
+    "liczba": 211
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 969
+    "liczba": 973
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -175,7 +175,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 151
+    "liczba": 156
    },
    {
     "nazwa": "Inne / brak danych",
@@ -185,7 +185,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1682
+    "liczba": 1690
    },
    {
     "nazwa": "Kombi",
@@ -193,16 +193,16 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 28
+    "liczba": 29
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 31
    }
   ],
-  "noweOdPaczki": 1930,
-  "hybrydy": 446,
-  "elektryczne": 204,
+  "noweOdPaczki": 1939,
+  "hybrydy": 449,
+  "elektryczne": 206,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -234,7 +234,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 199
+    "liczba": 208
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -575,7 +575,7 @@
     "liczba": 12
    }
   ],
-  "miejsce": 637,
+  "miejsce": 638,
   "miejsceWMarce": 27,
   "modeliWMarce": 54,
   "sredniRocznik": 2022.4
@@ -584,7 +584,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "rs",

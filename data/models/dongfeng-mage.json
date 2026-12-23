@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dongfeng Mage – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 346 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MAGE, MAGE HEV).",
-  "liczbaWPolsce": 346,
-  "aktywne": 346,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dongfeng Mage – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 353 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MAGE, MAGE HEV).",
+  "liczbaWPolsce": 353,
+  "aktywne": 353,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -21,7 +21,7 @@
    },
    {
     "teryt": "04",
-    "liczba": 24
+    "liczba": 26
    },
    {
     "teryt": "06",
@@ -37,7 +37,7 @@
    },
    {
     "teryt": "12",
-    "liczba": 34
+    "liczba": 35
    },
    {
     "teryt": "14",
@@ -45,7 +45,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 25
+    "liczba": 26
    },
    {
     "teryt": "20",
@@ -53,7 +53,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 38
+    "liczba": 40
    },
    {
     "teryt": "24",
@@ -69,7 +69,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 73
+    "liczba": 74
    },
    {
     "teryt": "32",
@@ -84,21 +84,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 327
+    "liczba": 332
    },
    {
     "rok": 2026,
-    "liczba": 4
+    "liczba": 6
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 301
+    "liczba": 305
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 44
+    "liczba": 47
    },
    {
     "nazwa": "Inne / brak danych",
@@ -108,13 +108,13 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 346
+    "liczba": 353
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 326
+    "liczba": 333
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -128,11 +128,11 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 346
+    "liczba": 353
    }
   ],
-  "noweOdPaczki": 346,
-  "hybrydy": 44,
+  "noweOdPaczki": 353,
+  "hybrydy": 47,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -141,7 +141,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 290
+    "liczba": 297
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -482,7 +482,7 @@
     "liczba": 10
    }
   ],
-  "miejsce": 1107,
+  "miejsce": 1104,
   "miejsceWMarce": 1,
   "modeliWMarce": 1,
   "sredniRocznik": 2025.0
@@ -491,7 +491,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "dongfeng",
  "modelSlug": "mage",
@@ -503,14 +503,14 @@
    "adres": "/marki/baic/x55/"
   },
   {
-   "slug": "baic-beijing-3",
-   "nazwa": "BAIC Beijing 3",
-   "adres": "/marki/baic/beijing-3/"
-  },
-  {
    "slug": "lexus-lbx",
    "nazwa": "Lexus LBX",
    "adres": "/marki/lexus/lbx/"
+  },
+  {
+   "slug": "baic-beijing-3",
+   "nazwa": "BAIC Beijing 3",
+   "adres": "/marki/baic/beijing-3/"
   },
   {
    "slug": "ssangyong-torres",

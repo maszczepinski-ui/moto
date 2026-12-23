@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Spring – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 318 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPRING).",
-  "liczbaWPolsce": 3318,
-  "aktywne": 3318,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Dacia Spring – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 324 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SPRING).",
+  "liczbaWPolsce": 3324,
+  "aktywne": 3324,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -37,11 +37,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 506
+    "liczba": 507
    },
    {
     "teryt": "14",
-    "liczba": 730
+    "liczba": 731
    },
    {
     "teryt": "16",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 159
+    "liczba": 160
    },
    {
     "teryt": "20",
@@ -61,11 +61,11 @@
    },
    {
     "teryt": "24",
-    "liczba": 444
+    "liczba": 446
    },
    {
     "teryt": "26",
-    "liczba": 52
+    "liczba": 53
    },
    {
     "teryt": "28",
@@ -92,11 +92,11 @@
    },
    {
     "rok": 2022,
-    "liczba": 681
+    "liczba": 682
    },
    {
     "rok": 2023,
-    "liczba": 526
+    "liczba": 528
    },
    {
     "rok": 2024,
@@ -104,25 +104,29 @@
    },
    {
     "rok": 2025,
-    "liczba": 870
+    "liczba": 871
+   },
+   {
+    "rok": 2026,
+    "liczba": 7
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 3318
+    "liczba": 3324
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 3318
+    "liczba": 3324
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2124
+    "liczba": 2127
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -130,7 +134,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 453
+    "liczba": 456
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -144,16 +148,16 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 3303
+    "liczba": 3309
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 15
    }
   ],
-  "noweOdPaczki": 3318,
+  "noweOdPaczki": 3324,
   "hybrydy": 0,
-  "elektryczne": 3318,
+  "elektryczne": 3324,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -177,7 +181,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 443
+    "liczba": 449
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -518,7 +522,7 @@
     "liczba": 58
    }
   ],
-  "miejsce": 511,
+  "miejsce": 513,
   "miejsceWMarce": 9,
   "modeliWMarce": 12,
   "sredniRocznik": 2023.1
@@ -527,7 +531,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "dacia",
  "modelSlug": "spring",

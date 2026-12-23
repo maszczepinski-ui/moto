@@ -10,14 +10,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Phaeton – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 126 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PHAETON, PHAETON 3.0 TDI).",
-  "liczbaWPolsce": 2547,
-  "aktywne": 1755,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Volkswagen Phaeton – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 127 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PHAETON, PHAETON 3.0 TDI).",
+  "liczbaWPolsce": 2548,
+  "aktywne": 1756,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 346
+    "liczba": 347
    },
    {
     "teryt": "04",
@@ -88,7 +88,7 @@
    },
    {
     "rok": 2003,
-    "liczba": 327
+    "liczba": 328
    },
    {
     "rok": 2004,
@@ -150,7 +150,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 367
+    "liczba": 368
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -176,7 +176,7 @@
    },
    {
     "nazwa": "3,2 l",
-    "liczba": 256
+    "liczba": 257
    },
    {
     "nazwa": "6,0 l",
@@ -190,7 +190,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1544
+    "liczba": 1545
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -204,7 +204,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 2475
+    "liczba": 2476
    },
    {
     "nazwa": "Hatchback",
@@ -215,7 +215,7 @@
     "liczba": 41
    }
   ],
-  "noweOdPaczki": 1126,
+  "noweOdPaczki": 1127,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -249,7 +249,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 89
+    "liczba": 90
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -599,7 +599,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "volkswagen",
  "modelSlug": "phaeton",
@@ -621,14 +621,14 @@
    "adres": "/marki/mercedes-benz/klasa-e/"
   },
   {
-   "slug": "mercedes-benz-klasa-s",
-   "nazwa": "Mercedes-Benz Klasa S",
-   "adres": "/marki/mercedes-benz/klasa-s/"
-  },
-  {
    "slug": "mercedes-benz-klasa-cls",
    "nazwa": "Mercedes-Benz Klasa CLS",
    "adres": "/marki/mercedes-benz/klasa-cls/"
+  },
+  {
+   "slug": "mercedes-benz-klasa-s",
+   "nazwa": "Mercedes-Benz Klasa S",
+   "adres": "/marki/mercedes-benz/klasa-s/"
   }
  ]
 }

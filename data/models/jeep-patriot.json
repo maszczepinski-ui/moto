@@ -13,14 +13,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jeep Patriot – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 108 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PATRIOT, PATRIOT 2.4, PATRIOT LIMITED CRD, PATRIOT SPORT, PATRIOT SPORT 4WD).",
-  "liczbaWPolsce": 1786,
-  "aktywne": 1479,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jeep Patriot – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 112 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: PATRIOT, PATRIOT 2.4, PATRIOT LIMITED CRD, PATRIOT SPORT, PATRIOT SPORT 4WD).",
+  "liczbaWPolsce": 1790,
+  "aktywne": 1483,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 149
+    "liczba": 150
    },
    {
     "teryt": "04",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 114
+    "liczba": 115
    },
    {
     "teryt": "20",
@@ -68,7 +68,7 @@
    },
    {
     "teryt": "26",
-    "liczba": 62
+    "liczba": 63
    },
    {
     "teryt": "28",
@@ -76,7 +76,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 151
+    "liczba": 152
    },
    {
     "teryt": "32",
@@ -87,7 +87,7 @@
   "roczniki": [
    {
     "rok": 2007,
-    "liczba": 385
+    "liczba": 386
    },
    {
     "rok": 2008,
@@ -95,11 +95,11 @@
    },
    {
     "rok": 2009,
-    "liczba": 269
+    "liczba": 270
    },
    {
     "rok": 2010,
-    "liczba": 180
+    "liczba": 181
    },
    {
     "rok": 2011,
@@ -123,7 +123,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 96
+    "liczba": 97
    },
    {
     "rok": 2017,
@@ -133,7 +133,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 920
+    "liczba": 922
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -141,7 +141,7 @@
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 404
+    "liczba": 406
    },
    {
     "nazwa": "Inne / brak danych",
@@ -151,11 +151,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 905
+    "liczba": 907
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 766
+    "liczba": 767
    },
    {
     "nazwa": "2,1 l",
@@ -163,13 +163,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 9
+    "liczba": 10
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 993
+    "liczba": 997
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -187,11 +187,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 903
+    "liczba": 906
    },
    {
     "nazwa": "Kombi",
-    "liczba": 404
+    "liczba": 405
    },
    {
     "nazwa": "Terenowy",
@@ -210,7 +210,7 @@
     "liczba": 43
    }
   ],
-  "noweOdPaczki": 1108,
+  "noweOdPaczki": 1112,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -244,7 +244,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 104
+    "liczba": 108
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -585,7 +585,7 @@
     "liczba": 6
    }
   ],
-  "miejsce": 660,
+  "miejsce": 659,
   "miejsceWMarce": 7,
   "modeliWMarce": 10,
   "sredniRocznik": 2009.5
@@ -594,7 +594,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "jeep",
  "modelSlug": "patriot",
@@ -616,14 +616,14 @@
    "adres": "/marki/mercedes-benz/vito/"
   },
   {
-   "slug": "citroen-c-crosser",
-   "nazwa": "Citroen C-Crosser",
-   "adres": "/marki/citroen/c-crosser/"
-  },
-  {
    "slug": "peugeot-4007",
    "nazwa": "Peugeot 4007",
    "adres": "/marki/peugeot/4007/"
+  },
+  {
+   "slug": "citroen-c-crosser",
+   "nazwa": "Citroen C-Crosser",
+   "adres": "/marki/citroen/c-crosser/"
   }
  ]
 }

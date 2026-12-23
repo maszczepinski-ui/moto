@@ -10,22 +10,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot Rifter – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 730 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RIFTER, RIFTER TRIPOD).",
-  "liczbaWPolsce": 4744,
-  "aktywne": 4744,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Peugeot Rifter – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 743 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: RIFTER, RIFTER TRIPOD).",
+  "liczbaWPolsce": 4757,
+  "aktywne": 4757,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 305
+    "liczba": 307
    },
    {
     "teryt": "04",
-    "liczba": 195
+    "liczba": 197
    },
    {
     "teryt": "06",
-    "liczba": 99
+    "liczba": 100
    },
    {
     "teryt": "08",
@@ -33,7 +33,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 182
+    "liczba": 183
    },
    {
     "teryt": "12",
@@ -41,7 +41,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 1244
+    "liczba": 1248
    },
    {
     "teryt": "16",
@@ -49,7 +49,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 193
+    "liczba": 194
    },
    {
     "teryt": "20",
@@ -61,7 +61,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 463
+    "liczba": 464
    },
    {
     "teryt": "26",
@@ -73,7 +73,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 633
+    "liczba": 634
    },
    {
     "teryt": "32",
@@ -84,11 +84,11 @@
   "roczniki": [
    {
     "rok": 2018,
-    "liczba": 425
+    "liczba": 427
    },
    {
     "rok": 2019,
-    "liczba": 1395
+    "liczba": 1399
    },
    {
     "rok": 2020,
@@ -112,21 +112,21 @@
    },
    {
     "rok": 2025,
-    "liczba": 28
+    "liczba": 29
    },
    {
     "rok": 2026,
-    "liczba": 163
+    "liczba": 169
    }
   ],
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 4106
+    "liczba": 4116
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 626
+    "liczba": 629
    },
    {
     "nazwa": "Inne / brak danych",
@@ -136,11 +136,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 4108
+    "liczba": 4118
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 625
+    "liczba": 628
    },
    {
     "nazwa": "Inne / brak danych",
@@ -150,7 +150,7 @@
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2374
+    "liczba": 2379
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -158,17 +158,21 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 556
+    "liczba": 563
+   },
+   {
+    "nazwa": "Sprowadzony z zagranicy jako nowy",
+    "liczba": 24
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 28
+    "liczba": 5
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 4482
+    "liczba": 4494
    },
    {
     "nazwa": "Kombi",
@@ -180,10 +184,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 39
+    "liczba": 40
    }
   ],
-  "noweOdPaczki": 3730,
+  "noweOdPaczki": 3743,
   "hybrydy": 0,
   "elektryczne": 1,
   "pierwszeRejestracje": [
@@ -217,7 +221,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 406
+    "liczba": 419
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -558,7 +562,7 @@
     "liczba": 23
    }
   ],
-  "miejsce": 458,
+  "miejsce": 459,
   "miejsceWMarce": 23,
   "modeliWMarce": 45,
   "sredniRocznik": 2020.3
@@ -567,7 +571,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "peugeot",
  "modelSlug": "rifter",

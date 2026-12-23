@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar E-Pace – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 328 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: E-PACE).",
-  "liczbaWPolsce": 1756,
-  "aktywne": 1756,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Jaguar E-Pace – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 337 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: E-PACE).",
+  "liczbaWPolsce": 1765,
+  "aktywne": 1765,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -34,11 +34,11 @@
    },
    {
     "teryt": "10",
-    "liczba": 105
+    "liczba": 107
    },
    {
     "teryt": "12",
-    "liczba": 153
+    "liczba": 154
    },
    {
     "teryt": "14",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 68
+    "liczba": 72
    },
    {
     "teryt": "20",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 224
+    "liczba": 225
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 210
+    "liczba": 211
    },
    {
     "teryt": "32",
@@ -89,19 +89,19 @@
    },
    {
     "rok": 2018,
-    "liczba": 411
+    "liczba": 413
    },
    {
     "rok": 2019,
-    "liczba": 654
+    "liczba": 657
    },
    {
     "rok": 2020,
-    "liczba": 259
+    "liczba": 260
    },
    {
     "rok": 2021,
-    "liczba": 200
+    "liczba": 203
    },
    {
     "rok": 2022,
@@ -119,19 +119,19 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 826
+    "liczba": 831
    },
    {
     "nazwa": "Diesel",
-    "liczba": 737
+    "liczba": 738
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 131
+    "liczba": 132
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 52
+    "liczba": 54
    },
    {
     "nazwa": "Inne / brak danych",
@@ -141,11 +141,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 1640
+    "liczba": 1648
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 114
+    "liczba": 115
    },
    {
     "nazwa": "Inne / brak danych",
@@ -163,7 +163,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 568
+    "liczba": 577
    },
    {
     "nazwa": "Inne / brak danych",
@@ -173,15 +173,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 1526
+    "liczba": 1530
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 120
+    "liczba": 123
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 48
+    "liczba": 49
    },
    {
     "nazwa": "Terenowy",
@@ -189,11 +189,11 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 41
+    "liczba": 42
    }
   ],
-  "noweOdPaczki": 1328,
-  "hybrydy": 183,
+  "noweOdPaczki": 1337,
+  "hybrydy": 186,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -226,7 +226,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 206
+    "liczba": 215
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -567,7 +567,7 @@
     "liczba": 18
    }
   ],
-  "miejsce": 664,
+  "miejsce": 663,
   "miejsceWMarce": 7,
   "modeliWMarce": 18,
   "sredniRocznik": 2019.4
@@ -576,7 +576,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "jaguar",
  "modelSlug": "e-pace",
@@ -603,9 +603,9 @@
    "adres": "/marki/audi/q5/"
   },
   {
-   "slug": "bmw-x1",
-   "nazwa": "BMW X1",
-   "adres": "/marki/bmw/x1/"
+   "slug": "skoda-superb",
+   "nazwa": "Skoda Superb",
+   "adres": "/marki/skoda/superb/"
   }
  ]
 }

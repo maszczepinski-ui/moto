@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mini Jcw – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 984 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JCW, JCW COUNTRYMAN ALL4, JCW E, JCW ACEMAN E).",
-  "liczbaWPolsce": 984,
-  "aktywne": 984,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mini Jcw – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 004 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: JCW, JCW COUNTRYMAN ALL4, JCW E, JCW ACEMAN E).",
+  "liczbaWPolsce": 1004,
+  "aktywne": 1004,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 51
+    "liczba": 52
    },
    {
     "teryt": "04",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 365
+    "liczba": 381
    },
    {
     "teryt": "16",
@@ -63,7 +63,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 154
+    "liczba": 156
    },
    {
     "teryt": "26",
@@ -79,51 +79,11 @@
    },
    {
     "teryt": "32",
-    "liczba": 27
+    "liczba": 28
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
-   {
-    "rok": 2013,
-    "liczba": 2
-   },
-   {
-    "rok": 2014,
-    "liczba": 0
-   },
-   {
-    "rok": 2015,
-    "liczba": 0
-   },
-   {
-    "rok": 2016,
-    "liczba": 0
-   },
-   {
-    "rok": 2017,
-    "liczba": 0
-   },
-   {
-    "rok": 2018,
-    "liczba": 0
-   },
-   {
-    "rok": 2019,
-    "liczba": 1
-   },
-   {
-    "rok": 2020,
-    "liczba": 0
-   },
-   {
-    "rok": 2021,
-    "liczba": 0
-   },
-   {
-    "rok": 2022,
-    "liczba": 0
-   },
    {
     "rok": 2023,
     "liczba": 22
@@ -134,37 +94,37 @@
    },
    {
     "rok": 2025,
-    "liczba": 483
+    "liczba": 484
    },
    {
     "rok": 2026,
-    "liczba": 266
+    "liczba": 285
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 854
+    "liczba": 872
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 130
+    "liczba": 132
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 852
+    "liczba": 870
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 132
+    "liczba": 134
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 841
+    "liczba": 861
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -182,20 +142,20 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 457
+    "liczba": 463
    },
    {
     "nazwa": "Kombi",
-    "liczba": 404
+    "liczba": 416
    },
    {
     "nazwa": "Kabriolet",
-    "liczba": 123
+    "liczba": 125
    }
   ],
-  "noweOdPaczki": 984,
+  "noweOdPaczki": 1004,
   "hybrydy": 0,
-  "elektryczne": 130,
+  "elektryczne": 132,
   "pierwszeRejestracje": [
    {
     "rok": 2024,
@@ -207,7 +167,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 380
+    "liczba": 400
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -548,7 +508,7 @@
     "liczba": 23
    }
   ],
-  "miejsce": 800,
+  "miejsce": 794,
   "miejsceWMarce": 5,
   "modeliWMarce": 6,
   "sredniRocznik": 2025.0
@@ -557,7 +517,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "mini",
  "modelSlug": "jcw",
@@ -584,9 +544,9 @@
    "adres": "/marki/toyota/c-hr/"
   },
   {
-   "slug": "jaecoo-5",
-   "nazwa": "Jaecoo 5",
-   "adres": "/marki/jaecoo/5/"
+   "slug": "jaecoo-7",
+   "nazwa": "Jaecoo 7",
+   "adres": "/marki/jaecoo/7/"
   }
  ]
 }

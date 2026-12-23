@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai Ioniq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 394 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IONIQ).",
-  "liczbaWPolsce": 1707,
-  "aktywne": 1681,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Hyundai Ioniq – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 409 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: IONIQ).",
+  "liczbaWPolsce": 1722,
+  "aktywne": 1696,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -21,11 +21,11 @@
    },
    {
     "teryt": "04",
-    "liczba": 56
+    "liczba": 59
    },
    {
     "teryt": "06",
-    "liczba": 107
+    "liczba": 108
    },
    {
     "teryt": "08",
@@ -33,15 +33,15 @@
    },
    {
     "teryt": "10",
-    "liczba": 90
+    "liczba": 91
    },
    {
     "teryt": "12",
-    "liczba": 161
+    "liczba": 164
    },
    {
     "teryt": "14",
-    "liczba": 368
+    "liczba": 369
    },
    {
     "teryt": "16",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 117
+    "liczba": 118
    },
    {
     "teryt": "24",
@@ -65,42 +65,42 @@
    },
    {
     "teryt": "26",
-    "liczba": 31
+    "liczba": 32
    },
    {
     "teryt": "28",
-    "liczba": 37
+    "liczba": 38
    },
    {
     "teryt": "30",
-    "liczba": 204
+    "liczba": 206
    },
    {
     "teryt": "32",
-    "liczba": 80
+    "liczba": 81
    }
   ],
   "bezWojewodztwa": 2,
   "roczniki": [
    {
     "rok": 2016,
-    "liczba": 160
+    "liczba": 161
    },
    {
     "rok": 2017,
-    "liczba": 370
+    "liczba": 371
    },
    {
     "rok": 2018,
-    "liczba": 432
+    "liczba": 438
    },
    {
     "rok": 2019,
-    "liczba": 277
+    "liczba": 281
    },
    {
     "rok": 2020,
-    "liczba": 232
+    "liczba": 234
    },
    {
     "rok": 2021,
@@ -108,7 +108,7 @@
    },
    {
     "rok": 2022,
-    "liczba": 61
+    "liczba": 62
    },
    {
     "rok": 2023,
@@ -122,15 +122,15 @@
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1128
+    "liczba": 1140
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 310
+    "liczba": 311
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 233
+    "liczba": 235
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -144,17 +144,17 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 1395
+    "liczba": 1407
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 312
+    "liczba": 315
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 883
+    "liczba": 898
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -172,7 +172,7 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1616
+    "liczba": 1629
    },
    {
     "nazwa": "Sedan",
@@ -180,16 +180,16 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 25
+    "liczba": 27
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 15
    }
   ],
-  "noweOdPaczki": 1394,
-  "hybrydy": 1123,
-  "elektryczne": 307,
+  "noweOdPaczki": 1409,
+  "hybrydy": 1135,
+  "elektryczne": 308,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -221,7 +221,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 288
+    "liczba": 303
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -562,7 +562,7 @@
     "liczba": 20
    }
   ],
-  "miejsce": 668,
+  "miejsce": 667,
   "miejsceWMarce": 23,
   "modeliWMarce": 36,
   "sredniRocznik": 2018.5
@@ -571,7 +571,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "hyundai",
  "modelSlug": "ioniq",

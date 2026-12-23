@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda CX-60 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 6 088 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CX-60, MAZDA CX-60).",
-  "liczbaWPolsce": 6088,
-  "aktywne": 6088,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mazda CX-60 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 6 154 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: CX-60, MAZDA CX-60).",
+  "liczbaWPolsce": 6154,
+  "aktywne": 6154,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 559
+    "liczba": 561
    },
    {
     "teryt": "04",
-    "liczba": 280
+    "liczba": 282
    },
    {
     "teryt": "06",
@@ -29,92 +29,92 @@
    },
    {
     "teryt": "08",
-    "liczba": 154
+    "liczba": 158
    },
    {
     "teryt": "10",
-    "liczba": 292
+    "liczba": 294
    },
    {
     "teryt": "12",
-    "liczba": 403
+    "liczba": 406
    },
    {
     "teryt": "14",
-    "liczba": 1534
+    "liczba": 1550
    },
    {
     "teryt": "16",
-    "liczba": 173
+    "liczba": 180
    },
    {
     "teryt": "18",
-    "liczba": 173
+    "liczba": 176
    },
    {
     "teryt": "20",
-    "liczba": 120
-   },
-   {
-    "teryt": "22",
-    "liczba": 365
-   },
-   {
-    "teryt": "24",
-    "liczba": 823
-   },
-   {
-    "teryt": "26",
     "liczba": 121
    },
    {
+    "teryt": "22",
+    "liczba": 369
+   },
+   {
+    "teryt": "24",
+    "liczba": 833
+   },
+   {
+    "teryt": "26",
+    "liczba": 122
+   },
+   {
     "teryt": "28",
-    "liczba": 101
+    "liczba": 104
    },
    {
     "teryt": "30",
-    "liczba": 588
+    "liczba": 593
    },
    {
     "teryt": "32",
-    "liczba": 228
+    "liczba": 231
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2022,
-    "liczba": 1257
+    "liczba": 1259
    },
    {
     "rok": 2023,
-    "liczba": 1964
+    "liczba": 1968
    },
    {
     "rok": 2024,
-    "liczba": 1211
+    "liczba": 1212
    },
    {
     "rok": 2025,
-    "liczba": 1087
+    "liczba": 1090
    },
    {
     "rok": 2026,
-    "liczba": 569
+    "liczba": 625
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1953
+    "liczba": 1970
    },
    {
     "nazwa": "Diesel",
-    "liczba": 1899
+    "liczba": 1921
    },
    {
     "nazwa": "Hybryda (diesel + elektryczny)",
-    "liczba": 1815
+    "liczba": 1842
    },
    {
     "nazwa": "Benzyna",
@@ -128,17 +128,17 @@
   "pojemnosci": [
    {
     "nazwa": "3,3 l",
-    "liczba": 3718
+    "liczba": 3768
    },
    {
     "nazwa": "2,5 l",
-    "liczba": 2370
+    "liczba": 2386
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 4336
+    "liczba": 4394
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -146,7 +146,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 213
+    "liczba": 221
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -160,15 +160,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 6055
+    "liczba": 6121
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 33
    }
   ],
-  "noweOdPaczki": 6088,
-  "hybrydy": 3768,
+  "noweOdPaczki": 6154,
+  "hybrydy": 3812,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -189,7 +189,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1063
+    "liczba": 1129
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -530,16 +530,16 @@
     "liczba": 121
    }
   ],
-  "miejsce": 407,
+  "miejsce": 406,
   "miejsceWMarce": 12,
   "modeliWMarce": 33,
-  "sredniRocznik": 2023.6
+  "sredniRocznik": 2023.7
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "mazda",
  "modelSlug": "cx-60",

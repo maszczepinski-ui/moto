@@ -10,74 +10,74 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Austral – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 622 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: AUSTRAL).",
-  "liczbaWPolsce": 8622,
-  "aktywne": 8622,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Renault Austral – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 8 767 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: AUSTRAL).",
+  "liczbaWPolsce": 8767,
+  "aktywne": 8767,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 540
+    "liczba": 545
    },
    {
     "teryt": "04",
-    "liczba": 317
+    "liczba": 319
    },
    {
     "teryt": "06",
-    "liczba": 297
+    "liczba": 308
    },
    {
     "teryt": "08",
-    "liczba": 105
+    "liczba": 108
    },
    {
     "teryt": "10",
-    "liczba": 279
+    "liczba": 283
    },
    {
     "teryt": "12",
-    "liczba": 466
+    "liczba": 470
    },
    {
     "teryt": "14",
-    "liczba": 3348
+    "liczba": 3424
    },
    {
     "teryt": "16",
-    "liczba": 106
+    "liczba": 107
    },
    {
     "teryt": "18",
-    "liczba": 168
+    "liczba": 170
    },
    {
     "teryt": "20",
-    "liczba": 58
+    "liczba": 61
    },
    {
     "teryt": "22",
-    "liczba": 658
+    "liczba": 661
    },
    {
     "teryt": "24",
-    "liczba": 828
+    "liczba": 838
    },
    {
     "teryt": "26",
-    "liczba": 94
+    "liczba": 95
    },
    {
     "teryt": "28",
-    "liczba": 250
+    "liczba": 254
    },
    {
     "teryt": "30",
-    "liczba": 856
+    "liczba": 869
    },
    {
     "teryt": "32",
-    "liczba": 252
+    "liczba": 255
    }
   ],
   "bezWojewodztwa": 0,
@@ -88,49 +88,53 @@
    },
    {
     "rok": 2023,
-    "liczba": 2191
+    "liczba": 2201
    },
    {
     "rok": 2024,
-    "liczba": 2798
+    "liczba": 2800
    },
    {
     "rok": 2025,
-    "liczba": 2062
+    "liczba": 2063
    },
    {
     "rok": 2026,
-    "liczba": 1512
+    "liczba": 1644
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 4484
+    "liczba": 4539
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 4135
+    "liczba": 4224
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 3
+    "liczba": 4
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,3 l",
-    "liczba": 5833
+    "liczba": 5925
    },
    {
     "nazwa": "1,2 l",
-    "liczba": 2789
+    "liczba": 2841
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 6635
+    "liczba": 6766
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -138,11 +142,11 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 320
+    "liczba": 333
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 82
+    "liczba": 83
    },
    {
     "nazwa": "Inne / brak danych",
@@ -152,15 +156,15 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 8560
+    "liczba": 8703
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 62
+    "liczba": 64
    }
   ],
-  "noweOdPaczki": 8622,
-  "hybrydy": 4483,
+  "noweOdPaczki": 8767,
+  "hybrydy": 4538,
   "elektryczne": 1,
   "pierwszeRejestracje": [
    {
@@ -181,7 +185,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 1998
+    "liczba": 2143
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -522,7 +526,7 @@
     "liczba": 158
    }
   ],
-  "miejsce": 353,
+  "miejsce": 350,
   "miejsceWMarce": 17,
   "modeliWMarce": 48,
   "sredniRocznik": 2024.3
@@ -531,7 +535,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "renault",
  "modelSlug": "austral",

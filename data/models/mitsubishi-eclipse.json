@@ -13,22 +13,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mitsubishi Eclipse – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 958 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ECLIPSE CROSS, ECLIPSE, ECLIPSE 2.0 KAT, MITSUBISHI ECLIPSE CROSS, ECLIPSE 2.0).",
-  "liczbaWPolsce": 8276,
-  "aktywne": 6629,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Mitsubishi Eclipse – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 980 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ECLIPSE CROSS, ECLIPSE, ECLIPSE 2.0 KAT, MITSUBISHI ECLIPSE CROSS, ECLIPSE 2.0).",
+  "liczbaWPolsce": 8298,
+  "aktywne": 6651,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 533
+    "liczba": 534
    },
    {
     "teryt": "04",
-    "liczba": 343
+    "liczba": 345
    },
    {
     "teryt": "06",
-    "liczba": 408
+    "liczba": 409
    },
    {
     "teryt": "08",
@@ -36,7 +36,7 @@
    },
    {
     "teryt": "10",
-    "liczba": 708
+    "liczba": 710
    },
    {
     "teryt": "12",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 1467
+    "liczba": 1471
    },
    {
     "teryt": "16",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 557
+    "liczba": 562
    },
    {
     "teryt": "20",
@@ -60,15 +60,15 @@
    },
    {
     "teryt": "22",
-    "liczba": 476
+    "liczba": 478
    },
    {
     "teryt": "24",
-    "liczba": 957
+    "liczba": 959
    },
    {
     "teryt": "26",
-    "liczba": 164
+    "liczba": 165
    },
    {
     "teryt": "28",
@@ -80,7 +80,7 @@
    },
    {
     "teryt": "32",
-    "liczba": 316
+    "liczba": 318
    }
   ],
   "bezWojewodztwa": 6,
@@ -195,31 +195,31 @@
    },
    {
     "rok": 2017,
-    "liczba": 302
+    "liczba": 304
    },
    {
     "rok": 2018,
-    "liczba": 2078
+    "liczba": 2084
    },
    {
     "rok": 2019,
-    "liczba": 1527
+    "liczba": 1531
    },
    {
     "rok": 2020,
-    "liczba": 562
+    "liczba": 566
    },
    {
     "rok": 2021,
-    "liczba": 517
+    "liczba": 519
    },
    {
     "rok": 2022,
-    "liczba": 783
+    "liczba": 785
    },
    {
     "rok": 2023,
-    "liczba": 360
+    "liczba": 362
    },
    {
     "rok": 2024,
@@ -229,11 +229,11 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 6048
+    "liczba": 6065
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1469
+    "liczba": 1474
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -247,11 +247,11 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 4739
+    "liczba": 4755
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 1772
+    "liczba": 1777
    },
    {
     "nazwa": "2,0 l",
@@ -263,7 +263,7 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 180
+    "liczba": 181
    }
   ],
   "pochodzenie": [
@@ -277,7 +277,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 2464
+    "liczba": 2486
    },
    {
     "nazwa": "Inne / brak danych",
@@ -287,11 +287,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 4423
+    "liczba": 4428
    },
    {
     "nazwa": "Kombi",
-    "liczba": 1487
+    "liczba": 1501
    },
    {
     "nazwa": "Coupe",
@@ -299,19 +299,19 @@
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 585
+    "liczba": 587
    },
    {
     "nazwa": "Sedan",
-    "liczba": 153
+    "liczba": 154
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 414
    }
   ],
-  "noweOdPaczki": 4958,
-  "hybrydy": 1470,
+  "noweOdPaczki": 4980,
+  "hybrydy": 1475,
   "elektryczne": 1,
   "pierwszeRejestracje": [
    {
@@ -344,7 +344,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 701
+    "liczba": 723
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -694,7 +694,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "mitsubishi",
  "modelSlug": "eclipse",

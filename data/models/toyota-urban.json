@@ -12,14 +12,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Urban – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 954 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: URBAN CRUISER, URBAN CRUISER 1.4).",
-  "liczbaWPolsce": 1499,
-  "aktywne": 1238,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Toyota Urban – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 968 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: URBAN CRUISER, URBAN CRUISER 1.4).",
+  "liczbaWPolsce": 1513,
+  "aktywne": 1252,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 81
+    "liczba": 85
    },
    {
     "teryt": "04",
@@ -43,7 +43,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 216
+    "liczba": 219
    },
    {
     "teryt": "16",
@@ -59,11 +59,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 78
+    "liczba": 79
    },
    {
     "teryt": "24",
-    "liczba": 131
+    "liczba": 133
    },
    {
     "teryt": "26",
@@ -75,7 +75,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 93
+    "liczba": 97
    },
    {
     "teryt": "32",
@@ -90,11 +90,11 @@
    },
    {
     "rok": 2009,
-    "liczba": 880
+    "liczba": 881
    },
    {
     "rok": 2010,
-    "liczba": 288
+    "liczba": 289
    },
    {
     "rok": 2011,
@@ -158,21 +158,21 @@
    },
    {
     "rok": 2026,
-    "liczba": 122
+    "liczba": 134
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 758
+    "liczba": 759
    },
    {
     "nazwa": "Diesel",
-    "liczba": 570
+    "liczba": 571
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 126
+    "liczba": 138
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -186,21 +186,21 @@
   "pojemnosci": [
    {
     "nazwa": "1,3 l",
-    "liczba": 796
+    "liczba": 797
    },
    {
     "nazwa": "1,4 l",
-    "liczba": 573
+    "liczba": 574
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 130
+    "liczba": 142
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 874
+    "liczba": 876
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -208,7 +208,7 @@
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 212
+    "liczba": 224
    },
    {
     "nazwa": "Inne / brak danych",
@@ -218,11 +218,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 755
+    "liczba": 757
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 638
+    "liczba": 650
    },
    {
     "nazwa": "Kombi",
@@ -237,9 +237,9 @@
     "liczba": 25
    }
   ],
-  "noweOdPaczki": 954,
+  "noweOdPaczki": 968,
   "hybrydy": 0,
-  "elektryczne": 126,
+  "elektryczne": 138,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -271,7 +271,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 187
+    "liczba": 201
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -612,16 +612,16 @@
     "liczba": 26
    }
   ],
-  "miejsce": 697,
+  "miejsce": 696,
   "miejsceWMarce": 23,
   "modeliWMarce": 45,
-  "sredniRocznik": 2010.9
+  "sredniRocznik": 2011.1
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "toyota",
  "modelSlug": "urban",
@@ -648,9 +648,9 @@
    "adres": "/marki/fiat/qubo/"
   },
   {
-   "slug": "citroen-nemo",
-   "nazwa": "Citroen Nemo",
-   "adres": "/marki/citroen/nemo/"
+   "slug": "kia-soul",
+   "nazwa": "Kia Soul",
+   "adres": "/marki/kia/soul/"
   }
  ]
 }

@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW I5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 773 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I5 EDRIVE40, I5 M60 XDRIVE, I5 XDRIVE40).",
-  "liczbaWPolsce": 773,
-  "aktywne": 773,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BMW I5 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 785 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: I5 EDRIVE40, I5 M60 XDRIVE, I5 XDRIVE40).",
+  "liczbaWPolsce": 785,
+  "aktywne": 785,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -38,11 +38,11 @@
    },
    {
     "teryt": "12",
-    "liczba": 68
+    "liczba": 69
    },
    {
     "teryt": "14",
-    "liczba": 313
+    "liczba": 323
    },
    {
     "teryt": "16",
@@ -58,7 +58,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 41
+    "liczba": 42
    },
    {
     "teryt": "24",
@@ -97,25 +97,25 @@
    },
    {
     "rok": 2026,
-    "liczba": 128
+    "liczba": 140
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 773
+    "liczba": 785
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 773
+    "liczba": 785
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 668
+    "liczba": 680
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -133,16 +133,16 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 596
+    "liczba": 607
    },
    {
     "nazwa": "Kombi",
-    "liczba": 177
+    "liczba": 178
    }
   ],
-  "noweOdPaczki": 773,
+  "noweOdPaczki": 785,
   "hybrydy": 0,
-  "elektryczne": 773,
+  "elektryczne": 785,
   "pierwszeRejestracje": [
    {
     "rok": 2023,
@@ -158,7 +158,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 193
+    "liczba": 205
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -499,7 +499,7 @@
     "liczba": 11
    }
   ],
-  "miejsce": 851,
+  "miejsce": 848,
   "miejsceWMarce": 32,
   "modeliWMarce": 43,
   "sredniRocznik": 2024.8
@@ -508,7 +508,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "bmw",
  "modelSlug": "i5",
@@ -530,14 +530,14 @@
    "adres": "/marki/tesla/model-y/"
   },
   {
-   "slug": "citroen-e-c3",
-   "nazwa": "Citroen E-C3",
-   "adres": "/marki/citroen/e-c3/"
-  },
-  {
    "slug": "toyota-bz4x",
    "nazwa": "Toyota bZ4X",
    "adres": "/marki/toyota/bz4x/"
+  },
+  {
+   "slug": "citroen-e-c3",
+   "nazwa": "Citroen E-C3",
+   "adres": "/marki/citroen/e-c3/"
   }
  ]
 }

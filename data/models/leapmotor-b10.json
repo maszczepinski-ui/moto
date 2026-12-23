@@ -10,38 +10,38 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Leapmotor B10 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 308 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: B10).",
-  "liczbaWPolsce": 1308,
-  "aktywne": 1308,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Leapmotor B10 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 355 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: B10).",
+  "liczbaWPolsce": 1355,
+  "aktywne": 1355,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 74
+    "liczba": 80
    },
    {
     "teryt": "04",
-    "liczba": 58
+    "liczba": 61
    },
    {
     "teryt": "06",
-    "liczba": 33
+    "liczba": 35
    },
    {
     "teryt": "08",
-    "liczba": 31
+    "liczba": 32
    },
    {
     "teryt": "10",
-    "liczba": 89
+    "liczba": 92
    },
    {
     "teryt": "12",
-    "liczba": 104
+    "liczba": 111
    },
    {
     "teryt": "14",
-    "liczba": 216
+    "liczba": 223
    },
    {
     "teryt": "16",
@@ -57,23 +57,23 @@
    },
    {
     "teryt": "22",
-    "liczba": 73
+    "liczba": 75
    },
    {
     "teryt": "24",
-    "liczba": 197
+    "liczba": 204
    },
    {
     "teryt": "26",
-    "liczba": 14
+    "liczba": 15
    },
    {
     "teryt": "28",
-    "liczba": 35
+    "liczba": 36
    },
    {
     "teryt": "30",
-    "liczba": 177
+    "liczba": 184
    },
    {
     "teryt": "32",
@@ -84,45 +84,45 @@
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 561
+    "liczba": 563
    },
    {
     "rok": 2026,
-    "liczba": 744
+    "liczba": 789
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 1135
+    "liczba": 1179
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 162
+    "liczba": 164
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 11
+    "liczba": 12
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 280
+    "liczba": 288
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1028
+    "liczba": 1067
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1212
+    "liczba": 1254
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 72
+    "liczba": 76
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -130,22 +130,22 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 4
+    "liczba": 5
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1303
+    "liczba": 1349
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 5
+    "liczba": 6
    }
   ],
-  "noweOdPaczki": 1308,
-  "hybrydy": 162,
-  "elektryczne": 1135,
+  "noweOdPaczki": 1355,
+  "hybrydy": 164,
+  "elektryczne": 1179,
   "pierwszeRejestracje": [
    {
     "rok": 2022,
@@ -161,7 +161,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 975
+    "liczba": 1022
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -502,7 +502,7 @@
     "liczba": 131
    }
   ],
-  "miejsce": 731,
+  "miejsce": 723,
   "miejsceWMarce": 2,
   "modeliWMarce": 3,
   "sredniRocznik": 2025.5
@@ -511,7 +511,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "leapmotor",
  "modelSlug": "b10",

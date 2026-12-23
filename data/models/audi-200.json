@@ -10,10 +10,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi 200 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 25 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 200, 200 2.1, 200 2.2 TURBO).",
-  "liczbaWPolsce": 788,
-  "aktywne": 40,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi 200 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 27 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: 200, 200 2.1, 200 2.2 TURBO).",
+  "liczbaWPolsce": 790,
+  "aktywne": 42,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -57,7 +57,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 62
+    "liczba": 63
    },
    {
     "teryt": "24",
@@ -69,7 +69,7 @@
    },
    {
     "teryt": "28",
-    "liczba": 55
+    "liczba": 56
    },
    {
     "teryt": "30",
@@ -108,7 +108,7 @@
    },
    {
     "rok": 1984,
-    "liczba": 72
+    "liczba": 73
    },
    {
     "rok": 1985,
@@ -124,7 +124,7 @@
    },
    {
     "rok": 1988,
-    "liczba": 43
+    "liczba": 44
    },
    {
     "rok": 1989,
@@ -166,7 +166,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 211
+    "liczba": 213
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -188,11 +188,11 @@
   "pojemnosci": [
    {
     "nazwa": "2,1 l",
-    "liczba": 409
+    "liczba": 410
    },
    {
     "nazwa": "2,2 l",
-    "liczba": 229
+    "liczba": 230
    },
    {
     "nazwa": "2,0 l",
@@ -226,7 +226,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 79
+    "liczba": 81
    },
    {
     "nazwa": "Inne / brak danych",
@@ -236,7 +236,7 @@
   "nadwozia": [
    {
     "nazwa": "Sedan",
-    "liczba": 315
+    "liczba": 316
    },
    {
     "nazwa": "Hatchback",
@@ -244,14 +244,14 @@
    },
    {
     "nazwa": "Kombi",
-    "liczba": 11
+    "liczba": 12
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 447
    }
   ],
-  "noweOdPaczki": 25,
+  "noweOdPaczki": 27,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -281,7 +281,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 9
+    "liczba": 11
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -631,7 +631,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "200",

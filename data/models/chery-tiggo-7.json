@@ -10,115 +10,115 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chery Tiggo 7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 466 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIGGO7, TIGGO7 HYBRID, TIGGO 7, TIGGO7 PHEV, TIGGO7 HYBIRD).",
-  "liczbaWPolsce": 4466,
-  "aktywne": 4466,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Chery Tiggo 7 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 668 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: TIGGO7, TIGGO7 HYBRID, TIGGO 7, TIGGO7 PHEV, TIGGO7 HYBIRD).",
+  "liczbaWPolsce": 4668,
+  "aktywne": 4668,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 376
+    "liczba": 389
    },
    {
     "teryt": "04",
-    "liczba": 279
+    "liczba": 291
    },
    {
     "teryt": "06",
-    "liczba": 226
+    "liczba": 234
    },
    {
     "teryt": "08",
-    "liczba": 134
+    "liczba": 140
    },
    {
     "teryt": "10",
-    "liczba": 277
+    "liczba": 283
    },
    {
     "teryt": "12",
-    "liczba": 377
+    "liczba": 385
    },
    {
     "teryt": "14",
-    "liczba": 664
+    "liczba": 706
    },
    {
     "teryt": "16",
-    "liczba": 130
+    "liczba": 134
    },
    {
     "teryt": "18",
-    "liczba": 273
+    "liczba": 283
    },
    {
     "teryt": "20",
-    "liczba": 125
+    "liczba": 131
    },
    {
     "teryt": "22",
-    "liczba": 280
+    "liczba": 292
    },
    {
     "teryt": "24",
-    "liczba": 535
+    "liczba": 570
    },
    {
     "teryt": "26",
-    "liczba": 82
+    "liczba": 86
    },
    {
     "teryt": "28",
-    "liczba": 94
+    "liczba": 102
    },
    {
     "teryt": "30",
-    "liczba": 339
+    "liczba": 359
    },
    {
     "teryt": "32",
-    "liczba": 275
+    "liczba": 283
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 2602
+    "liczba": 2603
    },
    {
     "rok": 2026,
-    "liczba": 1861
+    "liczba": 2062
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 3573
+    "liczba": 3759
    },
    {
     "nazwa": "Benzyna",
-    "liczba": 891
+    "liczba": 906
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 2
+    "liczba": 3
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 3628
+    "liczba": 3819
    },
    {
     "nazwa": "1,6 l",
-    "liczba": 838
+    "liczba": 849
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 4060
+    "liczba": 4261
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -126,22 +126,22 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 28
+    "liczba": 29
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 4461
+    "liczba": 4663
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 5
    }
   ],
-  "noweOdPaczki": 4466,
-  "hybrydy": 3573,
-  "elektryczne": 0,
+  "noweOdPaczki": 4668,
+  "hybrydy": 3759,
+  "elektryczne": 1,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -149,7 +149,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 3569
+    "liczba": 3771
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -490,7 +490,7 @@
     "liczba": 411
    }
   ],
-  "miejsce": 469,
+  "miejsce": 462,
   "miejsceWMarce": 1,
   "modeliWMarce": 4,
   "sredniRocznik": 2025.4
@@ -499,7 +499,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "chery",
  "modelSlug": "tiggo-7",
@@ -511,24 +511,24 @@
    "adres": "/marki/mg/hs/"
   },
   {
-   "slug": "dacia-bigster",
-   "nazwa": "Dacia Bigster",
-   "adres": "/marki/dacia/bigster/"
-  },
-  {
    "slug": "jaecoo-7",
    "nazwa": "Jaecoo 7",
    "adres": "/marki/jaecoo/7/"
   },
   {
-   "slug": "geely-starray",
-   "nazwa": "Geely Starray",
-   "adres": "/marki/geely/starray/"
+   "slug": "dacia-bigster",
+   "nazwa": "Dacia Bigster",
+   "adres": "/marki/dacia/bigster/"
   },
   {
    "slug": "mg-zs",
    "nazwa": "MG ZS",
    "adres": "/marki/mg/zs/"
+  },
+  {
+   "slug": "geely-starray",
+   "nazwa": "Geely Starray",
+   "adres": "/marki/geely/starray/"
   }
  ]
 }

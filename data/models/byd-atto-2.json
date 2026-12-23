@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Atto 2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 002 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD ATTO 2 DM-I, BYD ATTO 2, ATTO 2 DM-I).",
-  "liczbaWPolsce": 3002,
-  "aktywne": 3002,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe BYD Atto 2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 234 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BYD ATTO 2 DM-I, BYD ATTO 2, ATTO 2 DM-I).",
+  "liczbaWPolsce": 3234,
+  "aktywne": 3234,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 248
+    "liczba": 321
    },
    {
     "teryt": "04",
-    "liczba": 99
+    "liczba": 113
    },
    {
     "teryt": "06",
@@ -30,55 +30,55 @@
    },
    {
     "teryt": "08",
-    "liczba": 87
+    "liczba": 100
    },
    {
     "teryt": "10",
-    "liczba": 149
+    "liczba": 153
    },
    {
     "teryt": "12",
-    "liczba": 368
+    "liczba": 376
    },
    {
     "teryt": "14",
-    "liczba": 568
+    "liczba": 586
    },
    {
     "teryt": "16",
-    "liczba": 42
+    "liczba": 45
    },
    {
     "teryt": "18",
-    "liczba": 98
+    "liczba": 100
    },
    {
     "teryt": "20",
-    "liczba": 46
+    "liczba": 62
    },
    {
     "teryt": "22",
-    "liczba": 332
+    "liczba": 338
    },
    {
     "teryt": "24",
-    "liczba": 416
+    "liczba": 453
    },
    {
     "teryt": "26",
-    "liczba": 39
+    "liczba": 41
    },
    {
     "teryt": "28",
-    "liczba": 38
+    "liczba": 41
    },
    {
     "teryt": "30",
-    "liczba": 277
+    "liczba": 303
    },
    {
     "teryt": "32",
-    "liczba": 118
+    "liczba": 125
    }
   ],
   "bezWojewodztwa": 0,
@@ -89,17 +89,17 @@
    },
    {
     "rok": 2026,
-    "liczba": 2032
+    "liczba": 2264
    }
   ],
   "paliwa": [
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 1948
+    "liczba": 2173
    },
    {
     "nazwa": "Elektryczny",
-    "liczba": 1048
+    "liczba": 1055
    },
    {
     "nazwa": "Inne / brak danych",
@@ -109,17 +109,17 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 1954
+    "liczba": 2179
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1048
+    "liczba": 1055
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 2837
+    "liczba": 3066
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -127,7 +127,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 24
+    "liczba": 27
    },
    {
     "nazwa": "Inne / brak danych",
@@ -137,16 +137,16 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 2192
+    "liczba": 2424
    },
    {
     "nazwa": "Hatchback",
     "liczba": 810
    }
   ],
-  "noweOdPaczki": 3002,
-  "hybrydy": 1947,
-  "elektryczne": 1048,
+  "noweOdPaczki": 3234,
+  "hybrydy": 2172,
+  "elektryczne": 1055,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -154,7 +154,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 2391
+    "liczba": 2623
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -495,8 +495,8 @@
     "liczba": 433
    }
   ],
-  "miejsce": 536,
-  "miejsceWMarce": 3,
+  "miejsce": 525,
+  "miejsceWMarce": 2,
   "modeliWMarce": 8,
   "sredniRocznik": 2025.7
  },
@@ -504,7 +504,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "byd",
  "modelSlug": "atto-2",

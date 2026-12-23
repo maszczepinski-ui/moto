@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Q4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 525 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Q4 40 E-TRON, Q4 45 E-TRON, Q4 SPORTBACK 45 E-TRON, Q4 SPORTBACK 40 E-TRON, Q4 35 E-TRON).",
-  "liczbaWPolsce": 4525,
-  "aktywne": 4525,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Q4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 4 600 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Q4 40 E-TRON, Q4 45 E-TRON, Q4 SPORTBACK 45 E-TRON, Q4 SPORTBACK 40 E-TRON, Q4 35 E-TRON).",
+  "liczbaWPolsce": 4600,
+  "aktywne": 4600,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 302
+    "liczba": 308
    },
    {
     "teryt": "04",
-    "liczba": 225
+    "liczba": 229
    },
    {
     "teryt": "06",
@@ -34,39 +34,39 @@
    },
    {
     "teryt": "10",
-    "liczba": 207
+    "liczba": 209
    },
    {
     "teryt": "12",
-    "liczba": 366
+    "liczba": 378
    },
    {
     "teryt": "14",
-    "liczba": 1251
+    "liczba": 1272
    },
    {
     "teryt": "16",
-    "liczba": 141
+    "liczba": 143
    },
    {
     "teryt": "18",
-    "liczba": 80
+    "liczba": 81
    },
    {
     "teryt": "20",
-    "liczba": 127
+    "liczba": 128
    },
    {
     "teryt": "22",
-    "liczba": 370
+    "liczba": 377
    },
    {
     "teryt": "24",
-    "liczba": 446
+    "liczba": 456
    },
    {
     "teryt": "26",
-    "liczba": 66
+    "liczba": 68
    },
    {
     "teryt": "28",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 539
+    "liczba": 546
    },
    {
     "teryt": "32",
@@ -93,7 +93,7 @@
    },
    {
     "rok": 2023,
-    "liczba": 880
+    "liczba": 883
    },
    {
     "rok": 2024,
@@ -101,17 +101,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 1575
+    "liczba": 1576
    },
    {
     "rok": 2026,
-    "liczba": 662
+    "liczba": 733
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 4524
+    "liczba": 4599
    },
    {
     "nazwa": "Inne / brak danych",
@@ -121,13 +121,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 4525
+    "liczba": 4600
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 3740
+    "liczba": 3811
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -135,7 +135,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 208
+    "liczba": 212
    },
    {
     "nazwa": "Inne / brak danych",
@@ -145,20 +145,20 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 2670
+    "liczba": 2718
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1809
+    "liczba": 1836
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 46
    }
   ],
-  "noweOdPaczki": 4525,
+  "noweOdPaczki": 4600,
   "hybrydy": 0,
-  "elektryczne": 4524,
+  "elektryczne": 4599,
   "pierwszeRejestracje": [
    {
     "rok": 2021,
@@ -182,7 +182,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 922
+    "liczba": 997
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -523,16 +523,16 @@
     "liczba": 91
    }
   ],
-  "miejsce": 467,
+  "miejsce": 465,
   "miejsceWMarce": 18,
   "modeliWMarce": 54,
-  "sredniRocznik": 2024.1
+  "sredniRocznik": 2024.2
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "q4",
@@ -549,14 +549,14 @@
    "adres": "/marki/volvo/ex30/"
   },
   {
-   "slug": "volkswagen-id-4",
-   "nazwa": "Volkswagen ID.4",
-   "adres": "/marki/volkswagen/id-4/"
-  },
-  {
    "slug": "bmw-ix1",
    "nazwa": "BMW IX1",
    "adres": "/marki/bmw/ix1/"
+  },
+  {
+   "slug": "volkswagen-id-4",
+   "nazwa": "Volkswagen ID.4",
+   "adres": "/marki/volkswagen/id-4/"
   },
   {
    "slug": "toyota-bz4x",

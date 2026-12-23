@@ -10,18 +10,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lexus RZ – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 597 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEXUS RZ450E, LEXUS RZ500E, RZ450E, RZ300E, RZ500E).",
-  "liczbaWPolsce": 597,
-  "aktywne": 597,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Lexus RZ – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 624 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEXUS RZ500E, LEXUS RZ450E, RZ450E, RZ300E, RZ500E).",
+  "liczbaWPolsce": 624,
+  "aktywne": 624,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 57
+    "liczba": 60
    },
    {
     "teryt": "04",
-    "liczba": 25
+    "liczba": 26
    },
    {
     "teryt": "06",
@@ -37,15 +37,15 @@
    },
    {
     "teryt": "12",
-    "liczba": 89
+    "liczba": 95
    },
    {
     "teryt": "14",
-    "liczba": 155
+    "liczba": 161
    },
    {
     "teryt": "16",
-    "liczba": 9
+    "liczba": 10
    },
    {
     "teryt": "18",
@@ -57,11 +57,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 27
+    "liczba": 29
    },
    {
     "teryt": "24",
-    "liczba": 58
+    "liczba": 61
    },
    {
     "teryt": "26",
@@ -69,22 +69,22 @@
    },
    {
     "teryt": "28",
-    "liczba": 19
+    "liczba": 21
    },
    {
     "teryt": "30",
-    "liczba": 39
+    "liczba": 41
    },
    {
     "teryt": "32",
-    "liczba": 19
+    "liczba": 20
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2023,
-    "liczba": 144
+    "liczba": 145
    },
    {
     "rok": 2024,
@@ -92,29 +92,29 @@
    },
    {
     "rok": 2025,
-    "liczba": 230
+    "liczba": 232
    },
    {
     "rok": 2026,
-    "liczba": 190
+    "liczba": 214
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 597
+    "liczba": 624
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 597
+    "liczba": 624
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 504
+    "liczba": 529
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -122,7 +122,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 19
+    "liczba": 21
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
@@ -132,16 +132,16 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 589
+    "liczba": 615
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 8
+    "liczba": 9
    }
   ],
-  "noweOdPaczki": 597,
+  "noweOdPaczki": 624,
   "hybrydy": 0,
-  "elektryczne": 597,
+  "elektryczne": 624,
   "pierwszeRejestracje": [
    {
     "rok": 2023,
@@ -157,7 +157,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 284
+    "liczba": 311
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -498,7 +498,7 @@
     "liczba": 36
    }
   ],
-  "miejsce": 921,
+  "miejsce": 916,
   "miejsceWMarce": 10,
   "modeliWMarce": 13,
   "sredniRocznik": 2024.8
@@ -507,7 +507,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "lexus",
  "modelSlug": "rz",

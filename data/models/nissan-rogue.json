@@ -13,14 +13,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Rogue – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 301 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ROGUE, ROGUE SPORT, ROGUE SPORT S, ROGUE SV).",
-  "liczbaWPolsce": 1707,
-  "aktywne": 1528,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Rogue – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 305 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: ROGUE, ROGUE SPORT, ROGUE SPORT S, ROGUE SV).",
+  "liczbaWPolsce": 1711,
+  "aktywne": 1532,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 65
+    "liczba": 66
    },
    {
     "teryt": "04",
@@ -32,7 +32,7 @@
    },
    {
     "teryt": "08",
-    "liczba": 30
+    "liczba": 31
    },
    {
     "teryt": "10",
@@ -44,7 +44,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 294
+    "liczba": 295
    },
    {
     "teryt": "16",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 262
+    "liczba": 263
    },
    {
     "teryt": "20",
@@ -135,11 +135,11 @@
    },
    {
     "rok": 2019,
-    "liczba": 210
+    "liczba": 211
    },
    {
     "rok": 2020,
-    "liczba": 129
+    "liczba": 130
    },
    {
     "rok": 2021,
@@ -155,21 +155,21 @@
    },
    {
     "rok": 2024,
-    "liczba": 19
+    "liczba": 20
    },
    {
     "rok": 2025,
-    "liczba": 13
+    "liczba": 14
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 1312
+    "liczba": 1315
    },
    {
     "nazwa": "Benzyna + LPG",
-    "liczba": 374
+    "liczba": 375
    },
    {
     "nazwa": "Inne / brak danych",
@@ -179,7 +179,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,5 l",
-    "liczba": 1117
+    "liczba": 1119
    },
    {
     "nazwa": "2,0 l",
@@ -187,7 +187,7 @@
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 115
+    "liczba": 117
    },
    {
     "nazwa": "Inne / brak danych",
@@ -197,7 +197,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1277
+    "liczba": 1281
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -211,11 +211,11 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 582
+    "liczba": 584
    },
    {
     "nazwa": "Kombi",
-    "liczba": 556
+    "liczba": 557
    },
    {
     "nazwa": "Hatchback",
@@ -231,10 +231,10 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 78
+    "liczba": 79
    }
   ],
-  "noweOdPaczki": 1301,
+  "noweOdPaczki": 1305,
   "hybrydy": 9,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -268,7 +268,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 175
+    "liczba": 179
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -618,7 +618,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "nissan",
  "modelSlug": "rogue",
@@ -640,14 +640,14 @@
    "adres": "/marki/kia/sportage/"
   },
   {
-   "slug": "lexus-rx",
-   "nazwa": "Lexus RX",
-   "adres": "/marki/lexus/rx/"
-  },
-  {
    "slug": "toyota-camry",
    "nazwa": "Toyota Camry",
    "adres": "/marki/toyota/camry/"
+  },
+  {
+   "slug": "lexus-rx",
+   "nazwa": "Lexus RX",
+   "adres": "/marki/lexus/rx/"
   }
  ]
 }

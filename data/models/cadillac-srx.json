@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cadillac Srx – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 175 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SRX, SRX 3.6, SRX 3.6 V6).",
-  "liczbaWPolsce": 299,
-  "aktywne": 233,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Cadillac Srx – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 176 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: SRX, SRX 3.6, SRX 3.6 V6).",
+  "liczbaWPolsce": 300,
+  "aktywne": 234,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -52,7 +52,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 18
+    "liczba": 19
    },
    {
     "teryt": "20",
@@ -111,7 +111,7 @@
    },
    {
     "rok": 2010,
-    "liczba": 15
+    "liczba": 16
    },
    {
     "rok": 2011,
@@ -141,7 +141,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 161
+    "liczba": 162
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -167,13 +167,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 3
+    "liczba": 4
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 177
+    "liczba": 178
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -191,7 +191,7 @@
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 90
+    "liczba": 91
    },
    {
     "nazwa": "Van",
@@ -214,7 +214,7 @@
     "liczba": 5
    }
   ],
-  "noweOdPaczki": 175,
+  "noweOdPaczki": 176,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -248,7 +248,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 14
+    "liczba": 15
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -589,7 +589,7 @@
     "liczba": 0
    }
   ],
-  "miejsce": 1151,
+  "miejsce": 1153,
   "miejsceWMarce": 7,
   "modeliWMarce": 8,
   "sredniRocznik": 2007.8
@@ -598,9 +598,36 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "cadillac",
  "modelSlug": "srx",
- "adres": "/marki/cadillac/srx/"
+ "adres": "/marki/cadillac/srx/",
+ "konkurenci": [
+  {
+   "slug": "jeep-liberty",
+   "nazwa": "Jeep Liberty",
+   "adres": "/marki/jeep/liberty/"
+  },
+  {
+   "slug": "jeep-grand-cherokee",
+   "nazwa": "Jeep Grand Cherokee",
+   "adres": "/marki/jeep/grand-cherokee/"
+  },
+  {
+   "slug": "nissan-murano",
+   "nazwa": "Nissan Murano",
+   "adres": "/marki/nissan/murano/"
+  },
+  {
+   "slug": "jeep-cherokee",
+   "nazwa": "Jeep Cherokee",
+   "adres": "/marki/jeep/cherokee/"
+  },
+  {
+   "slug": "chrysler-300c",
+   "nazwa": "Chrysler 300C",
+   "adres": "/marki/chrysler/300c/"
+  }
+ ]
 }

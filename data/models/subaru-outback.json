@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Outback – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 672 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OUTBACK, OUTBACK 2.5 AWD, OUTBACK 3.0 AWD, OUTBACK 2.5 L, OUTBACK XT).",
-  "liczbaWPolsce": 4931,
-  "aktywne": 4437,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Outback – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 690 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: OUTBACK, OUTBACK 2.5 AWD, OUTBACK 3.0 AWD, OUTBACK 2.5 L, OUTBACK XT).",
+  "liczbaWPolsce": 4949,
+  "aktywne": 4455,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 345
+    "liczba": 350
    },
    {
     "teryt": "04",
@@ -26,7 +26,7 @@
    },
    {
     "teryt": "06",
-    "liczba": 328
+    "liczba": 329
    },
    {
     "teryt": "08",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 1247
+    "liczba": 1249
    },
    {
     "teryt": "16",
@@ -50,19 +50,19 @@
    },
    {
     "teryt": "18",
-    "liczba": 298
+    "liczba": 299
    },
    {
     "teryt": "20",
-    "liczba": 328
+    "liczba": 335
    },
    {
     "teryt": "22",
-    "liczba": 391
+    "liczba": 392
    },
    {
     "teryt": "24",
-    "liczba": 366
+    "liczba": 367
    },
    {
     "teryt": "26",
@@ -153,7 +153,7 @@
    },
    {
     "rok": 2014,
-    "liczba": 87
+    "liczba": 88
    },
    {
     "rok": 2015,
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 376
+    "liczba": 377
    },
    {
     "rok": 2019,
@@ -177,33 +177,37 @@
    },
    {
     "rok": 2020,
-    "liczba": 212
+    "liczba": 215
    },
    {
     "rok": 2021,
-    "liczba": 303
+    "liczba": 305
    },
    {
     "rok": 2022,
-    "liczba": 363
+    "liczba": 365
    },
    {
     "rok": 2023,
-    "liczba": 574
+    "liczba": 577
    },
    {
     "rok": 2024,
-    "liczba": 452
+    "liczba": 454
    },
    {
     "rok": 2025,
-    "liczba": 327
+    "liczba": 329
+   },
+   {
+    "rok": 2026,
+    "liczba": 10
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3738
+    "liczba": 3756
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -221,7 +225,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,5 l",
-    "liczba": 3634
+    "liczba": 3637
    },
    {
     "nazwa": "3,6 l",
@@ -229,7 +233,7 @@
    },
    {
     "nazwa": "2,4 l",
-    "liczba": 414
+    "liczba": 425
    },
    {
     "nazwa": "2,0 l",
@@ -241,13 +245,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 20
+    "liczba": 24
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1963
+    "liczba": 1981
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -265,22 +269,22 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 4201
+    "liczba": 4212
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 457
+    "liczba": 460
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 104
+    "liczba": 107
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 169
+    "liczba": 170
    }
   ],
-  "noweOdPaczki": 3672,
+  "noweOdPaczki": 3690,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -314,7 +318,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 441
+    "liczba": 459
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -664,7 +668,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "subaru",
  "modelSlug": "outback",
@@ -681,14 +685,14 @@
    "adres": "/marki/mazda/cx-3/"
   },
   {
-   "slug": "land-rover-range-rover",
-   "nazwa": "Land Rover Range Rover",
-   "adres": "/marki/land-rover/range-rover/"
-  },
-  {
    "slug": "ford-edge",
    "nazwa": "Ford Edge",
    "adres": "/marki/ford/edge/"
+  },
+  {
+   "slug": "land-rover-range-rover",
+   "nazwa": "Land Rover Range Rover",
+   "adres": "/marki/land-rover/range-rover/"
   },
   {
    "slug": "toyota-highlander",

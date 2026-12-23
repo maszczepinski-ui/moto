@@ -10,74 +10,74 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG HS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 21 232 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG HS, MG HS HYBRID, HS, HS HYBRID, MG HS PLUG-IN HYBRID).",
-  "liczbaWPolsce": 21232,
-  "aktywne": 21232,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe MG HS – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 21 869 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: MG HS, MG HS HYBRID, HS, HS HYBRID, MG HS PLUG-IN HYBRID).",
+  "liczbaWPolsce": 21869,
+  "aktywne": 21869,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 1340
+    "liczba": 1426
    },
    {
     "teryt": "04",
-    "liczba": 1043
+    "liczba": 1057
    },
    {
     "teryt": "06",
-    "liczba": 742
+    "liczba": 753
    },
    {
     "teryt": "08",
-    "liczba": 559
+    "liczba": 579
    },
    {
     "teryt": "10",
-    "liczba": 984
+    "liczba": 997
    },
    {
     "teryt": "12",
-    "liczba": 1144
+    "liczba": 1176
    },
    {
     "teryt": "14",
-    "liczba": 4011
+    "liczba": 4116
    },
    {
     "teryt": "16",
-    "liczba": 351
+    "liczba": 363
    },
    {
     "teryt": "18",
-    "liczba": 852
+    "liczba": 872
    },
    {
     "teryt": "20",
-    "liczba": 739
+    "liczba": 755
    },
    {
     "teryt": "22",
-    "liczba": 1675
+    "liczba": 1773
    },
    {
     "teryt": "24",
-    "liczba": 2408
+    "liczba": 2451
    },
    {
     "teryt": "26",
-    "liczba": 447
+    "liczba": 456
    },
    {
     "teryt": "28",
-    "liczba": 1106
+    "liczba": 1133
    },
    {
     "teryt": "30",
-    "liczba": 2284
+    "liczba": 2372
    },
    {
     "teryt": "32",
-    "liczba": 1547
+    "liczba": 1590
    }
   ],
   "bezWojewodztwa": 0,
@@ -92,25 +92,25 @@
    },
    {
     "rok": 2024,
-    "liczba": 6963
+    "liczba": 6964
    },
    {
     "rok": 2025,
-    "liczba": 7908
+    "liczba": 7916
    },
    {
     "rok": 2026,
-    "liczba": 4873
+    "liczba": 5500
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 10972
+    "liczba": 10987
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 10204
+    "liczba": 10826
    },
    {
     "nazwa": "Inne / brak danych",
@@ -120,13 +120,13 @@
   "pojemnosci": [
    {
     "nazwa": "1,5 l",
-    "liczba": 21232
+    "liczba": 21869
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 19434
+    "liczba": 20065
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -134,25 +134,25 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 176
+    "liczba": 180
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 63
+    "liczba": 65
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 21199
+    "liczba": 21836
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 33
    }
   ],
-  "noweOdPaczki": 21232,
-  "hybrydy": 10204,
+  "noweOdPaczki": 21869,
+  "hybrydy": 10825,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -169,7 +169,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 7820
+    "liczba": 8457
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -510,7 +510,7 @@
     "liczba": 494
    }
   ],
-  "miejsce": 211,
+  "miejsce": 207,
   "miejsceWMarce": 1,
   "modeliWMarce": 8,
   "sredniRocznik": 2024.8
@@ -519,7 +519,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "mg",
  "modelSlug": "hs",

@@ -11,10 +11,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Brz – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 593 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BRZ).",
-  "liczbaWPolsce": 725,
-  "aktywne": 685,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Subaru Brz – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 601 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: BRZ).",
+  "liczbaWPolsce": 733,
+  "aktywne": 693,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -30,11 +30,11 @@
    },
    {
     "teryt": "08",
-    "liczba": 15
+    "liczba": 16
    },
    {
     "teryt": "10",
-    "liczba": 41
+    "liczba": 42
    },
    {
     "teryt": "12",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 153
+    "liczba": 155
    },
    {
     "teryt": "16",
@@ -62,11 +62,11 @@
    },
    {
     "teryt": "24",
-    "liczba": 77
+    "liczba": 79
    },
    {
     "teryt": "26",
-    "liczba": 30
+    "liczba": 32
    },
    {
     "teryt": "28",
@@ -85,11 +85,11 @@
   "roczniki": [
    {
     "rok": 2012,
-    "liczba": 21
+    "liczba": 22
    },
    {
     "rok": 2013,
-    "liczba": 126
+    "liczba": 128
    },
    {
     "rok": 2014,
@@ -101,15 +101,15 @@
    },
    {
     "rok": 2016,
-    "liczba": 55
+    "liczba": 56
    },
    {
     "rok": 2017,
-    "liczba": 79
+    "liczba": 80
    },
    {
     "rok": 2018,
-    "liczba": 70
+    "liczba": 71
    },
    {
     "rok": 2019,
@@ -117,7 +117,7 @@
    },
    {
     "rok": 2020,
-    "liczba": 72
+    "liczba": 74
    },
    {
     "rok": 2021,
@@ -143,7 +143,7 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 723
+    "liczba": 731
    },
    {
     "nazwa": "Inne / brak danych",
@@ -153,7 +153,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,0 l",
-    "liczba": 568
+    "liczba": 575
    },
    {
     "nazwa": "2,4 l",
@@ -161,13 +161,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 5
+    "liczba": 6
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 373
+    "liczba": 381
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -189,15 +189,15 @@
   "nadwozia": [
    {
     "nazwa": "Coupe",
-    "liczba": 670
+    "liczba": 675
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 22
+    "liczba": 24
    },
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 16
+    "liczba": 17
    },
    {
     "nazwa": "Sedan",
@@ -208,7 +208,7 @@
     "liczba": 8
    }
   ],
-  "noweOdPaczki": 593,
+  "noweOdPaczki": 601,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -242,7 +242,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 117
+    "liczba": 125
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -583,7 +583,7 @@
     "liczba": 7
    }
   ],
-  "miejsce": 870,
+  "miejsce": 871,
   "miejsceWMarce": 9,
   "modeliWMarce": 13,
   "sredniRocznik": 2017.3
@@ -592,7 +592,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "subaru",
  "modelSlug": "brz",
@@ -614,14 +614,14 @@
    "adres": "/marki/ford/escape/"
   },
   {
-   "slug": "mazda-cx-5",
-   "nazwa": "Mazda CX-5",
-   "adres": "/marki/mazda/cx-5/"
-  },
-  {
    "slug": "alfa-romeo-giulia",
    "nazwa": "Alfa Romeo Giulia",
    "adres": "/marki/alfa-romeo/giulia/"
+  },
+  {
+   "slug": "mazda-cx-5",
+   "nazwa": "Mazda CX-5",
+   "adres": "/marki/mazda/cx-5/"
   }
  ]
 }

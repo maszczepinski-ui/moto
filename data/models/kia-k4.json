@@ -11,58 +11,58 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia K4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 279 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: K4, K4 SPORTSWAGON).",
-  "liczbaWPolsce": 3279,
-  "aktywne": 3279,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Kia K4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 3 483 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: K4, K4 SPORTSWAGON).",
+  "liczbaWPolsce": 3483,
+  "aktywne": 3483,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 136
+    "liczba": 142
    },
    {
     "teryt": "04",
-    "liczba": 93
+    "liczba": 95
    },
    {
     "teryt": "06",
-    "liczba": 57
-   },
-   {
-    "teryt": "08",
-    "liczba": 53
-   },
-   {
-    "teryt": "10",
-    "liczba": 237
-   },
-   {
-    "teryt": "12",
-    "liczba": 180
-   },
-   {
-    "teryt": "14",
-    "liczba": 1476
-   },
-   {
-    "teryt": "16",
-    "liczba": 48
-   },
-   {
-    "teryt": "18",
-    "liczba": 55
-   },
-   {
-    "teryt": "20",
     "liczba": 60
    },
    {
+    "teryt": "08",
+    "liczba": 57
+   },
+   {
+    "teryt": "10",
+    "liczba": 244
+   },
+   {
+    "teryt": "12",
+    "liczba": 190
+   },
+   {
+    "teryt": "14",
+    "liczba": 1573
+   },
+   {
+    "teryt": "16",
+    "liczba": 51
+   },
+   {
+    "teryt": "18",
+    "liczba": 56
+   },
+   {
+    "teryt": "20",
+    "liczba": 68
+   },
+   {
     "teryt": "22",
-    "liczba": 144
+    "liczba": 155
    },
    {
     "teryt": "24",
-    "liczba": 303
+    "liczba": 318
    },
    {
     "teryt": "26",
@@ -70,48 +70,52 @@
    },
    {
     "teryt": "28",
-    "liczba": 56
+    "liczba": 57
    },
    {
     "teryt": "30",
-    "liczba": 301
+    "liczba": 336
    },
    {
     "teryt": "32",
-    "liczba": 62
+    "liczba": 63
    }
   ],
   "bezWojewodztwa": 0,
   "roczniki": [
    {
     "rok": 2025,
-    "liczba": 815
+    "liczba": 819
    },
    {
     "rok": 2026,
-    "liczba": 2462
+    "liczba": 2662
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 3279
+    "liczba": 3482
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 3269
+    "liczba": 3471
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 10
+    "liczba": 12
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 3192
+    "liczba": 3395
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -119,25 +123,25 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 25
+    "liczba": 26
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 1711
+    "liczba": 1785
    },
    {
     "nazwa": "Kombi",
-    "liczba": 1567
+    "liczba": 1697
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 1
    }
   ],
-  "noweOdPaczki": 3279,
-  "hybrydy": 0,
+  "noweOdPaczki": 3483,
+  "hybrydy": 1,
   "elektryczne": 0,
   "pierwszeRejestracje": [
    {
@@ -146,7 +150,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 3085
+    "liczba": 3289
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -487,16 +491,16 @@
     "liczba": 323
    }
   ],
-  "miejsce": 515,
-  "miejsceWMarce": 16,
+  "miejsce": 500,
+  "miejsceWMarce": 15,
   "modeliWMarce": 33,
-  "sredniRocznik": 2025.7
+  "sredniRocznik": 2025.8
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "kia",
  "modelSlug": "k4",

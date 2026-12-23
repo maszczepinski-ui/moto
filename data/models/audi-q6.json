@@ -11,18 +11,18 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Q6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 947 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Q6 SUV E-TRON, Q6 SB E-TRON, Q6 SUV E-TRON QUATTRO, Q6 SUV E-TRON PERFORMANCE, Q6 SB E-TRON QUATTRO).",
-  "liczbaWPolsce": 1947,
-  "aktywne": 1947,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi Q6 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 078 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: Q6 SUV E-TRON, Q6 SB E-TRON, Q6 SUV E-TRON QUATTRO, Q6 SUV E-TRON PERFORMANCE, Q6 SB E-TRON QUATTRO).",
+  "liczbaWPolsce": 2078,
+  "aktywne": 2078,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 131
+    "liczba": 142
    },
    {
     "teryt": "04",
-    "liczba": 101
+    "liczba": 105
    },
    {
     "teryt": "06",
@@ -30,55 +30,55 @@
    },
    {
     "teryt": "08",
-    "liczba": 7
+    "liczba": 8
    },
    {
     "teryt": "10",
-    "liczba": 87
+    "liczba": 91
    },
    {
     "teryt": "12",
-    "liczba": 141
+    "liczba": 147
    },
    {
     "teryt": "14",
-    "liczba": 608
+    "liczba": 653
    },
    {
     "teryt": "16",
-    "liczba": 67
+    "liczba": 72
    },
    {
     "teryt": "18",
-    "liczba": 36
-   },
-   {
-    "teryt": "20",
-    "liczba": 45
-   },
-   {
-    "teryt": "22",
-    "liczba": 173
-   },
-   {
-    "teryt": "24",
-    "liczba": 143
-   },
-   {
-    "teryt": "26",
-    "liczba": 31
-   },
-   {
-    "teryt": "28",
     "liczba": 37
    },
    {
+    "teryt": "20",
+    "liczba": 46
+   },
+   {
+    "teryt": "22",
+    "liczba": 184
+   },
+   {
+    "teryt": "24",
+    "liczba": 151
+   },
+   {
+    "teryt": "26",
+    "liczba": 32
+   },
+   {
+    "teryt": "28",
+    "liczba": 41
+   },
+   {
     "teryt": "30",
-    "liczba": 209
+    "liczba": 227
    },
    {
     "teryt": "32",
-    "liczba": 94
+    "liczba": 105
    }
   ],
   "bezWojewodztwa": 0,
@@ -89,29 +89,29 @@
    },
    {
     "rok": 2025,
-    "liczba": 981
+    "liczba": 982
    },
    {
     "rok": 2026,
-    "liczba": 824
+    "liczba": 954
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 1947
+    "liczba": 2078
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 1947
+    "liczba": 2078
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1887
+    "liczba": 2017
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -119,30 +119,30 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 17
+    "liczba": 18
    },
    {
-    "nazwa": "Sprowadzony z zagranicy jako nowy",
+    "nazwa": "Inne / brak danych",
     "liczba": 10
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 1354
+    "liczba": 1454
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 589
+    "liczba": 620
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 4
    }
   ],
-  "noweOdPaczki": 1947,
+  "noweOdPaczki": 2078,
   "hybrydy": 0,
-  "elektryczne": 1947,
+  "elektryczne": 2078,
   "pierwszeRejestracje": [
    {
     "rok": 2024,
@@ -154,7 +154,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 875
+    "liczba": 1006
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -495,8 +495,8 @@
     "liczba": 185
    }
   ],
-  "miejsce": 635,
-  "miejsceWMarce": 26,
+  "miejsce": 619,
+  "miejsceWMarce": 25,
   "modeliWMarce": 54,
   "sredniRocznik": 2025.4
  },
@@ -504,7 +504,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "q6",

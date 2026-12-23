@@ -10,22 +10,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi A2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 926 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: A2, A2 1.4 TDI, A2 1.4 KAT, A2 1,4 TDI, A2 1.4).",
-  "liczbaWPolsce": 10558,
-  "aktywne": 6037,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Audi A2 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 2 947 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: A2, A2 1.4 TDI, A2 1.4 KAT, A2 1,4 TDI, A2 1.4).",
+  "liczbaWPolsce": 10579,
+  "aktywne": 6058,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 792
+    "liczba": 793
    },
    {
     "teryt": "04",
-    "liczba": 458
+    "liczba": 459
    },
    {
     "teryt": "06",
-    "liczba": 798
+    "liczba": 799
    },
    {
     "teryt": "08",
@@ -37,19 +37,19 @@
    },
    {
     "teryt": "12",
-    "liczba": 873
+    "liczba": 876
    },
    {
     "teryt": "14",
-    "liczba": 1134
+    "liczba": 1135
    },
    {
     "teryt": "16",
-    "liczba": 318
+    "liczba": 319
    },
    {
     "teryt": "18",
-    "liczba": 804
+    "liczba": 805
    },
    {
     "teryt": "20",
@@ -57,11 +57,11 @@
    },
    {
     "teryt": "22",
-    "liczba": 746
+    "liczba": 750
    },
    {
     "teryt": "24",
-    "liczba": 1090
+    "liczba": 1092
    },
    {
     "teryt": "26",
@@ -69,15 +69,15 @@
    },
    {
     "teryt": "28",
-    "liczba": 451
+    "liczba": 452
    },
    {
     "teryt": "30",
-    "liczba": 720
+    "liczba": 724
    },
    {
     "teryt": "32",
-    "liczba": 427
+    "liczba": 428
    }
   ],
   "bezWojewodztwa": 59,
@@ -88,11 +88,11 @@
    },
    {
     "rok": 2001,
-    "liczba": 3514
+    "liczba": 3516
    },
    {
     "rok": 2002,
-    "liczba": 2341
+    "liczba": 2342
    },
    {
     "rok": 2003,
@@ -100,21 +100,21 @@
    },
    {
     "rok": 2004,
-    "liczba": 843
+    "liczba": 844
    },
    {
     "rok": 2005,
-    "liczba": 470
+    "liczba": 471
    }
   ],
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 5882
+    "liczba": 5886
    },
    {
     "nazwa": "Diesel",
-    "liczba": 4237
+    "liczba": 4238
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -122,13 +122,13 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 25
+    "liczba": 41
    }
   ],
   "pojemnosci": [
    {
     "nazwa": "1,4 l",
-    "liczba": 9817
+    "liczba": 9822
    },
    {
     "nazwa": "1,6 l",
@@ -140,27 +140,31 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 31
+    "liczba": 47
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 7153
+    "liczba": 7158
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
     "liczba": 3291
    },
    {
+    "nazwa": "Nowy z polskiego salonu",
+    "liczba": 56
+   },
+   {
     "nazwa": "Inne / brak danych",
-    "liczba": 114
+    "liczba": 74
    }
   ],
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 10057
+    "liczba": 10062
    },
    {
     "nazwa": "Sedan",
@@ -168,12 +172,12 @@
    },
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 386
+    "liczba": 402
    }
   ],
-  "noweOdPaczki": 2926,
+  "noweOdPaczki": 2947,
   "hybrydy": 0,
-  "elektryczne": 2,
+  "elektryczne": 18,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -205,7 +209,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 127
+    "liczba": 148
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -555,7 +559,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "audi",
  "modelSlug": "a2",

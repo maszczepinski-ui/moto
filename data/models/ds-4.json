@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 192 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS 4, DS 4 CROSSBACK).",
-  "liczbaWPolsce": 1378,
-  "aktywne": 1329,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe DS 4 – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 201 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: DS 4, DS 4 CROSSBACK).",
+  "liczbaWPolsce": 1387,
+  "aktywne": 1338,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 84
+    "liczba": 85
    },
    {
     "teryt": "04",
@@ -34,19 +34,19 @@
    },
    {
     "teryt": "10",
-    "liczba": 81
+    "liczba": 82
    },
    {
     "teryt": "12",
-    "liczba": 140
+    "liczba": 141
    },
    {
     "teryt": "14",
-    "liczba": 253
+    "liczba": 254
    },
    {
     "teryt": "16",
-    "liczba": 22
+    "liczba": 23
    },
    {
     "teryt": "18",
@@ -62,7 +62,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 150
+    "liczba": 153
    },
    {
     "teryt": "26",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 206
+    "liczba": 207
    },
    {
     "teryt": "32",
@@ -89,7 +89,7 @@
    },
    {
     "rok": 2016,
-    "liczba": 418
+    "liczba": 419
    },
    {
     "rok": 2017,
@@ -97,7 +97,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 70
+    "liczba": 71
    },
    {
     "rok": 2019,
@@ -109,11 +109,11 @@
    },
    {
     "rok": 2021,
-    "liczba": 34
+    "liczba": 35
    },
    {
     "rok": 2022,
-    "liczba": 453
+    "liczba": 459
    },
    {
     "rok": 2023,
@@ -131,15 +131,15 @@
   "paliwa": [
    {
     "nazwa": "Benzyna",
-    "liczba": 659
+    "liczba": 661
    },
    {
     "nazwa": "Diesel",
-    "liczba": 584
+    "liczba": 587
    },
    {
     "nazwa": "Hybryda (benzyna + elektryczny)",
-    "liczba": 128
+    "liczba": 132
    },
    {
     "nazwa": "Inne / brak danych",
@@ -149,7 +149,7 @@
   "pojemnosci": [
    {
     "nazwa": "1,6 l",
-    "liczba": 807
+    "liczba": 814
    },
    {
     "nazwa": "1,2 l",
@@ -157,11 +157,11 @@
    },
    {
     "nazwa": "1,5 l",
-    "liczba": 119
+    "liczba": 120
    },
    {
     "nazwa": "2,0 l",
-    "liczba": 116
+    "liczba": 117
    },
    {
     "nazwa": "Inne / brak danych",
@@ -171,7 +171,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 624
+    "liczba": 633
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -193,19 +193,19 @@
   "nadwozia": [
    {
     "nazwa": "Hatchback",
-    "liczba": 857
+    "liczba": 861
    },
    {
     "nazwa": "Kombi",
-    "liczba": 498
+    "liczba": 503
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 23
    }
   ],
-  "noweOdPaczki": 1192,
-  "hybrydy": 132,
+  "noweOdPaczki": 1201,
+  "hybrydy": 136,
   "elektryczne": 2,
   "pierwszeRejestracje": [
    {
@@ -238,7 +238,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 225
+    "liczba": 234
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -579,16 +579,16 @@
     "liczba": 15
    }
   ],
-  "miejsce": 718,
+  "miejsce": 717,
   "miejsceWMarce": 2,
   "modeliWMarce": 7,
-  "sredniRocznik": 2018.7
+  "sredniRocznik": 2018.8
  },
  "youtubeId": "",
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "ds",
  "modelSlug": "4",
@@ -610,9 +610,9 @@
    "adres": "/marki/kia/proceed/"
   },
   {
-   "slug": "hyundai-ioniq",
-   "nazwa": "Hyundai Ioniq",
-   "adres": "/marki/hyundai/ioniq/"
+   "slug": "renault-captur",
+   "nazwa": "Renault Captur",
+   "adres": "/marki/renault/captur/"
   },
   {
    "slug": "peugeot-308",

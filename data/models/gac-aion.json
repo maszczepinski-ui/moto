@@ -11,14 +11,14 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe GAC Aion – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 415 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: AION V, AION UT, AION Y PLUS).",
-  "liczbaWPolsce": 415,
-  "aktywne": 415,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe GAC Aion – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 432 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: AION V, AION UT, AION Y PLUS).",
+  "liczbaWPolsce": 432,
+  "aktywne": 432,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 19
+    "liczba": 21
    },
    {
     "teryt": "04",
@@ -42,7 +42,7 @@
    },
    {
     "teryt": "14",
-    "liczba": 139
+    "liczba": 141
    },
    {
     "teryt": "16",
@@ -50,7 +50,7 @@
    },
    {
     "teryt": "18",
-    "liczba": 4
+    "liczba": 5
    },
    {
     "teryt": "20",
@@ -58,7 +58,7 @@
    },
    {
     "teryt": "22",
-    "liczba": 61
+    "liczba": 70
    },
    {
     "teryt": "24",
@@ -74,11 +74,11 @@
    },
    {
     "teryt": "30",
-    "liczba": 37
+    "liczba": 39
    },
    {
     "teryt": "32",
-    "liczba": 8
+    "liczba": 9
    }
   ],
   "bezWojewodztwa": 0,
@@ -89,13 +89,13 @@
    },
    {
     "rok": 2026,
-    "liczba": 210
+    "liczba": 227
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 414
+    "liczba": 431
    },
    {
     "nazwa": "Inne / brak danych",
@@ -105,13 +105,13 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 415
+    "liczba": 432
    }
   ],
   "pochodzenie": [
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 376
+    "liczba": 391
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -119,7 +119,7 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy jako nowy",
-    "liczba": 18
+    "liczba": 20
    },
    {
     "nazwa": "Inne / brak danych",
@@ -129,16 +129,20 @@
   "nadwozia": [
    {
     "nazwa": "Kombi",
-    "liczba": 353
+    "liczba": 367
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 62
+    "liczba": 64
+   },
+   {
+    "nazwa": "Inne / brak danych",
+    "liczba": 1
    }
   ],
-  "noweOdPaczki": 415,
+  "noweOdPaczki": 432,
   "hybrydy": 1,
-  "elektryczne": 414,
+  "elektryczne": 431,
   "pierwszeRejestracje": [
    {
     "rok": 2025,
@@ -146,7 +150,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 329
+    "liczba": 346
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -487,7 +491,7 @@
     "liczba": 37
    }
   ],
-  "miejsce": 1044,
+  "miejsce": 1030,
   "miejsceWMarce": 1,
   "modeliWMarce": 1,
   "sredniRocznik": 2025.5
@@ -496,7 +500,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "gac",
  "modelSlug": "aion",

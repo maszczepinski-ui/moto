@@ -11,22 +11,22 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Leaf – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 179 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEAF, LEAF 40KWH, NISSAN LEAF 62KWH, NISSAN LEAF 40KWH, LEAF 30KWH).",
-  "liczbaWPolsce": 5669,
-  "aktywne": 5598,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Nissan Leaf – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 5 195 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: LEAF, LEAF 40KWH, NISSAN LEAF 62KWH, NISSAN LEAF 40KWH, LEAF 30KWH).",
+  "liczbaWPolsce": 5685,
+  "aktywne": 5614,
   "wojewodztwa": [
    {
     "teryt": "02",
-    "liczba": 352
+    "liczba": 354
    },
    {
     "teryt": "04",
-    "liczba": 196
+    "liczba": 197
    },
    {
     "teryt": "06",
-    "liczba": 256
+    "liczba": 257
    },
    {
     "teryt": "08",
@@ -42,11 +42,11 @@
    },
    {
     "teryt": "14",
-    "liczba": 1295
+    "liczba": 1301
    },
    {
     "teryt": "16",
-    "liczba": 91
+    "liczba": 92
    },
    {
     "teryt": "18",
@@ -54,11 +54,11 @@
    },
    {
     "teryt": "20",
-    "liczba": 190
+    "liczba": 191
    },
    {
     "teryt": "22",
-    "liczba": 416
+    "liczba": 417
    },
    {
     "teryt": "24",
@@ -74,7 +74,7 @@
    },
    {
     "teryt": "30",
-    "liczba": 412
+    "liczba": 415
    },
    {
     "teryt": "32",
@@ -93,11 +93,11 @@
    },
    {
     "rok": 2013,
-    "liczba": 337
+    "liczba": 338
    },
    {
     "rok": 2014,
-    "liczba": 291
+    "liczba": 292
    },
    {
     "rok": 2015,
@@ -113,7 +113,7 @@
    },
    {
     "rok": 2018,
-    "liczba": 547
+    "liczba": 550
    },
    {
     "rok": 2019,
@@ -121,15 +121,15 @@
    },
    {
     "rok": 2020,
-    "liczba": 357
+    "liczba": 358
    },
    {
     "rok": 2021,
-    "liczba": 604
+    "liczba": 606
    },
    {
     "rok": 2022,
-    "liczba": 634
+    "liczba": 635
    },
    {
     "rok": 2023,
@@ -141,17 +141,17 @@
    },
    {
     "rok": 2025,
-    "liczba": 2
+    "liczba": 3
    },
    {
     "rok": 2026,
-    "liczba": 30
+    "liczba": 36
    }
   ],
   "paliwa": [
    {
     "nazwa": "Elektryczny",
-    "liczba": 5665
+    "liczba": 5681
    },
    {
     "nazwa": "Inne / brak danych",
@@ -161,7 +161,7 @@
   "pojemnosci": [
    {
     "nazwa": "Inne / brak danych",
-    "liczba": 5669
+    "liczba": 5685
    }
   ],
   "pochodzenie": [
@@ -171,11 +171,11 @@
    },
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1741
+    "liczba": 1751
    },
    {
     "nazwa": "Nowy z polskiego salonu",
-    "liczba": 1667
+    "liczba": 1673
    },
    {
     "nazwa": "Inne / brak danych",
@@ -185,20 +185,20 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 3914
+    "liczba": 3926
    },
    {
     "nazwa": "Hatchback",
-    "liczba": 1705
+    "liczba": 1709
    },
    {
     "nazwa": "Inne / brak danych",
     "liczba": 50
    }
   ],
-  "noweOdPaczki": 5179,
+  "noweOdPaczki": 5195,
   "hybrydy": 1,
-  "elektryczne": 5630,
+  "elektryczne": 5646,
   "pierwszeRejestracje": [
    {
     "rok": 2019,
@@ -230,7 +230,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 469
+    "liczba": 485
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -571,7 +571,7 @@
     "liczba": 50
    }
   ],
-  "miejsce": 418,
+  "miejsce": 419,
   "miejsceWMarce": 12,
   "modeliWMarce": 47,
   "sredniRocznik": 2018.6
@@ -580,7 +580,7 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "nissan",
  "modelSlug": "leaf",

@@ -13,10 +13,10 @@
  "opisModelu": "",
  "daneTestowe": false,
  "cepik": {
-  "stanNa": "2026-12-05",
-  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Citroen C-Crosser – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 024 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C-CROSSER, C-CROSSER 2.2 HDI, C-CROSSER 2.4I).",
-  "liczbaWPolsce": 2192,
-  "aktywne": 1686,
+  "stanNa": "2026-12-16",
+  "jakLiczone": "Wszystkie zarejestrowane samochody osobowe Citroen C-Crosser – wszystkie generacje razem. To suma aut z paczek CEPiK (stan na listopad 2019) i 1 025 aut zarejestrowanych w Polsce po raz pierwszy później (API CEPiK). W CEPiK nazwy wpisywane są ręcznie, więc łączymy różne zapisy (najczęstsze: C-CROSSER, C-CROSSER 2.2 HDI, C-CROSSER 2.4I).",
+  "liczbaWPolsce": 2193,
+  "aktywne": 1687,
   "wojewodztwa": [
    {
     "teryt": "02",
@@ -64,7 +64,7 @@
    },
    {
     "teryt": "24",
-    "liczba": 133
+    "liczba": 134
    },
    {
     "teryt": "26",
@@ -91,7 +91,7 @@
    },
    {
     "rok": 2008,
-    "liczba": 777
+    "liczba": 778
    },
    {
     "rok": 2009,
@@ -113,7 +113,7 @@
   "paliwa": [
    {
     "nazwa": "Diesel",
-    "liczba": 2014
+    "liczba": 2015
    },
    {
     "nazwa": "Benzyna + LPG",
@@ -131,7 +131,7 @@
   "pojemnosci": [
    {
     "nazwa": "2,2 l",
-    "liczba": 2018
+    "liczba": 2019
    },
    {
     "nazwa": "2,4 l",
@@ -145,7 +145,7 @@
   "pochodzenie": [
    {
     "nazwa": "Sprowadzony z zagranicy (używany)",
-    "liczba": 1414
+    "liczba": 1415
    },
    {
     "nazwa": "Kupiony w Polsce jako używany",
@@ -163,7 +163,7 @@
   "nadwozia": [
    {
     "nazwa": "Wielozadaniowy (SUV, minivan)",
-    "liczba": 1120
+    "liczba": 1121
    },
    {
     "nazwa": "Kombi",
@@ -186,7 +186,7 @@
     "liczba": 49
    }
   ],
-  "noweOdPaczki": 1024,
+  "noweOdPaczki": 1025,
   "hybrydy": 0,
   "elektryczne": 0,
   "pierwszeRejestracje": [
@@ -220,7 +220,7 @@
    },
    {
     "rok": 2026,
-    "liczba": 60
+    "liczba": 61
    }
   ],
   "rejestracjeMiesiecznie": [
@@ -561,7 +561,7 @@
     "liczba": 4
    }
   ],
-  "miejsce": 598,
+  "miejsce": 600,
   "miejsceWMarce": 22,
   "modeliWMarce": 42,
   "sredniRocznik": 2008.7
@@ -570,21 +570,21 @@
  "zrodla": [
   "Liczby: CEPiK, Ministerstwo Cyfryzacji – paczki danych o pojazdach (stan do listopada 2019) oraz API CEPiK (auta zarejestrowane po raz pierwszy w Polsce później)"
  ],
- "dataAktualizacji": "2026-12-12",
+ "dataAktualizacji": "2026-12-23",
  "wszystkieGeneracje": true,
  "markaSlug": "citroen",
  "modelSlug": "c-crosser",
  "adres": "/marki/citroen/c-crosser/",
  "konkurenci": [
   {
-   "slug": "ford-transit",
-   "nazwa": "Ford Transit",
-   "adres": "/marki/ford/transit/"
-  },
-  {
    "slug": "peugeot-4007",
    "nazwa": "Peugeot 4007",
    "adres": "/marki/peugeot/4007/"
+  },
+  {
+   "slug": "ford-transit",
+   "nazwa": "Ford Transit",
+   "adres": "/marki/ford/transit/"
   },
   {
    "slug": "mercedes-benz-vito",
