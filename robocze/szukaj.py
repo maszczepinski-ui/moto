@@ -10,15 +10,15 @@ def get(u):
             time.sleep(max(int(e.headers.get('retry-after') or 5),5)*(i+1))
         except Exception as e: print(e,flush=True); time.sleep(5)
 def api(**p):
-    for i in range(6):
+    for i in range(15):
         b=get("https://commons.wikimedia.org/w/api.php?"+urllib.parse.urlencode(dict(p,format='json',action='query',maxlag=5)))
         d=json.loads(b) if b else {}
         if b and 'error' not in d: return d
-        print(d.get('error',{}).get('code'),flush=True); time.sleep(8)
+        print(d.get('error',{}).get('code'),flush=True); time.sleep(12)
     return {}
-out={}
+out=json.load(open('robocze/kand.json'))
 for s,q in json.load(open('robocze/q.json')).items():
-    d=api(generator='search',gsrnamespace=6,gsrlimit=24,gsrsearch=q+' filetype:bitmap',prop='imageinfo',iiprop='url|size|extmetadata',iiurlwidth=330,iiextmetadatafilter='LicenseShortName|Artist|LicenseUrl|DateTimeOriginal')
+    d=api(generator='search',gsrnamespace=6,gsrlimit=18,gsrsearch=q+' filetype:bitmap',prop='imageinfo',iiprop='url|size|extmetadata',iiurlwidth=330,iiextmetadatafilter='LicenseShortName|Artist|LicenseUrl|DateTimeOriginal')
     r=[]
     for p in sorted(d.get('query',{}).get('pages',{}).values(),key=lambda p:p['index']):
         i=p['imageinfo'][0];m=i.get('extmetadata',{});g=lambda k:re.sub('<[^>]+>','',str(m.get(k,{}).get('value',''))).strip()
