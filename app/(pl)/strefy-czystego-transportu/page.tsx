@@ -10,7 +10,7 @@ import { poradnik } from '@/lib/poradniki';
 import { bezpiecznyJson } from '@/lib/bezpieczenstwo';
 
 export const metadata: Metadata = {
-  title: 'Czy wjadę do SCT? Kalkulator Warszawa i Kraków',
+  title: 'Strefa czystego transportu – kalkulator: czy wjadę?',
   description:
     'Sprawdź, czy Twoje auto wjedzie do strefy czystego transportu w Warszawie i Krakowie – i do którego roku. Rocznik albo norma Euro, zwolnienia i oś czasu do 2034 r.',
   alternates: { canonical: '/strefy-czystego-transportu/' }

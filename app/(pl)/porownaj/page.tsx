@@ -7,7 +7,7 @@ import KodStrony from '@/components/KodStrony';
 export function generateMetadata(): Metadata {
   const ile = wszystkiePary().length;
   return {
-    title: 'Porównywarka samochodów – porównaj 2 auta obok siebie',
+    title: 'Porównanie aut – porównywarka samochodów online',
     description: `Porównaj dwa auta obok siebie: ile ich jeździ w Polsce, roczniki, paliwa, pochodzenie, wymiary i silniki. ${ile} gotowych porównań „A czy B” wg danych CEPiK.`,
     alternates: { canonical: '/porownaj/' }
   };
@@ -20,7 +20,7 @@ export default function PorownaniaPage() {
     <div className="max-w-6xl mx-auto px-4 py-8 space-y-8">
       <Okruszki sciezka={[{ nazwa: 'Porównania', adres: '/porownaj/' }]} />
       <header className="max-w-3xl space-y-2">
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Porównania aut</h1>
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Porównanie samochodów</h1>
         <p className="text-slate-600 dark:text-slate-300">{pary.length} porównań popularnych modeli i ich konkurentów – na podstawie danych o zarejestrowanych autach w Polsce.</p>
       </header>
       {marki.map((mk) => (
