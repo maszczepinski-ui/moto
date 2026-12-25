@@ -156,7 +156,7 @@ export default function MenuGlowne({
         createPortal(
           <div
             id="menu-mobilne"
-            className="xl:hidden fixed inset-x-0 top-16 bottom-0 z-[60] overflow-y-auto bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800"
+            className="xl:hidden fixed inset-x-0 top-20 bottom-0 z-[60] overflow-y-auto bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800"
           >
             <nav
               aria-label="Menu główne"

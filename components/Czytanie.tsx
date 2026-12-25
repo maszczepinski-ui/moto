@@ -111,7 +111,7 @@ export function SpisTresciMobilny({ pozycje }: { pozycje: PozycjaSpisu[] }) {
 }
 
 /** Przycisk „Udostępnij” – na telefonie systemowe okno udostępniania, na komputerze kopiuje link */
-export function Udostepnij({ tytul }: { tytul: string }) {
+export function Udostepnij({ tytul, jasny = false }: { tytul: string; jasny?: boolean }) {
   const [skopiowano, setSkopiowano] = useState(false);
   const [natywne, setNatywne] = useState(false);
   useEffect(() => setNatywne(typeof navigator !== 'undefined' && 'share' in navigator), []);
@@ -131,7 +131,7 @@ export function Udostepnij({ tytul }: { tytul: string }) {
   };
   const I = skopiowano ? Check : natywne ? Share2 : Link2;
   return (
-    <button type="button" onClick={klik} className="inline-flex items-center gap-1.5 rounded-full bg-white/10 hover:bg-white/20 ring-1 ring-white/20 px-3 py-1.5 text-xs font-bold text-white transition">
+    <button type="button" onClick={klik} className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-bold transition ${jasny ? 'bg-steel-50 hover:bg-steel-100 ring-1 ring-steel-200 text-steel-800' : 'bg-white/10 hover:bg-white/20 ring-1 ring-white/20 text-white'}`}>
       <I className="w-3.5 h-3.5" aria-hidden="true" /> {skopiowano ? 'Skopiowano link' : natywne ? 'Udostępnij' : 'Kopiuj link'}
     </button>
   );

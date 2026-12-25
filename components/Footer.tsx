@@ -14,8 +14,9 @@ const link = 'hover:text-steel-600 dark:hover:text-steel-300 transition-colors';
 export default function Footer() {
   const grupy = menuGlowne();
   return (
-    <footer className="bg-slate-100 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-10 mt-20 text-slate-600 dark:text-slate-400 text-sm">
-      <div className="max-w-6xl mx-auto px-4 flex flex-col gap-8">
+    // Układ „Tablica” (25.12.2026): stopka jako biały kafel
+    <footer className="mt-14 px-4 pb-6 text-slate-600 dark:text-slate-400 text-sm">
+      <div className="max-w-[70rem] mx-auto flex flex-col gap-8 rounded-[28px] bg-white ring-1 ring-slate-200 p-6 sm:p-10 dark:bg-slate-900 dark:ring-1 dark:ring-slate-800">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
           {grupy.map((g) => (
             <nav key={g.id} aria-label={g.nazwa}>
@@ -79,7 +80,7 @@ export default function Footer() {
           </nav>
         </div>
         <ZainstalujAplikacje />
-        <div className="bg-white dark:bg-slate-900 p-4 rounded-lg border border-slate-200 dark:border-slate-800 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+        <div className="bg-slate-100 dark:bg-slate-800 p-4 rounded-2xl text-xs leading-relaxed text-slate-500 dark:text-slate-400">
           <strong className="text-slate-700 dark:text-slate-300">Informacja o linkach:</strong> Niektóre linki na stronie są partnerskie – jeśli z nich skorzystasz, mogę otrzymać prowizję, Ty nie płacisz więcej. Dzięki temu serwis może pozostać bezpłatny.
         </div>
         <div className="border-t border-slate-200 dark:border-slate-800 pt-6 space-y-1 text-center md:text-left">

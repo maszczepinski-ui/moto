@@ -43,7 +43,7 @@ export function WSkrocie({ fakty }: { fakty: Fakt[] }) {
 export function SpisKarty({ pozycje }: { pozycje: PozycjaSpisu[] }) {
   if (pozycje.length < 3) return null;
   return (
-    <nav aria-label="Spis treści karty" className="sticky top-16 z-30 -mx-4 px-4 py-2 !mt-6 bg-slate-50/95 dark:bg-slate-950/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 print:hidden">
+    <nav aria-label="Spis treści karty" className="sticky top-20 z-30 -mx-4 px-4 py-2 !mt-6 bg-[#f6f7f9]/95 dark:bg-slate-950/95 backdrop-blur print:hidden">
       <ul className="flex gap-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {pozycje.map((p) => (
           <li key={p.id} className="flex-shrink-0">

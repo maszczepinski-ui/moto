@@ -288,7 +288,7 @@ export default function Kalkulator() {
           </div>
         </section>
 
-        <div className="flex gap-2 sticky top-16 z-20 bg-slate-50/95 dark:bg-slate-950/95 backdrop-blur py-2">
+        <div className="flex gap-2 sticky top-20 z-20 bg-[#f6f7f9]/95 dark:bg-slate-950/95 backdrop-blur py-2">
           {(
             [
               ['start', Wallet, 'Koszty startowe'],

@@ -120,12 +120,13 @@ export default async function PoradnikPage({ params }: { params: Promise<{ slug:
       <PostepCzytania />
 
       {/* ───── Nagłówek ───── */}
-      <header className={`relative overflow-hidden bg-gradient-to-br ${a.tlo} text-white`}>
-        <div className="absolute -right-16 -bottom-20 opacity-[0.06]" aria-hidden="true">
+      {/* jasny nagłówek (25.12.2026 – strona zawsze jasna) */}
+      <header className="relative overflow-hidden bg-white text-slate-950 border-b border-slate-200">
+        <div className="absolute -right-16 -bottom-20 opacity-[0.05] text-steel-700" aria-hidden="true">
           <IkonaPoradnika ikona={p.ikona} className="w-[26rem] h-[26rem]" />
         </div>
         <div className="relative max-w-6xl mx-auto px-4 pt-6 pb-10 sm:pb-14">
-          <div className="[&_a]:text-white/60 [&_span]:text-white/60 [&_a:hover]:text-white">
+          <div className="[&_a]:text-slate-600 [&_span]:text-slate-600 [&_a:hover]:text-slate-950">
             <Okruszki
               sciezka={[
                 { nazwa: 'Poradniki', adres: '/poradniki/' },
@@ -134,14 +135,14 @@ export default async function PoradnikPage({ params }: { params: Promise<{ slug:
             />
           </div>
           <div className="mt-8 max-w-3xl space-y-5">
-            <Link href="/poradniki/" className={`inline-flex items-center gap-2 text-[11px] font-black tracking-[0.22em] uppercase ${a.etykieta} hover:underline`}>
+            <Link href="/poradniki/" className={`inline-flex items-center gap-2 text-[11px] font-black tracking-[0.22em] uppercase text-rust-700 hover:underline`}>
               <IkonaPoradnika ikona={p.ikona} className="w-4 h-4" /> {kat.nazwa}
             </Link>
-            <h1 className="text-[2.1rem] sm:text-5xl font-black tracking-tight leading-[1.05] [text-wrap:balance]">{typo(p.tytul)}</h1>
-            <p className="text-lg sm:text-xl text-white/75 leading-relaxed [text-wrap:pretty]">{typo(p.opis)}</p>
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-3 pt-1 text-sm text-white/70">
+            <h1 className="text-[2.1rem] sm:text-5xl font-black tracking-tight leading-[1.05] text-steel-800 [text-wrap:balance]">{typo(p.tytul)}</h1>
+            <p className="text-lg sm:text-xl text-slate-700 leading-relaxed [text-wrap:pretty]">{typo(p.opis)}</p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-3 pt-1 text-sm text-slate-600">
               <span className="inline-flex items-center gap-2">
-                <span className="w-7 h-7 rounded-full bg-white text-slate-900 text-[10px] font-black flex items-center justify-center" aria-hidden="true">
+                <span className="w-7 h-7 rounded-full bg-steel-700 text-white text-[10px] font-black flex items-center justify-center" aria-hidden="true">
                   MS
                 </span>
                 {site.author} · {site.name}
@@ -152,15 +153,15 @@ export default async function PoradnikPage({ params }: { params: Promise<{ slug:
               <span className="inline-flex items-center gap-1.5">
                 <Clock className="w-4 h-4" aria-hidden="true" /> {minuty} min czytania
               </span>
-              <Udostepnij tytul={seo.tytul} />
+              <Udostepnij tytul={seo.tytul} jasny />
             </div>
           </div>
           {p.liczby && (
             <dl className="mt-9 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-4xl">
               {p.liczby.map((l) => (
-                <div key={l.w + l.o} className="rounded-2xl bg-white/[0.07] ring-1 ring-white/15 backdrop-blur px-5 py-4 flex flex-col-reverse">
-                  <dt className="text-sm text-white/70 leading-snug">{l.o}</dt>
-                  <dd className="text-3xl font-black tracking-tight">{l.w}</dd>
+                <div key={l.w + l.o} className="rounded-2xl bg-steel-50 ring-1 ring-steel-200 px-5 py-4 flex flex-col-reverse">
+                  <dt className="text-sm text-slate-600 leading-snug">{l.o}</dt>
+                  <dd className="text-3xl font-black tracking-tight text-steel-700">{l.w}</dd>
                 </div>
               ))}
             </dl>

@@ -450,12 +450,12 @@ export default function AdminPanel({
 
   // ===================== PANEL PO ZALOGOWANIU =====================
   return (
-    <div className="bg-slate-50 dark:bg-slate-950 min-h-[80vh]">
+    <div className="min-h-[80vh]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 lg:py-8 lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)] lg:gap-8">
         {/* ----- menu boczne (na telefonie: przewijany pasek u góry) ----- */}
-        <aside className="lg:sticky lg:top-20 lg:self-start lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
+        <aside className="lg:sticky lg:top-24 lg:self-start lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:rounded-[24px] lg:bg-white lg:ring-1 lg:ring-slate-200 lg:p-3 dark:lg:bg-slate-900 dark:lg:ring-1 dark:lg:ring-slate-800">
           <div className="hidden lg:flex items-center gap-3 px-2 pb-5">
-            <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-steel-600 text-white">
+            <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-steel-700 text-rust-300">
               <LayoutDashboard className="w-5 h-5" aria-hidden="true" />
             </span>
             <div className="min-w-0">
@@ -469,7 +469,7 @@ export default function AdminPanel({
           <nav aria-label="Zakładki panelu" className="-mx-4 px-4 lg:mx-0 lg:px-0 flex lg:block gap-2 overflow-x-auto pb-3 lg:pb-0 lg:space-y-5 [scrollbar-width:none]">
             {grupy.map((g) => (
               <div key={g.nazwa} className="contents lg:block">
-                <p className="hidden lg:block px-3 mb-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">{g.nazwa}</p>
+                <p className="hidden lg:block px-3 mb-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">{g.nazwa}</p>
                 <ul className="contents lg:block lg:space-y-0.5">
                   {g.pozycje.map((p) => {
                     const wl = zakladka === p.k;
@@ -479,13 +479,13 @@ export default function AdminPanel({
                           type="button"
                           onClick={() => wybierz(p.k)}
                           aria-current={wl ? 'page' : undefined}
-                          className={`w-full flex items-center gap-2.5 whitespace-nowrap rounded-xl px-3 py-2 text-sm font-semibold transition ${
+                          className={`w-full flex items-center gap-2.5 whitespace-nowrap rounded-full px-3.5 py-2 text-sm font-semibold transition-colors ${
                             wl
-                              ? 'bg-steel-600 text-white shadow-sm lg:bg-white lg:text-steel-700 lg:ring-1 lg:ring-slate-200 dark:lg:bg-slate-900 dark:lg:text-white dark:lg:ring-slate-800'
-                              : 'bg-white ring-1 ring-slate-200 text-slate-600 lg:bg-transparent lg:ring-0 hover:text-slate-900 lg:hover:bg-white dark:bg-slate-900 dark:ring-slate-800 dark:text-slate-300 dark:lg:bg-transparent dark:hover:text-white dark:lg:hover:bg-slate-900'
+                              ? 'bg-steel-700 text-white dark:bg-steel-600'
+                              : 'bg-white text-slate-700 lg:bg-transparent hover:text-slate-950 hover:bg-rust-50 lg:hover:bg-slate-100 dark:bg-slate-900 dark:text-slate-300 dark:lg:bg-transparent dark:hover:text-white dark:lg:hover:bg-slate-800'
                           }`}
                         >
-                          <span className={wl ? 'lg:text-steel-600 dark:lg:text-steel-400' : 'text-slate-400'}>{p.ikona}</span>
+                          <span className={wl ? 'text-rust-300' : 'text-slate-400'}>{p.ikona}</span>
                           <span className="flex-1 text-left">{p.nazwa}</span>
                           {!!p.licznik && (
                             <span className={`ml-1 min-w-[1.25rem] rounded-full px-1.5 py-0.5 text-center text-[11px] font-bold ${wl ? 'bg-white/20 lg:bg-amber-100 lg:text-amber-800' : 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-200'}`}>
@@ -521,9 +521,9 @@ export default function AdminPanel({
         <main className="min-w-0 max-w-4xl space-y-6 pt-2 lg:pt-0">
           <header className="flex items-start justify-between gap-3">
             <div className="min-w-0">
-              <p className="text-xs font-bold uppercase tracking-wider text-steel-600 dark:text-steel-400">{aktywna.grupa}</p>
-              <h1 className="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">{aktywna.nazwa}</h1>
-              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{aktywna.opis}</p>
+              <p className="text-sm font-semibold text-steel-700 dark:text-steel-300">{aktywna.grupa}</p>
+              <h1 className="mt-1 font-naglowek text-4xl sm:text-5xl font-bold leading-none text-slate-950 dark:text-white">{aktywna.nazwa}</h1>
+              <p className="mt-2 text-slate-600 dark:text-slate-400">{aktywna.opis}</p>
             </div>
             {/* na telefonie: szybkie akcje zamiast menu bocznego */}
             <div className="flex gap-2 lg:hidden">

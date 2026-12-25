@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import '@fontsource-variable/inter';
+import '@fontsource/barlow-semi-condensed/600.css';
+import '@fontsource/barlow-semi-condensed/700.css';
 import '../globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -38,10 +40,9 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f8fafc' },
-    { media: '(prefers-color-scheme: dark)', color: '#020617' }
-  ]
+  // strona zawsze jasna (25.12.2026)
+  themeColor: '#f6f7f9',
+  colorScheme: 'light'
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -50,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <SkryptyHead />
       </head>
-      <body className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased selection:bg-steel-500 selection:text-white">
+      <body className="min-h-screen flex flex-col bg-[#f6f7f9] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased selection:bg-steel-500 selection:text-white">
         <a
           href="#tresc"
           className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-slate-900 focus:px-4 focus:py-2 focus:rounded-lg"

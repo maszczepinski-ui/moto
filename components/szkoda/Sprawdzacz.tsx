@@ -328,7 +328,7 @@ function Narzedzie({
         <ShieldCheck className="w-4 h-4 mt-0.5 flex-shrink-0 text-emerald-600" aria-hidden="true" /> Wszystko, co wpiszesz, zostaje na tym urządzeniu. Nie wysyłamy Twoich danych ani kosztorysu na serwer.
       </p>
 
-      <nav aria-label="Kroki" className="grid grid-cols-4 gap-1.5 sticky top-16 z-10 bg-slate-50/90 dark:bg-slate-950/90 backdrop-blur py-2 -mx-1 px-1">
+      <nav aria-label="Kroki" className="grid grid-cols-4 gap-1.5 sticky top-20 z-10 bg-[#f6f7f9]/95 dark:bg-slate-950/90 backdrop-blur py-2 -mx-1 px-1">
         {KROKI.map((k, i) => (
           <button
             key={k.id}
