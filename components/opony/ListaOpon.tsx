@@ -86,7 +86,7 @@ export default function ListaOpon({ oferty, rozmiar, slug, sezonStart, aktualiza
                 aria-pressed={akt}
                 disabled={!n}
                 onClick={() => zmien(() => setSezon(x.id))}
-                className={`rounded-xl px-3 sm:px-4 py-2.5 text-sm font-bold flex items-center justify-center gap-2 disabled:opacity-40 ${akt ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}`}
+                className={`rounded-xl px-3 sm:px-4 py-2.5 text-sm font-bold flex items-center justify-center gap-2 disabled:opacity-40 ${akt ? 'bg-steel-700 text-white dark:bg-white dark:text-slate-900' : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'}`}
               >
                 {x.nazwa}
                 <span className="text-xs font-semibold opacity-70">{n}</span>

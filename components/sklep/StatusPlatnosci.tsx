@@ -33,7 +33,7 @@ export default function StatusPlatnosci({ sessionId }: { sessionId: string }) {
         <p className="flex items-center gap-2 text-emerald-700 dark:text-emerald-300 font-bold text-lg">
           <CheckCircle2 className="w-6 h-6" aria-hidden="true" /> Płatność przyjęta
         </p>
-        <a href={link} className="inline-flex items-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold px-5 py-3.5">
+        <a href={link} className="inline-flex items-center gap-2 rounded-xl bg-steel-700 hover:bg-steel-600 text-white font-bold px-5 py-3.5">
           <Download className="w-5 h-5" aria-hidden="true" /> Pobierz pakiet
         </a>
         <p className="text-sm text-slate-600 dark:text-slate-300">Ten sam link wysłaliśmy mailem. Fakturę dostaniesz osobnym mailem z systemu inFakt.</p>

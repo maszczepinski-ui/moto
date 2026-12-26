@@ -17,27 +17,27 @@ export function Vin({ k, tytul }: { k: KontekstKarty; tytul?: string }) {
   const cv = v?.partner === 'carvertical';
   const auto = k.marka ? nazwaAuta(k) : '';
   return (
-    <div id="narzedzie-vin" className="scroll-mt-20 relative overflow-hidden bg-gradient-to-br from-steel-700 to-steel-900 text-white rounded-2xl p-6 flex flex-col gap-3 shadow-lg">
-      <FileSearch className="absolute -right-6 -bottom-6 w-40 h-40 text-white/5" aria-hidden="true" />
-      <span className="self-start text-[11px] font-bold uppercase tracking-wider bg-white/15 rounded-full px-2.5 py-1">{cv ? 'Kompleksowe sprawdzenie auta' : 'Przed zakupem'}</span>
-      <h2 className="flex items-start gap-2 text-xl sm:text-2xl font-extrabold">
-        <FileSearch className="w-6 h-6 flex-shrink-0 mt-0.5" aria-hidden="true" /> {tytul || (cv ? `Raport carVertical${auto ? ` dla ${auto}` : ''}` : 'Sprawdź historię auta po VIN')}
+    <div id="narzedzie-vin" className="scroll-mt-24 relative overflow-hidden bg-steel-50 ring-1 ring-steel-200 text-slate-950 rounded-[24px] p-6 flex flex-col gap-3">
+      <FileSearch className="absolute -right-6 -bottom-6 w-40 h-40 text-steel-700/5" aria-hidden="true" />
+      <span className="self-start text-sm font-semibold bg-rust-100 text-rust-800 rounded-full px-3 py-1">{cv ? 'Kompleksowe sprawdzenie auta' : 'Przed zakupem'}</span>
+      <h2 className="flex items-start gap-2 font-naglowek text-2xl sm:text-3xl font-bold text-steel-800">
+        <FileSearch className="w-6 h-6 flex-shrink-0 mt-1" aria-hidden="true" /> {tytul || (cv ? `Raport carVertical${auto ? ` dla ${auto}` : ''}` : 'Sprawdź historię auta po VIN')}
       </h2>
       {cv ? (
         <>
-          <p className="text-sm text-steel-50">Jeden raport z baz z wielu krajów – szczególnie ważny przy aucie sprowadzonym. Zawiera m.in.:</p>
+          <p className="text-sm text-slate-700">Jeden raport z baz z wielu krajów – szczególnie ważny przy aucie sprowadzonym. Zawiera m.in.:</p>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1 text-sm">
             {RAPORT_CARVERTICAL.map((x) => (
               <li key={x} className="flex items-start gap-2">
-                <CheckCircle2 className="w-4 h-4 mt-0.5 flex-shrink-0 text-emerald-300" aria-hidden="true" /> {x}
+                <CheckCircle2 className="w-4 h-4 mt-0.5 flex-shrink-0 text-emerald-600" aria-hidden="true" /> {x}
               </li>
             ))}
           </ul>
         </>
       ) : (
-        <p className="text-sm text-steel-50">Przebieg, szkody i zdjęcia z innych krajów{auto ? ` dla ${auto}` : ''}.</p>
+        <p className="text-sm text-slate-700">Przebieg, szkody i zdjęcia z innych krajów{auto ? ` dla ${auto}` : ''}.</p>
       )}
-      <p className="text-xs text-steel-100">
+      <p className="text-xs text-slate-600">
         Numer VIN znajdziesz w dowodzie rejestracyjnym (pole <strong>E</strong>) i pod przednią szybą – poproś sprzedającego o zdjęcie.
       </p>
       <VinWidget
@@ -48,8 +48,9 @@ export function Vin({ k, tytul }: { k: KontekstKarty; tytul?: string }) {
         przycisk={cv ? 'Sprawdź auto w carVertical' : 'Sprawdź historię VIN'}
         kod={v?.kod || ''}
         rabat={v?.rabat || ''}
+        jasny
       />
-      <span className="text-[11px] text-steel-100">link partnerski{cv ? ' – carVertical' : ''}</span>
+      <span className="text-xs text-slate-600">link partnerski{cv ? ' – carVertical' : ''}</span>
     </div>
   );
 }

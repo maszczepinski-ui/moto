@@ -14,7 +14,7 @@ export default function BoksPoSzkodzie() {
         <p className="font-bold text-slate-900 dark:text-white">Masz już kosztorys od ubezpieczyciela?</p>
         <p className="text-sm text-slate-600 dark:text-slate-300 mt-1">7 pytań, 1 minuta: sprawdź, czy wypłata nie jest zaniżona przez zamienniki, potrącenia, rabaty albo brak VAT.</p>
       </div>
-      <Link href="/po-szkodzie/#test" className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold px-4 py-3 text-sm whitespace-nowrap">
+      <Link href="/po-szkodzie/#test" className="inline-flex items-center justify-center gap-2 rounded-xl bg-steel-700 hover:bg-steel-600 text-white font-semibold px-4 py-3 text-sm whitespace-nowrap">
         Darmowy test kosztorysu
         <ArrowRight className="w-4 h-4" aria-hidden="true" />
       </Link>

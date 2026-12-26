@@ -41,7 +41,7 @@ function KartaPartnera({ ikona: I, kolor, etykieta, tytul, tekst, przycisk, href
         <I className={`w-6 h-6 flex-shrink-0 mt-0.5 ${kolor}`} aria-hidden="true" /> {tytul}
       </h2>
       <p className="text-sm text-slate-600 dark:text-slate-400">{tekst}</p>
-      <LinkPartnerski href={href} modul={modul} partner={partner} karta={karta} className="mt-auto self-start inline-flex items-center gap-2 font-bold px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white">
+      <LinkPartnerski href={href} modul={modul} partner={partner} karta={karta} className="mt-auto self-start inline-flex items-center gap-2 font-bold px-4 py-2.5 rounded-xl bg-steel-700 hover:bg-steel-600 text-white">
         {przycisk} <ExternalLink className="w-4 h-4" aria-hidden="true" />
       </LinkPartnerski>
       <span className="text-[11px] text-slate-500">link partnerski</span>

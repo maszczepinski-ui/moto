@@ -66,7 +66,7 @@ export default function Aplikacja() {
 
   return (
     <div role="dialog" aria-label="Dodaj stronę do ekranu głównego" className="fixed inset-x-0 bottom-0 z-[65] p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] no-print">
-      <div className="mx-auto max-w-md rounded-2xl bg-slate-950 text-white shadow-2xl ring-1 ring-white/10 p-4">
+      <div className="mx-auto max-w-md rounded-2xl bg-steel-800 text-white shadow-2xl ring-1 ring-white/10 p-4">
         <div className="flex items-start gap-3">
           <span className="w-11 h-11 rounded-xl bg-white flex items-center justify-center flex-shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}

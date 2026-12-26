@@ -99,7 +99,7 @@ export function Przelacznik<T extends string>({ etykieta, wartosc, ustaw, opcje 
             aria-pressed={wartosc === o.id}
             onClick={() => ustaw(o.id)}
             className={`px-4 py-2.5 rounded-xl text-sm font-bold ring-1 transition ${
-              wartosc === o.id ? 'bg-slate-900 text-white ring-slate-900 dark:bg-white dark:text-slate-900 dark:ring-white' : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 ring-slate-200 dark:ring-slate-700 hover:ring-rust-400'
+              wartosc === o.id ? 'bg-steel-700 text-white ring-slate-900 dark:bg-white dark:text-slate-900 dark:ring-white' : 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 ring-slate-200 dark:ring-slate-700 hover:ring-rust-400'
             }`}
           >
             {o.nazwa}
@@ -131,7 +131,7 @@ export function Werdykt({ ton, tytul, children }: { ton: Ton; tytul: string; chi
 /** Kafelek z liczbą wyniku */
 export function Liczba({ etykieta, wartosc, opis, mocna }: { etykieta: string; wartosc: string; opis?: string; mocna?: boolean }) {
   return (
-    <div className={`rounded-2xl p-4 ${mocna ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800/60'}`}>
+    <div className={`rounded-2xl p-4 ${mocna ? 'bg-steel-700 dark:bg-white text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800/60'}`}>
       <div className={`text-[11px] font-bold uppercase tracking-wider ${mocna ? 'opacity-70' : 'text-slate-500'}`}>{etykieta}</div>
       <div className={`text-2xl font-black mt-1 ${mocna ? '' : 'text-slate-900 dark:text-white'}`}>{wartosc}</div>
       {opis && <div className={`text-xs mt-1 ${mocna ? 'opacity-70' : 'text-slate-500'}`}>{opis}</div>}

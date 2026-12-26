@@ -84,32 +84,30 @@ export default function PoSzkodziePage() {
     <div className="pb-20 lg:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq) }} />
       {/* ===== Nagłówek ===== */}
-      <section className="relative overflow-hidden bg-slate-900 text-white">
-        <ZdjecieTla klucz="mandaty" priorytet className="opacity-25" />
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/90 to-slate-900/60" aria-hidden="true" />
-        <div className="relative max-w-6xl mx-auto px-4 py-10 sm:py-14">
-          <div className="[&_*]:!text-slate-300 [&_a:hover]:!text-white mb-6">
+      <section className="px-4 pt-6">{/* jasny nagłówek „Tablica” (25.12.2026) */}
+        <div className="relative max-w-6xl mx-auto overflow-hidden rounded-[28px] bg-white ring-1 ring-slate-200 p-6 sm:p-10">
+          <div className="mb-6">
             <Okruszki sciezka={[{ nazwa: 'Po szkodzie', adres: '/po-szkodzie/' }]} />
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
           <div className="space-y-5">
-            <p className="inline-flex items-center gap-2 rounded-full bg-amber-400/15 text-amber-300 ring-1 ring-amber-400/30 px-3 py-1 text-xs font-bold uppercase tracking-wider">
+            <p className="inline-flex items-center gap-2 rounded-full bg-amber-100 text-amber-900 ring-1 ring-amber-200 px-3 py-1 text-sm font-semibold">
               <ShieldCheck className="w-4 h-4" aria-hidden="true" /> Szkoda z OC sprawcy
             </p>
-            <h1 className="text-3xl sm:text-5xl font-extrabold leading-tight">
+            <h1 className="font-naglowek text-4xl sm:text-6xl font-bold leading-[1.02] text-steel-800">
               Wycena szkody za niska?
-              <span className="block text-amber-300">Sprawdź to w 10 minut.</span>
+              <span className="block text-rust-600">Sprawdź to w 10 minut.</span>
             </h1>
-            <p className="text-lg text-slate-300 max-w-xl">Zrób darmowy test kosztorysu. Jeśli widać zaniżenie, Sprawdzacz policzy kwotę i przygotuje reklamację – bez oddawania części odszkodowania kancelarii.</p>
+            <p className="text-lg text-slate-700 max-w-xl">Zrób darmowy test kosztorysu. Jeśli widać zaniżenie, Sprawdzacz policzy kwotę i przygotuje reklamację – bez oddawania części odszkodowania kancelarii.</p>
             <div className="flex flex-wrap items-center gap-4">
               <a href="#test" className={`${przycisk} bg-amber-400 hover:bg-amber-300 text-slate-900 shadow-lg shadow-amber-400/20`}>
                 Zrób darmowy test <ArrowDown className="w-5 h-5" aria-hidden="true" />
               </a>
-              <a href="#co-w-srodku" className="inline-flex items-center gap-1.5 font-semibold text-slate-200 hover:text-white">
+              <a href="#co-w-srodku" className="inline-flex items-center gap-1.5 font-semibold text-steel-800 underline underline-offset-4 hover:no-underline">
                 Co jest w pakiecie?
               </a>
             </div>
-            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-300">
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-700">
               {[
                 [Lock, 'Dane zostają na Twoim telefonie'],
                 [Zap, 'Pismo gotowe od razu'],
@@ -118,7 +116,7 @@ export default function PoSzkodziePage() {
                 const Ikona = I as typeof Zap;
                 return (
                   <li key={t as string} className="inline-flex items-center gap-1.5">
-                    <Ikona className="w-4 h-4 text-amber-300" aria-hidden="true" /> {t as string}
+                    <Ikona className="w-4 h-4 text-rust-600" aria-hidden="true" /> {t as string}
                   </li>
                 );
               })}
@@ -188,7 +186,7 @@ export default function PoSzkodziePage() {
                 </div>
               ))}
             </div>
-            <div className="rounded-2xl bg-slate-900 text-slate-100 p-5 sm:p-6">
+            <div className="rounded-2xl bg-steel-700 text-slate-100 p-5 sm:p-6">
               <p className="flex items-center gap-2 font-bold">
                 <FileSignature className="w-5 h-5 text-amber-300" aria-hidden="true" /> Fragment reklamacji: niska stawka za roboczogodzinę
               </p>
@@ -241,7 +239,7 @@ export default function PoSzkodziePage() {
                 return (
                   <li key={t as string} className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
                     <span className="flex items-center gap-2">
-                      <span className="w-7 h-7 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-sm font-black flex items-center justify-center">{i + 1}</span>
+                      <span className="w-7 h-7 rounded-full bg-steel-700 dark:bg-white text-white dark:text-slate-900 text-sm font-black flex items-center justify-center">{i + 1}</span>
                       <Ikona className="w-5 h-5 text-steel-600 dark:text-steel-400" aria-hidden="true" />
                     </span>
                     <p className="mt-3 font-bold text-slate-900 dark:text-white">{t as string}</p>

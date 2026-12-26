@@ -124,7 +124,7 @@ export default function UbezpieczenieOcPage() {
         </section>
 
         {oc && (
-          <section className="rounded-3xl bg-slate-950 text-white p-7 sm:p-9 flex flex-col sm:flex-row sm:items-center gap-5">
+          <section className="rounded-3xl bg-steel-800 text-white p-7 sm:p-9 flex flex-col sm:flex-row sm:items-center gap-5">
             <div className="flex-1">
               <h2 className="text-2xl font-black">Sprawdź, ile zapłacisz za OC w tym roku</h2>
               <p className="text-white/70">Porównanie jest darmowe i do niczego nie zobowiązuje.</p>

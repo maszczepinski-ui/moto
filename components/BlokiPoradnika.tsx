@@ -28,7 +28,7 @@ export default function BlokiPoradnika({ bloki, kat, typo, etykiety, link, produ
           const cel = link(b.href);
           if (!cel) return null;
           return (
-            <Link key={i} href={cel.href} className="not-prose group flex items-center gap-4 rounded-2xl bg-slate-950 dark:bg-slate-900 text-white ring-1 ring-slate-800 px-5 py-4 hover:bg-slate-900 dark:hover:bg-slate-800 transition">
+            <Link key={i} href={cel.href} className="not-prose group flex items-center gap-4 rounded-2xl bg-steel-800 dark:bg-slate-900 text-white ring-1 ring-slate-800 px-5 py-4 hover:bg-steel-700 dark:hover:bg-slate-800 transition">
               <span className={`w-2 self-stretch rounded-full flex-shrink-0 ${AKCENT[kat].pasek}`} aria-hidden="true" />
               <span className="flex-1">
                 <span className="block font-extrabold leading-snug">
@@ -57,7 +57,7 @@ export default function BlokiPoradnika({ bloki, kat, typo, etykiety, link, produ
             <ol key={i} className="relative space-y-4 before:absolute before:left-[1.1rem] before:top-4 before:bottom-4 before:w-px before:bg-slate-200 dark:before:bg-slate-800">
               {b.elementy.map((e, n) => (
                 <li key={e.t} className="relative flex gap-4">
-                  <span className="relative z-10 w-9 h-9 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-black text-sm flex items-center justify-center flex-shrink-0 ring-4 ring-slate-50 dark:ring-slate-950">
+                  <span className="relative z-10 w-9 h-9 rounded-full bg-steel-700 dark:bg-white text-white dark:text-slate-900 font-black text-sm flex items-center justify-center flex-shrink-0 ring-4 ring-slate-50 dark:ring-slate-950">
                     {n + 1}
                   </span>
                   <div className="flex-1 rounded-2xl bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 px-5 py-4">
@@ -170,7 +170,7 @@ export default function BlokiPoradnika({ bloki, kat, typo, etykiety, link, produ
                           modul="poradnik-produkty"
                           partner={l.partner}
                           karta={karta}
-                          className="inline-flex items-center gap-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-2 text-sm font-bold"
+                          className="inline-flex items-center gap-2 rounded-xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 px-4 py-2 text-sm font-bold"
                         >
                           {e.partner === 'vin' ? 'Sprawdź raport' : e.partner === 'oc' ? 'Porównaj ceny OC' : 'Sprawdź cenę'}
                           <ExternalLink className="w-4 h-4" aria-hidden="true" />

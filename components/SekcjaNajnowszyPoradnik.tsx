@@ -16,7 +16,7 @@ export default function SekcjaNajnowszyPoradnik() {
         href={`/poradniki/${p.slug}/`}
         className="group relative overflow-hidden rounded-3xl bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 hover:ring-slate-400 dark:hover:ring-slate-600 p-6 sm:p-7 flex flex-col sm:flex-row gap-5 transition shadow-[0_12px_32px_-22px_rgba(15,23,42,0.35)]"
       >
-        <span className="hidden sm:flex w-14 h-14 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 items-center justify-center flex-shrink-0">
+        <span className="hidden sm:flex w-14 h-14 rounded-2xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 items-center justify-center flex-shrink-0">
           <IkonaPoradnika ikona={p.ikona} className="w-7 h-7" />
         </span>
         <span className="flex-1 min-w-0 space-y-2">

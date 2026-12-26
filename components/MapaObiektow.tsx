@@ -628,7 +628,7 @@ export default function MapaObiektow({ tryb }: { tryb: Tryb }) {
               type="button"
               aria-pressed={filtr === f.id}
               onClick={() => setFiltr(f.id)}
-              className={`px-2.5 py-1 rounded-lg font-semibold ${filtr === f.id ? "bg-slate-900 text-white dark:bg-white dark:text-slate-900" : "bg-slate-100 dark:bg-slate-800"}`}
+              className={`px-2.5 py-1 rounded-lg font-semibold ${filtr === f.id ? "bg-steel-700 text-white dark:bg-white dark:text-slate-900" : "bg-slate-100 dark:bg-slate-800"}`}
             >
               {f.nazwa}
             </button>

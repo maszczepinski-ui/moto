@@ -46,7 +46,7 @@ export default function StronaProduktu({ s }: { s: Strona }) {
   };
   return (
     <div className="pb-12">
-      <section className="bg-slate-900 text-white">
+      <section className="bg-steel-700 text-white">
         <div className="max-w-6xl mx-auto px-4 pt-8 pb-14 sm:pt-10 sm:pb-16 space-y-4">
           <div className="[&_nav]:text-slate-400 [&_span]:text-slate-300 [&_a:hover]:text-white">
             <Okruszki

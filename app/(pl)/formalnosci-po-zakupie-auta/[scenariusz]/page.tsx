@@ -77,7 +77,7 @@ export default async function ScenariuszPage({ params }: { params: Promise<{ sce
           <ol className="max-w-3xl space-y-5">
             {lista.map((k, i) => (
               <li key={k.tytul} className="flex gap-4">
-                <span className="w-8 h-8 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-black flex items-center justify-center flex-shrink-0">{i + 1}</span>
+                <span className="w-8 h-8 rounded-full bg-steel-700 dark:bg-white text-white dark:text-slate-900 font-black flex items-center justify-center flex-shrink-0">{i + 1}</span>
                 <div>
                   <h3 className="text-lg font-extrabold text-slate-900 dark:text-white">
                     {k.tytul}

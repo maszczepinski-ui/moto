@@ -441,7 +441,7 @@ export default function GeneratorDokumentu({ rodzaj }: { rodzaj: Generator }) {
           <button type="button" onClick={() => setD({ ...DOMYSLNE[rodzaj], data: dzis() })} className="inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold text-slate-700 dark:text-slate-200 ring-1 ring-slate-300 dark:ring-slate-700 hover:bg-white dark:hover:bg-slate-800">
             <Eraser className="w-4 h-4" aria-hidden="true" /> Wyczyść
           </button>
-          <button type="button" onClick={drukuj} className="inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-extrabold bg-slate-900 text-white dark:bg-white dark:text-slate-900 hover:opacity-90">
+          <button type="button" onClick={drukuj} className="inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-extrabold bg-steel-700 text-white dark:bg-white dark:text-slate-900 hover:opacity-90">
             <Printer className="w-4 h-4" aria-hidden="true" /> Drukuj / zapisz PDF
           </button>
         </div>

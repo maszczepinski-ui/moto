@@ -65,7 +65,7 @@ export function IlustracjaOfertOc() {
         </div>
         <p className="mt-3 text-[10px] text-slate-400">Ilustracja MotoRaport – przykładowe ceny, nie są ofertą żadnego ubezpieczyciela.</p>
       </div>
-      <div className="relative mt-4 ml-auto w-fit flex items-center gap-2 rounded-2xl bg-slate-950 dark:bg-slate-800 text-white px-4 py-3 shadow-xl ring-1 ring-white/10">
+      <div className="relative mt-4 ml-auto w-fit flex items-center gap-2 rounded-2xl bg-steel-800 dark:bg-slate-800 text-white px-4 py-3 shadow-xl ring-1 ring-white/10">
         <TriangleAlert className="w-5 h-5 text-amber-300" aria-hidden="true" />
         <span className="text-xs leading-tight">
           Brak OC ponad 14 dni

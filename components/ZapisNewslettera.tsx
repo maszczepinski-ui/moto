@@ -37,7 +37,7 @@ export default function ZapisNewslettera({ zrodlo, kompakt = false }: { zrodlo: 
   }
 
   return (
-    <section className={`rounded-3xl bg-slate-900 text-white ${kompakt ? 'p-5' : 'p-6 sm:p-8'}`} aria-labelledby={`nl-${zrodlo}`}>
+    <section className={`rounded-3xl bg-steel-700 text-white ${kompakt ? 'p-5' : 'p-6 sm:p-8'}`} aria-labelledby={`nl-${zrodlo}`}>
       <div className="flex items-start gap-3">
         <span className="w-10 h-10 flex-shrink-0 rounded-xl bg-rust-600 flex items-center justify-center">
           <Mail className="w-5 h-5" aria-hidden="true" />

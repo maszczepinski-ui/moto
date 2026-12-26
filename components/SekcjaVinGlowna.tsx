@@ -80,7 +80,7 @@ export default function SekcjaVinGlowna({ sprowadzone }: { sprowadzone: number }
   const cv = v?.partner === 'carvertical';
   const k = { slug: 'strona-glowna', marka: '', model: '' };
   return (
-    <section className="relative overflow-hidden bg-slate-950 text-white border-t border-white/10" aria-labelledby="vin-naglowek">
+    <section className="relative overflow-hidden bg-steel-800 text-white border-t border-white/10" aria-labelledby="vin-naglowek">
       {/* tło: siatka + poświaty */}
       <div
         className="absolute inset-0 opacity-[0.07]"

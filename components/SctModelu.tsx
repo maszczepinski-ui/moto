@@ -91,7 +91,7 @@ export default function SctModelu({ d, nazwa }: { d: Dane; nazwa: string }) {
           </details>
         </>
       )}
-      <Link href="/strefy-czystego-transportu/" className="flex items-center justify-between gap-3 bg-slate-900 hover:bg-slate-800 text-white rounded-xl p-4 font-semibold">
+      <Link href="/strefy-czystego-transportu/" className="flex items-center justify-between gap-3 bg-steel-700 hover:bg-steel-600 text-white rounded-xl p-4 font-semibold">
         <span>Sprawdź swoje auto w kalkulatorze SCT – z normą Euro i zwolnieniami</span>
         <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
       </Link>

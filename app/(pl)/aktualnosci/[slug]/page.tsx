@@ -136,7 +136,7 @@ function Pozycje({ a }: { a: Aktualnosc }) {
               </p>
               <div className="flex flex-wrap gap-3 pt-1">
                 {m && (
-                  <Link href={m.adres} className="inline-flex items-center gap-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-2 text-sm font-bold">
+                  <Link href={m.adres} className="inline-flex items-center gap-2 rounded-xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 px-4 py-2 text-sm font-bold">
                     <Car className="w-4 h-4" aria-hidden="true" /> {nazwaKarty(m)} – w Polsce {fmt(m.cepik.liczbaWPolsce)} aut
                   </Link>
                 )}

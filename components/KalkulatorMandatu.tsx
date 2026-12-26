@@ -66,7 +66,7 @@ export function KalkulatorPredkosci({ start = 0, j = 'pl' }: { start?: number; j
         </label>
       </div>
 
-      <div className="rounded-2xl bg-slate-900 text-white p-5" aria-live="polite">
+      <div className="rounded-2xl bg-steel-700 text-white p-5" aria-live="polite">
         {!v ? (
           <p className="text-slate-300">{t.predkosc.wpisz}</p>
         ) : !p ? (

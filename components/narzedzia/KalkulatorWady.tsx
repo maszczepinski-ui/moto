@@ -45,7 +45,7 @@ export default function KalkulatorWady({ sprzedawca = 'prywatny', kupujacy = 'pr
         <ol className="space-y-3">
           {w.kroki.map((x, i) => (
             <li key={x} className="flex gap-3 text-sm leading-6 text-slate-700 dark:text-slate-300">
-              <span className="w-6 h-6 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-black flex items-center justify-center flex-shrink-0">{i + 1}</span>
+              <span className="w-6 h-6 rounded-full bg-steel-700 dark:bg-white text-white dark:text-slate-900 text-xs font-black flex items-center justify-center flex-shrink-0">{i + 1}</span>
               <span>{x}</span>
             </li>
           ))}

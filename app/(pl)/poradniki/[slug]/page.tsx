@@ -187,7 +187,7 @@ export default async function PoradnikPage({ params }: { params: Promise<{ slug:
                   ))}
                 </ul>
                 {p.generator && (
-                  <a href="#generator" className="mt-5 inline-flex items-center gap-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-2.5 text-sm font-extrabold hover:opacity-90">
+                  <a href="#generator" className="mt-5 inline-flex items-center gap-2 rounded-xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 px-4 py-2.5 text-sm font-extrabold hover:opacity-90">
                     <Printer className="w-4 h-4" aria-hidden="true" /> Przejdź do wzoru do wydruku
                   </a>
                 )}
@@ -231,7 +231,7 @@ export default async function PoradnikPage({ params }: { params: Promise<{ slug:
             <div className="sticky top-24 space-y-5">
               <SpisTresci pozycje={spis} />
               {(p.kategoria === 'kupno' || p.kategoria === 'sprawdzenie') && (
-                <Link href="/sprawdz-vin/" className="group block rounded-2xl bg-slate-950 text-white p-4 hover:bg-slate-900">
+                <Link href="/sprawdz-vin/" className="group block rounded-2xl bg-steel-800 text-white p-4 hover:bg-steel-700">
                   <ScanLine className="w-6 h-6 text-emerald-400" aria-hidden="true" />
                   <div className="mt-2 font-extrabold">Sprawdź auto po VIN</div>
                   <div className="text-sm text-white/70">Przebieg, szkody i historia – zanim podpiszesz umowę.</div>

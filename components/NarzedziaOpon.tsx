@@ -19,7 +19,7 @@ function Naglowek({ n, ikona: I, tytul }: { n: string; ikona: typeof Ruler; tytu
         <div className={nr}>{n}</div>
         <h3 className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-1">{tytul}</h3>
       </div>
-      <span className="w-10 h-10 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center flex-shrink-0">
+      <span className="w-10 h-10 rounded-2xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center flex-shrink-0">
         <I className="w-5 h-5" aria-hidden="true" />
       </span>
     </div>
@@ -66,7 +66,7 @@ function Rozmiar() {
                 <dd className="text-sm font-bold text-slate-900 dark:text-white mt-0.5">{c.wartosc}</dd>
               </div>
             ))}
-            <div className="col-span-2 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 p-3 flex justify-between text-sm">
+            <div className="col-span-2 rounded-2xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 p-3 flex justify-between text-sm">
               <span className="opacity-70">Średnica całego koła</span>
               <strong>ok. {r.srednicaKolaMm} mm</strong>
             </div>
@@ -91,7 +91,7 @@ function Wiek() {
         Ostatnie 4 cyfry kodu DOT – w owalnej ramce na boku opony
       </label>
       {/* ilustracja owalu z kodem DOT */}
-      <div className="rounded-2xl bg-slate-900 p-4 flex items-center justify-center" aria-hidden="true">
+      <div className="rounded-2xl bg-steel-700 p-4 flex items-center justify-center" aria-hidden="true">
         <span className="font-mono text-slate-400 text-sm tracking-widest">
           DOT 4B7X 9KT{' '}
           <span className="inline-block rounded-full ring-2 ring-rust-500 text-white px-2 py-0.5 ml-1">{dot.padEnd(4, '•') || '••••'}</span>

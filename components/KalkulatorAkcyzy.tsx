@@ -218,13 +218,13 @@ export default function KalkulatorAkcyzy() {
 
       <div className="space-y-5" aria-live="polite">
         {!wynik ? (
-          <div className="rounded-3xl bg-slate-900 text-white p-6 sm:p-8 flex items-center gap-4">
+          <div className="rounded-3xl bg-steel-700 text-white p-6 sm:p-8 flex items-center gap-4">
             <Calculator className="w-10 h-10 text-rust-300 flex-shrink-0" aria-hidden="true" />
             <p className="text-lg">Wpisz cenę auta, a policzymy akcyzę i wszystkie opłaty do rejestracji.</p>
           </div>
         ) : (
           <>
-            <div className="rounded-3xl bg-slate-900 text-white p-6 sm:p-8">
+            <div className="rounded-3xl bg-steel-700 text-white p-6 sm:p-8">
               <p className="text-sm text-slate-300">Koszty sprowadzenia i rejestracji (bez ceny auta)</p>
               <p className="mt-1 text-4xl sm:text-5xl font-black tabular-nums">{zl(wynik.sumaKosztow)}</p>
               <div className="mt-5 grid grid-cols-2 sm:grid-cols-3 gap-4 text-sm">

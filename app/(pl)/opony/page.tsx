@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Snowflake, Sun, ThermometerSnowflake, Scale, Globe2, CloudSun, ExternalLink, BellRing, Clock, CalendarCheck, BookOpenCheck, CircleCheck, Plus, CalendarClock, Thermometer, Gauge, Snowflake as Platek, CircleAlert } from 'lucide-react';
-import ZdjecieTla from '@/components/ZdjecieTla';
 import SezonOpon from '@/components/SezonOpon';
 import Okruszki from '@/components/Okruszki';
 import KodStrony from '@/components/KodStrony';
@@ -98,32 +97,26 @@ export default function OponyPage() {
   return (
     <div className="pb-8" id="tresc-opony">
       <PostepCzytania cel="tresc-opony" />
-      <section className="relative overflow-hidden bg-slate-950 text-white">
-        <ZdjecieTla klucz="opony" priorytet className="opacity-30 mix-blend-luminosity" />
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/85 to-slate-950/40" aria-hidden="true" />
-        <div className="absolute -top-40 right-0 w-[34rem] h-[34rem] rounded-full bg-sky-500/20 blur-3xl" aria-hidden="true" />
-        <div className="relative max-w-5xl mx-auto px-4 pt-6 pb-14 sm:pb-20">
-          <div className="[&_a]:text-white/70 [&_span]:text-white/70">
-            <Okruszki sciezka={[{ nazwa: 'Opony', adres: '/opony/' }]} />
-          </div>
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-10 items-center">
+      {/* jasny nagłówek w układzie „Tablica” (25.12.2026) */}
+      <section className="max-w-5xl mx-auto px-4 pt-6">
+        <Okruszki sciezka={[{ nazwa: 'Opony', adres: '/opony/' }]} />
+        <div className="relative mt-4 overflow-hidden rounded-[28px] bg-white p-6 ring-1 ring-slate-200 sm:p-10">
+          <div className="grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-10 items-center">
             <div className="space-y-5">
-              <SezonOpon />
-              <h1 className="text-4xl sm:text-6xl font-black tracking-tight leading-[1.02]">
-                <span className="block mb-3 text-base sm:text-lg font-bold tracking-normal text-sky-200">Opony zimowe, letnie i całoroczne</span>
-                Opony
-                <br />
-                <span className="bg-gradient-to-r from-sky-300 via-white to-amber-200 bg-clip-text text-transparent">pod kontrolą.</span>
+              <SezonOpon jasny />
+              <h1 className="font-naglowek text-4xl sm:text-6xl font-bold leading-[1.02] text-steel-800">
+                <span className="block mb-3 text-base sm:text-lg font-bold tracking-normal text-rust-700">Opony zimowe, letnie i całoroczne</span>
+                Opony pod kontrolą
               </h1>
-              <p className="text-lg text-white/75 max-w-xl leading-relaxed">Kiedy wymienić, co mówią przepisy i czy Twoje opony są jeszcze dobre – sprawdzisz w minutę, bez wizyty u wulkanizatora.</p>
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/70">
+              <p className="text-lg text-slate-700 max-w-xl leading-relaxed">Kiedy wymienić, co mówią przepisy i czy Twoje opony są jeszcze dobre – sprawdzisz w minutę, bez wizyty u wulkanizatora.</p>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-600">
                 <span className="inline-flex items-center gap-1.5">
                   <CalendarCheck className="w-4 h-4" aria-hidden="true" /> Aktualizacja: <time dateTime={AKTUALIZACJA_OPON}>3 listopada 2026</time>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="w-4 h-4" aria-hidden="true" /> 7 min czytania
                 </span>
-                <Udostepnij tytul="Opony pod kontrolą – MotoRaport" />
+                <Udostepnij tytul="Opony pod kontrolą – MotoRaport" jasny />
               </div>
               <nav aria-label="Na tej stronie" className="flex flex-wrap gap-2 text-sm font-bold">
                 {[
@@ -134,22 +127,22 @@ export default function OponyPage() {
                   ['#bieznik', 'Bieżnik'],
                   ['#cisnienie', 'Ciśnienie']
                 ].map(([h, n]) => (
-                  <a key={h} href={h} className="rounded-full bg-white/10 hover:bg-white/20 ring-1 ring-white/20 px-4 py-2 transition">
+                  <a key={h} href={h} className="rounded-full bg-steel-50 hover:bg-steel-100 ring-1 ring-steel-200 text-steel-800 px-4 py-2 transition">
                     {n}
                   </a>
                 ))}
-                <a href="/dobor-opon/" className="rounded-full bg-rust-600 hover:bg-rust-700 px-4 py-2 transition">
+                <a href="/dobor-opon/" className="rounded-full bg-rust-500 hover:bg-rust-400 text-slate-950 px-4 py-2 transition">
                   Dobór opon i ceny →
                 </a>
               </nav>
             </div>
             {/* termometr 7°C */}
             <div className="hidden md:flex justify-center" aria-hidden="true">
-              <div className="relative w-56 h-56 rounded-full ring-1 ring-white/15 bg-white/[0.04] backdrop-blur flex flex-col items-center justify-center">
+              <div className="relative w-56 h-56 rounded-full ring-1 ring-steel-200 bg-steel-50 flex flex-col items-center justify-center">
                 <div className="absolute inset-3 rounded-full border-[10px] border-transparent" style={{ borderTopColor: '#f59e0b', borderRightColor: '#f59e0b', borderBottomColor: '#38bdf8', borderLeftColor: '#38bdf8', transform: 'rotate(-45deg)' }} />
-                <ThermometerSnowflake className="w-8 h-8 text-sky-300" />
-                <div className="text-6xl font-black tabular-nums mt-1">7°C</div>
-                <div className="text-xs text-white/60 text-center px-8 mt-1">granica między oponami letnimi a zimowymi</div>
+                <ThermometerSnowflake className="w-8 h-8 text-sky-600" />
+                <div className="font-naglowek text-6xl font-bold tabular-nums mt-1 text-steel-800">7°C</div>
+                <div className="text-xs text-slate-600 text-center px-8 mt-1">granica między oponami letnimi a zimowymi</div>
               </div>
             </div>
           </div>
@@ -158,28 +151,27 @@ export default function OponyPage() {
 
       <div className="max-w-5xl mx-auto px-4 space-y-16 mt-10">
       {ogolny && (
-        <section className="relative overflow-hidden rounded-3xl bg-slate-950 text-white p-6 sm:p-8">
-          <div className="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-sky-500/25 blur-3xl" aria-hidden="true" />
+        <section className="relative overflow-hidden rounded-[28px] bg-steel-50 ring-1 ring-steel-200 text-slate-950 p-6 sm:p-8">
           <div className="relative grid grid-cols-1 md:grid-cols-[1fr_auto] gap-6 items-center">
             <div className="space-y-2">
-              <span className="text-[11px] font-bold uppercase tracking-widest text-sky-300">Partner: {ogolny.nazwa}</span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold">Znajdź opony do swojego auta</h2>
-              <p className="text-white/75">Wybierz rozmiar z boku obecnej opony albo model auta – sklep pokaże pasujące opony i porówna ceny producentów.</p>
+              <span className="inline-block rounded-full bg-white px-3 py-1 text-sm font-semibold text-steel-800 ring-1 ring-steel-200">Partner: {ogolny.nazwa}</span>
+              <h2 className="font-naglowek text-3xl sm:text-4xl font-bold text-steel-800">Znajdź opony do swojego auta</h2>
+              <p className="text-slate-700">Wybierz rozmiar z boku obecnej opony albo model auta – sklep pokaże pasujące opony i porówna ceny producentów.</p>
             </div>
             <div className="flex flex-col sm:flex-row gap-2">
               {zimowe && (
-                <LinkPartnerski href={zimowe.url} partner={zimowe.nazwa.toLowerCase()} modul="opony" karta="opony-zimowe" className="inline-flex items-center justify-center gap-2 bg-sky-500 hover:bg-sky-400 text-white font-extrabold px-5 py-3 rounded-xl">
+                <LinkPartnerski href={zimowe.url} partner={zimowe.nazwa.toLowerCase()} modul="opony" karta="opony-zimowe" className="inline-flex items-center justify-center gap-2 bg-sky-700 hover:bg-sky-600 text-white font-extrabold px-5 py-3 rounded-full">
                   <Snowflake className="w-5 h-5" aria-hidden="true" /> Opony zimowe <ExternalLink className="w-4 h-4" aria-hidden="true" />
                 </LinkPartnerski>
               )}
               {letnie && (
-                <LinkPartnerski href={letnie.url} partner={letnie.nazwa.toLowerCase()} modul="opony" karta="opony-letnie" className="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-5 py-3 rounded-xl">
+                <LinkPartnerski href={letnie.url} partner={letnie.nazwa.toLowerCase()} modul="opony" karta="opony-letnie" className="inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold px-5 py-3 rounded-full">
                   <Sun className="w-5 h-5" aria-hidden="true" /> Opony letnie <ExternalLink className="w-4 h-4" aria-hidden="true" />
                 </LinkPartnerski>
               )}
             </div>
           </div>
-          <p className="relative mt-4 text-[11px] text-white/50">Link partnerski – jeśli kupisz przez niego, możemy dostać prowizję. Cena się nie zmienia.</p>
+          <p className="relative mt-4 text-xs text-slate-600">Link partnerski – jeśli kupisz przez niego, możemy dostać prowizję. Cena się nie zmienia.</p>
         </section>
       )}
 
@@ -214,7 +206,7 @@ export default function OponyPage() {
               rzędu – na letnie, zwykle w kwietniu.
             </p>
           </div>
-          <div className="md:col-span-2 rounded-3xl bg-slate-900 text-white p-6 flex flex-col justify-between">
+          <div className="md:col-span-2 rounded-3xl bg-steel-700 text-white p-6 flex flex-col justify-between">
             <div className="text-[11px] font-black tracking-[0.2em] text-rose-300">MINIMUM PRAWNE</div>
             <div>
               <div className="text-5xl font-black">1,6 mm</div>

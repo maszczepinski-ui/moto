@@ -47,7 +47,7 @@ export default function SekcjaPoradnikowGlowna() {
           {wzory.map((p) => (
             <li key={p.slug}>
               <Link href={`/poradniki/${p.slug}/#generator`} className="group flex items-center gap-3 rounded-2xl bg-slate-50 dark:bg-slate-800/60 hover:bg-slate-100 dark:hover:bg-slate-800 p-3">
-                <span className="w-10 h-10 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center flex-shrink-0">
+                <span className="w-10 h-10 rounded-xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center flex-shrink-0">
                   <IkonaPoradnika ikona={p.ikona} />
                 </span>
                 <span className="flex-1 font-bold text-slate-900 dark:text-white text-sm">{p.krotko}</span>

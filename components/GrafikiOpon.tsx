@@ -35,7 +35,7 @@ function luk(kat: number, dl: number, r: number) {
 
 export function BokOpony() {
   return (
-    <div className="rounded-3xl bg-slate-950 text-white overflow-hidden ring-1 ring-slate-800">
+    <div className="rounded-3xl bg-steel-800 text-white overflow-hidden ring-1 ring-slate-800">
       <div className="grid lg:grid-cols-5">
         <div className="lg:col-span-3 relative flex items-end">
           <div className="hidden lg:block absolute left-7 top-7 max-w-sm space-y-2">

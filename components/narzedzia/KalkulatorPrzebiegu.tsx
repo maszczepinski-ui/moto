@@ -23,7 +23,7 @@ function Skala({ podany, typowy }: { podany: number; typowy: number }) {
           <div className="bg-emerald-400" style={{ width: proc(typowy * 0.85) }} />
           <div className="bg-slate-300 dark:bg-slate-600 flex-1" />
         </div>
-        <div className="absolute -top-1 h-7 w-1.5 rounded bg-slate-900 dark:bg-white -translate-x-1/2 ring-2 ring-white dark:ring-slate-900" style={{ left: proc(podany) }} />
+        <div className="absolute -top-1 h-7 w-1.5 rounded bg-steel-700 dark:bg-white -translate-x-1/2 ring-2 ring-white dark:ring-slate-900" style={{ left: proc(podany) }} />
       </div>
       <div className="relative h-5">
         <span className="absolute -translate-x-1/2 text-xs font-bold whitespace-nowrap text-slate-900 dark:text-white" style={{ left: `clamp(4.5rem, ${proc(podany)}, calc(100% - 4.5rem))` }}>

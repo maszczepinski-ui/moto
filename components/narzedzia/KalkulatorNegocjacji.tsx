@@ -83,7 +83,7 @@ export default function KalkulatorNegocjacji({ startowe = ['rozrzad-pasek'], cen
           <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/60 p-4 space-y-3">
             <p className="text-sm font-bold text-slate-800 dark:text-slate-200">Gotowa wiadomość do sprzedającego</p>
             <p className="text-sm leading-6 text-slate-700 dark:text-slate-300">{tekst}</p>
-            <button type="button" onClick={kopiuj} className="inline-flex items-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold px-4 py-2.5">
+            <button type="button" onClick={kopiuj} className="inline-flex items-center gap-2 rounded-xl bg-steel-700 hover:bg-steel-600 text-white text-sm font-bold px-4 py-2.5">
               {skopiowano ? <Check className="w-4 h-4" aria-hidden="true" /> : <Copy className="w-4 h-4" aria-hidden="true" />} {skopiowano ? 'Skopiowano' : 'Kopiuj tekst'}
             </button>
           </div>

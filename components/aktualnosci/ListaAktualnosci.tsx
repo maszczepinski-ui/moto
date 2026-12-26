@@ -65,7 +65,7 @@ export function SiatkaAktualnosci({ lista }: { lista: Aktualnosc[] }) {
 export function ZakladkiTypow({ aktywny }: { aktywny?: TypAktualnosci }) {
   const kl = (on: boolean) =>
     `inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold ring-1 ${
-      on ? 'bg-slate-900 text-white ring-slate-900 dark:bg-white dark:text-slate-900 dark:ring-white' : 'bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 ring-slate-200 dark:ring-slate-800 hover:ring-slate-400'
+      on ? 'bg-steel-700 text-white ring-slate-900 dark:bg-white dark:text-slate-900 dark:ring-white' : 'bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 ring-slate-200 dark:ring-slate-800 hover:ring-slate-400'
     }`;
   return (
     <nav aria-label="Rodzaje aktualności" className="flex flex-wrap gap-2">

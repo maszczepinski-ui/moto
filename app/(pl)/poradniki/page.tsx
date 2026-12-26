@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { ArrowRight, Phone, Printer, Clock } from 'lucide-react';
 import Okruszki from '@/components/Okruszki';
 import KodStrony from '@/components/KodStrony';
-import ZdjecieTla from '@/components/ZdjecieTla';
 import IkonaPoradnika from '@/components/IkonaPoradnika';
 import { KATEGORIE, poradnikiKategorii, STAN_PORADNIKOW, PORADNIKI, czasCzytania, type KategoriaPoradnika } from '@/lib/poradniki';
 import { bezpiecznyJson } from '@/lib/bezpieczenstwo';
@@ -35,40 +34,33 @@ export default function PoradnikiPage() {
     <div className="max-w-6xl mx-auto px-4 py-8 space-y-12">
       <Okruszki sciezka={[{ nazwa: 'Poradniki', adres: '/poradniki/' }]} />
 
-      <section className="relative overflow-hidden rounded-3xl bg-slate-950 text-white">
-        <ZdjecieTla klucz="kupujesz" priorytet className="opacity-30 mix-blend-luminosity" />
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-950/80 to-rust-900/50" aria-hidden="true" />
-        <div className="relative grid lg:grid-cols-5 gap-8 px-6 py-10 sm:px-10 sm:py-14">
-          <div className="lg:col-span-3 space-y-4">
-            <span className="text-[11px] font-black tracking-[0.25em] uppercase text-rust-300">Poradniki kierowcy</span>
-            <h1 className="text-4xl sm:text-5xl font-black tracking-tight leading-[1.02]">
-              Formalności
-              <br />
-              <span className="bg-gradient-to-r from-rust-300 to-white bg-clip-text text-transparent">bez zgadywania.</span>
-            </h1>
-            <p className="text-white/75 max-w-xl">Terminy, kary i dokumenty przy kupnie, sprzedaży i kolizji oraz zasady bezpiecznej jazdy – sprawdzone w przepisach i źródłach podanych pod każdym poradnikiem. Stan na {STAN_PORADNIKOW}.</p>
-          </div>
-          <div className="lg:col-span-2 flex flex-col gap-3 justify-end">
-            <Link href="/poradniki/kolizja-bez-policji/" className="group flex items-center gap-4 rounded-2xl bg-white text-slate-900 p-4 hover:bg-rust-50">
-              <span className="w-11 h-11 rounded-xl bg-rust-600 text-white flex items-center justify-center flex-shrink-0">
-                <IkonaPoradnika ikona="kolizja" />
-              </span>
-              <span className="flex-1">
-                <span className="block font-extrabold">Miałeś stłuczkę?</span>
-                <span className="block text-sm text-slate-600">Co zrobić i oświadczenie do wydruku</span>
-              </span>
-              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
-            </Link>
-            <a href="tel:112" className="flex items-center gap-4 rounded-2xl bg-white/10 ring-1 ring-white/20 p-4 hover:bg-white/15">
-              <span className="w-11 h-11 rounded-xl bg-white/15 flex items-center justify-center flex-shrink-0">
-                <Phone className="w-5 h-5" aria-hidden="true" />
-              </span>
-              <span>
-                <span className="block font-extrabold">Ktoś jest ranny? Dzwoń 112</span>
-                <span className="block text-sm text-white/70">Policja, pogotowie, straż – jeden numer</span>
-              </span>
-            </a>
-          </div>
+      {/* jasny nagłówek w układzie „Tablica” (25.12.2026) */}
+      <section className="grid gap-6 rounded-[28px] bg-white p-6 ring-1 ring-slate-200 sm:p-10 lg:grid-cols-5 lg:gap-8">
+        <div className="space-y-4 lg:col-span-3">
+          <span className="inline-block rounded-full bg-rust-100 px-3 py-1 text-sm font-semibold text-rust-800">Poradniki kierowcy</span>
+          <h1 className="font-naglowek text-4xl font-bold leading-[1.02] text-steel-800 sm:text-6xl">Formalności bez zgadywania</h1>
+          <p className="max-w-xl text-lg leading-relaxed text-slate-700">Terminy, kary i dokumenty przy kupnie, sprzedaży i kolizji oraz zasady bezpiecznej jazdy – sprawdzone w przepisach i źródłach podanych pod każdym poradnikiem. Stan na {STAN_PORADNIKOW}.</p>
+        </div>
+        <div className="flex flex-col justify-end gap-3 lg:col-span-2">
+          <Link href="/poradniki/kolizja-bez-policji/" className="group flex items-center gap-4 rounded-2xl bg-steel-50 p-4 text-slate-900 ring-1 ring-steel-200 hover:bg-steel-100">
+            <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl bg-rust-500 text-slate-950">
+              <IkonaPoradnika ikona="kolizja" />
+            </span>
+            <span className="flex-1">
+              <span className="block font-extrabold">Miałeś stłuczkę?</span>
+              <span className="block text-sm text-slate-600">Co zrobić i oświadczenie do wydruku</span>
+            </span>
+            <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1 motion-reduce:transition-none" aria-hidden="true" />
+          </Link>
+          <a href="tel:112" className="flex items-center gap-4 rounded-2xl bg-white p-4 text-slate-900 ring-1 ring-slate-200 hover:bg-slate-50">
+            <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl bg-steel-700 text-white">
+              <Phone className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <span>
+              <span className="block font-extrabold">Ktoś jest ranny? Dzwoń 112</span>
+              <span className="block text-sm text-slate-600">Policja, pogotowie, straż – jeden numer</span>
+            </span>
+          </a>
         </div>
       </section>
 
@@ -99,7 +91,7 @@ export default function PoradnikiPage() {
                       <IkonaPoradnika ikona={p.ikona} />
                     </span>
                     {p.generator && (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-[10px] font-black uppercase tracking-wider px-2 py-1">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-steel-700 dark:bg-white text-white dark:text-slate-900 text-[10px] font-black uppercase tracking-wider px-2 py-1">
                         <Printer className="w-3 h-3" aria-hidden="true" /> wzór
                       </span>
                     )}

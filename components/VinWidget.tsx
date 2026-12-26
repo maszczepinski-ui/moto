@@ -49,8 +49,11 @@ export default function VinWidget({
   przycisk = 'Sprawdź historię VIN',
   kod = '',
   rabat = '',
-  t = PL
+  t = PL,
+  jasny = false
 }: {
+  /** jasne tło (układ „Tablica”, 25.12.2026) */
+  jasny?: boolean;
   szablon: string;
   /** link partnera bez VIN – gdy numer nie został wpisany */
   ogolny?: string;
@@ -78,14 +81,14 @@ export default function VinWidget({
   return (
     <div className="mt-auto space-y-3">
       {rabat && (
-        <div className="inline-flex items-center gap-2.5 rounded-xl border border-amber-300/40 bg-amber-300/10 pl-1.5 pr-3.5 py-1.5 select-none">
+        <div className={`inline-flex items-center gap-2.5 rounded-xl border pl-1.5 pr-3.5 py-1.5 select-none ${jasny ? "border-amber-300 bg-amber-50" : "border-amber-300/40 bg-amber-300/10"}`}>
           <span className="inline-flex items-center gap-1 rounded-lg bg-amber-300 text-slate-900 px-2 py-1 text-sm font-black tabular-nums">
             <BadgePercent className="w-4 h-4" aria-hidden="true" />
             {rabat}
           </span>
-          <span className="text-sm leading-tight text-white">
+          <span className={`text-sm leading-tight ${jasny ? "text-slate-900" : "text-white"}`}>
             <span className="font-bold">{t.rabatTytul}</span>
-            <span className="block text-xs text-white/70">{t.rabatOpis}</span>
+            <span className={`block text-xs ${jasny ? "text-slate-600" : "text-white/70"}`}>{t.rabatOpis}</span>
           </span>
         </div>
       )}
@@ -114,17 +117,17 @@ export default function VinWidget({
             placeholder={maVin ? t.zVinem : t.bezVinu}
             autoComplete="off"
             spellCheck={false}
-            className="w-full rounded-xl px-3 py-2.5 text-slate-900 font-mono uppercase placeholder:normal-case placeholder:font-sans"
+            className={`w-full rounded-xl px-3 py-2.5 text-slate-900 font-mono uppercase placeholder:normal-case placeholder:font-sans ${jasny ? "bg-white ring-1 ring-steel-200 focus:outline-none focus:ring-2 focus:ring-steel-700" : ""}`}
             aria-invalid={!!czysty && !poprawny}
           />
-          {czysty && !poprawny && <p className="text-[11px] text-amber-200 mt-1">{t.blad}</p>}
+          {czysty && !poprawny && <p className={`text-xs mt-1 ${jasny ? "text-red-700" : "text-amber-200"}`}>{t.blad}</p>}
         </div>
-        <button type="submit" className="inline-flex items-center justify-center gap-2 bg-rust-600 hover:bg-rust-700 text-white font-bold px-5 py-2.5 rounded-xl transition-colors self-start">
+        <button type="submit" className={`inline-flex items-center justify-center gap-2 font-bold px-5 py-2.5 transition-colors self-start ${jasny ? "bg-rust-500 hover:bg-rust-400 text-slate-950 rounded-full" : "bg-rust-600 hover:bg-rust-700 text-white rounded-xl"}`}>
           {przycisk} <ExternalLink className="w-4 h-4" aria-hidden="true" />
         </button>
       </form>
       {info && (
-        <p role="status" className="text-xs bg-white/15 rounded-lg px-3 py-2">
+        <p role="status" className={`text-xs rounded-lg px-3 py-2 ${jasny ? "bg-steel-100 text-slate-800" : "bg-white/15"}`}>
           {info}
         </p>
       )}

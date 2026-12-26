@@ -41,7 +41,7 @@ export default function SzybkiTest({ sprzedaz, cena }: { sprzedaz: boolean; cena
         {PYTANIA_TESTU.map((p, i) => (
           <li key={p.id} className={`rounded-2xl border p-4 transition-colors ${odp[p.id] === 'tak' ? 'border-amber-300 dark:border-amber-800 bg-amber-50/50 dark:bg-amber-950/20' : 'border-slate-200 dark:border-slate-800'}`}>
             <div className="flex gap-3">
-              <span className={`w-7 h-7 rounded-full text-sm font-black flex items-center justify-center flex-shrink-0 ${odp[p.id] ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400'}`}>{i + 1}</span>
+              <span className={`w-7 h-7 rounded-full text-sm font-black flex items-center justify-center flex-shrink-0 ${odp[p.id] ? 'bg-steel-700 text-white dark:bg-white dark:text-slate-900' : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400'}`}>{i + 1}</span>
               <div className="min-w-0">
                 <p className="font-semibold text-slate-900 dark:text-white">{p.pytanie}</p>
                 <p className="text-sm text-slate-500 dark:text-slate-400 mt-0.5">{p.podpowiedz}</p>
@@ -59,7 +59,7 @@ export default function SzybkiTest({ sprzedaz, cena }: { sprzedaz: boolean; cena
                     odp[p.id] === v
                       ? v === 'tak'
                         ? 'bg-amber-400 border-amber-400 text-slate-900'
-                        : 'bg-slate-900 border-slate-900 text-white dark:bg-white dark:border-white dark:text-slate-900'
+                        : 'bg-steel-700 border-slate-900 text-white dark:bg-white dark:border-white dark:text-slate-900'
                       : 'border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-slate-500'
                   }`}
                 >

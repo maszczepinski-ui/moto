@@ -37,7 +37,7 @@ export default function BoksNiezbednika({ miejsce, model }: { miejsce: MiejsceBo
       </div>
       <Link
         href={`/niezbednik/?z=${miejsce}`}
-        className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold px-4 py-3 text-sm whitespace-nowrap"
+        className="inline-flex items-center justify-center gap-2 rounded-xl bg-steel-700 hover:bg-steel-600 text-white font-semibold px-4 py-3 text-sm whitespace-nowrap"
       >
         {t.przycisk} · {zlotowki(PRODUKT.cenaGr)}
         <ArrowRight className="w-4 h-4" aria-hidden="true" />

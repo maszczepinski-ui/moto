@@ -16,7 +16,7 @@ export default function OfflinePage() {
       <p className="text-sm text-slate-500">
         Miałeś kolizję? Najważniejsze: zabezpiecz miejsce, sprawdź, czy nikt nie jest ranny, a w razie potrzeby dzwoń pod <a href="tel:112" className="font-bold underline">112</a>.
       </p>
-      <a href="/" className="inline-block rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold px-5 py-3">
+      <a href="/" className="inline-block rounded-xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 font-bold px-5 py-3">
         Spróbuj ponownie
       </a>
     </div>

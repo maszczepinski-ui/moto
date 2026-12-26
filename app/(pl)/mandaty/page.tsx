@@ -67,7 +67,7 @@ export default function MandatyPage() {
         <TabelaWykroczen />
       </section>
 
-      <Link href="/fotoradary/" className="flex items-center gap-4 bg-slate-900 hover:bg-slate-800 text-white rounded-2xl p-5">
+      <Link href="/fotoradary/" className="flex items-center gap-4 bg-steel-700 hover:bg-steel-600 text-white rounded-2xl p-5">
         <Camera className="w-8 h-8 text-rust-400 flex-shrink-0" aria-hidden="true" />
         <span className="flex-1">
           <span className="block font-bold text-lg">Fotoradary i odcinkowe pomiary na mapie</span>

@@ -160,7 +160,7 @@ function BlokAuta({ a, nr, budzet }: { a: AutoZakupowe; nr: number; budzet: numb
           </a>
         )}
         {m && (
-          <Link href={m.adres} className="inline-flex items-center gap-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-2 text-sm font-bold">
+          <Link href={m.adres} className="inline-flex items-center gap-2 rounded-xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 px-4 py-2 text-sm font-bold">
             <Car className="w-4 h-4" aria-hidden="true" /> Pełna karta modelu
             {m.cepik?.liczbaWPolsce ? <span className="hidden sm:inline font-normal opacity-80">· w Polsce {fmt(m.cepik.liczbaWPolsce)} aut</span> : null}
           </Link>

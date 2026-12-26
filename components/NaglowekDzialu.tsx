@@ -2,17 +2,19 @@ import type { ReactNode } from 'react';
 import ZdjecieTla from '@/components/ZdjecieTla';
 import type { KluczZdjecia } from '@/config/zdjecia';
 
-// Nagłówek działu ze zdjęciem w tle (koszt trasy, ładowarki, mandaty…)
+// Nagłówek działu (koszt trasy, ładowarki, mandaty, kalkulatory…) w jasnym układzie „Tablica” (25.12.2026):
+// biały kafel, tekst po lewej, zdjęcie po prawej – spójnie ze stroną główną.
 export default function NaglowekDzialu({ zdjecie, nadtytul, tytul, opis, children }: { zdjecie: KluczZdjecia; nadtytul: string; tytul: string; opis: string; children?: ReactNode }) {
   return (
-    <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-steel-800 to-slate-900 text-white">
-      <ZdjecieTla klucz={zdjecie} priorytet className="opacity-45" />
-      <div className="absolute inset-0 bg-gradient-to-r from-slate-950/85 via-slate-900/60 to-transparent" aria-hidden="true" />
-      <div className="relative px-6 py-10 sm:px-10 sm:py-14 max-w-2xl space-y-3">
-        <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-rust-300">{nadtytul}</span>
-        <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight">{tytul}</h1>
-        <p className="text-slate-200 leading-relaxed">{opis}</p>
+    <section className="grid overflow-hidden rounded-[28px] bg-white ring-1 ring-slate-200 md:grid-cols-[1.35fr_1fr]">
+      <div className="space-y-4 p-6 sm:p-10">
+        <span className="inline-block rounded-full bg-rust-100 px-3 py-1 text-sm font-semibold text-rust-800">{nadtytul}</span>
+        <h1 className="font-naglowek text-4xl font-bold leading-[1.02] text-steel-800 text-balance sm:text-5xl">{tytul}</h1>
+        <p className="max-w-[60ch] text-lg leading-relaxed text-slate-700">{opis}</p>
         {children}
+      </div>
+      <div className="relative hidden min-h-[240px] bg-steel-50 md:block" aria-hidden="true">
+        <ZdjecieTla klucz={zdjecie} priorytet />
       </div>
     </section>
   );

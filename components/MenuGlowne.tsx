@@ -142,7 +142,7 @@ export default function MenuGlowne({
         onClick={() => setMobilne((m) => !m)}
         aria-expanded={mobilne}
         aria-controls="menu-mobilne"
-        className="xl:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-900 text-white dark:bg-white dark:text-slate-900 text-sm font-bold"
+        className="xl:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-steel-700 text-white dark:bg-white dark:text-slate-900 text-sm font-bold"
       >
         {mobilne ? (
           <X className="w-4 h-4" aria-hidden="true" />

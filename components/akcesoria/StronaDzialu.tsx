@@ -48,7 +48,7 @@ function KartaProduktu({ p, dzial }: { p: Produkt; dzial: string }) {
       {(href || p.powiazany || pod) && (
         <div className="mt-auto space-y-2">
           {pod && (
-            <a href={`/akcesoria/${dzial}/${pod.slug}/`} className="flex items-center justify-center gap-2 min-h-[46px] rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-white dark:text-slate-900 text-white font-bold text-[15px]">
+            <a href={`/akcesoria/${dzial}/${pod.slug}/`} className="flex items-center justify-center gap-2 min-h-[46px] rounded-xl bg-steel-700 hover:bg-steel-600 dark:bg-white dark:text-slate-900 text-white font-bold text-[15px]">
               Porównaj modele <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </a>
           )}
@@ -87,7 +87,7 @@ export default function StronaDzialu({ d }: { d: Dzial }) {
   };
   return (
     <div className="pb-12">
-      <section className="relative overflow-hidden bg-slate-900 text-white">
+      <section className="relative overflow-hidden bg-steel-700 text-white">
         <Snowflake className="absolute -right-10 -top-10 w-64 h-64 sm:w-80 sm:h-80 text-sky-400/15" strokeWidth={1.2} aria-hidden="true" />
         <div className="relative max-w-6xl mx-auto px-4 pt-8 pb-16 sm:pt-10 sm:pb-20 space-y-4">
           <div className="[&_nav]:text-slate-400 [&_span]:text-slate-300 [&_a:hover]:text-white">

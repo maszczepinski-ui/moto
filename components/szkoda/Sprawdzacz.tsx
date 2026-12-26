@@ -92,7 +92,7 @@ function Pytanie({ l, v, z, pod }: { l: string; v: boolean; z: (v: boolean) => v
             type="button"
             onClick={() => z(x)}
             aria-pressed={v === x}
-            className={`min-w-[5rem] rounded-xl px-4 py-2 font-semibold border ${v === x ? 'bg-slate-900 border-slate-900 text-white dark:bg-white dark:border-white dark:text-slate-900' : 'border-slate-300 dark:border-slate-700'}`}
+            className={`min-w-[5rem] rounded-xl px-4 py-2 font-semibold border ${v === x ? 'bg-steel-700 border-slate-900 text-white dark:bg-white dark:border-white dark:text-slate-900' : 'border-slate-300 dark:border-slate-700'}`}
           >
             {x ? 'Tak' : 'Nie'}
           </button>
@@ -259,7 +259,7 @@ export default function Sprawdzacz({ kancelaria }: { kancelaria: { partner: stri
     return (
       <div className="rounded-3xl ring-1 ring-slate-200 dark:ring-slate-800 bg-white dark:bg-slate-900 p-6 text-center space-y-3">
         <p className="font-semibold text-slate-900 dark:text-white">Nie udało się wczytać Sprawdzacza.</p>
-        <button onClick={pobierz} className="rounded-xl bg-slate-900 text-white px-4 py-2.5 font-semibold">
+        <button onClick={pobierz} className="rounded-xl bg-steel-700 text-white px-4 py-2.5 font-semibold">
           Spróbuj ponownie
         </button>
       </div>
@@ -336,7 +336,7 @@ function Narzedzie({
             onClick={() => idz(k.id)}
             aria-current={krok === k.id ? 'step' : undefined}
             className={`flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 rounded-xl px-2 py-2 text-xs sm:text-sm font-semibold ${
-              krok === k.id ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 text-slate-700 dark:text-slate-200'
+              krok === k.id ? 'bg-steel-700 text-white dark:bg-white dark:text-slate-900' : 'bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 text-slate-700 dark:text-slate-200'
             }`}
           >
             <k.ikona className="w-4 h-4" aria-hidden="true" />
@@ -382,7 +382,7 @@ function Narzedzie({
                     ['calkowita', 'Szkoda całkowita']
                   ] as const
                 ).map(([v, t]) => (
-                  <button key={v} type="button" onClick={() => u('rodzaj')(v)} aria-pressed={s.rodzaj === v} className={`rounded-xl px-4 py-2 font-semibold border ${s.rodzaj === v ? 'bg-slate-900 border-slate-900 text-white dark:bg-white dark:border-white dark:text-slate-900' : 'border-slate-300 dark:border-slate-700'}`}>
+                  <button key={v} type="button" onClick={() => u('rodzaj')(v)} aria-pressed={s.rodzaj === v} className={`rounded-xl px-4 py-2 font-semibold border ${s.rodzaj === v ? 'bg-steel-700 border-slate-900 text-white dark:bg-white dark:border-white dark:text-slate-900' : 'border-slate-300 dark:border-slate-700'}`}>
                     {t}
                   </button>
                 ))}
@@ -404,7 +404,7 @@ function Narzedzie({
               </div>
             </div>
           </Karta>
-          <button type="button" onClick={() => idz('kosztorys')} className="w-full sm:w-auto rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold px-6 py-3">
+          <button type="button" onClick={() => idz('kosztorys')} className="w-full sm:w-auto rounded-xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 font-bold px-6 py-3">
             Dalej: kosztorys
           </button>
         </>
@@ -478,7 +478,7 @@ function Narzedzie({
               <Kwota l="Koszt prywatnego rzeczoznawcy" v={s.kosztRzeczoznawcy} z={u('kosztRzeczoznawcy')} />
             </div>
           </Karta>
-          <button type="button" onClick={() => idz('wynik')} className="w-full sm:w-auto rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold px-6 py-3">
+          <button type="button" onClick={() => idz('wynik')} className="w-full sm:w-auto rounded-xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 font-bold px-6 py-3">
             Zobacz wynik
           </button>
         </>
@@ -558,7 +558,7 @@ function Narzedzie({
             </Karta>
           )}
           {kancelaria && s.rodzaj === 'calkowita' && <Partner kancelaria={kancelaria} miejsce="wynik-calkowita" />}
-          <button type="button" onClick={() => idz('pisma')} className="w-full sm:w-auto rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold px-6 py-3">
+          <button type="button" onClick={() => idz('pisma')} className="w-full sm:w-auto rounded-xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 font-bold px-6 py-3">
             Przygotuj pisma · {zl(zadana)}
           </button>
         </>
@@ -590,7 +590,7 @@ function Narzedzie({
                     ['nie', 'Nie odpowiedział w terminie']
                   ] as const
                 ).map(([v, t]) => (
-                  <button key={v} type="button" onClick={() => u('odpowiedzWTerminie')(v)} aria-pressed={s.odpowiedzWTerminie === v} className={`rounded-xl px-4 py-2 font-semibold border ${s.odpowiedzWTerminie === v ? 'bg-slate-900 border-slate-900 text-white dark:bg-white dark:border-white dark:text-slate-900' : 'border-slate-300 dark:border-slate-700'}`}>
+                  <button key={v} type="button" onClick={() => u('odpowiedzWTerminie')(v)} aria-pressed={s.odpowiedzWTerminie === v} className={`rounded-xl px-4 py-2 font-semibold border ${s.odpowiedzWTerminie === v ? 'bg-steel-700 border-slate-900 text-white dark:bg-white dark:border-white dark:text-slate-900' : 'border-slate-300 dark:border-slate-700'}`}>
                     {t}
                   </button>
                 ))}

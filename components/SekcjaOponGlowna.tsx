@@ -64,7 +64,7 @@ export default function SekcjaOponGlowna() {
   ];
   return (
     <section className="grid grid-cols-1 lg:grid-cols-5 gap-4">
-      <div className="lg:col-span-2 relative overflow-hidden rounded-3xl bg-slate-950 text-white p-7 sm:p-8 flex flex-col justify-between gap-6 min-h-[18rem]">
+      <div className="lg:col-span-2 relative overflow-hidden rounded-3xl bg-steel-800 text-white p-7 sm:p-8 flex flex-col justify-between gap-6 min-h-[18rem]">
         <ZdjecieTla klucz="opony" className="opacity-25 mix-blend-luminosity" />
         <div className="absolute inset-0 bg-gradient-to-br from-sky-700/60 via-slate-950/70 to-slate-950" aria-hidden="true" />
         <div className="relative space-y-4">
@@ -99,7 +99,7 @@ export default function SekcjaOponGlowna() {
             >
               <div className="flex items-center justify-between">
                 <span className="text-[11px] font-black tracking-[0.2em] text-rust-600">0{i + 1}</span>
-                <span className="w-11 h-11 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center group-hover:scale-110 transition-transform">
+                <span className="w-11 h-11 rounded-2xl bg-steel-700 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center group-hover:scale-110 transition-transform">
                   <I className="w-5 h-5" aria-hidden="true" />
                 </span>
               </div>

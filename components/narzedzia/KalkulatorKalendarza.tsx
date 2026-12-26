@@ -47,7 +47,7 @@ export default function KalkulatorKalendarza({ przebiegStart = 140000 }: { przeb
               <li key={n.id} className="ml-6">
                 <span className="absolute -left-[9px] mt-1.5 w-4 h-4 rounded-full bg-rust-500 ring-4 ring-white dark:ring-slate-900" aria-hidden="true" />
                 <div className="flex flex-wrap items-baseline gap-x-3">
-                  <span className="text-xs font-bold rounded-full px-2.5 py-1 bg-slate-900 text-white dark:bg-white dark:text-slate-900">ok. {km(k)}</span>
+                  <span className="text-xs font-bold rounded-full px-2.5 py-1 bg-steel-700 text-white dark:bg-white dark:text-slate-900">ok. {km(k)}</span>
                   <span className="text-xs text-slate-500">{za < 0.5 ? 'w tym roku' : `za ok. ${za.toLocaleString('pl-PL', { maximumFractionDigits: 1 })} ${za < 1.5 ? 'rok' : za < 4.5 ? 'lata' : 'lat'}`}</span>
                 </div>
                 <h3 className="mt-1.5 font-extrabold text-slate-900 dark:text-white">

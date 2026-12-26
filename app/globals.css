@@ -80,3 +80,11 @@ body {
 
 /* --- reklamy AdSense (components/AdSlot.tsx): gdy Google nie ma reklamy, znika całe miejsce razem z podpisem --- */
 .miejsce-reklamy:has(ins.adsbygoogle[data-ad-status='unfilled']) { display: none !important; }
+
+/* Układ „Tablica” (25.12.2026): nagłówki stron i sekcji tym samym krojem co strona główna.
+   Tylko w treści (main) – menu, stopka i małe elementy zostają w Inter. */
+main h1,
+main h2 {
+  font-family: 'Barlow Semi Condensed', 'Inter Variable', system-ui, sans-serif;
+  letter-spacing: 0;
+}

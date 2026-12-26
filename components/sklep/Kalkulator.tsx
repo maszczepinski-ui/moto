@@ -121,7 +121,7 @@ function Wybor<T extends string>({ etykieta, wartosc, opcje, zmien }: { etykieta
       <legend className="text-xs font-semibold text-slate-500 mb-1">{etykieta}</legend>
       <div className="flex flex-wrap gap-1.5">
         {opcje.map(([v, n]) => (
-          <button key={v} type="button" onClick={() => zmien(v)} aria-pressed={wartosc === v} className={`px-3 py-1.5 rounded-lg text-sm font-semibold ring-1 ${wartosc === v ? 'bg-slate-900 text-white ring-slate-900 dark:bg-white dark:text-slate-900' : 'bg-white dark:bg-slate-950 text-slate-700 dark:text-slate-200 ring-slate-200 dark:ring-slate-700'}`}>
+          <button key={v} type="button" onClick={() => zmien(v)} aria-pressed={wartosc === v} className={`px-3 py-1.5 rounded-lg text-sm font-semibold ring-1 ${wartosc === v ? 'bg-steel-700 text-white ring-slate-900 dark:bg-white dark:text-slate-900' : 'bg-white dark:bg-slate-950 text-slate-700 dark:text-slate-200 ring-slate-200 dark:ring-slate-700'}`}>
             {n}
           </button>
         ))}
@@ -229,7 +229,7 @@ export default function Kalkulator() {
     return (
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 space-y-3">
         <p className="text-slate-700 dark:text-slate-300">Nie udało się wczytać kalkulatora. Sprawdź połączenie z internetem.</p>
-        <button onClick={pobierz} className="rounded-xl bg-slate-900 text-white font-bold px-4 py-2">Spróbuj ponownie</button>
+        <button onClick={pobierz} className="rounded-xl bg-steel-700 text-white font-bold px-4 py-2">Spróbuj ponownie</button>
       </div>
     );
 
@@ -339,7 +339,7 @@ export default function Kalkulator() {
               ))}
             </section>
 
-            <section className="rounded-2xl bg-slate-900 text-white p-5 space-y-2">
+            <section className="rounded-2xl bg-steel-700 text-white p-5 space-y-2">
               <p className="text-sm text-slate-300">Budżet na start (opłaty + serwis)</p>
               <p className="text-3xl font-black tabular-nums">{widelki(wynik.oplaty + wynik.sOd, wynik.oplaty + wynik.sDo)}</p>
               <p className="text-sm text-slate-300">
@@ -361,7 +361,7 @@ export default function Kalkulator() {
               </section>
             ))}
 
-            <section className="rounded-2xl bg-slate-900 text-white p-5 space-y-3 sticky bottom-2">
+            <section className="rounded-2xl bg-steel-700 text-white p-5 space-y-3 sticky bottom-2">
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <p className="text-xs text-slate-300">Koszt napraw</p>
