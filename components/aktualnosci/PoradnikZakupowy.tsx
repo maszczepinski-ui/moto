@@ -22,6 +22,20 @@ const kotwica = (a: AutoZakupowe) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
 
+/** „SUV do 50 000 zł” → „Jaki SUV do 50 000 zł wybrać?”, „hybryda …” → „Jaką hybrydę … wybrać?” (rodzaj i przypadek) */
+const ODMIANA: Record<string, string> = {
+  suv: 'Jaki SUV',
+  kompakt: 'Jaki kompakt',
+  kabriolet: 'Jaki kabriolet',
+  diesel: 'Jakiego diesla',
+  hybryda: 'Jaką hybrydę',
+  'używany elektryk': 'Jakiego używanego elektryka'
+};
+const pytanieOWybor = (fraza: string) => {
+  const p = Object.keys(ODMIANA).find((k) => fraza.toLowerCase().startsWith(`${k} `));
+  return p ? `${ODMIANA[p]}${fraza.slice(p.length)} wybrać?` : `Jakie ${fraza} wybrać?`;
+};
+
 const OCENA = {
   polecany: { ikona: CircleCheck, napis: 'polecany', kolor: 'text-emerald-700 dark:text-emerald-300' },
   warunkowo: { ikona: CircleAlert, napis: 'warunkowo', kolor: 'text-amber-700 dark:text-amber-300' },
@@ -29,6 +43,8 @@ const OCENA = {
 } as const;
 
 function TabelaWyboru({ z }: { z: PoradnikZakupowy }) {
+  // kolumnę pokazujemy, gdy spalanie znamy dla co najmniej połowy aut
+  const jestSpalanie = z.auta.filter((a) => a.spalanie).length * 2 >= z.auta.length;
   return (
     <div className="overflow-x-auto -mx-4 sm:mx-0">
       <table className="w-full text-sm text-left">
@@ -38,7 +54,7 @@ function TabelaWyboru({ z }: { z: PoradnikZakupowy }) {
             <th className="py-2 pl-4 sm:pl-0 pr-3">Model</th>
             <th className="py-2 pr-3">Cena w ogłoszeniach</th>
             <th className="py-2 pr-3 hidden sm:table-cell">Polecany silnik</th>
-            <th className="py-2 pr-4 sm:pr-0">Spalanie</th>
+            {jestSpalanie && <th className="py-2 pr-4 sm:pr-0">Spalanie</th>}
           </tr>
         </thead>
         <tbody>
@@ -56,7 +72,7 @@ function TabelaWyboru({ z }: { z: PoradnikZakupowy }) {
                 </td>
                 <td className="py-3 pr-3">{bezLamania(a.cena.replace(/\s*\(.*\)\s*$/, ''))}</td>
                 <td className="py-3 pr-3 hidden sm:table-cell">{polecany?.nazwa}</td>
-                <td className="py-3 pr-4 sm:pr-0">{bezLamania(a.spalanie)}</td>
+                {jestSpalanie && <td className="py-3 pr-4 sm:pr-0">{a.spalanie ? bezLamania(a.spalanie) : '–'}</td>}
               </tr>
             );
           })}
@@ -96,6 +112,7 @@ function BlokAuta({ a, nr, budzet }: { a: AutoZakupowe; nr: number; budzet: numb
           </dt>
           <dd className="mt-1 font-extrabold text-slate-900 dark:text-white">{a.przebieg ? bezLamania(a.przebieg) : '–'}</dd>
         </div>
+        {a.spalanie && (
         <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/60 p-3">
           <dt className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500">
             <Fuel className="w-3.5 h-3.5" aria-hidden="true" /> Spalanie
@@ -110,6 +127,7 @@ function BlokAuta({ a, nr, budzet }: { a: AutoZakupowe; nr: number; budzet: numb
             </dd>
           )}
         </div>
+        )}
       </dl>
 
       <div className="space-y-2">
@@ -194,7 +212,7 @@ export default function TrescZakupowa({ a, wstep }: { a: Aktualnosc; wstep?: Rea
 
       <section aria-labelledby="szybki-wybor" className="space-y-3">
         <h2 id="szybki-wybor" className="text-2xl font-bold text-slate-900 dark:text-white">
-          {bezLamania(`Jakie ${z.fraza} wybrać? Porównanie`)}
+          {bezLamania(`${pytanieOWybor(z.fraza)} Porównanie`)}
         </h2>
         <TabelaWyboru z={z} />
       </section>

@@ -26,8 +26,8 @@ export interface AutoZakupowe {
   rzadki?: boolean;
   /** 1–2 zdania: dla kogo to auto */
   dlaKogo: string;
-  /** np. „8,5–9,0 l/100 km” – realne spalanie od kierowców */
-  spalanie: string;
+  /** np. „8,5–9,0 l/100 km” – realne spalanie od kierowców; puste = brak sprawdzonych danych, wtedy nic nie pokazujemy */
+  spalanie?: string;
   spalanieZrodlo?: { nazwa: string; url: string };
   silniki: { nazwa: string; ocena: 'polecany' | 'warunkowo' | 'omijaj'; opis: string }[];
   plusy: string[];
