@@ -18,6 +18,18 @@
     {
       "nazwa": "CEPiK, Ministerstwo Cyfryzacji – liczba zarejestrowanych aut",
       "url": "https://dane.gov.pl/pl/dataset/1006,centralna-ewidencja-pojazdow"
+    },
+    {
+      "nazwa": "AutoCentrum – spalanie Opel Astra TwinTop",
+      "url": "https://www.autocentrum.pl/spalanie/opel/astra/h/"
+    },
+    {
+      "nazwa": "AutoCentrum – spalanie Peugeot 207 CC",
+      "url": "https://www.autocentrum.pl/spalanie/peugeot/207/"
+    },
+    {
+      "nazwa": "AutoCentrum – spalanie Peugeot 307 CC",
+      "url": "https://www.autocentrum.pl/spalanie/peugeot/307/"
     }
   ],
   "modele": [
@@ -112,7 +124,12 @@
           "ciężki i niezbyt zwinny",
           "kapryśna elektronika"
         ],
-        "ogloszenia": "https://www.otomoto.pl/osobowe/opel?search%5Bfilter_float_price%3Ato%5D=20000&search%5Bfilter_enum_body_type%5D=cabrio"
+        "ogloszenia": "https://www.otomoto.pl/osobowe/opel?search%5Bfilter_float_price%3Ato%5D=20000&search%5Bfilter_enum_body_type%5D=cabrio",
+        "spalanie": "8,0–8,7 l/100 km (1.6 i 1.8; dane dla Astry H)",
+        "spalanieZrodlo": {
+          "nazwa": "AutoCentrum",
+          "url": "https://www.autocentrum.pl/spalanie/opel/astra/h/"
+        }
       },
       {
         "karta": "peugeot-207",
@@ -144,7 +161,12 @@
           "awarie czujników dachu",
           "bagażnik znika po otwarciu dachu"
         ],
-        "ogloszenia": "https://www.otomoto.pl/osobowe/peugeot?search%5Bfilter_float_price%3Ato%5D=20000&search%5Bfilter_enum_body_type%5D=cabrio"
+        "ogloszenia": "https://www.otomoto.pl/osobowe/peugeot?search%5Bfilter_float_price%3Ato%5D=20000&search%5Bfilter_enum_body_type%5D=cabrio",
+        "spalanie": "5,4–7,7 l/100 km (diesel i 1.6 VTi; dane dla modelu 207)",
+        "spalanieZrodlo": {
+          "nazwa": "AutoCentrum",
+          "url": "https://www.autocentrum.pl/spalanie/peugeot/207/"
+        }
       },
       {
         "karta": "peugeot-307",
@@ -176,7 +198,12 @@
           "szczelność i praca dachu do sprawdzenia",
           "długie i ciężkie drzwi"
         ],
-        "ogloszenia": "https://www.otomoto.pl/osobowe/peugeot?search%5Bfilter_float_price%3Ato%5D=20000&search%5Bfilter_enum_body_type%5D=cabrio"
+        "ogloszenia": "https://www.otomoto.pl/osobowe/peugeot?search%5Bfilter_float_price%3Ato%5D=20000&search%5Bfilter_enum_body_type%5D=cabrio",
+        "spalanie": "ok. 9,0 l/100 km (2.0; tylko pojedyncze raporty)",
+        "spalanieZrodlo": {
+          "nazwa": "AutoCentrum",
+          "url": "https://www.autocentrum.pl/spalanie/peugeot/307/"
+        }
       },
       {
         "karta": "opel-tigra",

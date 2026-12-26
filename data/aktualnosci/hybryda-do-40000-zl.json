@@ -30,6 +30,10 @@
     {
       "nazwa": "CEPiK, Ministerstwo Cyfryzacji – liczba zarejestrowanych aut",
       "url": "https://dane.gov.pl/pl/dataset/1006,centralna-ewidencja-pojazdow"
+    },
+    {
+      "nazwa": "AutoCentrum – spalanie Lexus CT 200h",
+      "url": "https://www.autocentrum.pl/spalanie/lexus/ct/"
     }
   ],
   "modele": [
@@ -135,7 +139,12 @@
           "sztywne zawieszenie",
           "droższe elementy nadwozia"
         ],
-        "ogloszenia": "https://www.otomoto.pl/osobowe/lexus/ct?search%5Bfilter_float_price%3Ato%5D=40000"
+        "ogloszenia": "https://www.otomoto.pl/osobowe/lexus/ct?search%5Bfilter_float_price%3Ato%5D=40000",
+        "spalanie": "5,2 l/100 km",
+        "spalanieZrodlo": {
+          "nazwa": "AutoCentrum",
+          "url": "https://www.autocentrum.pl/spalanie/lexus/ct/"
+        }
       },
       {
         "karta": "toyota-prius",
