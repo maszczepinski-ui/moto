@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: a.tytul,
       description: a.lead,
       publishedTime: a.data,
-      ...(a.zakupowy ? { modifiedTime: a.zakupowy.cenySprawdzone } : {}),
+      ...(a.zakupowy ? { modifiedTime: a.zaktualizowano || a.zakupowy.cenySprawdzone } : {}),
       siteName: site.name,
       locale: 'pl_PL'
     }
@@ -170,7 +170,7 @@ function Wpis({ a }: { a: Aktualnosc }) {
     headline: a.tytul,
     description: a.lead,
     datePublished: a.data,
-    dateModified: a.zakupowy?.cenySprawdzone || a.data,
+    dateModified: a.zaktualizowano || a.zakupowy?.cenySprawdzone || a.data,
     inLanguage: 'pl-PL',
     mainEntityOfPage: adres,
     author: { '@type': 'Person', name: site.author, url: site.youtubeChannelUrl },
@@ -191,6 +191,11 @@ function Wpis({ a }: { a: Aktualnosc }) {
         <div className="flex flex-wrap items-center gap-3 text-sm text-slate-500">
           <ChipTypu typ={a.typ} />
           <time dateTime={a.data}>{formatDate(a.data)}</time>
+          {a.zaktualizowano && (
+            <span>
+              Aktualizacja: <time dateTime={a.zaktualizowano}>{formatDate(a.zaktualizowano)}</time>
+            </span>
+          )}
           <span>· {site.author}</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900 dark:text-white leading-tight">{bezLamania(a.tytul)}</h1>

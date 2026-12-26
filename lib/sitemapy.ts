@@ -99,7 +99,7 @@ function grupy(): Record<string, Adres[]> {
           ...(Object.keys(TYPY) as TypAktualnosci[])
             .filter((t) => aktualnosciTypu(t).length)
             .map((t) => ({ loc: `/aktualnosci/${t}/`, lastmod: aktualnosciTypu(t)[0].data, changefreq: 'daily', priority: 0.7 })),
-          ...opublikowaneAktualnosci().map((a) => ({ loc: `/aktualnosci/${a.slug}/`, lastmod: a.data, changefreq: 'monthly', priority: 0.6 }))
+          ...opublikowaneAktualnosci().map((a) => ({ loc: `/aktualnosci/${a.slug}/`, lastmod: a.zaktualizowano || a.data, changefreq: 'monthly', priority: 0.6 }))
         ]
       : [],
     // kalkulatory z działu /kalkulatory/ i ich podstrony (lib/narzedzia/mapa.ts)

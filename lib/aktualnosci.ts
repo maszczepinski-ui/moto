@@ -93,6 +93,8 @@ export interface Aktualnosc {
   lead: string;
   /** data wpisu RRRR-MM-DD */
   data: string;
+  /** data większej aktualizacji treści RRRR-MM-DD (widoczna pod tytułem, w danych dla Google i w mapie strony) */
+  zaktualizowano?: string;
   /** treść w Markdown (## nagłówki, listy, **pogrubienia**, [linki](adres)) */
   tresc: string;
   zrodla: { nazwa: string; url: string }[];
