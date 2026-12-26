@@ -2,7 +2,7 @@
 # (zdjęcia na wolnej licencji z Wikimedia Commons albo z biur prasowych, które na to pozwalają).
 # Robi dwie wersje JPG: 1600 px (strona wpisu) i 800 px (kafelki), wpisuje pole „zdjecie” i usuwa „zdjecieDoPobrania”.
 # Uruchamia go GitHub (.github/workflows/zdjecia-newsow.yml) – nasz kontener nie ma dostępu do tych serwerów.
-import io, json, pathlib, sys, urllib.request
+import io, json, pathlib, sys, time, urllib.error, urllib.request
 from PIL import Image
 
 KATALOG = pathlib.Path("data/aktualnosci")
@@ -25,7 +25,16 @@ for plik in sorted(KATALOG.glob("*.json")):
         continue
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "MotoRaportBot/1.0 (https://moto-raport.pl)"})
-        dane = urllib.request.urlopen(req, timeout=60).read()
+        # Wikimedia ogranicza liczbę pobrań na minutę (błąd 429) – czekamy i próbujemy ponownie
+        for proba in range(5):
+            try:
+                dane = urllib.request.urlopen(req, timeout=60).read()
+                break
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or proba == 4:
+                    raise
+                time.sleep(min(int(e.headers.get("Retry-After") or 20), 60) + 2)
+        time.sleep(3)
         obraz = Image.open(io.BytesIO(dane)).convert("RGB")
     except Exception as e:
         print(f"{plik.name}: nie udało się pobrać zdjęcia: {e}")
