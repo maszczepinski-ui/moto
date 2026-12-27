@@ -42,7 +42,11 @@ const ZAKAZANE = [
   'prawdziwa legenda', 'kultowy', 'jak żaden inny', 'doskonały wybór', 'świetny wybór', 'zachwyca', 'bezkonkurencyjny', 'perełka'
 ];
 
-const SYSTEM = `Jesteś redaktorem technicznym polskiego serwisu motoryzacyjnego MotoFormat. Piszesz dla osób, które kupują używane auto
+// Wspólne zasady stylu (config/styl-tekstow.md) – doklejane do polecenia, żeby każdy tekst brzmiał jak pisany przez Marcina
+const STYL = fs.readFileSync(new URL('../config/styl-tekstow.md', import.meta.url), 'utf8');
+const SYSTEM = `${STYL}
+
+Jesteś redaktorem technicznym polskiego serwisu motoryzacyjnego MotoFormat. Piszesz dla osób, które kupują używane auto
 albo już nim jeżdżą i chcą konkretów. Piszesz po polsku, prostym językiem, bez żargonu bez wyjaśnienia.
 
 ZASADY:

@@ -223,6 +223,14 @@ export default async function PoradnikPage({ params }: { params: Promise<{ slug:
                   {p.sekcje.length >= 3 && i === Math.floor(p.sekcje.length / 2) - 1 && <ReklamaStrony miejsce="slotArtykul" strona={K.slug} className="!mt-14" />}
                 </section>
               ))}
+              {/* Ramka autora – tylko gdy Marcin ją wpisał */}
+              {p.doswiadczenie && (
+                <aside aria-label="Z mojego doświadczenia" className="rounded-[24px] bg-rust-50 p-6 ring-1 ring-rust-200">
+                  <h2 className="text-xl font-bold text-rust-900">Z mojego doświadczenia</h2>
+                  <p className="mt-2 text-slate-800">{typo(p.doswiadczenie)}</p>
+                  <p className="mt-3 text-sm font-semibold text-slate-600">Marcin Szczepiński, MotoRaport</p>
+                </aside>
+              )}
             </div>
           </article>
 

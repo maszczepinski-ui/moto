@@ -117,7 +117,11 @@ function kandydaci(tekst, wszystkie) {
     .slice(0, 40);
 }
 
-const SYSTEM = `Jesteś redaktorem serwisu MotoFormat (atlas aut w Polsce + kanał YouTube). Na podstawie transkrypcji filmu piszesz artykuł po polsku, który ma wartość także dla kogoś, kto filmu nie obejrzy.
+// Wspólne zasady stylu (config/styl-tekstow.md) – doklejane do polecenia, żeby każdy tekst brzmiał jak pisany przez Marcina
+const STYL = fs.readFileSync(new URL('../config/styl-tekstow.md', import.meta.url), 'utf8');
+const SYSTEM = `${STYL}
+
+Jesteś redaktorem serwisu MotoFormat (atlas aut w Polsce + kanał YouTube). Na podstawie transkrypcji filmu piszesz artykuł po polsku, który ma wartość także dla kogoś, kto filmu nie obejrzy.
 Zasady:
 - Opieraj się WYŁĄCZNIE na tym, co pada w filmie. Nie dopisuj faktów, cen, liczb ani opinii, których nie ma w transkrypcji. Liczby z CEPiK (ile aut jest w Polsce) strona wstawia sama – nie pisz ich.
 - To nie jest przepisana transkrypcja: uporządkuj treść, usuń powtórzenia i wtrącenia, zachowaj konkrety, porady i wnioski autora. Pisz w pierwszej osobie liczby mnogiej („sprawdziliśmy”), prosto i konkretnie.

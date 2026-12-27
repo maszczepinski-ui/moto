@@ -65,6 +65,8 @@ export interface Poradnik {
   publikacja?: string;
   /** Data ostatniej dużej aktualizacji tego poradnika (RRRR-MM-DD), gdy jest nowsza niż ogólna AKTUALIZACJA */
   aktualizacja?: string;
+  /** Ramka „Z mojego doświadczenia” – kilka zdań Marcina. Pokazuje się tylko, gdy jest wpisana (nigdy nie wymyślamy jej za niego) */
+  doswiadczenie?: string;
 }
 
 export const KATEGORIE: Record<KategoriaPoradnika, { nazwa: string; opis: string }> = {
@@ -429,14 +431,14 @@ const STALE: Poradnik[] = [
     slug: 'kolizja-bez-policji',
     kategoria: 'kolizja',
     ikona: 'kolizja',
-    tytul: 'Kolizja bez policji – co zrobić i jak spisać oświadczenie sprawcy',
+    tytul: 'Kolizja bez policji: co zrobić i jak spisać oświadczenie sprawcy',
     krotko: 'Kolizja – oświadczenie sprawcy',
-    opis: 'Kiedy możesz załatwić stłuczkę bez policji, kiedy musisz ją wezwać i co wpisać do oświadczenia, żeby ubezpieczyciel wypłacił odszkodowanie.',
+    opis: 'Stłuczkę bez rannych załatwisz bez policji. Zobacz, kiedy jednak trzeba ją wezwać i co wpisać do oświadczenia, żeby ubezpieczyciel sprawcy wypłacił pieniądze.',
     generator: 'oswiadczenie',
     liczby: [
       { w: '112', o: 'numer alarmowy' },
-      { w: '0 zł', o: 'mandatu, gdy spiszecie oświadczenie' },
-      { w: '2 egz.', o: 'oświadczenia – po jednym dla każdego' }
+      { w: '0 zł', o: 'mandatu, gdy kończy się na oświadczeniu' },
+      { w: '2 egz.', o: 'oświadczenia, po jednym dla każdego kierowcy' }
     ],
     sekcje: [
       {
@@ -446,12 +448,12 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Zatrzymaj się i zabezpiecz miejsce', o: 'Włącz światła awaryjne, załóż kamizelkę, jeśli wysiadasz poza miastem, i ustaw trójkąt ostrzegawczy.' },
-              { t: 'Sprawdź, czy nikt nie jest ranny', o: 'Jeśli ktoś jest ranny – to już wypadek. Dzwoń na 112 i nie przestawiaj aut.' },
-              { t: 'Zrób zdjęcia, zanim przestawicie auta', o: 'Ustawienie aut, uszkodzenia, tablice rejestracyjne, znaki i ślady na jezdni. Zdjęcia robione z kilku stron.' },
-              { t: 'Usuń auta z jezdni', o: 'Gdy nikt nie jest ranny, kierowcy muszą jak najszybciej usunąć auta z miejsca kolizji, żeby nie blokowały ruchu (art. 44 Prawa o ruchu drogowym).' },
-              { t: 'Spiszcie oświadczenie sprawcy', o: 'Dwa egzemplarze, podpisane przez obu kierowców. Sprawdź dokumenty sprawcy: dowód osobisty, prawo jazdy, dowód rejestracyjny.' },
-              { t: 'Sprawdź polisę OC sprawcy', o: 'Na ufg.pl po numerze rejestracyjnym i dacie zdarzenia. Szkodę zgłaszasz do ubezpieczyciela sprawcy.' }
+              { t: 'Zatrzymaj się i zabezpiecz miejsce', o: 'Włącz światła awaryjne i ustaw trójkąt ostrzegawczy. Poza miastem załóż kamizelkę, zanim wysiądziesz.' },
+              { t: 'Sprawdź, czy nikt nie jest ranny', o: 'Gdy ktoś jest ranny, to już wypadek. Dzwoń na 112 i nie przestawiaj aut.' },
+              { t: 'Zrób zdjęcia, zanim przestawicie auta', o: 'Sfotografuj z kilku stron ustawienie aut, uszkodzenia, tablice rejestracyjne, znaki i ślady na jezdni.' },
+              { t: 'Zjedź z jezdni', o: 'Jeśli nikt nie jest ranny, przestawcie auta jak najszybciej, żeby nie blokowały ruchu. Tego wymaga art. 44 Prawa o ruchu drogowym.' },
+              { t: 'Spiszcie oświadczenie sprawcy', o: 'Zróbcie dwa egzemplarze i podpiszcie oba. Przepisz dane z dokumentów sprawcy: dowodu osobistego, prawa jazdy i dowodu rejestracyjnego.' },
+              { t: 'Sprawdź polisę OC sprawcy', o: 'Wpisz na ufg.pl numer rejestracyjny i datę zdarzenia. Szkodę zgłaszasz u ubezpieczyciela sprawcy, nie u swojego.' }
             ]
           }
         ]
@@ -463,18 +465,18 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'ktoś jest ranny lub zginął – to wypadek, nie kolizja,',
+              'ktoś jest ranny lub zginął, bo wtedy to wypadek, nie kolizja,',
               'sprawca uciekł albo nie chce podać danych,',
               'sprawca nie ma ważnego OC,',
               'któryś kierowca wygląda na nietrzeźwego lub pod wpływem środków odurzających,',
               'sprawca nie ma prawa jazdy, dowodu rejestracyjnego albo dokumentu tożsamości,',
               'nie zgadzacie się, kto jest winny,',
-              'uszkodzone jest mienie publiczne (znak, bariera, sygnalizator) – wtedy też warto mieć notatkę policji.'
+              'uszkodziliście coś publicznego, np. znak, barierę albo sygnalizator. Notatka policji ułatwi wtedy rozliczenie.'
             ]
           },
           {
             typ: 'uwaga',
-            t: 'Jeśli przyjedzie policja, sprawca zwykle dostanie mandat i punkty karne. Spisanie oświadczenia nie jest przestępstwem ani „ukrywaniem” kolizji – to legalny sposób załatwienia stłuczki bez rannych.'
+            t: 'Gdy przyjedzie policja, sprawca zwykle dostaje mandat i punkty karne. Oświadczenie to nie „ukrywanie” kolizji. Przepisy wprost pozwalają tak załatwić stłuczkę bez rannych.'
           }
         ]
       },
@@ -484,7 +486,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Spisz numer Zielonej Karty lub polisy i nazwę zagranicznego ubezpieczyciela. W Polsce szkodą zajmuje się korespondent tego ubezpieczyciela albo Polskie Biuro Ubezpieczycieli Komunikacyjnych (PBUK, tel. 22 551 51 00).'
+            t: 'Spisz numer Zielonej Karty albo polisy i nazwę zagranicznego ubezpieczyciela. W Polsce szkodę zgłaszasz u jego korespondenta albo w Polskim Biurze Ubezpieczycieli Komunikacyjnych (PBUK, tel. 22 551 51 00).'
           }
         ]
       }
@@ -492,7 +494,7 @@ const STALE: Poradnik[] = [
     faq: [
       { q: 'Czy po stłuczce trzeba wzywać policję?', a: 'Nie, jeśli nikt nie jest ranny, sprawca przyznaje się do winy, jest trzeźwy, ma dokumenty i ważne OC. Wystarczy pisemne oświadczenie sprawcy podpisane przez obu kierowców.' },
       { q: 'Co musi zawierać oświadczenie sprawcy kolizji?', a: 'Datę, godzinę i miejsce, dane obu kierowców i aut, numer polisy OC sprawcy i nazwę ubezpieczyciela, opis zdarzenia, uszkodzenia, przyznanie się do winy i podpisy obu stron.' },
-      { q: 'Gdzie zgłosić szkodę po kolizji?', a: 'Do ubezpieczyciela OC sprawcy – telefonicznie, online albo w oddziale. Dołącz oświadczenie i zdjęcia.' }
+      { q: 'Gdzie zgłosić szkodę po kolizji?', a: 'U ubezpieczyciela OC sprawcy: telefonicznie, przez internet albo w oddziale. Dołącz oświadczenie i zdjęcia.' }
     ],
     powiazane: ['wypadek-z-rannymi', 'sprawca-uciekl-brak-oc', 'zderzenie-ze-zwierzeciem'],
     zrodla: [Z.prd, Z.ufgStrona, Z.pbuk, Z.ustawaOC]
@@ -501,9 +503,9 @@ const STALE: Poradnik[] = [
     slug: 'wypadek-z-rannymi',
     kategoria: 'kolizja',
     ikona: 'ranni',
-    tytul: 'Wypadek z rannymi – co musisz zrobić jako kierowca',
+    tytul: 'Wypadek z rannymi: co musisz zrobić jako kierowca',
     krotko: 'Wypadek z rannymi',
-    opis: 'Obowiązki uczestnika i świadka wypadku: zabezpieczenie miejsca, wezwanie pomocy, pierwsza pomoc. Krótko, żeby dało się przeczytać na poboczu.',
+    opis: 'Co zrobić po kolei, gdy jesteś uczestnikiem albo świadkiem wypadku. Napisane krótko, żebyś przeczytał to na poboczu.',
     liczby: [
       { w: '112', o: 'policja i pogotowie' },
       { w: '100 m', o: 'trójkąt na autostradzie i drodze ekspresowej' },
@@ -512,36 +514,36 @@ const STALE: Poradnik[] = [
     sekcje: [
       {
         id: 'kroki',
-        t: 'Co robić – kolejno',
+        t: 'Co robić po kolei',
         bloki: [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Zatrzymaj się i zabezpiecz miejsce', o: 'Światła awaryjne, kamizelka, trójkąt: na autostradzie i ekspresówce 100 m za autem, na innych drogach poza obszarem zabudowanym 30–50 m, w mieście tuż za autem lub na nim.' },
+              { t: 'Zatrzymaj się i zabezpiecz miejsce', o: 'Włącz światła awaryjne i załóż kamizelkę. Trójkąt postaw 100 m za autem na autostradzie i ekspresówce, 30–50 m na innych drogach poza miastem, a w mieście tuż za autem albo na nim.' },
               { t: 'Dzwoń na 112', o: 'Powiedz: gdzie jesteś (droga, kilometr, kierunek), ile osób jest rannych, czy ktoś jest uwięziony w aucie, czy coś się pali lub wycieka paliwo. Nie rozłączaj się pierwszy.' },
-              { t: 'Udziel pierwszej pomocy', o: 'Sprawdź przytomność i oddech. Jeśli ktoś nie oddycha – zacznij resuscytację (30 uciśnięć, 2 oddechy) do przyjazdu pogotowia. Ranną osobę wyciągaj z auta tylko przy bezpośrednim zagrożeniu (ogień, ryzyko potrącenia).' },
-              { t: 'Nie przestawiaj aut', o: 'Przy wypadku z rannymi nie ruszaj pojazdów i śladów, dopóki nie pozwoli na to policja – chyba że trzeba ratować ludzi.' },
-              { t: 'Zostań na miejscu', o: 'Uczestnik wypadku musi zostać na miejscu do przyjazdu policji. Odjazd z miejsca wypadku zaostrza odpowiedzialność karną.' }
+              { t: 'Udziel pierwszej pomocy', o: 'Sprawdź, czy ranny jest przytomny i oddycha. Jeśli nie oddycha, zacznij resuscytację (30 uciśnięć, 2 oddechy) i nie przerywaj do przyjazdu pogotowia. Z auta wyciągaj rannego tylko wtedy, gdy grozi mu ogień albo potrącenie.' },
+              { t: 'Nie przestawiaj aut', o: 'Zostaw auta i ślady tak, jak są, dopóki policja nie pozwoli ich ruszyć. Wyjątek: musisz kogoś ratować.' },
+              { t: 'Zostań na miejscu', o: 'Jako uczestnik wypadku czekasz na policję. Gdy odjedziesz, grozi Ci surowsza kara.' }
             ]
           },
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Nieudzielenie pomocy osobie w bezpośrednim zagrożeniu życia lub zdrowia, gdy możesz to zrobić bez narażania siebie, jest przestępstwem (art. 162 Kodeksu karnego, do 3 lat więzienia). Wystarczy wezwać pomoc i zrobić to, co potrafisz.'
+            t: 'Jeśli nie pomożesz komuś, czyje życie lub zdrowie jest w bezpośrednim zagrożeniu, choć możesz to zrobić bez ryzyka dla siebie, popełniasz przestępstwo (art. 162 Kodeksu karnego, do 3 lat więzienia). Wystarczy, że wezwiesz pomoc i zrobisz to, co potrafisz.'
           }
         ]
       },
       {
         id: 'apteczka',
-        t: 'Co warto mieć w aucie',
+        t: 'Co wozić w aucie',
         bloki: [
           {
             typ: 'lista',
             elementy: [
-              'trójkąt ostrzegawczy i gaśnica – obowiązkowe w aucie osobowym zarejestrowanym w Polsce,',
-              'apteczka z rękawiczkami i maseczką do resuscytacji,',
+              'trójkąt ostrzegawczy i gaśnicę, bo w aucie osobowym zarejestrowanym w Polsce są obowiązkowe,',
+              'apteczkę z rękawiczkami i maseczką do resuscytacji,',
               'kamizelki odblaskowe dla wszystkich pasażerów,',
-              'latarka i nóż do pasów / młotek do szyb w zasięgu ręki.'
+              'latarkę oraz nóż do pasów albo młotek do szyb w zasięgu ręki.'
             ]
           }
         ]

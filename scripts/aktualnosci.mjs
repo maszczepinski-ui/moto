@@ -218,7 +218,11 @@ function kandydaci(tekst) {
 }
 
 // ───────────── model językowy ─────────────
-const ZASADY = `Piszesz dla serwisu MotoRaport (moto-raport.pl) – atlas aut w Polsce i poradniki dla kierowców. Czytelnik to zwykły kierowca, nie ekspert.
+// Wspólne zasady stylu (config/styl-tekstow.md) – doklejane do polecenia, żeby każdy tekst brzmiał jak pisany przez Marcina
+const STYL = fs.readFileSync(new URL('../config/styl-tekstow.md', import.meta.url), 'utf8');
+const ZASADY = `${STYL}
+
+Piszesz dla serwisu MotoRaport (moto-raport.pl) – atlas aut w Polsce i poradniki dla kierowców. Czytelnik to zwykły kierowca, nie ekspert.
 Twarde zasady (prawo autorskie i wytyczne Google):
 - Pisz WŁASNYMI słowami. Nie kopiuj zdań ze źródła i nie tłumacz go zdanie po zdaniu. Najwyżej jeden krótki cytat w cudzysłowie, jeśli jest naprawdę ważny.
 - Opieraj się WYŁĄCZNIE na faktach ze źródła. Nie dopisuj cen, dat, liczb, parametrów ani opinii, których tam nie ma. Jeśli czegoś nie wiadomo – nie zgaduj.
