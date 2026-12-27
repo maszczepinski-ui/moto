@@ -86,7 +86,7 @@ export function tekstPorownania(a: CarModel, b: CarModel): TekstPorownania {
   const r = ca.liczbaWPolsce / Math.max(1, cb.liczbaWPolsce);
   pop.push(
     r >= 1.3
-      ? `W polskiej bazie CEPiK zarejestrowanych jest ${fmt(ca.liczbaWPolsce)} aut ${A} i ${fmt(cb.liczbaWPolsce)} aut ${B} – pierwszego modelu jest ${przec(r)}× więcej. W praktyce oznacza to większy wybór ogłoszeń, łatwiej dostępne części i więcej mechaników, którzy znają ten samochód.`
+      ? `W polskiej bazie CEPiK zarejestrowanych jest ${fmt(ca.liczbaWPolsce)} aut ${A} i ${fmt(cb.liczbaWPolsce)} aut ${B}, czyli pierwszego modelu jest ${przec(r)}× więcej. W praktyce to większy wybór ogłoszeń, łatwiej dostępne części i więcej mechaników, którzy znają to auto.`
       : `Oba auta są w Polsce podobnie popularne: w CEPiK jest ${fmt(ca.liczbaWPolsce)} aut ${A} i ${fmt(cb.liczbaWPolsce)} aut ${B}. Przy takiej skali ani wybór egzemplarzy, ani dostęp do części nie powinny przesądzać o decyzji.`
   );
   if (ra && rb && (ra.ost >= 50 || rb.ost >= 50)) {
@@ -107,7 +107,7 @@ export function tekstPorownania(a: CarModel, b: CarModel): TekstPorownania {
   if (ca.sredniRocznik && cb.sredniRocznik)
     ryn.push(
       `Średni rocznik zarejestrowanych egzemplarzy to ${Math.round(ca.sredniRocznik)} dla ${A} i ${Math.round(cb.sredniRocznik)} dla ${B}. Auta nie starsze niż 5 lat to ${proc(wa.mlode)} wszystkich ${A} i ${proc(wb.mlode)} wszystkich ${B}${
-        wa.stare >= 0.05 || wb.stare >= 0.05 ? `, a takich, które mają 15 lat i więcej – odpowiednio ${proc(wa.stare)} i ${proc(wb.stare)}` : ''
+        wa.stare >= 0.05 || wb.stare >= 0.05 ? `, a takich, które mają 15 lat i więcej, odpowiednio ${proc(wa.stare)} i ${proc(wb.stare)}` : ''
       }.`
     );
   ryn.push(
@@ -115,7 +115,7 @@ export function tekstPorownania(a: CarModel, b: CarModel): TekstPorownania {
       Math.abs(sa - sb) >= 0.1
         ? `Jeśli zależy Ci na aucie z udokumentowaną historią serwisową w Polsce, łatwiej je znaleźć wśród ${sa > sb ? A : B}.`
         : Math.abs(ia - ib) >= 0.1
-          ? `Wyraźnie częściej sprowadzany z zagranicy jest ${ia > ib ? A : B} – przy takich autach szczególnie ważne jest sprawdzenie przebiegu i historii uszkodzeń.`
+          ? `Wyraźnie częściej sprowadzany z zagranicy jest ${ia > ib ? A : B}. Przy takich autach szczególnie dokładnie sprawdź przebieg i historię uszkodzeń.`
           : 'Pod tym względem oba modele wypadają podobnie.'
     } Niezależnie od wyboru warto sprawdzić historię konkretnego egzemplarza po numerze VIN.`
   );
@@ -124,12 +124,12 @@ export function tekstPorownania(a: CarModel, b: CarModel): TekstPorownania {
   // 3. Silniki i paliwa
   const pa = paliwa(a), pb = paliwa(b);
   const sil: string[] = [];
-  sil.push(`Udział rodzajów paliwa wśród zarejestrowanych aut – ${opisPaliw(A, pa)}; ${opisPaliw(B, pb)}.`);
+  sil.push(`Udział rodzajów paliwa wśród zarejestrowanych aut: ${opisPaliw(A, pa)}; ${opisPaliw(B, pb)}.`);
   const pjA = pojemnosci(a), pjB = pojemnosci(b);
   if (pjA.length && pjB.length) sil.push(`Najczęstsze pojemności silnika to ${pjA.join(' i ')} w przypadku ${A} oraz ${pjB.join(' i ')} w przypadku ${B}.`);
   if (Math.abs(pa.diesel - pb.diesel) >= 0.15)
     sil.push(
-      `Szukając diesla, łatwiej trafisz na ${pa.diesel > pb.diesel ? A : B}. Diesel opłaca się głównie przy dużych przebiegach i jeździe w trasie – przy krótkich miejskich odcinkach filtr cząstek stałych (DPF) nie ma kiedy się wypalić.`
+      `Szukając diesla, łatwiej trafisz na ${pa.diesel > pb.diesel ? A : B}. Diesel opłaca się głównie przy dużych przebiegach i jeździe w trasie. Na krótkich miejskich odcinkach filtr cząstek stałych (DPF) nie ma kiedy się wypalić.`
     );
   if (pa.lpg >= 0.08 || pb.lpg >= 0.08)
     sil.push(
@@ -166,7 +166,7 @@ export function tekstPorownania(a: CarModel, b: CarModel): TekstPorownania {
     sekcje.push({
       h2: 'Gdzie w Polsce jeździ ich najwięcej',
       akapity: [
-        `${na.teryt === nb.teryt ? `Najwięcej aut obu modeli jest zarejestrowanych ${wWoj(na.teryt)}.` : `Najwięcej aut ${A} jest zarejestrowanych ${wWoj(na.teryt)}, a ${B} – ${wWoj(nb.teryt)}.`} Biorąc pod uwagę liczbę wszystkich aut w regionie, ${
+        `${na.teryt === nb.teryt ? `Najwięcej aut obu modeli jest zarejestrowanych ${wWoj(na.teryt)}.` : `Najwięcej aut ${A} jest zarejestrowanych ${wWoj(na.teryt)}, a ${B} ${wWoj(nb.teryt)}.`} Biorąc pod uwagę liczbę wszystkich aut w regionie, ${
           za.najczesciej.teryt === zb.najczesciej.teryt
             ? `oba są najpopularniejsze ${wWoj(za.najczesciej.teryt)} (${A} ${przec(za.najczesciej.indeks)}×, ${B} ${przec(zb.najczesciej.indeks)}× częściej niż średnio w kraju).`
             : `${A} jest najpopularniejszy ${wWoj(za.najczesciej.teryt)} (${przec(za.najczesciej.indeks)}× częściej niż średnio), a ${B} ${wWoj(zb.najczesciej.teryt)} (${przec(zb.najczesciej.indeks)}×).`
@@ -185,12 +185,12 @@ export function tekstPorownania(a: CarModel, b: CarModel): TekstPorownania {
     if (x.p.lpg >= x.pi.lpg + 0.05 && x.p.lpg >= 0.08) pkt.push('planujesz jeździć na LPG');
     if (x.p.hybryda + x.p.elektryk >= x.pi.hybryda + x.pi.elektryk + 0.1) pkt.push('jeździsz głównie po mieście i chcesz hybrydę albo elektryka');
     if (x.s >= x.si + 0.1) pkt.push('wolisz auto z polskiego salonu ze znaną historią');
-    if (x.w.mlode >= x.wi.mlode + 0.1) pkt.push('szukasz możliwie młodego egzemplarza – wśród ogłoszeń będzie więcej aut z ostatnich lat');
-    if (x.w.stare >= x.wi.stare + 0.1) pkt.push('masz mniejszy budżet – na rynku jest dużo starszych, tańszych egzemplarzy');
+    if (x.w.mlode >= x.wi.mlode + 0.1) pkt.push('szukasz możliwie młodego egzemplarza, bo w ogłoszeniach będzie więcej aut z ostatnich lat');
+    if (x.w.stare >= x.wi.stare + 0.1) pkt.push('masz mniejszy budżet, bo na rynku jest dużo starszych, tańszych egzemplarzy');
     if (x.m.wymiary && x.inny.wymiary && x.m.wymiary.rozstawOsiMm >= x.inny.wymiary.rozstawOsiMm + 40) pkt.push('wozisz rodzinę i liczy się miejsce z tyłu');
     if (tenSamModel && x.m.cepik.sredniRocznik && x.inny.cepik.sredniRocznik && x.m.cepik.sredniRocznik > x.inny.cepik.sredniRocznik) pkt.push('chcesz nowszą konstrukcję i nowocześniejsze wyposażenie');
     if (x.rr && x.ri && x.rr.zmiana >= x.ri.zmiana + 0.2) pkt.push('chcesz auto, które dziś zyskuje na popularności');
-    if (!pkt.length) pkt.push('bardziej odpowiada Ci jego wygląd, wyposażenie i to, jak się prowadzi – w danych CEPiK oba auta wypadają bardzo podobnie');
+    if (!pkt.length) pkt.push('bardziej odpowiada Ci jego wygląd, wyposażenie i prowadzenie, bo w danych CEPiK oba auta wypadają bardzo podobnie');
     return { auto: x.n, adres: x.m.adres, punkty: pkt };
   });
 
@@ -202,12 +202,12 @@ export function tekstPorownania(a: CarModel, b: CarModel): TekstPorownania {
       [oa, A],
       [ob, B]
     ] as const)
-      if (o) ak.push(`${n} (${o.lata}) – zalety: ${o.zalety.slice(0, 3).map((z) => malaLitera(z.tytul)).join(', ')}; wady: ${o.wady.slice(0, 3).map((z) => malaLitera(z.tytul)).join(', ')}.`);
+      if (o) ak.push(`${n} (${o.lata}). Zalety: ${o.zalety.slice(0, 3).map((z) => malaLitera(z.tytul)).join(', ')}; wady: ${o.wady.slice(0, 3).map((z) => malaLitera(z.tytul)).join(', ')}.`);
     sekcje.push({ h2: 'Zalety i wady w skrócie', akapity: ak });
   }
 
   const faq = [
-    { q: `${A} czy ${B} – który jest popularniejszy w Polsce?`, a: pop[0] },
+    { q: `${A} czy ${B}: który jest popularniejszy w Polsce?`, a: pop[0] },
     { q: `Który jest częściej sprowadzany z zagranicy: ${A} czy ${B}?`, a: `Sprowadzone używane auta to ${proc(ia)} wszystkich ${A} i ${proc(ib)} wszystkich ${B}. Z polskiego salonu pochodzi odpowiednio ${proc(sa)} i ${proc(sb)} aut.` },
     { q: `Który ma więcej diesli: ${A} czy ${B}?`, a: `Diesle to ${proc(pa.diesel)} zarejestrowanych aut ${A} i ${proc(pb.diesel)} aut ${B}. Benzyna (także z LPG) to odpowiednio ${proc(pa.benzyna)} i ${proc(pb.benzyna)}.` },
     {

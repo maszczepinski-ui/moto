@@ -95,9 +95,9 @@ const pelne = (n: number) => Math.round(n);
 export function stawkaAkcyzy(naped: Naped, pojemnosc: number): { stawka: number; opis: string } {
   const prog = pojemnosc <= 2000 ? 'do2000' : pojemnosc <= 3500 ? 'do3500' : 'powyzej';
   const zakres = prog === 'do2000' ? 'do 2000 cm³' : prog === 'do3500' ? '2001–3500 cm³' : 'powyżej 3500 cm³';
-  if (naped === 'bev' || naped === 'fcev') return { stawka: 0, opis: 'auto zeroemisyjne – zwolnione z akcyzy' };
+  if (naped === 'bev' || naped === 'fcev') return { stawka: 0, opis: 'auto zeroemisyjne, zwolnione z akcyzy' };
   if (naped === 'phev')
-    return { stawka: STAWKI_AKCYZY.phev[prog], opis: prog === 'do2000' ? `hybryda plug-in ${zakres} – zwolnienie do ${ZWOLNIENIE_PHEV_DO}` : `hybryda plug-in ${zakres}` };
+    return { stawka: STAWKI_AKCYZY.phev[prog], opis: prog === 'do2000' ? `hybryda plug-in ${zakres}, zwolnienie do ${ZWOLNIENIE_PHEV_DO}` : `hybryda plug-in ${zakres}` };
   if (naped === 'hev') return { stawka: STAWKI_AKCYZY.hybryda[prog], opis: `hybryda ${zakres}` };
   // MHEV – liczymy ostrożnie jak spalinowy (patrz uwagi)
   return { stawka: STAWKI_AKCYZY.spalinowy[prog], opis: `silnik spalinowy ${zakres}` };
@@ -122,9 +122,9 @@ export function policzImport(d: DaneImportu): WynikImportu {
   const akcyza = pelne((podstawa * stawka) / 100);
   if (d.skad === 'spoza-ue') vat = pelne(((podstawa + akcyza) * OPLATY.vatImport) / 100);
 
-  const podatki: Pozycja[] = [{ nazwa: 'Akcyza', kwota: akcyza, opis: `${String(stawka).replace('.', ',')}% – ${opis}` }];
+  const podatki: Pozycja[] = [{ nazwa: 'Akcyza', kwota: akcyza, opis: `${String(stawka).replace('.', ',')}%: ${opis}` }];
   if (d.skad === 'spoza-ue') {
-    podatki.push({ nazwa: 'Cło', kwota: clo, opis: d.produkcjaUsa ? '0% – auto wyprodukowane w USA' : `${OPLATY.clo}% wartości celnej` });
+    podatki.push({ nazwa: 'Cło', kwota: clo, opis: d.produkcjaUsa ? '0%: auto wyprodukowane w USA' : `${OPLATY.clo}% wartości celnej` });
     podatki.push({ nazwa: 'VAT z importu', kwota: vat, opis: `${OPLATY.vatImport}% od wartości celnej + cła + akcyzy` });
   }
 
@@ -145,12 +145,12 @@ export function policzImport(d: DaneImportu): WynikImportu {
   const sumaKosztow = zaokr(suma(podatki) + suma(urzedowe) + suma(inne));
 
   if (d.naped === 'mhev')
-    uwagi.push('Miękkie hybrydy (MHEV) urzędy skarbowe kwalifikują różnie. Policzyliśmy ostrożnie stawkę jak dla auta spalinowego – jeśli urząd uzna auto za hybrydę, akcyza będzie o połowę niższa.');
+    uwagi.push('Miękkie hybrydy (MHEV) urzędy skarbowe kwalifikują różnie. Policzyliśmy ostrożnie stawkę jak dla auta spalinowego. Jeśli urząd uzna auto za hybrydę, akcyza będzie o połowę niższa.');
   if (d.skad === 'ue')
-    uwagi.push('Akcyzę liczy się od ceny z umowy lub faktury, ale urząd może przyjąć wyższą, rynkową wartość, jeśli cena jest zaniżona. Używane auto od osoby prywatnej z UE nie wymaga dopłaty VAT w Polsce (inaczej przy aucie „nowym” – do 6 miesięcy lub 6000 km).');
+    uwagi.push('Akcyzę liczy się od ceny z umowy lub faktury, ale urząd może przyjąć wyższą, rynkową wartość, jeśli cena jest zaniżona. Za używane auto od osoby prywatnej z UE nie dopłacasz VAT w Polsce (inaczej przy aucie „nowym”, czyli do 6 miesięcy lub 6000 km).');
   if (d.skad === 'spoza-ue')
     uwagi.push('Cło 0% dotyczy tylko aut wyprodukowanych w USA (miejsce produkcji widać w numerze VIN). Auto kupione w USA, ale zrobione np. w Meksyku czy Kanadzie, płaci zwykłe cło.');
-  if (d.waluta !== 'PLN') uwagi.push('W deklaracji akcyzowej przelicz cenę po kursie średnim NBP z daty wskazanej w instrukcji do formularza – kalkulator używa wpisanego kursu.');
+  if (d.waluta !== 'PLN') uwagi.push('W deklaracji akcyzowej przelicz cenę po kursie średnim NBP z daty wskazanej w instrukcji do formularza. Kalkulator używa kursu, który wpiszesz.');
 
   return { cenaZl, stawka, stawkaOpis: opis, podstawaAkcyzy: pelne(podstawa), akcyza, clo, vat, podatki, urzedowe, inne, sumaKosztow, razemZAutem: zaokr(cenaZl + sumaKosztow), uwagi };
 }

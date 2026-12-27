@@ -31,22 +31,22 @@ export function tekstMandatu(p: Przedzial): TekstMandatu {
   });
 
   sekcje.push({
-    h2: `Punkty karne: ${p.punkty} pkt – ile to dużo?`,
+    h2: `Punkty karne: ${p.punkty} pkt. Ile to dużo?`,
     akapity: [
       `Kierowca z prawem jazdy dłużej niż rok może mieć najwyżej ${LIMIT_PUNKTOW.doswiadczony} punkty karne. Po przekroczeniu tego limitu traci prawo jazdy i musi ponownie zdawać egzamin. Za jedno przekroczenie prędkości ${N} dostajesz ${p.punkty} pkt, więc już ${utrataD} ${wykr(utrataD) === 'wykroczeń' ? 'takich' : 'takie'} ${wykr(utrataD)} (${utrataD * p.punkty} pkt) to przekroczenie limitu.`,
-      `Młody kierowca (w pierwszym roku od zdobycia prawa jazdy) ma limit ${LIMIT_PUNKTOW.mlody} punktów, więc margines jest jeszcze mniejszy – limit przekroczy już ${utrataM} ${wykr(utrataM)} tego rodzaju (${utrataM * p.punkty} pkt). Punkty karne kasują się po roku od zapłacenia mandatu.`
+      `Młody kierowca (w pierwszym roku od zdobycia prawa jazdy) ma limit ${LIMIT_PUNKTOW.mlody} punktów, więc margines jest jeszcze mniejszy. Limit przekroczy już ${utrataM} ${wykr(utrataM)} tego rodzaju (${utrataM * p.punkty} pkt). Punkty karne kasują się po roku od zapłacenia mandatu.`
     ]
   });
 
   const rec = p.recydywa
-    ? `Przy tym przekroczeniu obowiązuje recydywa: jeśli w ciągu 2 lat od poprzedniego ukarania za przekroczenie prędkości o ponad 30 km/h zrobisz to ponownie, mandat jest podwójny – ${zl(p.recydywa)} zamiast ${zl(p.kwota)}.`
-    : `Przy przekroczeniu ${N} nie ma podwójnego mandatu za recydywę – dotyczy ona dopiero przekroczeń o ponad 30 km/h. Punkty karne jednak się sumują.`;
+    ? `Przy tym przekroczeniu obowiązuje recydywa. Jeśli w ciągu 2 lat od poprzedniego ukarania za przekroczenie prędkości o ponad 30 km/h zrobisz to ponownie, mandat jest podwójny: ${zl(p.recydywa)} zamiast ${zl(p.kwota)}.`
+    : `Przy przekroczeniu ${N} nie ma podwójnego mandatu za recydywę. Dotyczy ona dopiero przekroczeń o ponad 30 km/h. Punkty karne jednak się sumują.`;
   sekcje.push({
     h2: zatrzymanie ? 'Recydywa i zatrzymanie prawa jazdy' : 'Czy grozi recydywa?',
     akapity: [
       rec,
       ...(zatrzymanie
-        ? ['Przy przekroczeniu prędkości o ponad 50 km/h w obszarze zabudowanym oraz na drodze jednojezdniowej dwukierunkowej poza obszarem zabudowanym policja dodatkowo zatrzymuje prawo jazdy na 3 miesiące. Jazda mimo zatrzymania wydłuża ten okres i grozi poważniejszymi karami.']
+        ? ['Przy przekroczeniu prędkości o ponad 50 km/h w obszarze zabudowanym oraz na drodze jednojezdniowej dwukierunkowej poza obszarem zabudowanym policja zatrzymuje też prawo jazdy na 3 miesiące. Jazda mimo zatrzymania wydłuża ten okres i grozi poważniejszymi karami.']
         : [])
     ]
   });
@@ -54,14 +54,14 @@ export function tekstMandatu(p: Przedzial): TekstMandatu {
   sekcje.push({
     h2: 'Co jeśli nie przyjmiesz mandatu?',
     akapity: [
-      `Możesz odmówić przyjęcia mandatu – wtedy policja kieruje sprawę do sądu. Sąd może wymierzyć grzywnę niższą, ale też wyższą niż mandat (za wykroczenia drogowe nawet do 30 000 zł) i obciążyć Cię kosztami postępowania. Odmowa ma sens tylko wtedy, gdy masz mocne dowody, że pomiar był błędny.`
+      `Możesz odmówić przyjęcia mandatu. Policja kieruje wtedy sprawę do sądu. Sąd może dać grzywnę niższą, ale też wyższą niż mandat (za wykroczenia drogowe nawet do 30 000 zł) i obciążyć Cię kosztami postępowania. Odmowa ma sens tylko wtedy, gdy masz mocne dowody, że pomiar był błędny.`
     ]
   });
 
   const faq = [
     { q: `Ile wynosi mandat za przekroczenie prędkości ${N}?`, a: `${zl(p.kwota)} i ${p.punkty} pkt karnych.${p.recydywa ? ` W recydywie ${zl(p.recydywa)}.` : ''}` },
-    { q: `Ile punktów karnych za przekroczenie prędkości ${N}?`, a: `${p.punkty} pkt. Limit dla doświadczonego kierowcy to ${LIMIT_PUNKTOW.doswiadczony} pkt, a dla młodego kierowcy (pierwszy rok) – ${LIMIT_PUNKTOW.mlody} pkt.` },
-    { q: `Czy za przekroczenie prędkości ${N} zabierają prawo jazdy?`, a: zatrzymanie ? 'Tak, jeśli zdarzy się to w obszarze zabudowanym albo na drodze jednojezdniowej dwukierunkowej poza nim – policja zatrzymuje prawo jazdy na 3 miesiące.' : 'Nie – zatrzymanie prawa jazdy na 3 miesiące grozi dopiero przy przekroczeniu o ponad 50 km/h (w obszarze zabudowanym lub na drodze jednojezdniowej poza nim). Pamiętaj jednak o limicie punktów karnych.' },
+    { q: `Ile punktów karnych za przekroczenie prędkości ${N}?`, a: `${p.punkty} pkt. Limit dla doświadczonego kierowcy to ${LIMIT_PUNKTOW.doswiadczony} pkt, a dla młodego kierowcy (pierwszy rok) ${LIMIT_PUNKTOW.mlody} pkt.` },
+    { q: `Czy za przekroczenie prędkości ${N} zabierają prawo jazdy?`, a: zatrzymanie ? 'Tak, jeśli zdarzy się to w obszarze zabudowanym albo na drodze jednojezdniowej dwukierunkowej poza nim. Policja zatrzymuje wtedy prawo jazdy na 3 miesiące.' : 'Nie. Zatrzymanie prawa jazdy na 3 miesiące grozi dopiero przy przekroczeniu o ponad 50 km/h (w obszarze zabudowanym albo na drodze jednojezdniowej poza nim). Pamiętaj jednak o limicie punktów karnych.' },
     { q: 'Kiedy kasują się punkty karne?', a: 'Po roku od dnia zapłacenia mandatu (albo uprawomocnienia się kary).' }
   ];
   return { sekcje, faq };

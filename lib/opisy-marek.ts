@@ -42,46 +42,46 @@ export interface OpisMarki {
 
 const OPISY: Record<string, OpisMarki> = {
   jac: {
-    seoTytul: 'JAC w Polsce – modele, ceny, gwarancja, dealerzy',
+    seoTytul: 'JAC w Polsce: modele, ceny, gwarancja, dealerzy',
     seoOpis:
       'JAC w Polsce: SUV-y JS6 i JS8, liftback J7 oraz pickupy T8 Pro i T9. Ceny od 89 900 zł, 5 lat gwarancji, dealerzy i liczba aut zarejestrowanych w CEPiK.',
-    h1: 'JAC w Polsce – modele, ceny, gwarancja i opinie',
+    h1: 'JAC w Polsce: modele, ceny, gwarancja i opinie',
     lead:
-      'JAC to jedna z najstarszych chińskich marek motoryzacyjnych, a w Polsce – jedna z najmłodszych. Auta osobowe JAC są oficjalnie sprzedawane u nas dopiero od 2025 roku, a w CEPiK jest ich już ponad tysiąc. Sprawdziliśmy, co jest w ofercie, ile kosztuje, jak wygląda gwarancja i na co uważać przed zakupem.',
+      'JAC to jedna z najstarszych chińskich marek motoryzacyjnych, a w Polsce jedna z najmłodszych. Osobowe JAC są u nas oficjalnie w sprzedaży dopiero od 2025 roku, a w CEPiK jest ich już ponad tysiąc. Sprawdziliśmy, co jest w ofercie, ile kosztuje, jaka jest gwarancja i na co uważać przed zakupem.',
     zdjecie: {
       src: '/marki-zdjecia/jac-hunter.webp',
       alt: 'Pickup JAC nowej generacji (Hunter) w kolorze srebrnym, widok z przodu',
-      podpis: 'Pickup JAC nowej generacji (Hunter) na targach w Chinach. W Polsce w ofercie jest pickup JAC T9 – wersje na rynek europejski mogą się różnić.',
+      podpis: 'Pickup JAC nowej generacji (Hunter) na targach w Chinach. W Polsce w ofercie jest pickup JAC T9, a wersje na rynek europejski mogą się różnić.',
       szer: 1056,
       wys: 662
     },
     sekcje: [
       {
-        h2: 'Skąd pochodzi JAC – historia marki',
+        h2: 'Skąd pochodzi JAC: historia marki',
         akapity: [
-          'JAC (Jianghuai Automobile) to chiński producent z miasta Hefei we wschodnich Chinach. Firma działa od 1964 roku, a pierwszą ciężarówkę zbudowała w 1968 roku. Przez dziesięciolecia kojarzono ją głównie z samochodami dostawczymi i ciężarowymi – osobówki doszły znacznie później.',
-          'Dziś JAC ma kilkanaście fabryk (ok. 19), własne centrum projektowe we Włoszech i sprzedaje auta na ponad 100 rynkach. W 2024 roku marka sprzedała ok. 400 tys. samochodów. To nie jest więc „nowa” firma – nowa jest tylko jej obecność w polskich salonach.'
+          'JAC (Jianghuai Automobile) to chiński producent z miasta Hefei we wschodnich Chinach. Firma działa od 1964 roku, a pierwszą ciężarówkę zbudowała w 1968 roku. Przez dziesięciolecia kojarzono ją głównie z autami dostawczymi i ciężarowymi. Osobówki doszły znacznie później.',
+          'Dziś JAC ma ok. 19 fabryk, własne centrum projektowe we Włoszech i sprzedaje auta na ponad 100 rynkach. W 2024 roku marka sprzedała ok. 400 tys. samochodów. To nie jest więc „nowa” firma. Nowa jest tylko jej obecność w polskich salonach.'
         ]
       },
       {
-        h2: 'JAC w Polsce – kto sprzedaje i od kiedy',
+        h2: 'JAC w Polsce: kto sprzedaje i od kiedy',
         akapity: [
           'Samochody osobowe JAC zadebiutowały w Polsce w kwietniu 2025 roku na Poznań Motor Show. Oficjalnym importerem jest firma GB Distribution z Poznania. Na stronie jacpolska.pl znajduje się lista ok. 25 punktów dealerskich w całym kraju.',
-          'Według danych CEPiK w atlasie MotoRaport najwięcej zarejestrowanych aut JAC to SUV JS8, następnie liftback J7 i mniejszy SUV JS6. Prawie wszystkie to auta nowe, z roczników 2025–2026 – rynek używanych JAC dopiero się tworzy.'
+          'Według danych CEPiK w atlasie MotoRaport najwięcej zarejestrowanych aut JAC to SUV JS8, następnie liftback J7 i mniejszy SUV JS6. Prawie wszystkie to auta nowe, z roczników 2025–2026. Rynek używanych JAC dopiero się tworzy.'
         ]
       },
       {
         h2: 'Gwarancja JAC',
         akapity: [
           'Na nowe osobowe JAC importer daje 5 lat gwarancji lub 150 000 km (co nastąpi pierwsze). Do tego dochodzi 3 lata gwarancji na lakier (100 tys. km), 10 lat na perforację nadwozia i 3 lata assistance.',
-          'To więcej niż standard wielu marek europejskich (zwykle 2 lata). Warunek jest typowy: przeglądy w autoryzowanym serwisie według planu producenta. Przy zakupie warto zapytać dealera o to, gdzie jest najbliższy serwis – sieć jest jeszcze mniejsza niż u marek obecnych w Polsce od lat.'
+          'To więcej niż standard wielu marek europejskich (zwykle 2 lata). Warunek jest typowy: przeglądy w autoryzowanym serwisie według planu producenta. Przy zakupie zapytaj dealera, gdzie jest najbliższy serwis, bo sieć jest jeszcze mniejsza niż u marek obecnych w Polsce od lat.'
         ]
       }
     ],
     oferta: {
       h2: 'Modele JAC w Polsce i ceny',
       wstep:
-        'Oferta JAC w Polsce to dwa SUV-y, rodzinny liftback i auta użytkowe. Poniżej ceny „od” z oficjalnego cennika importera – najczęściej promocyjne, niższe od katalogowych.',
+        'Oferta JAC w Polsce to dwa SUV-y, rodzinny liftback i auta użytkowe. Poniżej ceny „od” z oficjalnego cennika importera, najczęściej promocyjne, niższe od katalogowych.',
       modele: [
         { nazwa: 'JAC J7 Plus', adres: '/marki/jac/j7/', typ: 'Liftback (4,78 m, bagażnik 540 l)', naped: '1.5 turbo 150 KM, automat CVT', cena: 'od 89 900 zł brutto (katalog 94 900 zł)' },
         { nazwa: 'JAC JS6', adres: '/marki/jac/js6/', typ: 'SUV kompaktowy', naped: '1.5 turbo 174 KM, automat dwusprzęgłowy', cena: 'od 99 900 zł brutto (katalog 119 900 zł)' },
@@ -91,19 +91,19 @@ const OPISY: Record<string, OpisMarki> = {
         { nazwa: 'JAC X200', typ: 'Podwozie pod zabudowę (ładowność ok. 1,7 t)', naped: '2.0 diesel 129 KM, manual 6-biegowy', cena: 'od 79 900 zł netto' }
       ],
       uwaga:
-        'Ceny zmieniają się często (promocje, rocznik). Przed wizytą w salonie sprawdź aktualny cennik na jacpolska.pl. Auta użytkowe są podawane w cenach netto – do ceny dolicz 23% VAT, jeśli kupujesz prywatnie.'
+        'Ceny często się zmieniają (promocje, rocznik). Przed wizytą w salonie sprawdź aktualny cennik na jacpolska.pl. Auta użytkowe mają ceny netto, więc jeśli kupujesz prywatnie, dolicz 23% VAT.'
     },
     plusy: [
-      'Niska cena jak na wielkość auta – 7-osobowy SUV JS8 kosztuje tyle, co mniejsze kompakty innych marek.',
+      'Niska cena jak na wielkość auta. 7-osobowy SUV JS8 kosztuje tyle, co mniejsze kompakty innych marek.',
       '5 lat gwarancji (150 tys. km) w standardzie.',
       'Benzynowe silniki turbo z automatem już w podstawowych wersjach.',
       'Producent z ponad 60-letnim doświadczeniem, a nie start-up.'
     ],
     minusy: [
-      'Marka jest w Polsce od 2025 roku – nie ma jeszcze danych o trwałości po latach ani o awaryjności w naszych warunkach.',
+      'Marka jest w Polsce od 2025 roku, więc nie ma jeszcze danych o trwałości po latach ani o awaryjności w naszych warunkach.',
       'Trudno przewidzieć, ile auto straci na wartości przy odsprzedaży.',
       'Mniejsza sieć dealerów i serwisów (ok. 25 punktów) niż u marek obecnych od lat.',
-      'Dostępność części i czas naprawy po stłuczce – warto zapytać o to dealera przed zakupem.'
+      'Dostępność części i czas naprawy po stłuczce. Zapytaj o to dealera przed zakupem.'
     ],
     faq: [
       {
@@ -120,7 +120,7 @@ const OPISY: Record<string, OpisMarki> = {
       },
       {
         q: 'Kto jest importerem JAC w Polsce i gdzie kupić to auto?',
-        a: 'Importerem jest GB Distribution z Poznania. Auta sprzedaje ok. 25 dealerów w całej Polsce – aktualna lista jest na stronie jacpolska.pl.'
+        a: 'Importerem jest GB Distribution z Poznania. Auta sprzedaje ok. 25 dealerów w całej Polsce, aktualna lista jest na jacpolska.pl.'
       },
       {
         q: 'Ile aut JAC jeździ w Polsce?',
@@ -128,7 +128,7 @@ const OPISY: Record<string, OpisMarki> = {
       },
       {
         q: 'Czy warto kupić JAC?',
-        a: 'Jeśli liczysz na dużo auta za rozsądne pieniądze i długą gwarancję – JAC jest wart jazdy próbnej. Ryzyko to krótka historia marki w Polsce: nie wiadomo jeszcze, jak auta zniosą lata eksploatacji i ile stracą na wartości. Przed zakupem porównaj koszt OC i sprawdź, gdzie jest najbliższy serwis.'
+        a: 'Jeśli liczysz na dużo auta za rozsądne pieniądze i długą gwarancję, umów się na jazdę próbną JAC. Ryzykiem jest krótka historia marki w Polsce: nie wiadomo jeszcze, jak auta zniosą lata eksploatacji i ile stracą na wartości. Przed zakupem porównaj koszt OC i sprawdź, gdzie jest najbliższy serwis.'
       }
     ],
     zrodla: [

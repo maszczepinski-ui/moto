@@ -29,7 +29,7 @@ export const LPG: Record<OcenaLpg, { tekst: string; krotko: string; kolor: 'ziel
   dobrze: { tekst: 'Dobrze znosi LPG', krotko: 'Dobrze', kolor: 'zielony' },
   warunkowo: { tekst: 'LPG z zastrzeżeniami', krotko: 'Z zastrzeż.', kolor: 'zolty' },
   trudno: { tekst: 'LPG drogie i mało opłacalne', krotko: 'Drogo', kolor: 'pomaranczowy' },
-  'nie-dotyczy': { tekst: 'Diesel – LPG nie dotyczy', krotko: 'Diesel', kolor: 'szary' }
+  'nie-dotyczy': { tekst: 'Diesel: LPG nie dotyczy', krotko: 'Diesel', kolor: 'szary' }
 };
 
 export type WierszSilnika = Silnik & { tech?: SilnikTech & { id: string } };
@@ -63,7 +63,7 @@ export function faqLpg(w: WierszSilnika[], nazwa: string): { pytanie: string; od
   ].filter(Boolean);
   return {
     pytanie: `Który silnik w ${nazwa} nadaje się pod LPG?`,
-    odpowiedz: `Instalację gazową ${czesci.join('; ')}. Ocena wynika z typu wtrysku paliwa – przed montażem warto sprawdzić stan konkretnego silnika.`
+    odpowiedz: `Instalację gazową ${czesci.join('; ')}. Ocena wynika z typu wtrysku paliwa. Przed montażem sprawdź stan konkretnego silnika.`
   };
 }
 

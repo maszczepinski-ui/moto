@@ -31,7 +31,7 @@ export const KODY: KodBledu[] = [
     opis: 'Sterownik musi stale dodawać paliwa, bo do silnika trafia więcej powietrza niż wynika z pomiarów albo za mało paliwa.',
     objawy: ['Kontrolka silnika', 'Nierówna praca na wolnych obrotach', 'Szarpanie przy przyspieszaniu', 'Gaśnięcie silnika'],
     przyczyny: ['Nieszczelność układu dolotowego (pęknięte węże, uszczelki kolektora)', 'Uszkodzony przepływomierz', 'Niesprawny zawór odmy', 'Słaba pompa paliwa lub zapchany filtr', 'Źle wyregulowana instalacja LPG'],
-    coSprawdzic: ['Szukaj nieszczelności podciśnienia (test dymny)', 'Sprawdź odczyty przepływomierza', 'Zmierz ciśnienie paliwa', 'Przy LPG – sprawdź korekty na benzynie i gazie osobno'],
+    coSprawdzic: ['Szukaj nieszczelności podciśnienia (test dymny)', 'Sprawdź odczyty przepływomierza', 'Zmierz ciśnienie paliwa', 'Przy LPG sprawdź korekty na benzynie i na gazie osobno'],
     pilnosc: 'średnia',
     czesci: ['przepływomierz', 'zawór odmy', 'wąż podciśnienia'],
     powiazania: [
@@ -46,15 +46,15 @@ export const KODY: KodBledu[] = [
     opis: 'To samo co P0171, ale dla drugiego rzędu cylindrów w silnikach V6/V8.',
     objawy: ['Kontrolka silnika', 'Nierówna praca', 'Spadek mocy'],
     przyczyny: ['Nieszczelność dolotu', 'Przepływomierz', 'Ciśnienie paliwa', 'Instalacja LPG'],
-    coSprawdzic: ['Jeśli P0171 i P0174 występują razem – szukaj wspólnej przyczyny (przepływomierz, paliwo, duża nieszczelność)'],
+    coSprawdzic: ['Jeśli P0171 i P0174 występują razem, szukaj wspólnej przyczyny (przepływomierz, paliwo, duża nieszczelność)'],
     pilnosc: 'średnia',
     czesci: ['przepływomierz', 'uszczelka kolektora ssącego']
   },
   {
     kod: 'P0300',
     nazwa: 'Losowe / wielokrotne wypadanie zapłonów',
-    opis: 'Sterownik wykrył nierówną pracę – w różnych cylindrach mieszanka nie spala się prawidłowo.',
-    objawy: ['Szarpanie i drgania', 'Migająca kontrolka silnika (uwaga – grozi uszkodzeniem katalizatora)', 'Spadek mocy', 'Większe spalanie'],
+    opis: 'Sterownik wykrył nierówną pracę. W różnych cylindrach mieszanka nie spala się prawidłowo.',
+    objawy: ['Szarpanie i drgania', 'Migająca kontrolka silnika (uwaga, grozi uszkodzeniem katalizatora)', 'Spadek mocy', 'Większe spalanie'],
     przyczyny: ['Zużyte świece zapłonowe', 'Uszkodzone cewki lub przewody zapłonowe', 'Nieszczelności dolotu', 'Problemy z wtryskami', 'Źle działająca instalacja LPG', 'Niska kompresja'],
     coSprawdzic: ['Sprawdź świece i cewki', 'Zamień cewki miejscami i zobacz, czy błąd „wędruje”', 'Zmierz kompresję'],
     pilnosc: 'wysoka',
@@ -65,14 +65,14 @@ export const KODY: KodBledu[] = [
       { slug: 'opel-corsa-c', uwaga: 'moduł zapłonowy w silnikach 1.0/1.2' }
     ]
   },
-  { kod: 'P0301', nazwa: 'Wypadanie zapłonów – cylinder 1', opis: 'Sterownik wykrył brak prawidłowego spalania w cylindrze nr 1.', objawy: ['Szarpanie', 'Drgania na wolnych obrotach', 'Kontrolka silnika'], przyczyny: ['Świeca lub cewka cylindra 1', 'Wtryskiwacz cylindra 1', 'Nieszczelność przy tym cylindrze', 'Niska kompresja'], coSprawdzic: ['Zamień cewkę i świecę z innym cylindrem', 'Zmierz kompresję cylindra 1'], pilnosc: 'wysoka', czesci: ['cewka zapłonowa', 'świece zapłonowe'] },
-  { kod: 'P0302', nazwa: 'Wypadanie zapłonów – cylinder 2', opis: 'Sterownik wykrył brak prawidłowego spalania w cylindrze nr 2.', objawy: ['Szarpanie', 'Drgania', 'Kontrolka silnika'], przyczyny: ['Świeca lub cewka cylindra 2', 'Wtryskiwacz', 'Niska kompresja'], coSprawdzic: ['Zamień cewkę i świecę z innym cylindrem', 'Zmierz kompresję'], pilnosc: 'wysoka', czesci: ['cewka zapłonowa', 'świece zapłonowe'] },
-  { kod: 'P0303', nazwa: 'Wypadanie zapłonów – cylinder 3', opis: 'Sterownik wykrył brak prawidłowego spalania w cylindrze nr 3.', objawy: ['Szarpanie', 'Drgania', 'Kontrolka silnika'], przyczyny: ['Świeca lub cewka cylindra 3', 'Wtryskiwacz', 'Niska kompresja'], coSprawdzic: ['Zamień cewkę i świecę z innym cylindrem', 'Zmierz kompresję'], pilnosc: 'wysoka', czesci: ['cewka zapłonowa', 'świece zapłonowe'] },
-  { kod: 'P0304', nazwa: 'Wypadanie zapłonów – cylinder 4', opis: 'Sterownik wykrył brak prawidłowego spalania w cylindrze nr 4.', objawy: ['Szarpanie', 'Drgania', 'Kontrolka silnika'], przyczyny: ['Świeca lub cewka cylindra 4', 'Wtryskiwacz', 'Niska kompresja'], coSprawdzic: ['Zamień cewkę i świecę z innym cylindrem', 'Zmierz kompresję'], pilnosc: 'wysoka', czesci: ['cewka zapłonowa', 'świece zapłonowe'] },
+  { kod: 'P0301', nazwa: 'Wypadanie zapłonów: cylinder 1', opis: 'Sterownik wykrył brak prawidłowego spalania w cylindrze nr 1.', objawy: ['Szarpanie', 'Drgania na wolnych obrotach', 'Kontrolka silnika'], przyczyny: ['Świeca lub cewka cylindra 1', 'Wtryskiwacz cylindra 1', 'Nieszczelność przy tym cylindrze', 'Niska kompresja'], coSprawdzic: ['Zamień cewkę i świecę z innym cylindrem', 'Zmierz kompresję cylindra 1'], pilnosc: 'wysoka', czesci: ['cewka zapłonowa', 'świece zapłonowe'] },
+  { kod: 'P0302', nazwa: 'Wypadanie zapłonów: cylinder 2', opis: 'Sterownik wykrył brak prawidłowego spalania w cylindrze nr 2.', objawy: ['Szarpanie', 'Drgania', 'Kontrolka silnika'], przyczyny: ['Świeca lub cewka cylindra 2', 'Wtryskiwacz', 'Niska kompresja'], coSprawdzic: ['Zamień cewkę i świecę z innym cylindrem', 'Zmierz kompresję'], pilnosc: 'wysoka', czesci: ['cewka zapłonowa', 'świece zapłonowe'] },
+  { kod: 'P0303', nazwa: 'Wypadanie zapłonów: cylinder 3', opis: 'Sterownik wykrył brak prawidłowego spalania w cylindrze nr 3.', objawy: ['Szarpanie', 'Drgania', 'Kontrolka silnika'], przyczyny: ['Świeca lub cewka cylindra 3', 'Wtryskiwacz', 'Niska kompresja'], coSprawdzic: ['Zamień cewkę i świecę z innym cylindrem', 'Zmierz kompresję'], pilnosc: 'wysoka', czesci: ['cewka zapłonowa', 'świece zapłonowe'] },
+  { kod: 'P0304', nazwa: 'Wypadanie zapłonów: cylinder 4', opis: 'Sterownik wykrył brak prawidłowego spalania w cylindrze nr 4.', objawy: ['Szarpanie', 'Drgania', 'Kontrolka silnika'], przyczyny: ['Świeca lub cewka cylindra 4', 'Wtryskiwacz', 'Niska kompresja'], coSprawdzic: ['Zamień cewkę i świecę z innym cylindrem', 'Zmierz kompresję'], pilnosc: 'wysoka', czesci: ['cewka zapłonowa', 'świece zapłonowe'] },
   {
     kod: 'P0401',
     nazwa: 'Niewystarczający przepływ recyrkulacji spalin (EGR)',
-    opis: 'Sterownik nie widzi spodziewanego efektu otwarcia zaworu EGR – przez układ płynie za mało spalin.',
+    opis: 'Sterownik nie widzi spodziewanego efektu otwarcia zaworu EGR. Przez układ płynie za mało spalin.',
     objawy: ['Kontrolka silnika', 'Często brak objawów', 'Czasem tryb awaryjny w dieslach'],
     przyczyny: ['Zawór EGR zapchany nagarem', 'Zapchane kanały lub chłodnica EGR', 'Uszkodzony zawór sterujący podciśnieniem', 'Nieszczelny przewód podciśnienia'],
     coSprawdzic: ['Sprawdź działanie zaworu EGR (diagnostyka elementów wykonawczych)', 'Oczyść zawór i kolektor z nagaru', 'Sprawdź przewody podciśnienia'],
@@ -85,7 +85,7 @@ export const KODY: KodBledu[] = [
     ]
   },
   { kod: 'P0400', nazwa: 'Usterka układu recyrkulacji spalin (EGR)', opis: 'Ogólny błąd przepływu w układzie EGR.', objawy: ['Kontrolka silnika', 'Nierówna praca', 'Spadek mocy'], przyczyny: ['Zawór EGR', 'Czujnik położenia zaworu', 'Przewody i elektrozawory'], coSprawdzic: ['Diagnostyka zaworu EGR', 'Oględziny przewodów'], pilnosc: 'niska', czesci: ['zawór EGR'] },
-  { kod: 'P0402', nazwa: 'Zbyt duży przepływ recyrkulacji spalin (EGR)', opis: 'Zawór EGR jest otwarty, gdy nie powinien – do cylindrów trafia za dużo spalin.', objawy: ['Nierówna praca na wolnych obrotach', 'Gaśnięcie', 'Dym'], przyczyny: ['Zawór EGR zablokowany w pozycji otwartej', 'Uszkodzone sterowanie zaworem'], coSprawdzic: ['Sprawdź, czy zawór domyka się po zgaszeniu silnika'], pilnosc: 'średnia', czesci: ['zawór EGR'] },
+  { kod: 'P0402', nazwa: 'Zbyt duży przepływ recyrkulacji spalin (EGR)', opis: 'Zawór EGR jest otwarty, gdy nie powinien, więc do cylindrów trafia za dużo spalin.', objawy: ['Nierówna praca na wolnych obrotach', 'Gaśnięcie', 'Dym'], przyczyny: ['Zawór EGR zablokowany w pozycji otwartej', 'Uszkodzone sterowanie zaworem'], coSprawdzic: ['Sprawdź, czy zawór domyka się po zgaszeniu silnika'], pilnosc: 'średnia', czesci: ['zawór EGR'] },
   {
     kod: 'P0101',
     nazwa: 'Nieprawidłowy sygnał przepływomierza powietrza',
@@ -117,7 +117,7 @@ export const KODY: KodBledu[] = [
       { slug: 'ford-focus-ii', uwaga: 'turbosprężarka w 1.6 TDCi' }
     ]
   },
-  { kod: 'P0234', nazwa: 'Zbyt wysokie ciśnienie doładowania', opis: 'Ciśnienie doładowania przekroczyło dopuszczalny poziom – sterownik ogranicza moc, żeby chronić silnik.', objawy: ['Szarpnięcie i nagły spadek mocy', 'Tryb awaryjny'], przyczyny: ['Zacięta zmienna geometria turbiny', 'Uszkodzony zawór sterujący', 'Uszkodzony czujnik ciśnienia doładowania'], coSprawdzic: ['Sprawdź czujnik MAP', 'Sprawdź ruch kierownicy łopatek'], pilnosc: 'średnia', czesci: ['czujnik ciśnienia doładowania', 'zawór N75'] },
+  { kod: 'P0234', nazwa: 'Zbyt wysokie ciśnienie doładowania', opis: 'Ciśnienie doładowania przekroczyło dopuszczalny poziom. Sterownik ogranicza moc, żeby chronić silnik.', objawy: ['Szarpnięcie i nagły spadek mocy', 'Tryb awaryjny'], przyczyny: ['Zacięta zmienna geometria turbiny', 'Uszkodzony zawór sterujący', 'Uszkodzony czujnik ciśnienia doładowania'], coSprawdzic: ['Sprawdź czujnik MAP', 'Sprawdź ruch kierownicy łopatek'], pilnosc: 'średnia', czesci: ['czujnik ciśnienia doładowania', 'zawór N75'] },
   {
     kod: 'P2015',
     nazwa: 'Czujnik położenia klapek kolektora ssącego',
@@ -164,10 +164,10 @@ export const KODY: KodBledu[] = [
   {
     kod: 'P0016',
     nazwa: 'Korelacja położenia wału korbowego i wałka rozrządu',
-    opis: 'Położenie wałka rozrządu nie zgadza się z położeniem wału korbowego – rozrząd jest „przesunięty”.',
+    opis: 'Położenie wałka rozrządu nie zgadza się z położeniem wału korbowego. Rozrząd jest „przesunięty”.',
     objawy: ['Kontrolka silnika', 'Grzechotanie po zimnym starcie', 'Nierówna praca', 'Trudny rozruch'],
     przyczyny: ['Rozciągnięty łańcuch rozrządu', 'Przeskoczony pasek', 'Uszkodzony napinacz', 'Usterka koła zmiennych faz rozrządu', 'Uszkodzony czujnik wałka'],
-    coSprawdzic: ['Odczytaj odchyłkę faz rozrządu', 'Sprawdź stan łańcucha i napinacza', 'Nie jeździj długo – grozi uszkodzeniem silnika'],
+    coSprawdzic: ['Odczytaj odchyłkę faz rozrządu', 'Sprawdź stan łańcucha i napinacza', 'Nie jeźdź długo, grozi uszkodzeniem silnika'],
     pilnosc: 'wysoka',
     czesci: ['zestaw łańcucha rozrządu', 'napinacz łańcucha'],
     powiazania: [
@@ -178,7 +178,7 @@ export const KODY: KodBledu[] = [
   },
   {
     kod: 'P0011',
-    nazwa: 'Wałek rozrządu (dolot) – położenie wyprzedzone za bardzo',
+    nazwa: 'Wałek rozrządu (dolot): położenie wyprzedzone za bardzo',
     opis: 'Układ zmiennych faz rozrządu nie ustawia wałka dolotowego tak, jak żąda sterownik.',
     objawy: ['Kontrolka silnika', 'Nierówna praca', 'Spadek mocy'],
     przyczyny: ['Za niski poziom lub zły olej', 'Uszkodzony elektrozawór zmiennych faz', 'Zużyte koło faz', 'Rozciągnięty łańcuch'],
@@ -202,7 +202,7 @@ export const KODY: KodBledu[] = [
   {
     kod: 'P0128',
     nazwa: 'Silnik nie osiąga temperatury roboczej',
-    opis: 'Płyn chłodzący nagrzewa się za wolno – zwykle termostat jest stale otwarty.',
+    opis: 'Płyn chłodzący nagrzewa się za wolno. Zwykle termostat jest stale otwarty.',
     objawy: ['Wskaźnik temperatury nisko', 'Słabe ogrzewanie zimą', 'Większe spalanie'],
     przyczyny: ['Uszkodzony termostat', 'Uszkodzony czujnik temperatury płynu'],
     coSprawdzic: ['Sprawdź temperaturę płynu w trakcie jazdy', 'Wymień termostat'],
@@ -216,15 +216,15 @@ export const KODY: KodBledu[] = [
   { kod: 'P0117', nazwa: 'Niski sygnał czujnika temperatury płynu chłodzącego', opis: 'Czujnik pokazuje nierealnie wysoką temperaturę (zwarcie w obwodzie).', objawy: ['Wentylator pracuje stale', 'Trudny rozruch'], przyczyny: ['Uszkodzony czujnik', 'Zwarcie w przewodach'], coSprawdzic: ['Zmierz rezystancję czujnika'], pilnosc: 'średnia', czesci: ['czujnik temperatury płynu chłodniczego'] },
   { kod: 'P0118', nazwa: 'Wysoki sygnał czujnika temperatury płynu chłodzącego', opis: 'Czujnik pokazuje nierealnie niską temperaturę (przerwa w obwodzie).', objawy: ['Wentylator pracuje stale', 'Większe spalanie', 'Trudny rozruch na ciepłym'], przyczyny: ['Uszkodzony czujnik', 'Przerwany przewód lub złącze'], coSprawdzic: ['Sprawdź złącze czujnika'], pilnosc: 'średnia', czesci: ['czujnik temperatury płynu chłodniczego'] },
   { kod: 'P0130', nazwa: 'Usterka obwodu sondy lambda (rząd 1, czujnik 1)', opis: 'Sonda lambda przed katalizatorem daje niewłaściwy sygnał.', objawy: ['Kontrolka silnika', 'Większe spalanie', 'Nierówna praca'], przyczyny: ['Zużyta sonda', 'Przewody', 'Nieszczelny wydech'], coSprawdzic: ['Sprawdź wykres sondy', 'Sprawdź przewody'], pilnosc: 'średnia', czesci: ['sonda lambda'] },
-  { kod: 'P0135', nazwa: 'Usterka podgrzewania sondy lambda (rząd 1, czujnik 1)', opis: 'Grzałka sondy lambda nie działa – sonda za długo się nagrzewa.', objawy: ['Kontrolka silnika', 'Większe spalanie po rozruchu'], przyczyny: ['Spalona grzałka sondy', 'Bezpiecznik lub przekaźnik', 'Przewody'], coSprawdzic: ['Zmierz rezystancję grzałki', 'Sprawdź bezpiecznik'], pilnosc: 'niska', czesci: ['sonda lambda'] },
+  { kod: 'P0135', nazwa: 'Usterka podgrzewania sondy lambda (rząd 1, czujnik 1)', opis: 'Grzałka sondy lambda nie działa, więc sonda za długo się nagrzewa.', objawy: ['Kontrolka silnika', 'Większe spalanie po rozruchu'], przyczyny: ['Spalona grzałka sondy', 'Bezpiecznik lub przekaźnik', 'Przewody'], coSprawdzic: ['Zmierz rezystancję grzałki', 'Sprawdź bezpiecznik'], pilnosc: 'niska', czesci: ['sonda lambda'] },
   { kod: 'P0141', nazwa: 'Usterka podgrzewania sondy lambda (rząd 1, czujnik 2)', opis: 'Grzałka sondy lambda za katalizatorem nie działa.', objawy: ['Kontrolka silnika'], przyczyny: ['Spalona grzałka sondy', 'Przewody'], coSprawdzic: ['Zmierz rezystancję grzałki'], pilnosc: 'niska', czesci: ['sonda lambda'] },
   { kod: 'P0442', nazwa: 'Mała nieszczelność układu odparowania paliwa (EVAP)', opis: 'Wykryto niewielki wyciek oparów paliwa z układu zbiornika i pochłaniacza.', objawy: ['Kontrolka silnika', 'Czasem zapach benzyny'], przyczyny: ['Nieszczelny korek wlewu', 'Pęknięty wąż oparów', 'Uszkodzony zawór pochłaniacza'], coSprawdzic: ['Sprawdź uszczelkę korka wlewu', 'Test dymny układu EVAP'], pilnosc: 'niska', czesci: ['korek wlewu paliwa', 'zawór pochłaniacza par paliwa'] },
-  { kod: 'P0455', nazwa: 'Duża nieszczelność układu odparowania paliwa (EVAP)', opis: 'Wykryto duży wyciek oparów paliwa – najczęściej brak lub luźny korek wlewu.', objawy: ['Kontrolka silnika', 'Zapach benzyny'], przyczyny: ['Niedokręcony lub brak korka wlewu', 'Odłączony wąż', 'Zawór pochłaniacza'], coSprawdzic: ['Dokręć korek i skasuj błąd', 'Sprawdź węże'], pilnosc: 'niska', czesci: ['korek wlewu paliwa'] },
+  { kod: 'P0455', nazwa: 'Duża nieszczelność układu odparowania paliwa (EVAP)', opis: 'Wykryto duży wyciek oparów paliwa. Najczęściej brak korka wlewu albo jest luźny.', objawy: ['Kontrolka silnika', 'Zapach benzyny'], przyczyny: ['Niedokręcony lub brak korka wlewu', 'Odłączony wąż', 'Zawór pochłaniacza'], coSprawdzic: ['Dokręć korek i skasuj błąd', 'Sprawdź węże'], pilnosc: 'niska', czesci: ['korek wlewu paliwa'] },
   { kod: 'P0480', nazwa: 'Usterka obwodu wentylatora chłodnicy', opis: 'Sterownik wykrył usterkę w sterowaniu wentylatorem chłodnicy.', objawy: ['Przegrzewanie w korku', 'Wentylator nie działa lub działa stale'], przyczyny: ['Uszkodzony wentylator', 'Rezystor lub moduł wentylatora', 'Przekaźnik, bezpiecznik'], coSprawdzic: ['Sprawdź zasilanie wentylatora', 'Sprawdź przekaźnik i rezystor'], pilnosc: 'wysoka', czesci: ['wentylator chłodnicy', 'rezystor wentylatora'] },
   { kod: 'P0500', nazwa: 'Usterka czujnika prędkości pojazdu', opis: 'Brak sygnału prędkości pojazdu.', objawy: ['Nie działa prędkościomierz', 'Problemy ze zmianą biegów w automacie', 'Kontrolka ABS'], przyczyny: ['Uszkodzony czujnik prędkości lub ABS', 'Przewody'], coSprawdzic: ['Sprawdź czujnik i przewody'], pilnosc: 'średnia', czesci: ['czujnik prędkości'] },
   { kod: 'P0560', nazwa: 'Usterka napięcia instalacji', opis: 'Napięcie w instalacji elektrycznej jest poza normą.', objawy: ['Problemy z rozruchem', 'Migające kontrolki', 'Losowe błędy innych systemów'], przyczyny: ['Słaby akumulator', 'Uszkodzony alternator lub regulator', 'Złe połączenia masy'], coSprawdzic: ['Zmierz napięcie ładowania (ok. 13,8–14,5 V)', 'Sprawdź akumulator i klemy'], pilnosc: 'średnia', czesci: ['akumulator', 'alternator'] },
-  { kod: 'P0606', nazwa: 'Usterka procesora sterownika silnika', opis: 'Sterownik silnika wykrył błąd wewnętrzny.', objawy: ['Różne – od braku objawów po gaśnięcie silnika'], przyczyny: ['Uszkodzony sterownik', 'Problemy z zasilaniem lub masą', 'Nieudana modyfikacja oprogramowania'], coSprawdzic: ['Najpierw sprawdź zasilanie i masy', 'Aktualizacja / naprawa sterownika w specjalistycznym serwisie'], pilnosc: 'wysoka', czesci: ['sterownik silnika'] },
-  { kod: 'P0700', nazwa: 'Usterka układu sterowania skrzynią biegów', opis: 'Sterownik automatycznej skrzyni zgłosił błąd – szczegółowy kod jest zapisany w sterowniku skrzyni.', objawy: ['Kontrolka silnika', 'Tryb awaryjny skrzyni (jeden bieg)', 'Szarpanie przy zmianie biegów'], przyczyny: ['Zależą od kodu w sterowniku skrzyni', 'Niski poziom lub zużyty olej', 'Mechatronika, czujniki'], coSprawdzic: ['Odczytaj błędy ze sterownika skrzyni', 'Sprawdź poziom i stan oleju'], pilnosc: 'wysoka', czesci: ['olej do skrzyni automatycznej'] }
+  { kod: 'P0606', nazwa: 'Usterka procesora sterownika silnika', opis: 'Sterownik silnika wykrył błąd wewnętrzny.', objawy: ['Różne, od braku objawów po gaśnięcie silnika'], przyczyny: ['Uszkodzony sterownik', 'Problemy z zasilaniem lub masą', 'Nieudana modyfikacja oprogramowania'], coSprawdzic: ['Najpierw sprawdź zasilanie i masy', 'Aktualizacja / naprawa sterownika w specjalistycznym serwisie'], pilnosc: 'wysoka', czesci: ['sterownik silnika'] },
+  { kod: 'P0700', nazwa: 'Usterka układu sterowania skrzynią biegów', opis: 'Sterownik automatycznej skrzyni zgłosił błąd. Szczegółowy kod jest zapisany w sterowniku skrzyni.', objawy: ['Kontrolka silnika', 'Tryb awaryjny skrzyni (jeden bieg)', 'Szarpanie przy zmianie biegów'], przyczyny: ['Zależą od kodu w sterowniku skrzyni', 'Niski poziom lub zużyty olej', 'Mechatronika, czujniki'], coSprawdzic: ['Odczytaj błędy ze sterownika skrzyni', 'Sprawdź poziom i stan oleju'], pilnosc: 'wysoka', czesci: ['olej do skrzyni automatycznej'] }
 ];
 
 export const kodPoSlugu = (s: string) => KODY.find((k) => k.kod.toLowerCase() === s.toLowerCase());

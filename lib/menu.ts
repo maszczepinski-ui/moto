@@ -75,7 +75,7 @@ export function menuGlowne(): GrupaMenu[] {
         { nazwa: 'Marki i modele', opis: 'Ile jeździ w Polsce, roczniki, silniki', adres: '/marki/', ikona: 'car' },
         { nazwa: 'Rankingi', opis: 'Najpopularniejsze auta w Polsce', adres: '/rankingi/', ikona: 'trophy' },
         { nazwa: 'Województwa', opis: 'Co jeździ w Twojej okolicy', adres: '/wojewodztwa/', ikona: 'map' },
-        { nazwa: 'Chińskie auta – ranking', opis: 'MG, BYD, Omoda, Chery: co jeździ najczęściej', adres: '/chinskie-samochody/', ikona: 'trophy', nowe: true },
+        { nazwa: 'Chińskie auta: ranking', opis: 'MG, BYD, Omoda, Chery: co jeździ najczęściej', adres: '/chinskie-samochody/', ikona: 'trophy', nowe: true },
         { nazwa: 'Rynek nowych aut', opis: 'Co Polacy kupują w salonach', adres: '/rynek/', ikona: 'trending' },
         { nazwa: 'Porównaj modele', opis: 'Dwa auta obok siebie', adres: '/porownaj/', ikona: 'swords' },
         { nazwa: 'Kody błędów OBD', opis: 'Co znaczy kontrolka i kod P0…', adres: '/kody-bledow/', ikona: 'alert' }
@@ -91,7 +91,7 @@ export function menuGlowne(): GrupaMenu[] {
         { nazwa: 'Kalkulator akcyzy', opis: 'Auto z zagranicy: akcyza, cło, opłaty', adres: '/kalkulator-akcyzy/', ikona: 'kalkulator', nowe: true },
         { nazwa: 'Porównaj OC i AC', opis: 'Kalkulator cen ubezpieczenia auta', adres: '/ubezpieczenie-oc/', ikona: 'ubezpieczenie', nowe: true },
         { nazwa: 'Opony', opis: 'Kiedy wymienić, bieżnik, wiek opony', adres: '/opony/', ikona: 'opony', nowe: true },
-        { nazwa: 'Dobór opon i ceny', opis: 'Opony w Twoim rozmiarze – porównaj ceny', adres: '/dobor-opon/', ikona: 'opony', nowe: true },
+        { nazwa: 'Dobór opon i ceny', opis: 'Opony w Twoim rozmiarze: porównaj ceny', adres: '/dobor-opon/', ikona: 'opony', nowe: true },
         { nazwa: 'Akcesoria zimowe', opis: 'Co wozić zimą w aucie i ile to kosztuje', adres: '/akcesoria/zimowe/', ikona: 'opony', nowe: true },
         { nazwa: 'Kalkulator felg i ET', opis: 'Czy nowe koła zmieszczą się w nadkolu', adres: '/kalkulator-felg/', ikona: 'opony', nowe: true },
         { nazwa: 'Sklep – Niezbędniki', opis: 'Płatne pakiety plików: oferta i cennik', adres: '/sklep/', ikona: 'shopping', nowe: true },

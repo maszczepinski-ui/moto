@@ -49,7 +49,7 @@ export function tekstMarki(m: Marka): TekstMarki | null {
     mod.push(
       `Najczęściej spotykanym modelem marki ${N} w Polsce jest ${N} ${top[0].nazwa} (${fmt(top[0].liczba)} zarejestrowanych aut, ${proc(u0)} wszystkich aut tej marki)${
         top.length > 1 ? `. Kolejne miejsca zajmują ${top.slice(1).map((x) => `${x.nazwa} (${fmt(x.liczba)})`).join(' i ')}` : ''
-      }.${u0 >= 0.5 ? ` Marka jest więc w Polsce kojarzona przede wszystkim z jednym modelem.` : top.length > 2 && top.slice(0, 3).reduce((a, x) => a + x.liczba, 0) / m.auta < 0.5 ? ' Popularność rozkłada się na wiele modeli – żaden nie dominuje.' : ''}`
+      }.${u0 >= 0.5 ? ` Marka jest więc w Polsce kojarzona przede wszystkim z jednym modelem.` : top.length > 2 && top.slice(0, 3).reduce((a, x) => a + x.liczba, 0) / m.auta < 0.5 ? ' Popularność rozkłada się na wiele modeli i żaden nie dominuje.' : ''}`
     );
     const najnowsze = [...m.modele].filter((x) => x.nowe > 0).sort((a, b) => b.nowe - a.nowe).slice(0, 3);
     if (m.nowe >= 500 && najnowsze.length)
@@ -66,9 +66,9 @@ export function tekstMarki(m: Marka): TekstMarki | null {
     const zm = wcz ? ost / wcz - 1 : 0;
     const akap: string[] = [];
     if (mlode < 0.01 && ost >= 30)
-      akap.push(`Nowych aut ${N} już się nie produkuje, a mimo to w ostatnich 12 miesiącach w Polsce zarejestrowano po raz pierwszy ${fmt(ost)} takich aut. To egzemplarze sprowadzone z zagranicy albo wracające na drogi po latach – często jako auta kolekcjonerskie.`);
+      akap.push(`Nowych aut ${N} już się nie produkuje, a mimo to w ostatnich 12 miesiącach w Polsce zarejestrowano po raz pierwszy ${fmt(ost)} takich aut. To egzemplarze sprowadzone z zagranicy albo wracające na drogi po latach, często jako auta kolekcjonerskie.`);
     else if (ost < 30)
-      akap.push(`W ostatnich 12 miesiącach w Polsce zarejestrowano po raz pierwszy zaledwie ${fmt(ost)} aut ${N}. Nowych aut tej marki praktycznie już się u nas nie kupuje – na drogach zostały egzemplarze sprzed lat, a ich liczba z roku na rok maleje.`);
+      akap.push(`W ostatnich 12 miesiącach w Polsce zarejestrowano po raz pierwszy zaledwie ${fmt(ost)} aut ${N}. Nowych aut tej marki praktycznie już się u nas nie kupuje. Na drogach zostały egzemplarze sprzed lat, a z roku na rok jest ich mniej.`);
     else
       akap.push(
         `W ostatnich 12 miesiącach w Polsce zarejestrowano po raz pierwszy ${fmt(ost)} aut ${N} – ${Math.abs(zm) < 0.1 ? 'mniej więcej tyle samo co' : zm > 0 ? `o ${proc(zm)} więcej niż` : `o ${proc(-zm)} mniej niż`} rok wcześniej. Liczą się tu zarówno auta nowe z salonów, jak i używane sprowadzone z zagranicy.`
@@ -80,10 +80,10 @@ export function tekstMarki(m: Marka): TekstMarki | null {
   // 3. Wiek i pochodzenie
   const wiek = [
     `Średni rocznik aut ${N} jeżdżących w Polsce to ${Math.round(sredni)}. Auta nie starsze niż 5 lat stanowią ${proc(mlode)} wszystkich egzemplarzy, a takie, które mają 15 lat i więcej – ${proc(stare)}. ${
-      mlode >= 0.4 ? 'To marka z młodą flotą – na rynku wtórnym łatwo o niedawne roczniki.' : stare >= 0.95 ? 'To niemal wyłącznie auta starsze niż 15 lat – dziś w dużej części youngtimery i auta kolekcjonerskie, w których liczy się stan blacharki i oryginalność.' : stare >= 0.6 ? 'Większość aut tej marki to już samochody kilkunastoletnie – przy zakupie liczy się przede wszystkim stan konkretnego egzemplarza.' : ''
+      mlode >= 0.4 ? 'To marka z młodą flotą, więc na rynku wtórnym łatwo o niedawne roczniki.' : stare >= 0.95 ? 'To niemal wyłącznie auta starsze niż 15 lat. Dziś w dużej części youngtimery i auta kolekcjonerskie, w których liczy się stan blacharki i oryginalność.' : stare >= 0.6 ? 'Większość aut tej marki to już samochody kilkunastoletnie, więc przy zakupie liczy się przede wszystkim stan konkretnego egzemplarza.' : ''
     }`.trim(),
     `${proc(salon)} aut ${N} kupiono jako nowe w polskim salonie, ${proc(import_)} to auta używane sprowadzone z zagranicy, a ${proc(uzywPL)} zmieniło właściciela w Polsce jako używane. ${
-      import_ >= 0.4 ? `Duży udział aut sprowadzonych oznacza, że przed zakupem warto szczególnie dokładnie sprawdzić historię i przebieg po numerze VIN.` : salon >= 0.5 ? 'Przewaga aut z polskich salonów ułatwia znalezienie egzemplarza z udokumentowaną historią serwisową.' : ''
+      import_ >= 0.4 ? `Duży udział aut sprowadzonych oznacza, że przed zakupem szczególnie dokładnie sprawdź historię i przebieg po numerze VIN.` : salon >= 0.5 ? 'Przewaga aut z polskich salonów ułatwia znalezienie egzemplarza z udokumentowaną historią serwisową.' : ''
     }`.trim()
   ];
   sekcje.push({ h2: `Ile lat mają auta ${N} i skąd pochodzą`, akapity: wiek });
@@ -103,15 +103,15 @@ export function tekstMarki(m: Marka): TekstMarki | null {
     .sort((a, b) => b[0] - a[0])
     .map(([v, t]) => `${t} ${proc(v)}`);
   const pal = [`Rodzaje paliwa wśród zarejestrowanych aut ${N}: ${czesci.join(', ')}.`];
-  if (lpg >= 0.1) pal.push(`Co ${Math.max(2, Math.round(1 / lpg))}. auto ${N} jeździ na gazie – silniki tej marki są w Polsce chętnie przerabiane na LPG.`);
+  if (lpg >= 0.1) pal.push(`Co ${Math.max(2, Math.round(1 / lpg))}. auto ${N} jeździ na gazie. Silniki tej marki są w Polsce chętnie przerabiane na LPG.`);
   if (hyb + ev >= 0.1) pal.push(`Hybrydy i elektryki to już ${proc(hyb + ev)} aut ${N}.`);
-  if (diesel >= 0.45) pal.push(`Prawie połowa lub więcej aut ${N} to diesle. Przy zakupie używanego diesla warto zwrócić uwagę na stan wtryskiwaczy, turbosprężarki i filtra cząstek stałych (DPF).`);
+  if (diesel >= 0.45) pal.push(`Prawie połowa lub więcej aut ${N} to diesle. Kupując używanego diesla, zwróć uwagę na stan wtryskiwaczy, turbosprężarki i filtra cząstek stałych (DPF).`);
   sekcje.push({ h2: `Silniki i paliwa w autach ${N}`, akapity: pal });
   faq.push({ q: `Jakie paliwo mają najczęściej auta ${N}?`, a: pal[0] });
 
   return {
     sekcje,
-    faq: [...faq, { q: `Ile aut ${N} jest w Polsce?`, a: `Według CEPiK w Polsce zarejestrowanych jest ${fmt(m.auta)} aut marki ${N}${pokrycie < 0.9 ? `. Szczegółowe statystyki (paliwa, wiek, pochodzenie) liczymy z ${m.modele.length} modeli, które mają w atlasie własną kartę – to ${proc(pokrycie)} aut marki` : ''}.` }],
+    faq: [...faq, { q: `Ile aut ${N} jest w Polsce?`, a: `Według CEPiK w Polsce zarejestrowanych jest ${fmt(m.auta)} aut marki ${N}${pokrycie < 0.9 ? `. Szczegółowe statystyki (paliwa, wiek, pochodzenie) liczymy z ${m.modele.length} modeli, które mają w atlasie własną kartę. To ${proc(pokrycie)} aut marki` : ''}.` }],
   };
 }
 

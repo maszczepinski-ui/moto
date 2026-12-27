@@ -45,7 +45,7 @@ export function tekstTrasy(t: Trasa, oplaty: Odcinek[], przyklady: PrzykladAuta[
   sekcje.push({
     h2: `${A} – ${B}: ile kilometrów?`,
     akapity: [
-      `Odległość drogowa na trasie ${A} – ${B} to ok. ${t.km} km, a w linii prostej – ok. ${prosta} km. Tam i z powrotem przejedziesz więc ok. ${t.km * 2} km. Dokładny dystans zależy od tego, skąd dokładnie wyjeżdżasz i którą drogę wybierzesz – nawigacja może pokazać wynik różniący się o kilka procent.`
+      `Odległość drogowa na trasie ${A} – ${B} to ok. ${t.km} km, a w linii prostej ok. ${prosta} km. Tam i z powrotem przejedziesz więc ok. ${t.km * 2} km. Dokładny dystans zależy od tego, skąd wyjeżdżasz i którą drogę wybierzesz. Nawigacja może pokazać wynik różny o kilka procent.`
     ]
   });
 
@@ -55,19 +55,19 @@ export function tekstTrasy(t: Trasa, oplaty: Odcinek[], przyklady: PrzykladAuta[
       `Przy średniej prędkości ok. ${v} km/h ${oplaty.length ? '(trasa w dużej części autostradą)' : ''} przejazd zajmie ok. ${czas(minuty)} bez postojów. W praktyce doliczaj czas na korki przy wyjeździe z miast i na postoje.`.replace('  ', ' '),
       przerwy > 0
         ? `Na tak długiej trasie zaplanuj ${przerwy === 1 ? 'co najmniej jedną przerwę' : `ok. ${przerwy} przerwy`}. Zmęczenie za kierownicą narasta już po ok. 2 godzinach jazdy – krótki postój co 2 godziny wyraźnie poprawia koncentrację.`
-        : 'To krótka trasa, którą większość kierowców pokonuje bez postoju. Jeśli jednak czujesz senność, zatrzymaj się – krótka przerwa jest bezpieczniejsza niż walka ze zmęczeniem.'
+        : 'To krótka trasa, którą większość kierowców pokonuje bez postoju. Jeśli jednak czujesz senność, zatrzymaj się. Krótka przerwa jest bezpieczniejsza niż walka ze zmęczeniem.'
     ]
   });
 
   const koszt: string[] = [
     `Paliwo na trasie ${A} – ${B} w jedną stronę kosztuje od ok. ${zl(najtanszy.k)} (${najtanszy.n.toLowerCase()}) do ok. ${zl(najdrozszy.k)} (${najdrozszy.n.toLowerCase()}). Typowy kompakt z benzynowym silnikiem 1.4 wyda ok. ${zl(benz.k)}, czyli ok. ${zl(benz.k * 2)} tam i z powrotem.`,
-    `Jadąc we dwie osoby, każda zapłaci za paliwo ok. ${zl(benz.k / 2)}, we trzy – ok. ${zl(benz.k / 3)}, a w cztery osoby – ok. ${zl(benz.k / 4)} w jedną stronę (dla tego samego kompaktu). To dobry sposób, żeby sprawdzić, czy wspólny przejazd autem wychodzi taniej niż bilety.`
+    `Jadąc we dwie osoby, każda zapłaci za paliwo ok. ${zl(benz.k / 2)}, we trzy ok. ${zl(benz.k / 3)}, a w cztery ok. ${zl(benz.k / 4)} w jedną stronę (dla tego samego kompaktu). Tak sprawdzisz, czy wspólny przejazd autem wychodzi taniej niż bilety.`
   ];
   if (oplaty.length)
     koszt.push(
       `Do paliwa doliczysz opłaty za płatne odcinki autostrad: ${oplaty.map((o) => `${o.nazwa} – ${o.cena.toLocaleString('pl-PL')} zł`).join(', ')}. Razem to ok. ${zl(sumaOplat)} w jedną stronę. Całkowity koszt przejazdu benzynowym kompaktem wyniesie więc ok. ${zl(benz.k + sumaOplat)} w jedną stronę i ok. ${zl((benz.k + sumaOplat) * 2)} tam i z powrotem.`
     );
-  else koszt.push(`Na tej trasie zwykle nie trzeba płacić za autostradę osobówką – płatne odcinki A1, A2 i A4 leżą poza najkrótszą drogą albo są bezpłatne (odcinki państwowe). Jeśli nawigacja poprowadzi Cię płatną autostradą, kalkulator powyżej pozwala doliczyć opłaty.`);
+  else koszt.push(`Na tej trasie osobówką zwykle nie płacisz za autostradę. Płatne odcinki A1, A2 i A4 leżą poza najkrótszą drogą albo są bezpłatne (odcinki państwowe). Jeśli nawigacja poprowadzi Cię płatną autostradą, kalkulator powyżej pozwala doliczyć opłaty.`);
   sekcje.push({ h2: `Ile kosztuje przejazd ${A} – ${B}?`, akapity: koszt });
 
   if (ev)
@@ -85,7 +85,7 @@ export function tekstTrasy(t: Trasa, oplaty: Odcinek[], przyklady: PrzykladAuta[
 
   if (sct.length)
     sekcje.push({
-      h2: 'Strefa czystego transportu – czy wjedziesz do centrum?',
+      h2: 'Strefa czystego transportu: czy wjedziesz do centrum?',
       akapity: [
         `${sct.map((m) => `${m.wMiescie.charAt(0).toUpperCase() + m.wMiescie.slice(1)} działa strefa czystego transportu (od ${m.start.split('-').reverse().join('.')})`).join('. ')}. Do centrum mogą tam wjechać tylko auta spełniające określone normy spalin – starsze diesle i benzyniaki nie mają tam wstępu, a za wjazd bez uprawnień grozi kara. Przed wyjazdem sprawdź, czy Twoje auto spełnia wymagania.`
       ],
@@ -93,9 +93,9 @@ export function tekstTrasy(t: Trasa, oplaty: Odcinek[], przyklady: PrzykladAuta[
     });
 
   sekcje.push({
-    h2: 'Przed wyjazdem warto sprawdzić',
+    h2: 'Przed wyjazdem sprawdź',
     akapity: [
-      'Na trasach między dużymi miastami działa wiele fotoradarów i odcinkowych pomiarów prędkości. Warto też pamiętać o aktualnych stawkach mandatów i punktów karnych oraz o ważnym ubezpieczeniu OC.'
+      'Na trasach między dużymi miastami działa wiele fotoradarów i odcinkowych pomiarów prędkości. Sprawdź aktualne stawki mandatów i punktów karnych oraz ważność OC.'
     ],
     linki: [
       { tekst: 'Mapa fotoradarów i odcinkowych pomiarów prędkości', adres: '/fotoradary/' },

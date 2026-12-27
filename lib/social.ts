@@ -88,7 +88,7 @@ export const UKLADY_TYPU: Record<TypPostu, Uklad[]> = {
 };
 export const ROZMIAR: Record<Format, { w: number; h: number; nazwa: string }> = {
   post: { w: 1080, h: 1350, nazwa: 'Post 4:5 (1080×1350)' },
-  pion: { w: 1080, h: 1920, nazwa: 'Pion 9:16 – rolka, stories, TikTok (1080×1920)' }
+  pion: { w: 1080, h: 1920, nazwa: 'Pion 9:16: rolka, stories, TikTok (1080×1920)' }
 };
 
 /** Pierwszy rok albo liczba z tekstu – podpowiedź do układu „Wielka liczba” */

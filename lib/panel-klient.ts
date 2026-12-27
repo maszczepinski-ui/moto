@@ -32,7 +32,7 @@ export async function githubPrzezPanel(sciezka: string, metoda: 'GET' | 'POST' |
     throw new Error('Brak połączenia. Sprawdź internet i spróbuj ponownie.');
   }
   if (r.status === 401) {
-    throw new Error('Sesja wygasła – zaloguj się ponownie.');
+    throw new Error('Sesja wygasła. Zaloguj się ponownie.');
   }
   if (!r.ok) {
     const j = r.status === 502 || r.status === 503 ? await r.json().catch(() => null) : null;

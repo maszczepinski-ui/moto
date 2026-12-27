@@ -63,7 +63,7 @@ export function uwagaUzupelnianie(): string | null {
   const z = tlo.noweZakres;
   if (!z || z.kompletne) return null;
   const d = (x: string) => x.split('-').reverse().join('.');
-  return `Dane o rejestracjach od listopada 2019 r. są w trakcie uzupełniania – na razie obejmują okres ${d(z.od)} – ${d(z.do)}, więc liczby będą jeszcze rosły.`;
+  return `Dane o rejestracjach od listopada 2019 r. wciąż uzupełniamy. Na razie obejmują okres ${d(z.od)} – ${d(z.do)}, więc liczby będą jeszcze rosły.`;
 }
 
 export const wojewodztwoPoSlugu = (slug: string) => listaWojewodztw.find((w) => w.slug === slug);

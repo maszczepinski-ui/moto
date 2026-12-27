@@ -15,7 +15,7 @@ export type Paliwo = 'benzyna' | 'diesel' | 'hybryda-benzyna' | 'hybryda-diesel'
 export const PALIWA: { id: Paliwo; nazwa: string; opis?: string }[] = [
   { id: 'benzyna', nazwa: 'Benzyna / LPG' },
   { id: 'diesel', nazwa: 'Diesel' },
-  { id: 'hybryda-benzyna', nazwa: 'Hybryda z silnikiem benzynowym (HEV, PHEV, MHEV)', opis: 'Hybrydy nie mają ustawowego zwolnienia – liczy się norma silnika spalinowego.' },
+  { id: 'hybryda-benzyna', nazwa: 'Hybryda z silnikiem benzynowym (HEV, PHEV, MHEV)', opis: 'Hybrydy nie mają ustawowego zwolnienia. Liczy się norma silnika spalinowego.' },
   { id: 'hybryda-diesel', nazwa: 'Hybryda z dieslem' },
   { id: 'elektryczny', nazwa: 'Elektryczny (BEV)' },
   { id: 'wodor', nazwa: 'Wodorowy (FCEV)' },
@@ -92,7 +92,7 @@ export const MIASTA_SCT: MiastoSct[] = [
       {
         id: 'senior-waw',
         nazwa: 'Senior 70+ (Warszawa)',
-        warunek: 'Ukończone 70 lat do końca 2023 r. i auto posiadane od 31 grudnia 2023 r. – jedno auto, bezterminowo.'
+        warunek: 'Ukończone 70 lat do końca 2023 r. i auto posiadane od 31 grudnia 2023 r.: jedno auto, bezterminowo.'
       }
     ],
     uwagaKoniec: 'Ostatni zapowiedziany etap zaczyna się w 2032 r.',
@@ -112,7 +112,7 @@ export const MIASTA_SCT: MiastoSct[] = [
       {
         id: 'mieszkaniec-krk',
         nazwa: 'Mieszkam w Krakowie (meldunek i PIT w Krakowie)',
-        warunek: 'Auto posiadane przed 26 czerwca 2025 r. – trzeba je zgłosić w systemie SCT i odnawiać uprawnienie co roku.'
+        warunek: 'Auto posiadane przed 26 czerwca 2025 r.: trzeba je zgłosić w systemie SCT i co roku odnawiać uprawnienie.'
       }
     ],
     platnyWjazdDo: 2028,

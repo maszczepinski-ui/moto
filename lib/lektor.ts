@@ -24,7 +24,7 @@ async function bladElevenLabs(r: Response): Promise<string> {
     /* brak treści */
   }
   if (r.status === 401) return `ElevenLabs nie przyjął klucza albo klucz nie ma potrzebnego uprawnienia. ${szczegoly}`.trim();
-  if (r.status === 404) return 'Nie ma głosu o takim ID – sprawdź ELEVENLABS_VOICE_ID w Vercel.';
+  if (r.status === 404) return 'Nie ma głosu o takim ID. Sprawdź ELEVENLABS_VOICE_ID w Vercel.';
   if (r.status === 429) return 'ElevenLabs: za dużo zapytań naraz albo skończyły się kredyty w tym miesiącu.';
   return `ElevenLabs zwrócił błąd ${r.status}. ${szczegoly}`.trim();
 }
@@ -44,7 +44,7 @@ export async function sprawdzLektora(): Promise<StanLektora> {
   const g = await fetch(`${ADRES}/v1/voices/${encodeURIComponent(process.env.ELEVENLABS_VOICE_ID || '')}`, { headers: naglowki(), cache: 'no-store' });
   if (g.ok) stan.glos = ((await g.json()) as { name?: string }).name;
   else if (g.status === 404) throw new Error(await bladElevenLabs(g));
-  else uwagi.push('Nie udało się odczytać nazwy głosu (klucz nie ma uprawnienia „Voices – odczyt”). Generowanie może mimo to działać – sprawdź przyciskiem „Generuj głos”.');
+  else uwagi.push('Nie udało się odczytać nazwy głosu (klucz nie ma uprawnienia „Voices – odczyt”). Generowanie może mimo to działać. Sprawdź przyciskiem „Generuj głos”.');
   const s = await fetch(`${ADRES}/v1/user/subscription`, { headers: naglowki(), cache: 'no-store' });
   if (s.ok) {
     const j = (await s.json()) as { character_count?: number; character_limit?: number };

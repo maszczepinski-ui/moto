@@ -4,4 +4,4 @@ import { zalogowany } from '@/lib/panel-sesja';
 
 export const toAdmin = (req: Request) => zalogowany(req);
 
-export const BRAK_DOSTEPU = 'Brak dostępu – zaloguj się w panelu admina.';
+export const BRAK_DOSTEPU = 'Brak dostępu. Zaloguj się w panelu admina.';

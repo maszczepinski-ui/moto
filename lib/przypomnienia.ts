@@ -124,7 +124,7 @@ export async function wyslijPotwierdzenie(t: string, w: Wpis) {
     'Potwierdź przypomnienia o OC i przeglądzie',
     szablon(
       'Potwierdź zapis na przypomnienia',
-      [`Kliknij przycisk, a przypomnimy Ci o: ${terminy}. O OC i przeglądzie piszemy 3 tygodnie i 3 dni przed terminem.`, 'Jeśli to nie Ty – po prostu zignoruj tę wiadomość. Bez potwierdzenia dane usuniemy same po 7 dniach.'],
+      [`Kliknij przycisk, a przypomnimy Ci o: ${terminy}. O OC i przeglądzie piszemy 3 tygodnie i 3 dni przed terminem.`, 'Jeśli to nie Ty, zignoruj tę wiadomość. Bez potwierdzenia dane usuniemy same po 7 dniach.'],
       { tekst: 'Potwierdzam', url: `${site.url}/api/przypomnienia/potwierdz/?t=${t}` },
       adresWypisz(t)
     )
@@ -141,7 +141,7 @@ function trescPrzypomnienia(rodzaj: Rodzaj, termin: string, dni: number, t: stri
         `Koniec OC ${kiedy}`,
         [
           `Polisa OC Twojego auta kończy się ${dataPl(termin)}.`,
-          'Jeśli nic nie zrobisz, ubezpieczyciel zwykle sam przedłuży polisę – często drożej. Porównanie ofert zajmuje kilka minut i potrafi obniżyć cenę o kilkaset złotych.',
+          'Jeśli nic nie zrobisz, ubezpieczyciel zwykle sam przedłuży polisę, często drożej. Porównanie ofert zajmuje kilka minut i potrafi obniżyć cenę o kilkaset złotych.',
           'Pamiętaj: jeśli zmieniasz ubezpieczyciela, starą polisę wypowiedz najpóźniej w ostatnim dniu jej ważności.'
         ],
         partner ? { tekst: 'Porównaj ceny OC', url: partner } : { tekst: 'Przejdź do MotoRaport', url: site.url },
@@ -172,12 +172,12 @@ function trescOpon(sezon: 'zimowe' | 'letnie', t: string) {
       zima ? 'Zbliża się czas na opony zimowe' : 'Czas wrócić na opony letnie',
       zima
         ? [
-            'Gdy rano temperatura spada poniżej 7°C, opony letnie twardnieją i gorzej trzymają drogę. W październiku i listopadzie warsztaty mają najdłuższe kolejki – umów wymianę wcześniej.',
+            'Gdy rano temperatura spada poniżej 7°C, opony letnie twardnieją i gorzej trzymają drogę. W październiku i listopadzie warsztaty mają najdłuższe kolejki, więc umów wymianę wcześniej.',
             'Sprawdź bieżnik zimówek: minimum prawne to 1,6 mm, ale na śniegu opona poniżej 4 mm wyraźnie traci przyczepność.'
           ]
         : [
             'Gdy przez kilka dni z rzędu jest powyżej 7°C, opony zimowe szybciej się zużywają i wydłużają drogę hamowania.',
-            'Przed zmianą sprawdź bieżnik i wiek letnich opon – narzędzia znajdziesz na naszej stronie.'
+            'Przed zmianą sprawdź bieżnik i wiek letnich opon. Narzędzia znajdziesz na naszej stronie.'
           ],
       sklep ? { tekst: zima ? 'Zobacz opony zimowe' : 'Zobacz opony letnie', url: sklep.url } : { tekst: 'Sprawdź swoje opony', url: `${site.url}/opony/` },
       adresWypisz(t)

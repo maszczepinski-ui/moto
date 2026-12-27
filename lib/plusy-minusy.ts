@@ -36,5 +36,5 @@ export function liczbaOdRocznika(m: CarModel, rokOd: number, rokDo?: number): nu
 
 /** Pytanie do FAQ „Czy warto kupić …?” z werdyktu */
 export function faqOceny(o: OcenaGeneracji) {
-  return { pytanie: `Czy warto kupić ${o.generacja}?`, odpowiedz: o.werdykt };
+  return { pytanie: `Czy kupić ${o.generacja}?`, odpowiedz: o.werdykt };
 }

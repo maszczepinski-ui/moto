@@ -123,35 +123,35 @@ export const TYPY: Record<TypAktualnosci, { nazwa: string; krotko: string; opis:
   wiadomosci: {
     nazwa: 'Z rynku',
     krotko: 'Z rynku',
-    opis: 'Najważniejsze wiadomości motoryzacyjne z Polski i ze świata – krótko, własnymi słowami i z komentarzem, co to znaczy dla kierowcy.',
-    seoTytul: 'Wiadomości motoryzacyjne – z rynku i z dróg',
+    opis: 'Najważniejsze wiadomości motoryzacyjne z Polski i ze świata. Krótko, własnymi słowami i z komentarzem, co to znaczy dla kierowcy.',
+    seoTytul: 'Wiadomości motoryzacyjne z rynku i z dróg',
     seoOpis: 'Wiadomości motoryzacyjne z Polski i ze świata omówione prostym językiem: zmiany na rynku aut, ceny, przepisy i co z tego wynika dla kierowcy.'
   },
   'akcje-serwisowe': {
     nazwa: 'Akcje serwisowe',
     krotko: 'Akcje serwisowe',
-    opis: 'Wezwania aut do serwisu zgłoszone w unijnym systemie Safety Gate – co jest nie tak, których roczników dotyczy i co zrobić.',
-    seoTytul: 'Akcje serwisowe samochodów – aktualne wezwania',
+    opis: 'Wezwania aut do serwisu zgłoszone w unijnym systemie Safety Gate: co jest nie tak, których roczników dotyczy i co zrobić.',
+    seoTytul: 'Akcje serwisowe samochodów: aktualne wezwania',
     seoOpis: 'Aktualne akcje serwisowe samochodów zgłoszone w unijnym systemie Safety Gate: marka, model, lata produkcji, opis usterki i co powinien zrobić właściciel auta.'
   },
   komunikaty: {
     nazwa: 'Komunikaty dla kierowców',
     krotko: 'Komunikaty',
-    opis: 'Nowe przepisy, zmiany w rejestracji, mObywatelu i na drogach – omówienie komunikatów ministerstw i urzędów.',
-    seoTytul: 'Komunikaty dla kierowców – przepisy i zmiany',
-    seoOpis: 'Najważniejsze komunikaty ministerstw i urzędów dla kierowców: nowe przepisy, rejestracja aut, mObywatel, drogi i opłaty – omówione prostym językiem.'
+    opis: 'Nowe przepisy, zmiany w rejestracji, mObywatelu i na drogach. Omawiamy komunikaty ministerstw i urzędów.',
+    seoTytul: 'Komunikaty dla kierowców: przepisy i zmiany',
+    seoOpis: 'Najważniejsze komunikaty ministerstw i urzędów dla kierowców: nowe przepisy, rejestracja aut, mObywatel, drogi i opłaty. Prostym językiem.'
   },
   premiery: {
     nazwa: 'Premiery i nowości',
     krotko: 'Premiery',
-    opis: 'Nowe modele, wersje i ceny w Polsce – na podstawie materiałów prasowych producentów.',
-    seoTytul: 'Premiery samochodów – nowe modele i ceny',
-    seoOpis: 'Premiery samochodów i nowości na polskim rynku: nowe modele, wersje, ceny i wyposażenie – na podstawie informacji prasowych producentów.'
+    opis: 'Nowe modele, wersje i ceny w Polsce, na podstawie materiałów prasowych producentów.',
+    seoTytul: 'Premiery samochodów: nowe modele i ceny',
+    seoOpis: 'Premiery samochodów i nowości na polskim rynku: nowe modele, wersje, ceny i wyposażenie, na podstawie informacji prasowych producentów.'
   },
   'jakie-auto': {
     nazwa: 'Poradniki zakupowe',
     krotko: 'Poradnik zakupowy',
-    opis: 'Jakie używane auto kupić za konkretną kwotę – modele sprawdzone w polskich ogłoszeniach, spalanie, polecane silniki, plusy i minusy.',
+    opis: 'Jakie używane auto kupić za konkretną kwotę: modele sprawdzone w polskich ogłoszeniach, spalanie, polecane silniki, plusy i minusy.',
     seoTytul: 'Jakie auto kupić? Poradniki zakupowe',
     seoOpis: 'Jakie używane auto kupić za 10, 20 czy 30 tysięcy zł? Modele z realnymi cenami z polskich ogłoszeń, spalanie, polecane silniki oraz plusy i minusy.'
   }

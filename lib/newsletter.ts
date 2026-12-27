@@ -118,7 +118,7 @@ export async function wyslijPotwierdzenie(t: string, email: string) {
     'Potwierdź zapis na newsletter MotoRaport',
     szablon(
       'Potwierdź zapis na newsletter',
-      'Kliknij przycisk, a w każdy piątek dostaniesz krótki przegląd najważniejszych wiadomości motoryzacyjnych: premiery, akcje serwisowe, zmiany w przepisach. Jeśli to nie Ty – zignoruj tę wiadomość, dane usuniemy same po 7 dniach.',
+      'Kliknij przycisk, a w każdy piątek dostaniesz krótki przegląd najważniejszych wiadomości motoryzacyjnych: premiery, akcje serwisowe, zmiany w przepisach. Jeśli to nie Ty, zignoruj tę wiadomość. Dane usuniemy same po 7 dniach.',
       [],
       { tekst: 'Potwierdzam zapis', url: `${site.url}/api/newsletter/potwierdz/?t=${t}` },
       adresWypisz(t)

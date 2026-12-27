@@ -106,7 +106,7 @@ export async function utworzSesje(req: Request, sposob: string): Promise<string[
     await redis([['SADD', K.urzadzenia, hash(urz)]]);
     await wyslijMailPanelu(
       'Nowe logowanie do panelu MotoRaport',
-      `Ktoś zalogował się do panelu admina z nowego urządzenia: ${nazwaUrzadzenia(req)} (${sposob}), ${new Date().toLocaleString('pl-PL', { timeZone: 'Europe/Warsaw' })}.\n\nJeśli to Ty – wszystko w porządku. Jeśli nie – od razu zmień hasło w panelu (Ustawienia → Logowanie) i kliknij „Wyloguj wszystkie urządzenia”.`
+      `Ktoś zalogował się do panelu admina z nowego urządzenia: ${nazwaUrzadzenia(req)} (${sposob}), ${new Date().toLocaleString('pl-PL', { timeZone: 'Europe/Warsaw' })}.\n\nJeśli to Ty, wszystko w porządku. Jeśli nie, od razu zmień hasło w panelu (Ustawienia → Logowanie) i kliknij „Wyloguj wszystkie urządzenia”.`
     ).catch(() => undefined);
   }
   return [ustawCiastko(req, CIASTKO, id, SEK_SESJI), ustawCiastko(req, CIASTKO_URZ, urz, 400 * 86400)];
@@ -156,7 +156,7 @@ export async function wyslijKod(req: Request): Promise<string | null> {
   await redis([['SET', K.kod, hash(kod), 'EX', 10 * 60], ['DEL', K.kodProby]]);
   await wyslijMailPanelu(
     `Kod do panelu: ${kod}`,
-    `Twój kod do panelu MotoRaport: ${kod}\n\nKod działa 10 minut i tylko raz. Urządzenie: ${nazwaUrzadzenia(req)}.\nKod służy do ustawienia albo zmiany hasła – samo logowanie wymaga też hasła i aplikacji Authenticator.\nJeśli to nie Ty prosiłeś o kod – nic nie rób.`
+    `Twój kod do panelu MotoRaport: ${kod}\n\nKod działa 10 minut i tylko raz. Urządzenie: ${nazwaUrzadzenia(req)}.\nKod służy do ustawienia albo zmiany hasła. Samo logowanie wymaga też hasła i aplikacji Authenticator.\nJeśli to nie Ty prosiłeś o kod, nic nie rób.`
   );
   return null;
 }

@@ -54,26 +54,26 @@ export function zajawkaRynkowa(m: CarModel): string[] {
   // 1. skala
   if (n >= 300000)
     zd.push(wybor(m.slug, 'skala', [
-      `${nazwa} to jeden z najczęściej spotykanych samochodów w Polsce – w CEPiK jest ${fmt(n)} zarejestrowanych egzemplarzy.`,
+      `${nazwa} to jeden z najczęściej spotykanych samochodów w Polsce. W CEPiK jest ${fmt(n)} zarejestrowanych egzemplarzy.`,
       `W polskiej bazie pojazdów zarejestrowanych jest ${fmt(n)} aut ${nazwa}, co stawia ten model w ścisłej czołówce kraju.`
     ]));
   else if (n >= 100000)
     zd.push(wybor(m.slug, 'skala', [
       `${nazwa} to bardzo popularny model: w Polsce zarejestrowano ${fmt(n)} egzemplarzy.`,
-      `Z ${fmt(n)} zarejestrowanymi egzemplarzami ${nazwa} należy do aut, które mija się na drodze codziennie.`
+      `Z ${fmt(n)} zarejestrowanymi egzemplarzami ${nazwa} to auto, które mija się na drodze codziennie.`
     ]));
   else if (n >= 20000)
     zd.push(wybor(m.slug, 'skala', [
-      `W Polsce zarejestrowanych jest ${fmt(n)} aut ${nazwa} – to model dobrze znany na rynku wtórnym.`,
+      `W Polsce zarejestrowanych jest ${fmt(n)} aut ${nazwa}. To model dobrze znany na rynku wtórnym.`,
       `${nazwa} ma w Polsce ${fmt(n)} zarejestrowanych egzemplarzy, więc wybór na rynku używanych aut jest spory.`
     ]));
   else if (n >= 3000)
     zd.push(wybor(m.slug, 'skala', [
       `${nazwa} jest w Polsce spotykany regularnie, choć nie masowo: w CEPiK widnieje ${fmt(n)} ${sztuk(n)}.`,
-      `W bazie CEPiK jest ${fmt(n)} ${sztuk(n)} ${nazwa} – to model średnio popularny.`
+      `W bazie CEPiK jest ${fmt(n)} ${sztuk(n)} ${nazwa}. To model średnio popularny.`
     ]));
   else
-    zd.push(`${nazwa} to w Polsce rzadkość – w całym kraju zarejestrowano tylko ${fmt(n)} ${sztuk(n)}.`);
+    zd.push(`${nazwa} to w Polsce rzadkość. W całym kraju zarejestrowano tylko ${fmt(n)} ${sztuk(n)}.`);
 
   if (c.miejsce && c.miejsceWMarce && c.modeliWMarce && c.modeliWMarce > 1)
     zd.push(
@@ -93,11 +93,11 @@ export function zajawkaRynkowa(m: CarModel): string[] {
   const diesel = udzial(c.paliwa, 'Diesel', 'Hybryda (diesel');
   const hyb = udzial(c.paliwa, 'Hybryda');
   const ev = udzial(c.paliwa, 'Elektryczny');
-  if (ev >= 0.5) zd.push(`To przede wszystkim auto elektryczne – ${proc(ev)} egzemplarzy ma napęd wyłącznie na prąd.`);
+  if (ev >= 0.5) zd.push(`To przede wszystkim auto elektryczne: ${proc(ev)} egzemplarzy ma napęd wyłącznie na prąd.`);
   else if (hyb >= 0.3) zd.push(`Aż ${proc(hyb)} zarejestrowanych egzemplarzy to hybrydy.`);
-  else if (lpg >= 0.25) zd.push(`Co ${Math.max(2, Math.round(1 / lpg))}. egzemplarz jeździ na gazie – instalację LPG ma ${proc(lpg)} aut.`);
+  else if (lpg >= 0.25) zd.push(`Co ${Math.max(2, Math.round(1 / lpg))}. egzemplarz jeździ na gazie. Instalację LPG ma ${proc(lpg)} aut.`);
   else if (diesel >= 0.6) zd.push(`Dominują diesle: ${proc(diesel)} egzemplarzy ma silnik wysokoprężny.`);
-  else if (diesel > 0 && diesel <= 0.15) zd.push(`Prawie wszystkie egzemplarze to benzyniaki – diesli jest tylko ${proc(diesel)}.`);
+  else if (diesel > 0 && diesel <= 0.15) zd.push(`Prawie wszystkie egzemplarze to benzyniaki, diesli jest tylko ${proc(diesel)}.`);
 
   // 4. wiek
   const r = c.sredniRocznik;
@@ -107,7 +107,7 @@ export function zajawkaRynkowa(m: CarModel): string[] {
       wiek >= 20
         ? `Średni rocznik to ${Math.round(r)}, więc typowy egzemplarz ma ponad ${Math.floor(wiek)} lat.`
         : wiek <= 4
-        ? `To auta młode – średni rocznik to ${Math.round(r)}.`
+        ? `To auta młode, średni rocznik to ${Math.round(r)}.`
         : `Średni rocznik zarejestrowanych egzemplarzy to ${Math.round(r)}.`
     );
   }
@@ -116,7 +116,7 @@ export function zajawkaRynkowa(m: CarModel): string[] {
   const z = zaglebie(m);
   if (z && z.najczesciej.indeks >= 1.25)
     zd.push(
-      `Model jest wyraźnie popularniejszy ${wWoj(z.najczesciej.teryt)} – tam występuje ${przecinek(z.najczesciej.indeks)}× częściej niż średnio w kraju.`
+      `Model jest wyraźnie popularniejszy ${wWoj(z.najczesciej.teryt)}. Spotkasz go tam ${przecinek(z.najczesciej.indeks)}× częściej niż średnio w kraju.`
     );
 
   // 6. trend nowych rejestracji
@@ -142,10 +142,10 @@ export function profilKierowcy(m: CarModel): string[] {
   const salon = udzial(c.pochodzenie, 'Nowy z polskiego salonu');
   const top = c.pojemnosci.find((p) => p.nazwa !== 'Inne / brak danych');
   if (top) zd.push(`Najczęstsza pojemność silnika to ${top.nazwa} (${proc(top.liczba / Math.max(1, c.pojemnosci.reduce((s, p) => s + p.liczba, 0)))} aut).`);
-  if (diesel >= 0.5) zd.push('Przewaga diesli sugeruje auto dla osób robiących duże przebiegi – przy zakupie warto sprawdzić stan wtrysków, turbosprężarki i koła dwumasowego.');
-  if (lpg >= 0.2) zd.push('Wysoki udział instalacji LPG oznacza, że łatwo kupić egzemplarz z gazem. Przy oględzinach warto zajrzeć do dokumentów instalacji i sprawdzić datę legalizacji butli.');
-  if (hyb >= 0.2) zd.push('Duża część egzemplarzy to hybrydy – w mieście zwykle palą mniej niż odpowiedniki z samym silnikiem spalinowym.');
-  if (imp >= 0.5) zd.push('Rynek wtórny opiera się na autach sprowadzanych, dlatego przed zakupem szczególnie warto sprawdzić historię egzemplarza po numerze VIN.');
+  if (diesel >= 0.5) zd.push('Przewaga diesli sugeruje auto dla osób z dużymi przebiegami. Przy zakupie sprawdź stan wtrysków, turbosprężarki i koła dwumasowego.');
+  if (lpg >= 0.2) zd.push('Wysoki udział instalacji LPG oznacza, że łatwo kupić egzemplarz z gazem. Przy oględzinach zajrzyj do dokumentów instalacji i sprawdź datę legalizacji butli.');
+  if (hyb >= 0.2) zd.push('Duża część egzemplarzy to hybrydy. W mieście zwykle palą mniej niż odpowiedniki z samym silnikiem spalinowym.');
+  if (imp >= 0.5) zd.push('Rynek wtórny opiera się na autach sprowadzanych, dlatego przed zakupem szczególnie dokładnie sprawdź historię egzemplarza po numerze VIN.');
   else if (salon >= 0.5) zd.push('Sporo egzemplarzy pochodzi z polskich salonów, więc łatwiej znaleźć auto z udokumentowaną historią serwisową w Polsce.');
   return zd;
 }

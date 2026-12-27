@@ -56,8 +56,8 @@ export const TEKSTY_MANDATOW: Record<Jezyk, TekstyMandatow> = {
     przedzial: (p) => (p.do === null ? `o więcej niż ${p.od - 1} km/h` : p.od === 1 ? `do ${p.do} km/h` : `o ${p.od}–${p.do} km/h`),
     tereny: {
       zabudowany: 'Obszar zabudowany',
-      jednojezdniowa: 'Poza obszarem zabudowanym – droga jednojezdniowa dwukierunkowa',
-      inna: 'Poza obszarem zabudowanym – droga dwujezdniowa (ekspresówka, autostrada)'
+      jednojezdniowa: 'Poza obszarem zabudowanym: droga jednojezdniowa dwukierunkowa',
+      inna: 'Poza obszarem zabudowanym: droga dwujezdniowa (ekspresówka, autostrada)'
     },
     wykroczenia: {
       telefon: 'Telefon w ręku podczas jazdy (także na światłach)',
@@ -86,7 +86,7 @@ export const TEKSTY_MANDATOW: Record<Jezyk, TekstyMandatow> = {
       gdzie: 'Gdzie?',
       recydywaPole: 'W ciągu ostatnich 2 lat dostałem już mandat za przekroczenie o ponad 30 km/h (recydywa)',
       wpisz: 'Wpisz prędkość, z jaką jechałeś.',
-      brak: 'Nie przekroczyłeś ograniczenia – brak mandatu.',
+      brak: 'Nie przekroczyłeś ograniczenia, więc nie ma mandatu.',
       przekroczenieO: (n, opis) => `Przekroczenie o ${n} km/h (${opis})`,
       mandat: 'Mandat',
       punkty: 'Punkty karne',
@@ -107,13 +107,13 @@ export const TEKSTY_MANDATOW: Record<Jezyk, TekstyMandatow> = {
       razem: 'Razem punktów',
       wyczysc: 'wyczyść',
       zostalo: (n) => `Do limitu zostało ${n} pkt.`,
-      limitMlody: 'Limit przekroczony – starosta cofa uprawnienia, a kurs i egzamin trzeba zdać od nowa.',
-      limitDoswiadczony: 'Limit przekroczony – czeka Cię egzamin sprawdzający i badanie psychologiczne.',
+      limitMlody: 'Limit przekroczony. Starosta cofa uprawnienia, a kurs i egzamin trzeba zdać od nowa.',
+      limitDoswiadczony: 'Limit przekroczony. Czeka Cię egzamin sprawdzający i badanie psychologiczne.',
       znikaja: 'Punkty znikają po roku od zapłacenia mandatu (przy sprawie w sądzie – od uprawomocnienia wyroku).',
       predkoscNazwa: (opis) => `Prędkość ${opis}`,
       zLimitu: (s, l) => `${s} z ${l} punktów`
     },
-    zrodla: { stan: 'Stan przepisów', pogladowe: 'Informacje mają charakter poglądowy – wiążąca jest decyzja policjanta lub sądu.', zrodla: 'Źródła' }
+    zrodla: { stan: 'Stan przepisów', pogladowe: 'Informacje poglądowe. Wiąże decyzja policjanta albo sądu.', zrodla: 'Źródła' }
   },
   uk: {
     zl: zlPl,

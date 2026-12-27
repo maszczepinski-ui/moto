@@ -107,7 +107,7 @@ export function sctModelu(m: CarModel, rokTeraz = new Date().getFullYear()): Sct
   const plakietka: { tekst: string; kolor: Kolor } = kolory.every((k) => k === 'zielony')
     ? { tekst: 'SCT Warszawa i Kraków: wszystkie roczniki wjadą bez ograniczeń', kolor: 'zielony' }
     : kolory.every((k) => k === 'czerwony')
-      ? { tekst: 'SCT Warszawa i Kraków: zakaz wjazdu – sprawdź zwolnienia', kolor: 'czerwony' }
+      ? { tekst: 'SCT Warszawa i Kraków: zakaz wjazdu, sprawdź zwolnienia', kolor: 'czerwony' }
       : { tekst: 'SCT Warszawa i Kraków: część roczników z ograniczeniami', kolor: 'zolty' };
 
   // Odpowiedź do FAQ: od którego rocznika auto wjedzie dziś bez ograniczeń w czasie / dziś w ogóle (Warszawa)
@@ -116,7 +116,7 @@ export function sctModelu(m: CarModel, rokTeraz = new Date().getFullYear()): Sct
     const dzis = waw?.odcinki.find((o) => o.kolor !== 'czerwony');
     const zawsze = waw?.odcinki.find((o) => o.kolor === 'zielony');
     const nazwaG = g.paliwo === 'benzyna' ? 'wersje benzynowe (także z LPG i hybrydy)' : 'diesle';
-    if (!dzis) return `${nazwaG} – żaden rocznik nie spełnia dziś wymagań`;
+    if (!dzis) return `${nazwaG}: żaden rocznik nie spełnia dziś wymagań`;
     return `${nazwaG} wjadą dziś od rocznika ${dzis.od}${zawsze ? `, a bez ograniczeń czasowych od rocznika ${zawsze.od}` : ''}`;
   });
   const krk = MIASTA_SCT.find((x) => x.id === 'krakow');

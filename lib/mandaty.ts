@@ -37,8 +37,8 @@ export type Teren = 'zabudowany' | 'jednojezdniowa' | 'inna';
 
 export const TERENY: Record<Teren, string> = {
   zabudowany: 'Obszar zabudowany',
-  jednojezdniowa: 'Poza obszarem zabudowanym – droga jednojezdniowa dwukierunkowa',
-  inna: 'Poza obszarem zabudowanym – droga dwujezdniowa (ekspresówka, autostrada)'
+  jednojezdniowa: 'Poza obszarem zabudowanym: droga jednojezdniowa dwukierunkowa',
+  inna: 'Poza obszarem zabudowanym: droga dwujezdniowa (ekspresówka, autostrada)'
 };
 
 /** Czy przy takim przekroczeniu policja obowiązkowo zatrzymuje prawo jazdy na 3 miesiące */
