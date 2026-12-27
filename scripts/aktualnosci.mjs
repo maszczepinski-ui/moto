@@ -300,7 +300,7 @@ Tłumacz wiernie sens, ale prostym językiem. Nie dopisuj niczego, czego nie ma 
       const wpis = {
         slug: wolnySlug(`akcje-serwisowe-${t.rok}-tydzien-${t.tydzien}`),
         typ: 'akcje-serwisowe',
-        tytul: przytnij(wynik?.tytul, 90) || `Akcje serwisowe aut w UE – tydzień ${t.tydzien}/${t.rok}: ${marki.slice(0, 4).join(', ')}`,
+        tytul: przytnij(wynik?.tytul, 90) || `Akcje serwisowe aut w UE, tydzień ${t.tydzien}/${t.rok}: ${marki.slice(0, 4).join(', ')}`,
         lead: przytnij(wynik?.lead, 260) || `Wezwania samochodów do serwisu zgłoszone w unijnym systemie Safety Gate w ${t.tydzien}. tygodniu ${t.rok} r. – ${pozycje.length} ${odmianaPozycji(pozycje.length)}.`,
         data: t.iso || dzis(),
         tresc: wynik?.tresc || '## Do uzupełnienia\n\nSzkic bez tekstu – opisy usterek są po angielsku. Codzienne zadanie Claude przetłumaczy je na polski (zwykle tego samego dnia rano).',
