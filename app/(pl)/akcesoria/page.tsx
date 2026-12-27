@@ -5,11 +5,11 @@ import { H2, KARTA } from '@/components/narzedzia/StronaNarzedzia';
 import { DZIALY, WKROTCE } from '@/lib/akcesoria';
 import { site } from '@/config/site';
 
-const OPIS = 'Akcesoria do auta bez przepłacania: co warto mieć, na co patrzeć przy zakupie i czego unikać. Poradniki zakupowe z porównaniem cen.';
+const OPIS = 'Akcesoria do auta bez przepłacania: co mieć, na co patrzeć przy zakupie i czego unikać. Poradniki zakupowe z porównaniem cen.';
 
 // Spis działów akcesoriów. Dopóki jest jeden dział, strona nie trafia do Google (za mało treści).
 export const metadata: Metadata = {
-  title: 'Akcesoria samochodowe – poradniki zakupowe',
+  title: 'Akcesoria samochodowe: poradniki zakupowe',
   description: OPIS,
   alternates: { canonical: '/akcesoria/' },
   openGraph: { title: 'Akcesoria samochodowe', description: OPIS, url: `${site.url}/akcesoria/` },

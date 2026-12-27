@@ -33,7 +33,7 @@ export default function KalkulatorKiedySprzedac({ rokTeraz }: { rokTeraz: number
         </Werdykt>
       ) : (
         <Werdykt ton="zielony" tytul="W najbliższych 5 latach nie widać ważnych sygnałów">
-          Auto nie zbliża się do progów przebiegu, zakazów wjazdu ani typowych drogich napraw – możesz spokojnie jeździć.
+          Auto nie zbliża się do progów przebiegu, zakazów wjazdu ani typowych drogich napraw. Możesz spokojnie jeździć.
         </Werdykt>
       )}
       <ol className="space-y-3">

@@ -42,7 +42,7 @@ export default async function UsterkaPage({ params }: { params: Promise<{ usterk
     { h2: 'Objawy, które powinny zwrócić uwagę', lista: n.objawy },
     { h2: 'Jak to sprawdzić na oględzinach', lista: n.sprawdz },
     {
-      h2: 'O ile zbić cenę – przykłady',
+      h2: 'O ile zbić cenę: przykłady',
       akapity: ['Proponowana obniżka to środek widełek kosztu plus 10% zapasu na niespodzianki przy naprawie. W kalkulatorze powyżej możesz dodać inne usterki i wpisać cenę z ogłoszenia.'],
       tabela: [['Cena auta', 'Proponowana obniżka', 'Cena do zaproponowania'], ...przyklady.map((p) => [zl(p.cena), zl(p.w.propozycja), zl(p.w.cenaPo)])]
     }
@@ -50,7 +50,7 @@ export default async function UsterkaPage({ params }: { params: Promise<{ usterk
   const pytania: Pytanie[] = [
     { q: `Ile kosztuje ${n.krotko.toLowerCase()} w 2026 r.?`, a: `Zwykle ${zl(n.kosztOd)}–${zl(n.kosztDo)} z robocizną (popularne auto, warsztat średniej półki).` },
     { q: `Jakie są objawy (${n.krotko.toLowerCase()})?`, a: `Najczęściej: ${n.objawy.slice(0, 3).join('; ')}.` },
-    { q: 'Ile zbić z ceny auta z tą usterką?', a: `Przy aucie za 30 000 zł rozsądna propozycja to ok. ${zl(przyklady[1].w.propozycja)} obniżki. Pokaż sprzedającemu wynik diagnostyki albo zdjęcie – argument z konkretnego auta działa najlepiej.` },
+    { q: 'Ile zbić z ceny auta z tą usterką?', a: `Przy aucie za 30 000 zł rozsądna propozycja to ok. ${zl(przyklady[1].w.propozycja)} obniżki. Pokaż sprzedającemu wynik diagnostyki albo zdjęcie. Argument z konkretnego auta działa najlepiej.` },
     { q: 'Czy kupić auto z tą usterką?', a: 'Tak, jeśli cena uwzględnia naprawę, a reszta auta jest w dobrym stanie. Jeśli usterek jest więcej i ich koszt przekracza jedną trzecią ceny, lepiej szukać dalej.' }
   ];
   return (
@@ -87,7 +87,7 @@ export default async function UsterkaPage({ params }: { params: Promise<{ usterk
               {NAPRAWY.filter((x) => x.id !== n.id).map((x) => (
                 <li key={x.id}>
                   <a href={`/ile-zbic-cene-auta/${x.slug}/`} className="text-rust-700 dark:text-rust-300 hover:underline">
-                    {x.krotko} – koszt i objawy
+                    {x.krotko}: koszt i objawy
                   </a>
                 </li>
               ))}

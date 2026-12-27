@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ klasa: st
   const k = klasaPoSlugu(klasa);
   if (!k) return {};
   const nazwa = k.nazwa.split(' (')[0];
-  const tytul = `Auto zastępcze z OC – ${nazwa}: stawki 2026`;
-  const opis = `Ile kosztuje doba auta zastępczego (${nazwa.toLowerCase()}: ${k.przyklady}) z OC sprawcy w 2026 r. – stawki Warty i ERGO Hestii i jak długo przysługuje najem.`;
+  const tytul = `Auto zastępcze z OC, ${nazwa}: stawki 2026`;
+  const opis = `Ile kosztuje doba auta zastępczego (${nazwa.toLowerCase()}: ${k.przyklady}) z OC sprawcy w 2026 r.: stawki Warty i ERGO Hestii oraz jak długo przysługuje najem.`;
   const adres = `/auto-zastepcze/${k.slug}/`;
   return { title: tytul, description: opis, alternates: { canonical: adres }, openGraph: { title: tytul, description: opis, url: `${site.url}${adres}` } };
 }
@@ -34,35 +34,35 @@ export default async function KlasaPage({ params }: { params: Promise<{ klasa: s
   const okresy = [7, 14, 21, 30];
   const sekcje: Sekcja[] = [
     {
-      h2: `Stawki najmu – ${k.nazwa.toLowerCase()}`,
+      h2: `Stawki najmu: ${k.nazwa.toLowerCase()}`,
       akapity: [
-        `ERGO Hestia akceptuje ${zl(k.hestia)}, a Warta ${zl(k.warta)} brutto za dobę najmu auta tej klasy (stan z sierpnia 2026). To stawki, które ubezpieczyciele pokrywają bez dyskusji – droższy najem trzeba uzasadnić, np. brakiem tańszych aut w okolicy.`,
-        `Do tej klasy należą m.in. ${k.przyklady}. Auto zastępcze powinno odpowiadać klasie Twojego samochodu – nie musisz godzić się na mniejsze, ale za auto wyższej klasy ubezpieczyciel może nie zapłacić różnicy.`
+        `ERGO Hestia akceptuje ${zl(k.hestia)}, a Warta ${zl(k.warta)} brutto za dobę najmu auta tej klasy (stan z sierpnia 2026). Takie stawki ubezpieczyciele pokrywają bez dyskusji. Droższy najem musisz uzasadnić, np. brakiem tańszych aut w okolicy.`,
+        `Do tej klasy należą m.in. ${k.przyklady}. Auto zastępcze powinno odpowiadać klasie Twojego samochodu. Nie musisz godzić się na mniejsze, ale za auto wyższej klasy ubezpieczyciel może nie zapłacić różnicy.`
       ],
       tabela: [['Czas najmu', 'Warta', 'ERGO Hestia'], ...okresy.map((d) => [`${d} dni`, zl(k.warta * d), zl(k.hestia * d)])]
     },
     {
       h2: 'Jak długo przysługuje auto zastępcze',
       lista: [
-        'Szkoda częściowa – przez cały czas, gdy nie możesz korzystać z auta: od szkody, przez oględziny i czekanie na części, do odbioru z warsztatu. Nie tylko przez „technologiczny” czas naprawy z kosztorysu.',
-        'Szkoda całkowita – do zakupu nowego auta w rozsądnym terminie, co najmniej do dnia wypłaty odszkodowania.',
+        'Szkoda częściowa: przez cały czas, gdy nie możesz korzystać z auta. Od szkody, przez oględziny i czekanie na części, do odbioru z warsztatu, a nie tylko przez „technologiczny” czas naprawy z kosztorysu.',
+        'Szkoda całkowita: do zakupu nowego auta w rozsądnym terminie, co najmniej do dnia wypłaty odszkodowania.',
         'Opóźnienia ubezpieczyciela (oględziny, decyzja) albo czekanie na części nie są powodem do odmowy zwrotu kosztów najmu.'
       ]
     },
     {
       h2: 'Jak wynająć auto zastępcze bez dopłat',
       lista: [
-        'Zgłoś szkodę z OC sprawcy i od razu poproś o auto zastępcze – najprościej w formie bezgotówkowej (ubezpieczyciel lub wypożyczalnia rozlicza się sama).',
-        'Jeśli wynajmujesz sam, wybierz auto tej samej klasy i nie przekraczaj stawek ubezpieczyciela – zachowasz pełny zwrot.',
+        'Zgłoś szkodę z OC sprawcy i od razu poproś o auto zastępcze. Najprościej bezgotówkowo, wtedy ubezpieczyciel albo wypożyczalnia rozlicza się sama.',
+        'Jeśli wynajmujesz sam, wybierz auto tej samej klasy i nie przekraczaj stawek ubezpieczyciela. Wtedy dostaniesz pełny zwrot.',
         'Zachowaj umowę najmu, fakturę i protokoły wydania oraz zwrotu auta.'
       ]
     }
   ];
   const pytania: Pytanie[] = [
     { q: `Ile kosztuje doba auta zastępczego (${nazwa.toLowerCase()})?`, a: `Stawki akceptowane w 2026 r.: Warta ${zl(k.warta)}, ERGO Hestia ${zl(k.hestia)} brutto za dobę.` },
-    { q: 'Czy auto zastępcze należy się osobie prywatnej?', a: 'Tak. Z OC sprawcy przysługuje zarówno przedsiębiorcom, jak i osobom prywatnym, gdy utrata możliwości korzystania z auta uzasadnia najem.' },
-    { q: 'Czy muszę brać auto z wypożyczalni ubezpieczyciela?', a: 'Nie. Możesz wynająć auto sam, ale warto trzymać się stawek ubezpieczyciela, żeby nie dopłacać różnicy.' },
-    { q: 'Czy dostanę auto zastępcze, jeśli mam drugie auto w domu?', a: 'Ubezpieczyciel może to kwestionować. Liczy się, czy najem był celowy i uzasadniony – np. drugie auto jest używane przez innego domownika.' }
+    { q: 'Czy auto zastępcze przysługuje osobie prywatnej?', a: 'Tak. Z OC sprawcy przysługuje zarówno przedsiębiorcom, jak i osobom prywatnym, gdy utrata możliwości korzystania z auta uzasadnia najem.' },
+    { q: 'Czy muszę brać auto z wypożyczalni ubezpieczyciela?', a: 'Nie. Możesz wynająć auto sam, ale trzymaj się stawek ubezpieczyciela, żeby nie dopłacać różnicy.' },
+    { q: 'Czy dostanę auto zastępcze, jeśli mam drugie auto w domu?', a: 'Ubezpieczyciel może to kwestionować. Liczy się, czy najem był celowy i uzasadniony, np. gdy drugim autem jeździ inny domownik.' }
   ];
   return (
     <StronaNarzedzia
@@ -74,7 +74,7 @@ export default async function KlasaPage({ params }: { params: Promise<{ klasa: s
       ]}
       zdjecie="trasa"
       nadtytul="Auto zastępcze z OC sprawcy"
-      tytul={`Auto zastępcze – ${k.nazwa.toLowerCase()}: ile i jak długo?`}
+      tytul={`Auto zastępcze, ${k.nazwa.toLowerCase()}: ile i jak długo?`}
       opis={`Stawki ubezpieczycieli dla aut takich jak ${k.przyklady}. Policz, ile wart jest najem za cały czas bez auta.`}
       nazwaAplikacji={`Kalkulator auta zastępczego – ${nazwa}`}
       narzedzie={
@@ -99,7 +99,7 @@ export default async function KlasaPage({ params }: { params: Promise<{ klasa: s
             {KLASY.filter((x) => x.id !== k.id)
               .slice(0, 6)
               .map((x) => (
-                <Odnosnik key={x.id} href={`/auto-zastepcze/${x.slug}/`} ikona={Car} tytul={`Auto zastępcze – ${x.nazwa.split(' (')[0].toLowerCase()}`} tekst={x.przyklady} />
+                <Odnosnik key={x.id} href={`/auto-zastepcze/${x.slug}/`} ikona={Car} tytul={`Auto zastępcze: ${x.nazwa.split(' (')[0].toLowerCase()}`} tekst={x.przyklady} />
               ))}
           </SiatkaCta>
         </section>
@@ -110,7 +110,7 @@ export default async function KlasaPage({ params }: { params: Promise<{ klasa: s
         { n: 'otomoto.pl – auto zastępcze z OC sprawcy', url: 'https://www.otomoto.pl/news/auto-zastepcze-z-oc-sprawcy-na-co-zwrocic-uwage' }
       ]}
       stan={STAN_SZKODY}
-      uwaga="Stawki mogą się zmienić – aktualne podaje ubezpieczyciel sprawcy."
+      uwaga="Stawki mogą się zmienić. Aktualne podaje ubezpieczyciel sprawcy."
     />
   );
 }

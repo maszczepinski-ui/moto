@@ -135,7 +135,7 @@ export default function SekcjaOcGlowna({ jakoH1 = false, karta = 'strona-glowna'
             <span className="bg-gradient-to-r from-sky-600 via-indigo-600 to-emerald-600 dark:from-sky-300 dark:via-indigo-300 dark:to-emerald-300 bg-clip-text text-transparent">Różne ceny.</span>
           </Naglowek>
           <p className="text-lg text-slate-600 dark:text-slate-300 max-w-xl leading-relaxed">
-            OC przedłuża się samo – często drożej niż rok wcześniej. Porównaj oferty wielu ubezpieczycieli w kilka minut, zanim zapłacisz za kolejny rok.
+            OC przedłuża się samo, często drożej niż rok wcześniej. Porównaj oferty wielu ubezpieczycieli w kilka minut, zanim zapłacisz za kolejny rok.
           </p>
 
           <ol className="grid grid-cols-1 sm:grid-cols-3 gap-3">

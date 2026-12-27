@@ -6,8 +6,8 @@ import Okruszki from '@/components/Okruszki';
 import KodStrony from '@/components/KodStrony';
 
 export const metadata: Metadata = {
-  title: 'Marki samochodów w Polsce – ile aut każdej marki jest zarejestrowanych',
-  description: `Wszystkie marki samochodów osobowych zarejestrowanych w Polsce według CEPiK – od Volkswagena i Opla po BYD, MG i Omodę. ${marki.length} marek, liczby aut i modele.`,
+  title: 'Marki samochodów w Polsce: ile aut każdej marki jest zarejestrowanych',
+  description: `Wszystkie marki samochodów osobowych zarejestrowanych w Polsce według CEPiK, od Volkswagena i Opla po BYD, MG i Omodę. ${marki.length} marek, liczby aut i modele.`,
   alternates: { canonical: '/marki/' }
 };
 

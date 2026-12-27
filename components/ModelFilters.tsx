@@ -120,7 +120,7 @@ export default function ModelFilters({ poczatkowe, marki, nadwozia, wszystkich }
             {m.daneTestowe && (
               <span className="mb-3 inline-flex self-start items-center gap-1.5 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200">
                 <FlaskConical className="w-3 h-3" aria-hidden="true" />
-                Wersja robocza – dane przykładowe
+                Wersja robocza, dane przykładowe
               </span>
             )}
             <span className="text-xs font-bold text-steel-600 dark:text-steel-400 uppercase tracking-wider">{m.marka}</span>

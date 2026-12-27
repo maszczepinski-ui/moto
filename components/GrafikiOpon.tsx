@@ -2,11 +2,11 @@
 // Rysunki są w SVG (lekkie, ostre na każdym ekranie, bez zdjęć z zewnątrz).
 
 const OZNACZENIA = [
-  { n: 1, t: 'Rozmiar, indeks nośności i prędkości', o: '205/55 R16 91V – szerokość, profil, średnica felgi, nośność i maksymalna prędkość. Rozszyfrujesz to niżej w teście „Rozmiar”.', kolor: '#38bdf8' },
+  { n: 1, t: 'Rozmiar, indeks nośności i prędkości', o: '205/55 R16 91V: szerokość, profil, średnica felgi, nośność i maksymalna prędkość. Rozszyfrujesz to niżej w teście „Rozmiar”.', kolor: '#38bdf8' },
   { n: 2, t: 'Rodzaj opony: zimowa czy całoroczna', o: 'Symbol góry z płatkiem śniegu (3PMSF) to opona sprawdzona w warunkach zimowych. Samo „M+S” (błoto i śnieg) to tylko deklaracja producenta, bez testu.', kolor: '#a78bfa' },
   { n: 3, t: 'Data produkcji (DOT)', o: 'Ostatnie 4 cyfry kodu DOT: tydzień i rok. 2321 = 23. tydzień 2021 r.', kolor: '#34d399' },
-  { n: 4, t: 'Wskaźnik zużycia TWI', o: 'Mały trójkąt lub napis TWI na boku pokazuje, gdzie w rowkach bieżnika są progi 1,6 mm. Gdy bieżnik zrówna się z progiem – opona do wymiany.', kolor: '#fbbf24' },
-  { n: 5, t: 'MAX PRESS – to nie jest ciśnienie do pompowania', o: 'To największe ciśnienie, jakie opona wytrzyma. Pompuj według tabliczki w aucie (niżej), nie według tego napisu.', kolor: '#fb7185' }
+  { n: 4, t: 'Wskaźnik zużycia TWI', o: 'Mały trójkąt lub napis TWI na boku pokazuje, gdzie w rowkach bieżnika są progi 1,6 mm. Gdy bieżnik zrówna się z progiem, opona idzie do wymiany.', kolor: '#fbbf24' },
+  { n: 5, t: 'MAX PRESS to nie ciśnienie do pompowania', o: 'To największe ciśnienie, jakie opona wytrzyma. Pompuj według tabliczki w aucie (niżej), nie według tego napisu.', kolor: '#fb7185' }
 ];
 
 // Pozycje napisów na łuku opony (kąt w stopniach: 0 = góra, ujemny = w lewo)
@@ -144,8 +144,8 @@ export function BokOpony() {
 
 const MIEJSCA = [
   { n: 'A', t: 'Słupek przy drzwiach kierowcy', o: 'Najczęściej: naklejka na środkowym słupku (B), widoczna po otwarciu drzwi.', x: 318, y: 142 },
-  { n: 'B', t: 'Klapka wlewu paliwa', o: 'Druga najczęstsza lokalizacja – naklejka od wewnątrz klapki.', x: 505, y: 128 },
-  { n: 'C', t: 'Instrukcja obsługi', o: 'Zawsze tam jest – w tabeli z danymi technicznymi albo w rozdziale o kołach i oponach.', x: 228, y: 120 }
+  { n: 'B', t: 'Klapka wlewu paliwa', o: 'Druga najczęstsza lokalizacja: naklejka od wewnątrz klapki.', x: 505, y: 128 },
+  { n: 'C', t: 'Instrukcja obsługi', o: 'Zawsze tam jest, w tabeli z danymi technicznymi albo w rozdziale o kołach i oponach.', x: 228, y: 120 }
 ];
 
 export function GdzieCisnienie() {

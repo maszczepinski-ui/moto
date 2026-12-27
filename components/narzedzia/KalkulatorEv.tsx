@@ -20,8 +20,8 @@ export default function KalkulatorEv({ cenaPb, cenaLpg, domStart = 'g11' }: { ce
   const rok = (x: number) => (x * km) / 100;
   const slupki = [
     { n: 'Elektryk (Twój miks)', v: ev, k: 'bg-emerald-500' },
-    { n: 'Elektryk – tylko dom', v: koszt100(kwh, dom), k: 'bg-emerald-300' },
-    { n: 'Elektryk – tylko DC', v: koszt100(kwh, 'dc'), k: 'bg-amber-400' },
+    { n: 'Elektryk, tylko dom', v: koszt100(kwh, dom), k: 'bg-emerald-300' },
+    { n: 'Elektryk, tylko DC', v: koszt100(kwh, 'dc'), k: 'bg-amber-400' },
     { n: 'Benzyna', v: benzyna, k: 'bg-slate-500' },
     { n: 'LPG', v: lpg, k: 'bg-slate-400' }
   ];

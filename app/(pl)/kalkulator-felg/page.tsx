@@ -7,7 +7,7 @@ import { POPULARNE, STAN_FELG, nazwaOpony, slugOpony } from '@/lib/narzedzia/fel
 import { SEKCJE_FELGI, PYTANIA_FELGI, ZRODLA_FELGI } from '@/lib/narzedzia/felgi-tresc';
 import { site } from '@/config/site';
 
-const TYTUL = 'Kalkulator felg i ET – czy koła się zmieszczą?';
+const TYTUL = 'Kalkulator felg i ET: czy koła się zmieszczą?';
 const OPIS = 'Porównaj obecne i nowe koła: szerokość opony, felgi (J) i ET. Zobacz na rysunku, o ile koło wysunie się w nadkolu, jak zmieni się prześwit i odczyt licznika.';
 
 export const metadata: Metadata = {
@@ -32,7 +32,7 @@ export default function FelgiPage() {
       przedTrescia={
         <SiatkaCta>
           <CtaOpony karta="narzedzie-felgi" />
-          <Odnosnik href="/dobor-opon/" ikona={Tag} tytul="Dobór opon i ceny" tekst="Opony w Twoim rozmiarze – porównaj marki i ceny." />
+          <Odnosnik href="/dobor-opon/" ikona={Tag} tytul="Dobór opon i ceny" tekst="Opony w Twoim rozmiarze. Porównaj marki i ceny." />
           <Odnosnik href="/zamiennik-opon/" ikona={Ruler} tytul="Zamienniki rozmiaru opon" tekst="Jakie rozmiary mają prawie tę samą średnicę koła." />
           <Odnosnik href="/opony/" ikona={CircleDot} tytul="Co znaczy rozmiar, DOT i bieżnik" tekst="Odczytaj oznaczenia z boku opony i sprawdź jej wiek." />
         </SiatkaCta>
@@ -55,7 +55,7 @@ export default function FelgiPage() {
       pytania={PYTANIA_FELGI}
       zrodla={ZRODLA_FELGI}
       stan={STAN_FELG}
-      uwaga="Wyniki są orientacyjne – luz w nadkolu zależy od konkretnego auta."
+      uwaga="Wyniki są orientacyjne. Luz w nadkolu zależy od konkretnego auta."
     />
   );
 }

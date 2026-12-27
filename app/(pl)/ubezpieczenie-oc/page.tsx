@@ -11,7 +11,7 @@ import { bezpiecznyJson } from '@/lib/bezpieczenstwo';
 import { site } from '@/config/site';
 
 export const metadata: Metadata = {
-  title: 'Porównaj ceny OC i AC – kalkulator ubezpieczenia auta',
+  title: 'Porównaj ceny OC i AC: kalkulator ubezpieczenia auta',
   description:
     'Porównaj ceny OC i AC u wielu ubezpieczycieli. Co przygotować do kalkulatora, kiedy zmienić ubezpieczyciela, jak nie przegapić końca polisy i ile kosztuje brak OC.',
   alternates: { canonical: '/ubezpieczenie-oc/', languages: hreflang('/ubezpieczenie-oc/') }
@@ -22,7 +22,7 @@ const K = { slug: 'ubezpieczenie-oc', marka: '', model: '' };
 const FAQ = [
   {
     q: 'Czy polisa OC przedłuża się automatycznie?',
-    a: 'Tak. Jeśli jej nie wypowiesz najpóźniej dzień przed końcem okresu, OC odnowi się na kolejne 12 miesięcy – często po wyższej cenie. Wyjątkiem jest polisa przejęta po zakupie auta: ta sama się nie odnawia.'
+    a: 'Tak. Jeśli jej nie wypowiesz najpóźniej dzień przed końcem okresu, OC odnowi się na kolejne 12 miesięcy, często drożej. Wyjątkiem jest polisa przejęta po zakupie auta: ta sama się nie odnawia.'
   },
   {
     q: 'Co jest potrzebne do kalkulatora OC?',
@@ -94,7 +94,7 @@ export default function UbezpieczenieOcPage() {
 
         <section className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           {[
-            { href: '/poradniki/wypowiedzenie-oc/', t: 'Wypowiedzenie OC – wzór pisma', ikona: FileText },
+            { href: '/poradniki/wypowiedzenie-oc/', t: 'Wypowiedzenie OC: wzór pisma', ikona: FileText },
             { href: '/przypomnienia/', t: 'Przypomnienie o końcu OC e-mailem', ikona: BellRing },
             { href: '/poradniki/kupilem-auto-co-dalej/', t: 'Kupiłeś auto? OC po zakupie', ikona: ShieldCheck }
           ].map(({ href, t, ikona: I }) => (

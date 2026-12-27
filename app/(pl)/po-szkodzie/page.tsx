@@ -35,8 +35,8 @@ const ZAWARTOSC = [
   { ikona: FileSignature, tytul: 'Reklamacja wypełniona Twoimi danymi', opis: 'Tylko argumenty, które pasują do Twojej sprawy, z podstawą prawną. Pobierasz jako Word albo drukujesz.' },
   { ikona: Gavel, tytul: 'Plan B na odmowę', opis: 'Odpowiedź na typowe argumenty ubezpieczyciela, wezwanie do zapłaty, gdy nie odpowie w 30 dni, i treść wniosku do Rzecznika Finansowego.' },
   { ikona: ClipboardCheck, tytul: 'Pierwsze 72 godziny po szkodzie', opis: 'Co zrobić od razu: zdjęcia, zgłoszenie, oględziny, auto zastępcze i czego nie podpisywać.' },
-  { ikona: FileText, tytul: 'Jak czytać kosztorys', opis: 'Stawka, części Q i P, potrącenia, rabaty, VAT – na przykładzie, z zaznaczonymi miejscami, gdzie najczęściej jest zaniżenie.' },
-  { ikona: Table2, tytul: 'Dziennik szkody', opis: 'Arkusz do zapisywania rozmów, pism i dat – sam liczy 30 i 90 dni.' }
+  { ikona: FileText, tytul: 'Jak czytać kosztorys', opis: 'Stawka, części Q i P, potrącenia, rabaty, VAT. Na przykładzie, z zaznaczonymi miejscami, gdzie najczęściej jest zaniżenie.' },
+  { ikona: Table2, tytul: 'Dziennik szkody', opis: 'Arkusz do zapisywania rozmów, pism i dat. Sam liczy 30 i 90 dni.' }
 ];
 
 /** Przykłady czerwonych flag (tak opisuje je Sprawdzacz) */
@@ -61,11 +61,11 @@ const POROWNANIE: [string, boolean, boolean][] = [
 const PYTANIA = [
   { p: 'Czy to jest porada prawna?', o: 'Nie. To narzędzie i wzory pism, które sam wysyłasz. Nie reprezentujemy Cię przed ubezpieczycielem. Przy szkodzie na osobie, bardzo dużej kwocie albo sprawie w sądzie skorzystaj z pomocy prawnika.' },
   { p: 'Dla jakich szkód jest pakiet?', o: 'Dla szkód w aucie likwidowanych z OC sprawcy (ktoś uderzył w Twoje auto). Nie dotyczy autocasco (tam decydują warunki Twojej umowy) ani zadośćuczynienia za obrażenia.' },
-  { p: 'Czy muszę dzwonić do warsztatów po stawki?', o: 'Nie. Reklamacja działa bez tego – żąda, żeby ubezpieczyciel wskazał warsztat, który naprawi auto po jego stawce. Wycena z warsztatu przyda się w drugim piśmie, jeśli ubezpieczyciel odmówi; Sprawdzacz daje gotową wiadomość do wysłania.' },
-  { p: 'Co, jeśli ubezpieczyciel odmówi?', o: 'Masz gotowy drugi krok: odpowiedź na jego argumenty i treść wniosku do Rzecznika Finansowego (interwencja jest bezpłatna). A jeśli ubezpieczyciel nie odpowie na reklamację w 30 dni, reklamację uważa się za uwzględnioną – Sprawdzacz przygotuje wtedy wezwanie do zapłaty.' },
+  { p: 'Czy muszę dzwonić do warsztatów po stawki?', o: 'Nie. Reklamacja działa bez tego: żąda, żeby ubezpieczyciel wskazał warsztat, który naprawi auto po jego stawce. Wycena z warsztatu przyda się w drugim piśmie, jeśli ubezpieczyciel odmówi. Sprawdzacz daje gotową wiadomość do wysłania.' },
+  { p: 'Co, jeśli ubezpieczyciel odmówi?', o: 'Masz gotowy drugi krok: odpowiedź na jego argumenty i treść wniosku do Rzecznika Finansowego (interwencja jest bezpłatna). A jeśli ubezpieczyciel nie odpowie na reklamację w 30 dni, reklamację uważa się za uwzględnioną. Sprawdzacz przygotuje wtedy wezwanie do zapłaty.' },
   { p: 'Czy moje dane trafiają do Was?', o: 'Nie. Liczby z kosztorysu i dane do pism zostają w Twojej przeglądarce. Na serwer trafia tylko e-mail z zamówienia, potrzebny do zalogowania.' },
-  { p: 'Ile mam czasu?', o: 'Roszczenie o szkodę w aucie przedawnia się co do zasady po 3 latach od dnia, w którym dowiedziałeś się o szkodzie i sprawcy. Zgłoszenie szkody i reklamacja przerywają ten termin. Nie czekaj jednak – im wcześniej, tym łatwiej o dowody.' },
-  { p: 'Czy mogę zwrócić pakiet?', o: 'To treść cyfrowa dostępna od razu po zakupie, więc prawo odstąpienia od umowy wygasa po jej dostarczeniu (art. 38 ust. 1 pkt 13 ustawy o prawach konsumenta). Dlatego najpierw zrób darmowy test – jeśli nie widzi podstaw do odwołania, nie kupuj.' }
+  { p: 'Ile mam czasu?', o: 'Roszczenie o szkodę w aucie przedawnia się co do zasady po 3 latach od dnia, w którym dowiedziałeś się o szkodzie i sprawcy. Zgłoszenie szkody i reklamacja przerywają ten termin. Nie czekaj jednak, im wcześniej, tym łatwiej o dowody.' },
+  { p: 'Czy mogę zwrócić pakiet?', o: 'To treść cyfrowa dostępna od razu po zakupie, więc prawo odstąpienia od umowy wygasa po jej dostarczeniu (art. 38 ust. 1 pkt 13 ustawy o prawach konsumenta). Dlatego najpierw zrób darmowy test. Jeśli nie widzi podstaw do odwołania, nie kupuj.' }
 ];
 
 export default function PoSzkodziePage() {
@@ -134,7 +134,7 @@ export default function PoSzkodziePage() {
         <div className="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 lg:grid-cols-4 gap-4 text-center">
           {[
             ['30 dni', 'ma ubezpieczyciel na wypłatę od zgłoszenia szkody'],
-            ['30 dni', 'na odpowiedź na reklamację – bez odpowiedzi jest uznana'],
+            ['30 dni', 'na odpowiedź na reklamację, bez odpowiedzi jest uznana'],
             ['3 lata', 'na dochodzenie odszkodowania za szkodę w aucie'],
             ['0 zł', 'interwencja Rzecznika Finansowego']
           ].map(([l, o]) => (
@@ -232,7 +232,7 @@ export default function PoSzkodziePage() {
             <ol className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {[
                 [Scale, 'Sprawdzasz kosztorys', 'Przepisujesz kilka liczb. Sprawdzacz pokazuje, co jest zaniżone i o ile.'],
-                [Mail, 'Wysyłasz reklamację', 'Pismo z konkretną kwotą. Ubezpieczyciel ma 30 dni na odpowiedź – Sprawdzacz pilnuje terminów.'],
+                [Mail, 'Wysyłasz reklamację', 'Pismo z konkretną kwotą. Ubezpieczyciel ma 30 dni na odpowiedź, a Sprawdzacz pilnuje terminów.'],
                 [CalendarClock, 'Odmowa? Masz plan B', 'Odpowiedź na jego argumenty, wezwanie do zapłaty albo wniosek do Rzecznika Finansowego.']
               ].map(([I, t, o], i) => {
                 const Ikona = I as typeof Zap;
@@ -262,7 +262,7 @@ export default function PoSzkodziePage() {
               <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-2">
                 <p className="font-bold text-slate-900 dark:text-white">Kancelaria odszkodowawcza</p>
                 <p className="text-sm text-slate-600 dark:text-slate-300">
-                  Nic nie robisz, ale oddajesz część odszkodowania – kancelarie same podają średnio ok. 25% odzyskanej kwoty. Rozsądne przy szkodzie na osobie albo bardzo dużej różnicy.
+                  Nic nie robisz, ale oddajesz część odszkodowania. Kancelarie same podają średnio ok. 25% odzyskanej kwoty. Rozsądne przy szkodzie na osobie albo bardzo dużej różnicy.
                 </p>
                 {kancelaria && (
                   <>
@@ -306,7 +306,7 @@ export default function PoSzkodziePage() {
         <aside id="zamow" className="lg:sticky lg:top-20 space-y-4 scroll-mt-24">
           <FormularzZamowienia aktywny={aktywny} cena={cena} regulamin="/niezbednik/regulamin/" produkt="szkoda" nazwa={PRODUKTY.szkoda.nazwa} wkrotce={!sprzedazWlaczona('szkoda')} dopisek="Płatność obsługuje Przelewy24. Dostęp do Sprawdzacza i pliki dostaniesz od razu po zapłacie, a fakturę mailem." />
           <ul className="space-y-1.5 text-sm text-slate-700 dark:text-slate-300 px-1">
-            {['Sprawdzacz kosztorysu na rok, na 3 urządzeniach', 'Pisma etapu 1 i 2 – Word, druk albo tekst', 'Poradniki PDF i dziennik szkody', 'Jednorazowa płatność, bez prowizji od odszkodowania'].map((x) => (
+            {['Sprawdzacz kosztorysu na rok, na 3 urządzeniach', 'Pisma etapu 1 i 2: Word, druk albo tekst', 'Poradniki PDF i dziennik szkody', 'Jednorazowa płatność, bez prowizji od odszkodowania'].map((x) => (
               <li key={x} className="flex gap-2">
                 <CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-600 flex-shrink-0" aria-hidden="true" />
                 {x}
@@ -317,7 +317,7 @@ export default function PoSzkodziePage() {
       </div>
 
       <p className="max-w-6xl mx-auto px-4 pb-10 text-xs text-slate-500">
-        Pakiet to narzędzie i wzory pism – nie jest poradą prawną ani reprezentacją przed ubezpieczycielem i nie gwarantuje dopłaty. Dotyczy szkód w pojeździe z OC sprawcy.
+        Pakiet to narzędzie i wzory pism. Nie jest poradą prawną ani reprezentacją przed ubezpieczycielem i nie gwarantuje dopłaty. Dotyczy szkód w pojeździe z OC sprawcy.
       </p>
 
       {/* pasek z przyciskiem na telefonie */}

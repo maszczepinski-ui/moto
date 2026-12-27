@@ -21,19 +21,19 @@ const SEKCJE: Sekcja[] = [
   {
     h2: 'Jak liczymy proponowaną obniżkę',
     akapity: [
-      'Dla każdej usterki mamy widełki kosztu naprawy w 2026 r. – części razem z robocizną w warsztacie średniej półki, dla popularnego auta. Kalkulator sumuje dolne i górne granice, bierze środek i dodaje 10% na ryzyko, bo przy rozbieraniu auta prawie zawsze wychodzi coś jeszcze (pęknięta śruba, zapieczony element, płyny do wymiany).',
-      'Propozycja nigdy nie przekracza połowy ceny auta. Jeśli lista napraw zjada więcej niż jedną trzecią wartości, kalkulator ostrzega – w takim przypadku zwykle lepiej szukać innego egzemplarza.'
+      'Dla każdej usterki mamy widełki kosztu naprawy w 2026 r.: części razem z robocizną w warsztacie średniej półki, dla popularnego auta. Kalkulator sumuje dolne i górne granice, bierze środek i dodaje 10% na ryzyko, bo przy rozbieraniu auta prawie zawsze wychodzi coś jeszcze (pęknięta śruba, zapieczony element, płyny do wymiany).',
+      'Propozycja nigdy nie przekracza połowy ceny auta. Jeśli lista napraw zjada więcej niż jedną trzecią wartości, kalkulator ostrzega. Wtedy zwykle lepiej szukać innego egzemplarza.'
     ]
   },
   {
     h2: 'Jak negocjować, żeby sprzedający się zgodził',
     lista: [
-      'Negocjuj po oględzinach i jeździe próbnej, nie przez telefon – argumenty z konkretnego auta działają lepiej niż „ile ostatecznie?”.',
+      'Negocjuj po oględzinach i jeździe próbnej, nie przez telefon. Argumenty z konkretnego auta działają lepiej niż „ile ostatecznie?”.',
       'Opieraj się na faktach: wydruk z diagnostyki, zdjęcie zużytej opony, brak faktury za rozrząd. Kalkulator podaje widełki z cenników, które możesz pokazać.',
       'Podaj jedną konkretną kwotę i warunek, np. „biorę dziś za X zł, gotówką lub przelewem natychmiastowym”.',
-      'Nie wymieniaj usterek, których nie jesteś pewien – jedna przesadzona rzecz podważa całą listę.',
+      'Nie wymieniaj usterek, których nie jesteś pewien. Jedna przesadzona rzecz podważa całą listę.',
       'Zostaw sobie margines: zacznij nieco poniżej kwoty, którą akceptujesz.',
-      'Wpisz znane usterki do umowy – chroni to obie strony, a Tobie zostawia rękojmię za wady, o których nie wiedziałeś.'
+      'Wpisz znane usterki do umowy. To chroni obie strony, a Tobie zostawia rękojmię za wady, o których nie wiedziałeś.'
     ]
   },
   {
@@ -63,7 +63,7 @@ export default function NegocjacjePage() {
       narzedzie={<KalkulatorNegocjacji />}
       przedTrescia={
         <SiatkaCta>
-          <CtaVin karta="narzedzie-negocjacje" tytul="Zanim dasz zaliczkę – sprawdź historię po VIN" />
+          <CtaVin karta="narzedzie-negocjacje" tytul="Zanim dasz zaliczkę, sprawdź historię po VIN" />
           <CtaNiezbednik miejsce="zakup" />
         </SiatkaCta>
       }
@@ -81,7 +81,7 @@ export default function NegocjacjePage() {
             {NAPRAWY.map((n) => (
               <li key={n.id}>
                 <a href={`/ile-zbic-cene-auta/${n.slug}/`} className="text-rust-700 dark:text-rust-300 hover:underline">
-                  {n.nazwa} – objawy i ile zbić
+                  {n.nazwa}: objawy i ile zbić
                 </a>
               </li>
             ))}
@@ -96,7 +96,7 @@ export default function NegocjacjePage() {
         { n: 'cenauslug.pl – koszty napraw 2026', url: 'https://cenauslug.pl/przewodnik/naprawa-silnikow-i-ukladow-napedowych' }
       ]}
       stan={STAN_NAPRAW}
-      uwaga="Koszty są orientacyjne – w autach premium i przy rzadkich silnikach bywają wyższe."
+      uwaga="Koszty są orientacyjne. W autach premium i przy rzadkich silnikach bywają wyższe."
     />
   );
 }

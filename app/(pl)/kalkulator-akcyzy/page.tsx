@@ -9,7 +9,7 @@ import { OPLATY, STAN_AKCYZY, STAWKI_AKCYZY, ZWOLNIENIE_PHEV_DO } from '@/lib/ak
 import { bezpiecznyJson } from '@/lib/bezpieczenstwo';
 
 export const metadata: Metadata = {
-  title: 'Kalkulator akcyzy 2026 – auto z zagranicy',
+  title: 'Kalkulator akcyzy 2026: auto z zagranicy',
   description:
     'Policz akcyzę i pełny koszt sprowadzenia auta z Niemiec, UE lub USA: stawki 3,1% i 18,6%, hybrydy, PHEV, cło i VAT, badanie techniczne i opłaty rejestracyjne.',
   alternates: { canonical: '/kalkulator-akcyzy/' }
@@ -22,15 +22,15 @@ const rejestracja = OPLATY.dowodRejestracyjny + OPLATY.tabliceZwykle + OPLATY.zn
 const FAQ = [
   {
     q: 'Ile wynosi akcyza na samochód w 2026 r.?',
-    a: `${p(STAWKI_AKCYZY.spalinowy.do2000)} przy silniku do 2000 cm³ i ${p(STAWKI_AKCYZY.spalinowy.do3500)} powyżej. Hybrydy: ${p(STAWKI_AKCYZY.hybryda.do2000)} do 2000 cm³ i ${p(STAWKI_AKCYZY.hybryda.do3500)} od 2001 do 3500 cm³. Hybrydy plug-in do 2000 cm³ są zwolnione do ${ZWOLNIENIE_PHEV_DO}, a auta elektryczne i wodorowe – całkowicie.`
+    a: `${p(STAWKI_AKCYZY.spalinowy.do2000)} przy silniku do 2000 cm³ i ${p(STAWKI_AKCYZY.spalinowy.do3500)} powyżej. Hybrydy: ${p(STAWKI_AKCYZY.hybryda.do2000)} do 2000 cm³ i ${p(STAWKI_AKCYZY.hybryda.do3500)} od 2001 do 3500 cm³. Hybrydy plug-in do 2000 cm³ są zwolnione do ${ZWOLNIENIE_PHEV_DO}, a auta elektryczne i wodorowe całkowicie.`
   },
   {
     q: 'Od jakiej kwoty liczy się akcyzę?',
-    a: 'Przy aucie z UE – od ceny z umowy lub faktury przeliczonej na złote (urząd może przyjąć wartość rynkową, jeśli cena jest zaniżona). Przy imporcie spoza UE – od wartości celnej powiększonej o cło.'
+    a: 'Przy aucie z UE od ceny z umowy lub faktury przeliczonej na złote (urząd może przyjąć wartość rynkową, jeśli cena jest zaniżona). Przy imporcie spoza UE od wartości celnej powiększonej o cło.'
   },
   {
     q: 'Ile kosztuje rejestracja auta sprowadzonego z zagranicy?',
-    a: `Opłaty w wydziale komunikacji to ${zl(rejestracja)} (dowód, tablice, znaki legalizacyjne i pozwolenie czasowe). Do tego badanie techniczne ${zl(OPLATY.badanie)} (z LPG ${zl(OPLATY.badanie + OPLATY.badanieLpg)}). Zaświadczenia VAT-25 nie trzeba już mieć – zniesiono je w 2015 r.`
+    a: `Opłaty w wydziale komunikacji to ${zl(rejestracja)} (dowód, tablice, znaki legalizacyjne i pozwolenie czasowe). Do tego badanie techniczne ${zl(OPLATY.badanie)} (z LPG ${zl(OPLATY.badanie + OPLATY.badanieLpg)}). Zaświadczenia VAT-25 nie potrzebujesz, zniesiono je w 2015 r.`
   },
   {
     q: 'Czy za auto z USA płaci się cło?',
@@ -58,13 +58,13 @@ export default function AkcyzaPage() {
         zdjecie="kupujesz"
         nadtytul="Auto z zagranicy"
         tytul="Kalkulator akcyzy i kosztów sprowadzenia auta"
-        opis="Akcyza, cło, VAT, badanie techniczne i opłaty rejestracyjne – policz, ile naprawdę kosztuje auto z Niemiec, UE albo USA, zanim je kupisz."
+        opis="Akcyza, cło, VAT, badanie techniczne i opłaty rejestracyjne. Policz, ile naprawdę kosztuje auto z Niemiec, UE albo USA, zanim je kupisz."
       />
 
       <KalkulatorAkcyzy />
 
       <Link href="/poradniki/sprowadzenie-auta-z-zagranicy/" className="flex items-center justify-between gap-3 bg-rust-600 hover:bg-rust-700 text-white rounded-2xl p-5 font-bold">
-        <span>Poradnik: sprowadzenie auta krok po kroku – terminy, dokumenty, rejestracja</span>
+        <span>Poradnik: sprowadzenie auta krok po kroku (terminy, dokumenty, rejestracja)</span>
         <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
       </Link>
 
@@ -84,7 +84,7 @@ export default function AkcyzaPage() {
       </section>
 
       <p className="text-xs text-slate-500">
-        Stan przepisów: {STAN_AKCYZY}. Wynik jest orientacyjny – wiążąca jest decyzja urzędu skarbowego i celnego. Źródła:{' '}
+        Stan przepisów: {STAN_AKCYZY}. Wynik jest orientacyjny, wiąże decyzja urzędu skarbowego i celnego. Źródła:{' '}
         <a href="https://arslege.pl/ustawa-o-podatku-akcyzowym/k77/a18651/" target="_blank" rel="noopener noreferrer" className="underline">
           ustawa o podatku akcyzowym, art. 104
         </a>

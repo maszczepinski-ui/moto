@@ -53,7 +53,7 @@ export default async function RankingPage({ params }: Props) {
         ))}
       </ol>
       <p className="text-xs text-slate-500">
-        Kolejność to nasza ocena na podstawie testów i własnego użytkowania. Ceny sprawdzisz na bieżąco po kliknięciu – zmieniają się codziennie. Linki są partnerskie: jeśli
+        Kolejność to nasza ocena na podstawie testów i własnego użytkowania. Ceny sprawdzisz na bieżąco po kliknięciu, bo zmieniają się codziennie. Linki są partnerskie: jeśli
         z nich skorzystasz, możemy otrzymać prowizję, a Ty nie płacisz więcej.
       </p>
       {inne.length > 0 && (

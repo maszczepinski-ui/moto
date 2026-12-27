@@ -77,7 +77,7 @@ export default function KalkulatorNegocjacji({ startowe = ['rozrzad-pasek'], cen
           </div>
           {w.udzial > 0.35 && (
             <Werdykt ton="czerwony" tytul="Naprawy to ponad jedna trzecia wartości auta">
-              Przy takiej liście często lepiej odpuścić i szukać innego egzemplarza – obok znanych usterek zwykle wychodzą kolejne.
+              Przy takiej liście często lepiej odpuścić i szukać innego egzemplarza. Obok znanych usterek zwykle wychodzą kolejne.
             </Werdykt>
           )}
           <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/60 p-4 space-y-3">

@@ -8,7 +8,7 @@ import KodStrony from '@/components/KodStrony';
 // Statystyki rynku NOWYCH aut z raportów IBRM Samar (na podstawie CEPiK) – uzupełnienie atlasu o najświeższe miesiące.
 // Dane wpisywane ręcznie w data/rynek-nowych.json (zawsze z podaniem źródła).
 export const metadata: Metadata = {
-  title: 'Rynek nowych aut w Polsce – marki, modele, chińskie auta',
+  title: 'Rynek nowych aut w Polsce: marki, modele, chińskie auta',
   description: 'Najczęściej rejestrowane nowe samochody w Polsce: marki, modele i chińscy producenci (MG, Omoda, BYD, Jaecoo, Chery). Dane IBRM Samar na podstawie CEPiK.',
   alternates: { canonical: '/rynek/' }
 };
@@ -68,7 +68,7 @@ export default function RynekPage() {
       {rynek.okresy.map((o) => (
         <section key={o.id} className="space-y-4">
           <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-            Nowe osobówki: {o.tytul} – {fmt(o.razem)} szt. ({o.zmianaRdR > 0 ? '+' : ''}
+            Nowe osobówki: {o.tytul}, {fmt(o.razem)} szt. ({o.zmianaRdR > 0 ? '+' : ''}
             {String(o.zmianaRdR).replace('.', ',')}% rok do roku)
           </h2>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">

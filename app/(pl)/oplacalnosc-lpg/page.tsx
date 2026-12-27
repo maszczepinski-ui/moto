@@ -37,7 +37,7 @@ export default function LpgPage() {
       narzedzie={<KalkulatorLpg cenaPb={c.pb95} cenaLpg={c.lpg} dataCen={c.data} />}
       przedTrescia={
         <SiatkaCta>
-          <CtaOc karta="narzedzie-lpg" tytul="Po montażu LPG – porównaj OC" />
+          <CtaOc karta="narzedzie-lpg" tytul="Po montażu LPG porównaj OC" />
         </SiatkaCta>
       }
       sekcje={SEKCJE_LPG}

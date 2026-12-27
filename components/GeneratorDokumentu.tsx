@@ -78,7 +78,7 @@ const FORMULARZE: Record<Generator, Grupa[]> = {
       pola: [
         { k: 'opis', l: 'Jak doszło do kolizji', typ: 'textarea', pod: 'Np. „Wyjeżdżając z drogi podporządkowanej nie ustąpiłem pierwszeństwa i uderzyłem w lewy bok auta poszkodowanego.”' },
         { k: 'szkody', l: 'Uszkodzenia auta poszkodowanego', typ: 'textarea' },
-        { k: 'swiadkowie', l: 'Świadkowie – imię, nazwisko, telefon (opcjonalnie)', typ: 'textarea' }
+        { k: 'swiadkowie', l: 'Świadkowie: imię, nazwisko, telefon (opcjonalnie)', typ: 'textarea' }
       ]
     }
   ],
@@ -91,9 +91,9 @@ const FORMULARZE: Record<Generator, Grupa[]> = {
           l: 'Dlaczego wypowiadasz OC',
           typ: 'select',
           opcje: [
-            ['28', 'art. 28 – nie chcę przedłużenia na kolejny rok'],
-            ['28a', 'art. 28a – mam dwie polisy OC na to samo auto'],
-            ['31', 'art. 31 – kupiłem auto z OC poprzedniego właściciela']
+            ['28', 'art. 28: nie chcę przedłużenia na kolejny rok'],
+            ['28a', 'art. 28a: mam dwie polisy OC na to samo auto'],
+            ['31', 'art. 31: kupiłem auto z OC poprzedniego właściciela']
           ]
         },
         { k: 'z_dniem', l: 'Rozwiązanie umowy z dniem (art. 31, opcjonalnie)', typ: 'date' }
@@ -141,8 +141,8 @@ const FORMULARZE: Record<Generator, Grupa[]> = {
           typ: 'select',
           szer: 'pol',
           opcje: [
-            ['nie', 'nie – brak znaku i zabezpieczenia'],
-            ['tak', 'tak – był znak ostrzegawczy']
+            ['nie', 'nie, brak znaku i zabezpieczenia'],
+            ['tak', 'tak, był znak ostrzegawczy']
           ]
         },
         {

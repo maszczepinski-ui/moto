@@ -7,7 +7,7 @@ import KodStrony from '@/components/KodStrony';
 export function generateMetadata(): Metadata {
   const ile = wszystkiePary().length;
   return {
-    title: 'Porównanie aut – porównywarka samochodów online',
+    title: 'Porównanie aut: porównywarka samochodów online',
     description: `Porównaj dwa auta obok siebie: ile ich jeździ w Polsce, roczniki, paliwa, pochodzenie, wymiary i silniki. ${ile} gotowych porównań „A czy B” wg danych CEPiK.`,
     alternates: { canonical: '/porownaj/' }
   };

@@ -34,7 +34,7 @@ export default function KalkulatorFirmy({ cenaStart = 150000 }: { cenaStart?: nu
         <div className="space-y-5">
           {w.ponadLimit > 0 ? (
             <Werdykt ton={w.strataLimit > 0 ? 'zolty' : 'szary'} tytul={`${zl(w.ponadLimit)} wartości auta jest ponad limitem ${zl(w.limit)}`}>
-              {w.strataLimit > 0 ? `Przez limit nie odliczysz tej kwoty od dochodu – zapłacisz o ${zl(w.strataLimit)} więcej podatku przez cały okres.` : 'Na ryczałcie nie odliczasz kosztów, więc limit nie zmienia Twojego podatku dochodowego.'}
+              {w.strataLimit > 0 ? `Przez limit nie odliczysz tej kwoty od dochodu i zapłacisz o ${zl(w.strataLimit)} więcej podatku przez cały okres.` : 'Na ryczałcie nie odliczasz kosztów, więc limit nie zmienia Twojego podatku dochodowego.'}
             </Werdykt>
           ) : (
             <Werdykt ton="zielony" tytul={`Auto mieści się w limicie ${zl(w.limit)}`}>

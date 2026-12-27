@@ -11,20 +11,20 @@ import { STAN_PRZEPISOW } from '@/lib/mandaty';
 import { bezpiecznyJson } from '@/lib/bezpieczenstwo';
 
 export const metadata: Metadata = {
-  title: `Taryfikator mandatów ${STAN_PRZEPISOW.split(' ')[1]} – kalkulator mandatu i punktów karnych`,
+  title: `Taryfikator mandatów ${STAN_PRZEPISOW.split(' ')[1]}: kalkulator mandatu i punktów karnych`,
   description:
-    'Ile zapłacisz za przekroczenie prędkości i ile dostaniesz punktów karnych? Kalkulator mandatu, kalkulator punktów, recydywa i zatrzymanie prawa jazdy – aktualne przepisy.',
+    'Ile zapłacisz za przekroczenie prędkości i ile dostaniesz punktów karnych? Kalkulator mandatu i punktów, recydywa i zatrzymanie prawa jazdy według aktualnych przepisów.',
   alternates: { canonical: '/mandaty/', languages: hreflang('/mandaty/') }
 };
 
 const FAQ = [
   {
     q: 'Kiedy znikają punkty karne?',
-    a: 'Po roku od zapłacenia mandatu. Jeśli sprawa trafiła do sądu – po roku od uprawomocnienia się wyroku. Kurs w WORD może zmniejszyć liczbę punktów maksymalnie o 6.'
+    a: 'Po roku od zapłacenia mandatu. Jeśli sprawa trafiła do sądu, po roku od uprawomocnienia się wyroku. Kurs w WORD może zmniejszyć liczbę punktów maksymalnie o 6.'
   },
   {
     q: 'Za co zatrzymują prawo jazdy?',
-    a: 'Za przekroczenie prędkości o ponad 50 km/h w obszarze zabudowanym oraz – od 3 marca 2026 r. – poza obszarem zabudowanym na drodze jednojezdniowej dwukierunkowej. Prawo jazdy zatrzymuje się na 3 miesiące.'
+    a: 'Za przekroczenie prędkości o ponad 50 km/h w obszarze zabudowanym, a od 3 marca 2026 r. także poza obszarem zabudowanym na drodze jednojezdniowej dwukierunkowej. Prawo jazdy zatrzymuje się na 3 miesiące.'
   },
   {
     q: 'Co to jest recydywa?',

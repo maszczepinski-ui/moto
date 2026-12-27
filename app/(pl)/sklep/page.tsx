@@ -10,7 +10,7 @@ import { zlotowki } from '@/lib/sklep/konfiguracja';
 import { FIRMA, telefonLink } from '@/lib/sklep/firma';
 
 export const metadata: Metadata = {
-  title: 'Sklep i cennik – Niezbędniki dla kierowców',
+  title: 'Sklep i cennik: Niezbędniki dla kierowców',
   description: 'Płatne pakiety plików MotoRaport: oferta, ceny brutto, jak wygląda zakup, płatność Przelewy24 (BLIK, przelew, karta), dostawa e-mailem, faktura i regulamin sklepu.',
   alternates: { canonical: '/sklep/' }
 };
@@ -125,7 +125,7 @@ export default function SklepPage() {
           <h2 className="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
             <Receipt className="w-5 h-5 text-emerald-600" aria-hidden="true" /> Faktura
           </h2>
-          <p>Do każdego zamówienia wystawiamy fakturę (bez VAT) i wysyłamy ją e-mailem – także na firmę z NIP.</p>
+          <p>Do każdego zamówienia wystawiamy fakturę (bez VAT) i wysyłamy ją e-mailem, także na firmę z NIP.</p>
         </div>
         <div className={`${karta} p-4 sm:p-5 space-y-2`}>
           <h2 className="flex items-center gap-2 font-bold text-slate-900 dark:text-white">

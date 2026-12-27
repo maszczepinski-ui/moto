@@ -49,8 +49,8 @@ export default function KalkulatorOcMlody() {
           })}
         </div>
       </fieldset>
-      <Werdykt ton={duze === 0 ? 'zielony' : duze === 1 ? 'zolty' : 'czerwony'} tytul={duze === 0 ? 'Korzystasz z najważniejszych sposobów – teraz porównaj ceny' : `Zostało ${duze} ${duze === 1 ? 'sposób' : 'sposoby'} o dużym wpływie na cenę`}>
-        {niezrobione.length ? `Najpierw: ${niezrobione.slice(0, 2).map((s) => s.nazwa.toLowerCase()).join(' i ')}.` : 'Świetnie – zostaje porównanie ofert przed każdym odnowieniem polisy.'}
+      <Werdykt ton={duze === 0 ? 'zielony' : duze === 1 ? 'zolty' : 'czerwony'} tytul={duze === 0 ? 'Korzystasz z najważniejszych sposobów. Teraz porównaj ceny' : `Zostało ${duze} ${duze === 1 ? 'sposób' : 'sposoby'} o dużym wpływie na cenę`}>
+        {niezrobione.length ? `Najpierw: ${niezrobione.slice(0, 2).map((s) => s.nazwa.toLowerCase()).join(' i ')}.` : 'Świetnie. Zostaje porównanie ofert przed każdym odnowieniem polisy.'}
       </Werdykt>
       <p className="text-xs text-slate-500">To średnie z porównywarek, nie wycena dla Ciebie. Twoją składkę poznasz dopiero po podaniu danych w kalkulatorze ubezpieczeń.</p>
     </section>

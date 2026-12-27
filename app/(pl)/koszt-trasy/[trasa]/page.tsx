@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ trasa: st
     ? `${t.a.nazwa} – ${t.b.nazwa}: ${t.km} km, autostrada i koszt paliwa`
     : `${t.a.nazwa} – ${t.b.nazwa}: ${t.km} km, ile kosztuje paliwo?`;
   const autostrada = oplaty.length
-    ? ` Płatna autostrada: ${oplaty.map((o) => `${o.nazwa.split(' ')[0]} – ${kwota(o.cena)}`).join(', ')} za osobówkę.`
+    ? ` Płatna autostrada: ${oplaty.map((o) => `${o.nazwa.split(' ')[0]} ${kwota(o.cena)}`).join(', ')} za osobówkę.`
     : '';
   return {
     title,
@@ -74,7 +74,7 @@ export default async function TrasaPage({ params }: { params: Promise<{ trasa: s
           {oplaty.length > 0 && <span className="block text-xl sm:text-2xl font-bold text-slate-500 dark:text-slate-400 mt-1">paliwo i opłaty za autostradę</span>}
         </h1>
         <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-          Trasa {t.a.nazwa} – {t.b.nazwa} to ok. <strong>{t.km} km</strong> drogą (szacunek – dokładny dystans zależy od wybranej trasy). Poniżej koszt paliwa dla typowych
+          Trasa {t.a.nazwa} – {t.b.nazwa} to ok. <strong>{t.km} km</strong> drogą (szacunek, dokładny dystans zależy od wybranej trasy). Poniżej koszt paliwa dla typowych
           aut i kalkulator, w którym wpiszesz spalanie swojego samochodu.
         </p>
       </div>

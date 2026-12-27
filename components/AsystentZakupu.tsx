@@ -23,7 +23,7 @@ import { FileSearch, Wrench, ClipboardCheck, Wallet, FileText, ExternalLink, Arr
 export function metadaneZakupu(m: CarModel): Metadata {
   const name = nazwaKarty(m);
   return {
-    title: `${name} – na co uważać przy zakupie? Lista kontrolna i formalności`,
+    title: `${name}: na co uważać przy zakupie? Lista kontrolna i formalności`,
     description: `Kupujesz ${name}? Typowe usterki, co sprawdzić na oględzinach, historia VIN, koszty utrzymania i formalności po zakupie. ${fmt(m.cepik.liczbaWPolsce)} ${sztuk(
       m.cepik.liczbaWPolsce
     )} w Polsce wg CEPiK.`,
@@ -159,7 +159,7 @@ export default function AsystentZakupu({ m }: { m: CarModel }) {
             <h3 className="font-bold text-slate-900 dark:text-white">Za darmo: Historia Pojazdu (gov.pl)</h3>
             <p className="text-sm text-slate-600 dark:text-slate-400">
               Dla aut zarejestrowanych w Polsce: przebiegi z badań technicznych, ważność OC i przeglądu. Potrzebujesz numeru VIN, numeru rejestracyjnego i daty pierwszej
-              rejestracji – poproś o nie sprzedającego.
+              rejestracji. Poproś o nie sprzedającego.
             </p>
             <a href="https://historiapojazdu.gov.pl/" target="_blank" rel="noopener" className="inline-flex items-center gap-1 text-sm font-semibold text-steel-700 dark:text-steel-300 underline">
               Otwórz historiapojazdu.gov.pl <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
@@ -169,7 +169,7 @@ export default function AsystentZakupu({ m }: { m: CarModel }) {
         <div id="gdzie-vin" className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 space-y-3 scroll-mt-20">
           <h3 className="font-bold text-slate-900 dark:text-white">Gdzie znaleźć numer VIN w {name}</h3>
           <p className="text-sm text-slate-600 dark:text-slate-400">
-            VIN ma 17 znaków. Musi być identyczny we wszystkich miejscach – każda różnica, ślady spawania albo przeklejona tabliczka to powód, żeby zrezygnować z zakupu.
+            VIN ma 17 znaków. Musi być identyczny we wszystkich miejscach. Każda różnica, ślady spawania albo przeklejona tabliczka to powód, żeby zrezygnować z zakupu.
           </p>
           {vinTu && (
             <ul className="text-sm text-slate-800 dark:text-slate-200 list-disc pl-5 space-y-1">
@@ -179,9 +179,9 @@ export default function AsystentZakupu({ m }: { m: CarModel }) {
             </ul>
           )}
           <ul className="text-sm text-slate-700 dark:text-slate-300 list-disc pl-5 space-y-1">
-            <li>Dowód rejestracyjny – pole E (i karta pojazdu, jeśli była wydana).</li>
-            <li>Tabliczka znamionowa producenta – zwykle w komorze silnika albo na słupku drzwi.</li>
-            <li>Numer wybity na nadwoziu{vinTu ? '' : ' – miejsce zależy od modelu, najczęściej ściana grodziowa w komorze silnika albo podłoga przy przednim fotelu'}.</li>
+            <li>Dowód rejestracyjny: pole E (i karta pojazdu, jeśli była wydana).</li>
+            <li>Tabliczka znamionowa producenta, zwykle w komorze silnika albo na słupku drzwi.</li>
+            <li>Numer wybity na nadwoziu{vinTu ? '' : '. Miejsce zależy od modelu, najczęściej to ściana grodziowa w komorze silnika albo podłoga przy przednim fotelu'}.</li>
             <li>W nowszych autach także tabliczka pod przednią szybą, widoczna z zewnątrz.</li>
           </ul>
           {vinTu && (
@@ -215,8 +215,8 @@ export default function AsystentZakupu({ m }: { m: CarModel }) {
         )}
         {!opisAI && usterki.length === 0 && (
           <p className="text-slate-700 dark:text-slate-300">
-            Dla tego modelu nie mamy jeszcze opisu typowych usterek – poniżej znajdziesz listę rzeczy, które warto sprawdzić w każdym aucie z takim napędem. Jeśli masz to auto,
-            napisz na kanale {site.youtubeChannelName}, co się w nim psuło – uzupełnimy opis.
+            Dla tego modelu nie mamy jeszcze opisu typowych usterek. Poniżej lista rzeczy do sprawdzenia w każdym aucie z takim napędem. Jeśli masz to auto,
+            napisz na kanale {site.youtubeChannelName}, co się w nim psuło, a uzupełnimy opis.
           </p>
         )}
         {kody.length > 0 && (
@@ -245,7 +245,7 @@ export default function AsystentZakupu({ m }: { m: CarModel }) {
             <div>
               <h3 className="font-bold text-slate-900 dark:text-white">Nie znasz się na mechanice?</h3>
               <p className="text-sm text-slate-700 dark:text-slate-300">
-                Zamów sprawdzenie auta przez mechanika przed zakupem{panelDane.moduly?.ogledziny?.partner ? ` – ${panelDane.moduly.ogledziny.partner}` : ''}. To zwykle ułamek ceny
+                Zamów sprawdzenie auta przez mechanika przed zakupem{panelDane.moduly?.ogledziny?.partner ? ` (${panelDane.moduly.ogledziny.partner})` : ''}. To zwykle ułamek ceny
                 jednej poważnej naprawy.
               </p>
             </div>
@@ -259,7 +259,7 @@ export default function AsystentZakupu({ m }: { m: CarModel }) {
       {/* 4. Koszty */}
       <Krok nr={4} id="koszty" ikona={<Wallet className="w-6 h-6 text-steel-600 dark:text-steel-400" aria-hidden="true" />} tytul="Ile będzie kosztować utrzymanie">
         <p className="text-slate-700 dark:text-slate-300">
-          Wpisz swój roczny przebieg i ceny – kalkulator policzy miesięczny koszt paliwa, serwisu i ubezpieczenia. Realne spalanie zgłaszane przez kierowców znajdziesz na{' '}
+          Wpisz swój roczny przebieg i ceny, a kalkulator policzy miesięczny koszt paliwa, serwisu i ubezpieczenia. Realne spalanie zgłaszane przez kierowców znajdziesz na{' '}
           <a href={`${m.adres}#spalanie-tytul`} className="font-semibold text-steel-700 dark:text-steel-300 underline">
             karcie modelu
           </a>
@@ -299,7 +299,7 @@ export default function AsystentZakupu({ m }: { m: CarModel }) {
           ))}
         </ol>
         <p className="text-xs text-slate-500">
-          Stan przepisów na listopad 2026 r. Terminy i opłaty mogą się zmienić – w razie wątpliwości zapytaj w wydziale komunikacji lub urzędzie skarbowym. Źródła:{' '}
+          Stan przepisów na listopad 2026 r. Terminy i opłaty mogą się zmienić, w razie wątpliwości zapytaj w wydziale komunikacji lub urzędzie skarbowym. Źródła:{' '}
           {ZRODLA_FORMALNOSCI.map((z, i) => (
             <span key={z.url}>
               {i > 0 && ', '}

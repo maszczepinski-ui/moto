@@ -18,7 +18,7 @@ export default function SekcjaNiezbednikaGlowna() {
             Jedziesz oglądać używane auto? <span className="text-amber-300">Zabierz komplet.</span>
           </h2>
           <ul className="space-y-2 text-slate-200">
-            {['Check-lista na telefon z punktami STOP – wiesz, kiedy odpuścić', 'Umowa z oświadczeniami sprzedającego o przebiegu i szkodach', 'Protokół odbioru i 15 pytań przez telefon przed wyjazdem'].map((x) => (
+            {['Check-lista na telefon z punktami STOP: wiesz, kiedy odpuścić', 'Umowa z oświadczeniami sprzedającego o przebiegu i szkodach', 'Protokół odbioru i 15 pytań przez telefon przed wyjazdem'].map((x) => (
               <li key={x} className="flex gap-2 text-sm sm:text-base">
                 <CheckCircle2 className="w-5 h-5 mt-0.5 text-amber-300 flex-shrink-0" aria-hidden="true" /> {x}
               </li>

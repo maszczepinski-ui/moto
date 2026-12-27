@@ -11,7 +11,7 @@ export default function KalkulatorSprowadzenia({ krajStart = 'de' }: { krajStart
   const kraj = KRAJE.find((k) => k.id === krajId) ?? KRAJE[0];
   const [cena, setCena] = useState(9000);
   const [kurs, setKurs] = useState(kraj.waluta === 'USD' ? 3.7 : 4.25);
-  const [kursInfo, setKursInfo] = useState('kurs przykładowy – pobieram kurs NBP…');
+  const [kursInfo, setKursInfo] = useState('kurs przykładowy, pobieram kurs NBP…');
   const [pojemnosc, setPojemnosc] = useState(1600);
   const [naped, setNaped] = useState<Naped>('spalinowy');
   const [transport, setTransport] = useState(Math.round((kraj.transportOd + kraj.transportDo) / 2 / 100) * 100);
@@ -27,7 +27,7 @@ export default function KalkulatorSprowadzenia({ krajStart = 'de' }: { krajStart
         setKurs(Math.round(j.rates[0].mid * 10000) / 10000);
         setKursInfo(`kurs średni NBP z ${j.rates[0].effectiveDate.split('-').reverse().join('.')}`);
       })
-      .catch(() => !anuluj && setKursInfo('nie udało się pobrać kursu NBP – wpisz go ręcznie'));
+      .catch(() => !anuluj && setKursInfo('nie udało się pobrać kursu NBP, wpisz go ręcznie'));
     return () => {
       anuluj = true;
     };
@@ -75,7 +75,7 @@ export default function KalkulatorSprowadzenia({ krajStart = 'de' }: { krajStart
       </div>
       {cenaPl > 0 && (
         <Werdykt ton={roznica > 3000 ? 'zielony' : roznica > 0 ? 'zolty' : 'czerwony'} tytul={roznica > 0 ? `Oszczędzasz ok. ${zl(roznica)} względem auta z Polski` : `Auto z Polski wychodzi taniej o ${zl(-roznica)}`}>
-          {roznica > 0 && roznica <= 3000 ? 'Różnica jest niewielka – doliczając czas, ryzyko i koszty dojazdu na oględziny, może się nie opłacać.' : roznica > 3000 ? 'Zanim kupisz, sprawdź historię auta w bazach zagranicznych – przy aucie sprowadzonym polska historia zaczyna się dopiero po rejestracji.' : 'Przy takiej różnicy lepiej szukać auta w Polsce – oszczędzisz czas i ryzyko.'}
+          {roznica > 0 && roznica <= 3000 ? 'Różnica jest niewielka. Doliczając czas, ryzyko i dojazd na oględziny, może się nie opłacać.' : roznica > 3000 ? 'Zanim kupisz, sprawdź historię auta w bazach zagranicznych. Przy aucie sprowadzonym polska historia zaczyna się dopiero po rejestracji.' : 'Przy takiej różnicy lepiej szukać auta w Polsce. Oszczędzisz czas i ryzyko.'}
         </Werdykt>
       )}
       <ul className="text-xs text-slate-500 space-y-1">

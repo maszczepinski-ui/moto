@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ zwrot: st
   const { zwrot } = await params;
   const z = zwrotPoSlugu(zwrot);
   if (!z) return {};
-  const tytul = `„${z.fraza}” w ogłoszeniu – co to znaczy?`;
+  const tytul = `„${z.fraza}” w ogłoszeniu: co to znaczy?`;
   const opis = `${z.znaczenie.split('. ')[0]}. Co sprawdzić i o co zapytać sprzedającego, gdy w ogłoszeniu jest „${z.fraza.toLowerCase()}”.`.slice(0, 160);
   const adres = `/slownik-ogloszen/${z.slug}/`;
   return { title: tytul, description: opis, alternates: { canonical: adres }, openGraph: { title: tytul, description: opis, url: `${site.url}${adres}` } };
@@ -49,7 +49,7 @@ export default async function ZwrotPage({ params }: { params: Promise<{ zwrot: s
       ]}
       zdjecie="kupujesz"
       nadtytul="Słownik ogłoszeń"
-      tytul={`„${z.fraza}” – co to znaczy w ogłoszeniu?`}
+      tytul={`„${z.fraza}”: co to znaczy w ogłoszeniu?`}
       opis={`${z.znaczenie.split('. ')[0]}. Sprawdź, na co uważać i o co zapytać.`}
       nazwaAplikacji="Detektor zwrotów w ogłoszeniach samochodowych"
       narzedzie={<DetektorOgloszen start={`Przykład z ogłoszenia: „${probka}”. Wklej tu całe ogłoszenie, które oglądasz.`} />}
@@ -77,7 +77,7 @@ export default async function ZwrotPage({ params }: { params: Promise<{ zwrot: s
       pytania={pytania}
       zrodla={[{ n: 'historiapojazdu.gov.pl', url: 'https://historiapojazdu.gov.pl/' }]}
       stan={STAN_SLOWNIKA}
-      uwaga="Opis zwrotu to omówienie redakcji – nie przesądza o uczciwości konkretnego sprzedającego."
+      uwaga="Opis zwrotu to omówienie redakcji. Nie przesądza o uczciwości konkretnego sprzedającego."
     />
   );
 }

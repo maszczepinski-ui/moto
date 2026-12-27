@@ -41,7 +41,7 @@ export default function FirmaPage() {
           <h2 className={H2}>Gotowe wyliczenia dla popularnych kwot</h2>
           <SiatkaCta>
             {KWOTY_FIRMA.map((k) => (
-              <Odnosnik key={k} href={`/auto-w-firmie/${slugKwoty(k)}/`} ikona={Calculator} tytul={`Auto za ${k.toLocaleString('pl-PL')} zł netto w firmie`} tekst="Ile odzyskasz i ile stracisz przez limit – dla każdego napędu i formy opodatkowania." />
+              <Odnosnik key={k} href={`/auto-w-firmie/${slugKwoty(k)}/`} ikona={Calculator} tytul={`Auto za ${k.toLocaleString('pl-PL')} zł netto w firmie`} tekst="Ile odzyskasz i ile stracisz przez limit, dla każdego napędu i formy opodatkowania." />
             ))}
           </SiatkaCta>
         </section>

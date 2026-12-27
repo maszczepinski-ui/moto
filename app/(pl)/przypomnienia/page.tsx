@@ -8,14 +8,14 @@ import StatusPrzypomnien from '@/components/StatusPrzypomnien';
 import { przypomnieniaWlaczone } from '@/lib/przypomnienia';
 
 export const metadata: Metadata = {
-  title: 'Przypomnienie o końcu OC, przeglądzie i zmianie opon – darmowe przypomnienie e-mail',
+  title: 'Przypomnienie o końcu OC, przeglądzie i zmianie opon: darmowy e-mail',
   description:
-    'Nie przegap końca polisy OC ani terminu przeglądu. Wpisz daty, a 3 tygodnie i 3 dni wcześniej dostaniesz e-mail – z linkiem do porównania cen OC. Za darmo, wypisanie jednym kliknięciem.',
+    'Nie przegap końca polisy OC ani terminu przeglądu. Wpisz daty, a 3 tygodnie i 3 dni wcześniej dostaniesz e-mail z linkiem do porównania cen OC. Za darmo, wypisanie jednym kliknięciem.',
   alternates: { canonical: '/przypomnienia/' }
 };
 
 const KROKI = [
-  { ikona: CalendarClock, t: 'Wpisz daty', o: 'Koniec OC znajdziesz na polisie, termin przeglądu – w dowodzie rejestracyjnym albo w aplikacji mObywatel.' },
+  { ikona: CalendarClock, t: 'Wpisz daty', o: 'Koniec OC znajdziesz na polisie, a termin przeglądu w dowodzie rejestracyjnym albo w aplikacji mObywatel.' },
   { ikona: MailCheck, t: 'Potwierdź e-mail', o: 'Klikasz link w wiadomości od nas. Bez potwierdzenia nic nie wysyłamy, a dane znikają po 7 dniach.' },
   { ikona: ShieldCheck, t: 'Dostajesz przypomnienie', o: '3 tygodnie i 3 dni przed terminem. Co roku od nowa, aż się wypiszesz.' }
 ];
@@ -29,7 +29,7 @@ export default function PrzypomnieniaPage() {
         zdjecie="kupujesz"
         nadtytul="Za darmo"
         tytul="Przypomnienie o OC, przeglądzie i oponach"
-        opis="Automatyczne przedłużenie OC bywa nawet o kilkaset złotych droższe niż nowa oferta. Przypomnimy Ci zawczasu – zdążysz porównać ceny."
+        opis="Automatyczne przedłużenie OC bywa nawet o kilkaset złotych droższe niż nowa oferta. Przypomnimy Ci zawczasu, zdążysz porównać ceny."
       />
       <StatusPrzypomnien />
       <section className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6">

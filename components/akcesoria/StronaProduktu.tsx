@@ -129,7 +129,7 @@ export default function StronaProduktu({ s }: { s: Strona }) {
           </ul>
           <p className="text-xs leading-relaxed text-slate-500">
             Dane techniczne pochodzą od producentów i sklepów (źródła na dole strony). Producenci podają prąd na różne sposoby (szczytowy albo rozruchowy), dlatego porównuj przede wszystkim
-            deklarowane zastosowanie. Przyciski prowadzą do Ceneo – to linki partnerskie.
+            deklarowane zastosowanie. Przyciski prowadzą do Ceneo i są to linki partnerskie.
           </p>
         </section>
 
@@ -170,7 +170,7 @@ export default function StronaProduktu({ s }: { s: Strona }) {
             ))}
           </ul>
           <p className="text-xs leading-relaxed text-slate-500">
-            Nie testowaliśmy tych urządzeń – zestawienie opiera się na danych producentów. Za przejście do sklepu przez Ceneo możemy dostać prowizję, nie zmienia to ceny dla Ciebie.
+            Nie testowaliśmy tych urządzeń, zestawienie opiera się na danych producentów. Za przejście do sklepu przez Ceneo możemy dostać prowizję, ale cena dla Ciebie się nie zmienia.
           </p>
         </section>
       </div>

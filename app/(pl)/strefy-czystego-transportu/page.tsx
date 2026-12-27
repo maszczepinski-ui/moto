@@ -10,24 +10,24 @@ import { poradnik } from '@/lib/poradniki';
 import { bezpiecznyJson } from '@/lib/bezpieczenstwo';
 
 export const metadata: Metadata = {
-  title: 'Strefa czystego transportu – kalkulator: czy wjadę?',
+  title: 'Strefa czystego transportu: czy wjadę? Kalkulator',
   description:
-    'Sprawdź, czy Twoje auto wjedzie do strefy czystego transportu w Warszawie i Krakowie – i do którego roku. Rocznik albo norma Euro, zwolnienia i oś czasu do 2034 r.',
+    'Sprawdź, czy Twoje auto wjedzie do strefy czystego transportu w Warszawie i Krakowie i do którego roku. Rocznik albo norma Euro, zwolnienia i oś czasu do 2034 r.',
   alternates: { canonical: '/strefy-czystego-transportu/' }
 };
 
 const FAQ = [
   {
     q: 'Jakie auta mogą wjechać do strefy czystego transportu w Warszawie w 2026 r.?',
-    a: 'Benzynowe i z LPG – spełniające normę Euro 3 albo wyprodukowane w 2000 r. lub później. Diesle – Euro 5 albo od 2009 r. Od 2028 r.: benzyna Euro 4 lub od 2005 r., diesel Euro 6 lub od 2014 r.'
+    a: 'Benzynowe i z LPG: norma Euro 3 albo rok produkcji 2000 lub późniejszy. Diesle: Euro 5 albo od 2009 r. Od 2028 r.: benzyna Euro 4 lub od 2005 r., diesel Euro 6 lub od 2014 r.'
   },
   {
     q: 'Jakie auta wjadą do SCT w Krakowie?',
-    a: 'Benzynowe i z LPG – Euro 4 albo rocznik 2005 i nowsze. Diesle do 3,5 t – Euro 6 albo od 2014 r. Do końca 2028 r. auto niespełniające norm wjedzie za opłatą, a mieszkańcy z autem kupionym przed 26 czerwca 2025 r. mają zwolnienie.'
+    a: 'Benzynowe i z LPG: Euro 4 albo rocznik 2005 i nowsze. Diesle do 3,5 t: Euro 6 albo od 2014 r. Do końca 2028 r. auto niespełniające norm wjedzie za opłatą, a mieszkańcy z autem kupionym przed 26 czerwca 2025 r. mają zwolnienie.'
   },
   {
     q: 'Czy hybryda może wjechać do strefy czystego transportu?',
-    a: 'Hybrydy nie mają ustawowego zwolnienia – liczy się norma Euro lub rocznik ich silnika spalinowego. Bez ograniczeń wjeżdżają tylko auta elektryczne, wodorowe i napędzane gazem ziemnym (CNG).'
+    a: 'Hybrydy nie mają ustawowego zwolnienia. Liczy się norma Euro lub rocznik ich silnika spalinowego. Bez ograniczeń wjeżdżają tylko auta elektryczne, wodorowe i napędzane gazem ziemnym (CNG).'
   },
   {
     q: 'Wystarczy rocznik, czy trzeba znać normę Euro?',
@@ -61,7 +61,7 @@ export default function StrefyPage() {
         zdjecie="trasa"
         nadtytul="Kalkulator SCT"
         tytul="Czy Twoje auto wjedzie do strefy czystego transportu?"
-        opis={`Wybierz napęd i rocznik albo normę Euro – zobaczysz, czy wjedziesz do strefy ${MIASTA_SCT.map((m) => m.wMiescie).join(' i ')} i do którego roku.`}
+        opis={`Wybierz napęd i rocznik albo normę Euro, a zobaczysz, czy wjedziesz do strefy ${MIASTA_SCT.map((m) => m.wMiescie).join(' i ')} i do którego roku.`}
       />
 
       <KalkulatorSct />

@@ -8,7 +8,7 @@ import { cenyPaliw } from '@/lib/panel';
 import { wszystkieTrasy, MIASTA_TRAS, miasto } from '@/lib/miasta';
 
 export const metadata: Metadata = {
-  title: 'Kalkulator kosztu przejazdu – ile zapłacisz za paliwo na trasie',
+  title: 'Kalkulator kosztu przejazdu: ile zapłacisz za paliwo na trasie',
   description:
     'Policz koszt paliwa lub prądu na trasie między miastami: spalanie Twojego auta, aktualne ceny paliw, podział kosztów na pasażerów i jazda w obie strony.',
   alternates: { canonical: '/koszt-trasy/' }
@@ -24,7 +24,7 @@ export default function KosztTrasyPage() {
         zdjecie="trasa"
         nadtytul="W trasie"
         tytul="Ile kosztuje przejazd?"
-        opis="Wpisz skąd i dokąd jedziesz, wybierz napęd i spalanie – policzymy koszt paliwa, także na osobę. Na kartach modeli kalkulator startuje ze spalaniem konkretnego auta."
+        opis="Wpisz, skąd i dokąd jedziesz, wybierz napęd i spalanie. Policzymy koszt paliwa, także na osobę. Na kartach modeli kalkulator startuje ze spalaniem konkretnego auta."
       />
 
       <KalkulatorTrasy ceny={ceny} naglowek={false} />
@@ -44,7 +44,7 @@ export default function KosztTrasyPage() {
           </div>
         ))}
         <p className="col-span-2 sm:col-span-4 text-xs text-slate-500">
-          Średnie ceny w Polsce z {new Date(ceny.data).toLocaleDateString('pl-PL')}. Na Twojej stacji mogą się różnić – w kalkulatorze wpiszesz własną cenę. Prąd: średnia z
+          Średnie ceny w Polsce z {new Date(ceny.data).toLocaleDateString('pl-PL')}. Na Twojej stacji mogą być inne, w kalkulatorze wpiszesz własną cenę. Prąd: średnia z
           ładowania w domu i na publicznych ładowarkach.
         </p>
       </section>
@@ -85,7 +85,7 @@ export default function KosztTrasyPage() {
           prosta). Jeśli znasz dokładny dystans z nawigacji, wpisz go w pole „Odległość”.
         </p>
         <p>
-          Spalanie w trasie jest zwykle niższe niż w mieście – dlatego kalkulator startuje od wartości „w trasie”. Auta elektryczne zużywają więcej energii przy prędkościach
+          Spalanie w trasie jest zwykle niższe niż w mieście, dlatego kalkulator startuje od wartości „w trasie”. Auta elektryczne zużywają więcej energii przy prędkościach
           autostradowych, co też uwzględniamy. Opłat za autostrady nie liczymy.
         </p>
       </section>

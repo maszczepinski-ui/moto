@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ rozmiar: 
   const o = znajdz(rozmiar);
   if (!o) return {};
   const z = zamienniki(o, 2, 5);
-  const tytul = `Zamiennik opon ${nazwaOpony(o)} – rozmiary`;
+  const tytul = `Zamiennik opon ${nazwaOpony(o)}: rozmiary`;
   const opis = `Zamienniki ${nazwaOpony(o)}: ${z.slice(0, 3).map((x) => nazwaOpony(x.opona)).join(', ')} i inne. Średnica koła ${Math.round(srednicaKola(o))} mm, różnica w % i odczyt prędkościomierza.`;
   const adres = `/zamiennik-opon/${slugOpony(o)}/`;
   return { title: tytul, description: opis, alternates: { canonical: adres }, openGraph: { title: tytul, description: opis, url: `${site.url}${adres}` } };
@@ -47,9 +47,9 @@ export default async function RozmiarPage({ params }: { params: Promise<{ rozmia
   const j = typowaFelga(o.szer);
   const sekcje: Sekcja[] = [
     {
-      h2: `Opona ${nazwa} – wymiary`,
+      h2: `Opona ${nazwa}: wymiary`,
       akapity: [
-        `Opona ${nazwa} ma szerokość ${o.szer} mm, a wysokość jej boku to ${o.profil}% szerokości, czyli ${pl(wysokoscBoku(o))} mm. Montuje się ją na felgach ${o.felga}-calowych – typowa szerokość felgi to ok. ${pl(j)}J. Średnica całego koła wynosi ${pl(srednicaKola(o), 0)} mm, a obwód ${pl(obwod(o), 0)} mm – na każdy kilometr koło obraca się ok. ${pl(1000000 / obwod(o), 0)} razy.`,
+        `Opona ${nazwa} ma szerokość ${o.szer} mm, a wysokość jej boku to ${o.profil}% szerokości, czyli ${pl(wysokoscBoku(o))} mm. Montuje się ją na felgach ${o.felga}-calowych, typowa szerokość felgi to ok. ${pl(j)}J. Średnica całego koła wynosi ${pl(srednicaKola(o), 0)} mm, a obwód ${pl(obwod(o), 0)} mm. Na każdy kilometr koło obraca się ok. ${pl(1000000 / obwod(o), 0)} razy.`,
         tenSam.length
           ? `Najbliższe zamienniki na tej samej feldze to ${tenSam.slice(0, 3).map((x) => `${nazwaOpony(x.opona)} (${x.roznicaProc > 0 ? '+' : ''}${pl(x.roznicaProc, 2)}%)`).join(', ')}.${wiekszaFelga.length ? ` Przy przejściu na felgę ${o.felga + 1}-calową sprawdź ${wiekszaFelga.slice(0, 2).map((x) => nazwaOpony(x.opona)).join(' lub ')}.` : ''}`
           : `Na tej samej feldze nie ma popularnych zamienników w tolerancji ±2%.${wiekszaFelga.length ? ` Przy feldze ${o.felga + 1}-calowej: ${wiekszaFelga.slice(0, 2).map((x) => nazwaOpony(x.opona)).join(', ')}.` : ''}`
@@ -67,10 +67,10 @@ export default async function RozmiarPage({ params }: { params: Promise<{ rozmia
     ...SEKCJE_FELGI.slice(1, 3)
   ];
   const pytania: Pytanie[] = [
-    { q: `Jaki zamiennik dla opon ${nazwa}?`, a: z2.length ? `Najbliższe rozmiary (różnica średnicy do 2%): ${z2.slice(0, 5).map((x) => `${nazwaOpony(x.opona)} (${x.roznicaProc > 0 ? '+' : ''}${pl(x.roznicaProc, 2)}%)`).join(', ')}.` : 'W tolerancji ±2% nie ma popularnych zamienników – sprawdź tolerancję ±3% w kalkulatorze.' },
+    { q: `Jaki zamiennik dla opon ${nazwa}?`, a: z2.length ? `Najbliższe rozmiary (różnica średnicy do 2%): ${z2.slice(0, 5).map((x) => `${nazwaOpony(x.opona)} (${x.roznicaProc > 0 ? '+' : ''}${pl(x.roznicaProc, 2)}%)`).join(', ')}.` : 'W tolerancji ±2% nie ma popularnych zamienników. Sprawdź tolerancję ±3% w kalkulatorze.' },
     { q: `Jaka jest średnica koła z oponą ${nazwa}?`, a: `${pl(srednicaKola(o), 0)} mm (felga ${pl(o.felga * 25.4)} mm plus dwa boki po ${pl(wysokoscBoku(o))} mm).` },
     { q: `Na jaką felgę opona ${nazwa}?`, a: `Na felgę ${o.felga}-calową, zwykle o szerokości ok. ${pl(j)}J (dopuszczalny zakres zależy od producenta opony).` },
-    ...(mniejszaFelga.length ? [{ q: `Czy zamiast ${nazwa} można dać mniejszą felgę?`, a: `Tak, np. ${mniejszaFelga.slice(0, 2).map((x) => nazwaOpony(x.opona)).join(' lub ')} na feldze ${o.felga - 1}-calowej – wyższy profil daje więcej komfortu, ale sprawdź, czy felga zmieści się na zaciskach hamulcowych.` }] : [])
+    ...(mniejszaFelga.length ? [{ q: `Czy zamiast ${nazwa} można dać mniejszą felgę?`, a: `Tak, np. ${mniejszaFelga.slice(0, 2).map((x) => nazwaOpony(x.opona)).join(' lub ')} na feldze ${o.felga - 1}-calowej. Wyższy profil daje więcej komfortu, ale sprawdź, czy felga zmieści się na zaciskach hamulcowych.` }] : [])
   ];
   return (
     <StronaNarzedzia
@@ -125,7 +125,7 @@ export default async function RozmiarPage({ params }: { params: Promise<{ rozmia
       pytania={pytania}
       zrodla={ZRODLA_FELGI}
       stan={STAN_FELG}
-      uwaga="Zamienniki wyliczamy z geometrii – przed zakupem sprawdź listę rozmiarów dopuszczonych dla auta."
+      uwaga="Zamienniki wyliczamy z geometrii. Przed zakupem sprawdź listę rozmiarów dopuszczonych dla auta."
     />
   );
 }

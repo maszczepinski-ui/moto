@@ -43,7 +43,7 @@ export default async function SytuacjaPage({ params }: { params: Promise<{ sytua
       id="wada"
       adres={adres}
       okruszki={[
-        { nazwa: 'Wada ukryta – terminy', adres: '/wada-ukryta-auta/' },
+        { nazwa: 'Wada ukryta: terminy', adres: '/wada-ukryta-auta/' },
         { nazwa: s.tytul, adres }
       ]}
       zdjecie="kupujesz"

@@ -39,7 +39,7 @@ export default function VinHero({ szablon, ogolny = '', partner, kod = '', rabat
           const kopia = !maVin && poprawny ? doSchowka(czysty) : Promise.resolve(false);
           window.open(link, '_blank', 'noopener');
           sledz('klik_partner', { modul: 'vin', partner, karta: 'strona-glowna', zVinem: poprawny ? 1 : 0 });
-          setInfo((await kopia) ? `Skopiowaliśmy VIN – wklej go na stronie ${nazwa} (Ctrl+V albo przytrzymaj palec i „Wklej”).` : '');
+          setInfo((await kopia) ? `Skopiowaliśmy VIN. Wklej go na stronie ${nazwa} (Ctrl+V albo przytrzymaj palec i „Wklej”).` : '');
         }}
       >
         <label htmlFor="vin-hero" className="sr-only">

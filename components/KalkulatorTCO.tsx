@@ -142,8 +142,8 @@ export default function KalkulatorTCO({ nazwa, naped, pojemnosc, premium }: Prop
         </div>
       </div>
       <p className="text-xs text-slate-500">
-        Wartości startowe to szacunki dla typowego egzemplarza (najczęstsza pojemność i paliwo tego modelu) – ustaw własne. Nie liczymy utraty wartości, napraw awaryjnych, AC ani parkowania.
-        Cena OC zależy głównie od kierowcy – sprawdź ją w porównywarce.
+        Wartości startowe to szacunki dla typowego egzemplarza (najczęstsza pojemność i paliwo tego modelu), ustaw własne. Nie liczymy utraty wartości, napraw awaryjnych, AC ani parkowania.
+        Cena OC zależy głównie od kierowcy. Sprawdź ją w porównywarce.
       </p>
     </section>
   );

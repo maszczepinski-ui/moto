@@ -6,7 +6,7 @@ import KodStrony from '@/components/KodStrony';
 
 export const metadata: Metadata = {
   title: 'Polecane kosmetyki i akcesoria samochodowe na sezon',
-  description: 'Sezonowe rankingi chemii, kosmetyków i akcesoriów samochodowych sprawdzonych w filmach MotoFormat – zima, wiosna, lato i jesień.',
+  description: 'Sezonowe rankingi chemii, kosmetyków i akcesoriów samochodowych sprawdzonych w filmach MotoFormat: zima, wiosna, lato i jesień.',
   alternates: { canonical: '/polecane/' },
   ...(rankingiZProduktami().length ? {} : { robots: { index: false, follow: true } })
 };
@@ -40,7 +40,7 @@ export default function PolecanePage() {
         <Okruszki sciezka={[{ nazwa: 'Polecane', adres: '/polecane/' }]} />
         <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Polecane kosmetyki i akcesoria na sezon</h1>
         <p className="text-slate-700 dark:text-slate-300">
-          Chemia, kosmetyki i akcesoria, które sprawdziliśmy w praktyce – w filmach na kanale albo we własnych autach. Rankingi zmieniają się razem z porą roku.
+          Chemia, kosmetyki i akcesoria, które sprawdziliśmy w praktyce, w filmach na kanale albo we własnych autach. Rankingi zmieniają się razem z porą roku.
         </p>
       </div>
       {teraz.length > 0 && (

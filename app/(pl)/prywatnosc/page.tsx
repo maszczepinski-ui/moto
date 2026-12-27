@@ -56,7 +56,7 @@ export default function PrywatnoscPage() {
           <h2 className="text-lg font-bold text-slate-900 dark:text-white">2. Jakie dane zbieramy</h2>
           <p>
             {przypomnienia
-              ? 'Serwis nie ma kont użytkowników. Jedyne dane osobowe, o które prosimy, to e-mail – i tylko jeśli sam zapiszesz się na przypomnienia o OC i przeglądzie (opis niżej).'
+              ? 'Serwis nie ma kont użytkowników. Jedyne dane osobowe, o które prosimy, to e-mail, i tylko jeśli sam zapiszesz się na przypomnienia o OC i przeglądzie (opis niżej).'
               : 'Serwis nie ma kont użytkowników ani newslettera i nie prosi Cię o żadne dane osobowe.'}{' '}
             {adsense || ga4
               ? 'Pliki cookies Google (reklamowe i analityczne) zapisujemy wyłącznie po wyrażeniu przez Ciebie zgody w okienku, które pojawia się przy pierwszej wizycie.'
@@ -71,7 +71,7 @@ export default function PrywatnoscPage() {
           <h2 className="text-lg font-bold text-slate-900 dark:text-white">3. Statystyki odwiedzin</h2>
           {statyczna && !ga4 && <p>Nie korzystamy z narzędzi do statystyk odwiedzin.</p>}
           {!statyczna && <p>
-            Korzystamy z Vercel Web Analytics, żeby wiedzieć, które strony są czytane. To narzędzie nie używa plików cookies i nie rozpoznaje konkretnych osób – zbiera tylko ogólne dane, np. liczbę odwiedzin danej strony, kraj i rodzaj urządzenia.
+            Korzystamy z Vercel Web Analytics, żeby wiedzieć, które strony są czytane. To narzędzie nie używa plików cookies i nie rozpoznaje konkretnych osób. Zbiera tylko ogólne dane, np. liczbę odwiedzin danej strony, kraj i rodzaj urządzenia.
           </p>}
           {ga4 && (
             <p>

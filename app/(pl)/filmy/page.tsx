@@ -8,8 +8,8 @@ import KodStrony from '@/components/KodStrony';
 import YouTubeIcon from '@/components/YouTubeIcon';
 
 export const metadata: Metadata = {
-  title: 'Filmy MotoFormat – testy, porady i zakup używanych aut',
-  description: 'Filmy z kanału MotoFormat z artykułami: testy aut, porady, kupowanie używanych samochodów i pielęgnacja – z danymi o autach w Polsce z CEPiK.',
+  title: 'Filmy MotoFormat: testy, porady i zakup używanych aut',
+  description: 'Filmy z kanału MotoFormat z artykułami: testy aut, porady, kupowanie używanych samochodów i pielęgnacja. Do tego dane o autach w Polsce z CEPiK.',
   alternates: { canonical: '/filmy/' },
   // pusta lista nie powinna trafiać do Google
   ...(opublikowane().length ? {} : { robots: { index: false, follow: true } })

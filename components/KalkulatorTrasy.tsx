@@ -266,7 +266,7 @@ export default function KalkulatorTrasy({
         {zRaportow > 0 ? (
           <p>Zużycie to średnia z {zRaportow} raportów kierowców tego modelu z jazdy w trasie.</p>
         ) : (
-          <p>Zużycie to szacunek dla jazdy w trasie typowego egzemplarza{auto ? ` (${auto.nazwa})` : ''} – wpisz swoje, jeśli je znasz.</p>
+          <p>Zużycie to szacunek dla jazdy w trasie typowego egzemplarza{auto ? ` (${auto.nazwa})` : ''}. Jeśli znasz swoje, wpisz je.</p>
         )}
         <p>
           Ceny średnie z {new Date(ceny.data).toLocaleDateString('pl-PL')}. Parkingów nie liczymy.

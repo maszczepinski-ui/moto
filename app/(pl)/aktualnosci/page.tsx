@@ -7,8 +7,8 @@ const lista = () => opublikowaneAktualnosci();
 
 export function generateMetadata(): Metadata {
   return {
-    title: 'Aktualności motoryzacyjne – akcje serwisowe, przepisy, premiery',
-    description: 'Akcje serwisowe samochodów, komunikaty dla kierowców i premiery nowych aut – aktualności z legalnych źródeł, omówione prostym językiem.',
+    title: 'Aktualności motoryzacyjne: akcje serwisowe, przepisy, premiery',
+    description: 'Akcje serwisowe samochodów, komunikaty dla kierowców i premiery nowych aut. Aktualności z legalnych źródeł, omówione prostym językiem.',
     alternates: { canonical: '/aktualnosci/' },
     // pusta lista nie powinna trafiać do Google
     ...(lista().length ? {} : { robots: { index: false, follow: true } })

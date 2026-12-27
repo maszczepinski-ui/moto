@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const k = kodPoSlugu(kod);
   if (!k) return {};
   return {
-    title: `${k.kod} – co oznacza? ${k.nazwa}: objawy i przyczyny`,
+    title: `${k.kod}: co oznacza? ${k.nazwa}, objawy i przyczyny`,
     description: `Kod błędu ${k.kod} (${k.nazwa.toLowerCase()}): ${k.objawy.slice(0, 2).join(', ').toLowerCase()}. Najczęstsze przyczyny: ${k.przyczyny.slice(0, 3).join(', ').toLowerCase()}.`,
     alternates: { canonical: `/kody-bledow/${k.kod.toLowerCase()}/` }
   };
@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const PILNOSC = {
   niska: ['Można jeździć, ale napraw przy najbliższej okazji', 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200'],
-  średnia: ['Napraw w ciągu kilku dni – usterka może się pogłębić', 'bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200'],
+  średnia: ['Napraw w ciągu kilku dni, usterka może się pogłębić', 'bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200'],
   wysoka: ['Ogranicz jazdę i jak najszybciej jedź do mechanika', 'bg-rose-100 text-rose-900 dark:bg-rose-950 dark:text-rose-200']
 } as const;
 

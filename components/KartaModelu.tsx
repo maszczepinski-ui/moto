@@ -62,17 +62,17 @@ export function metadaneKarty(m: CarModel): Metadata {
   const nowyModel = pierwszyRok >= new Date().getFullYear() - 2; // np. Chery Tiggo 9 – ludzie sprawdzają, ile ich już jeździ
   const rokTeraz = c.pierwszeRejestracje?.at(-1);
   const pojemnosc = c.pojemnosci?.find((p) => p.nazwa !== 'Inne / brak danych');
-  let title = `${name} – dane techniczne, rejestracje w Polsce, opinie`;
+  let title = `${name}: dane techniczne, rejestracje w Polsce, opinie`;
   let description = `${name}${m.lataProdukcji ? ` (${m.lataProdukcji})` : ''}: ${fmt(c.liczbaWPolsce)} ${sztuk(c.liczbaWPolsce)} zarejestrowanych w Polsce wg CEPiK${
     pal ? `, najczęściej ${pal.nazwa.toLowerCase()}` : ''
   }${silniki}. Mapa województw, roczniki${m.wymiary ? ', wymiary' : ' i pochodzenie aut'}.`;
   if (wersjeSilnikow > 0) {
-    title = `${name} – specyfikacja, dane techniczne, wersje`;
+    title = `${name}: specyfikacja, dane techniczne, wersje`;
     description = `Specyfikacja ${name}${m.lataProdukcji ? ` (${m.lataProdukcji})` : ''}: ${wersjeSilnikow} ${odmianaLiczby(wersjeSilnikow, 'wersja silnikowa', 'wersje silnikowe', 'wersji silnikowych')}${silniki.replace(', silniki', ' –')}${
       m.wymiary ? ', wymiary' : ''
     }, co sprawdzić przy zakupie. ${fmt(c.liczbaWPolsce)} ${sztuk(c.liczbaWPolsce)} w Polsce wg CEPiK.`;
   } else if (nowyModel) {
-    title = `${name} w Polsce – ile zarejestrowano, napęd, silnik`;
+    title = `${name} w Polsce: ile zarejestrowano, napęd, silnik`;
     description = `${name} w Polsce: ${fmt(c.liczbaWPolsce)} ${sztuk(c.liczbaWPolsce)} zarejestrowanych wg CEPiK${
       rokTeraz ? ` (${fmt(rokTeraz.liczba)} w ${rokTeraz.rok} r.)` : ''
     }${pal ? `, najczęściej ${pal.nazwa.toLowerCase()}` : ''}${pojemnosc ? ` ${pojemnosc.nazwa}` : ''}. Rejestracje miesiąc po miesiącu i województwa.`;
@@ -80,12 +80,12 @@ export function metadaneKarty(m: CarModel): Metadata {
   // Karta z opisanymi usterkami: ludzie najczęściej szukają „<model> usterki”, „jaki silnik”, „na co uważać”
   const maUsterki = Boolean(m.usterki?.length || opisZatwierdzony(m.slug));
   if (maUsterki) {
-    title = wersjeSilnikow > 0 ? `${name} – usterki, silniki, na co uważać` : `${name} – usterki, opinie, na co uważać`;
+    title = wersjeSilnikow > 0 ? `${name}: usterki, silniki, na co uważać` : `${name}: usterki, opinie, na co uważać`;
   }
   // Stare auta bez tabeli silników – ludzie szukają, ile ich jeszcze zostało (np. Opel Ascona)
   const ostatniRok = Number((m.lataProdukcji || '').slice(-4)) || 0;
   if (!maUsterki && wersjeSilnikow === 0 && ostatniRok > 0 && ostatniRok < 2000) {
-    title = `${name} – ile zostało w Polsce, roczniki, województwa`;
+    title = `${name}: ile zostało w Polsce, roczniki, województwa`;
   }
   // Ręcznie dopracowany tytuł i opis z zatwierdzonego opisu modelu (data/opisy/<slug>.json) mają pierwszeństwo
   const opis = opisZatwierdzony(m.slug);
@@ -100,7 +100,7 @@ export function metadaneKarty(m: CarModel): Metadata {
     description,
     alternates: { canonical: m.adres },
     openGraph: {
-      title: `${name} – ile ich jeździ w Polsce i gdzie`,
+      title: `${name}: ile ich jeździ w Polsce i gdzie`,
       description: `${fmt(c.liczbaWPolsce)} ${sztuk(c.liczbaWPolsce)} w Polsce. Mapa województw, roczniki, silniki i dane techniczne.`,
       type: 'article',
       url: m.adres
@@ -199,11 +199,11 @@ export default function KartaModelu({ m }: { m: CarModel }) {
     .sort((a, b) => b.cepik.liczbaWPolsce - a.cepik.liczbaWPolsce)
     .slice(0, 8)
     .map((x) => ({ slug: x.slug, nazwa: nazwaKarty(x), adres: x.adres, opis: `${fmt(x.cepik.liczbaWPolsce)} szt.` }));
-  const generacje = m.wszystkieGeneracje ? m.generacjeLista || [] : rodzic ? [{ slug: rodzic.slug, nazwa: `${rodzic.model} – wszystkie generacje`, adres: rodzic.adres }, ...(rodzic.generacjeLista || []).filter((g) => g.slug !== m.slug)] : [];
+  const generacje = m.wszystkieGeneracje ? m.generacjeLista || [] : rodzic ? [{ slug: rodzic.slug, nazwa: `${rodzic.model}: wszystkie generacje`, adres: rodzic.adres }, ...(rodzic.generacjeLista || []).filter((g) => g.slug !== m.slug)] : [];
 
   const filmy: (ReturnType<typeof filmyDlaModelu>[number] & { artykul?: string })[] = filmyDlaModelu(m.slug);
   if (filmy.length === 0 && youtubeId(m.youtubeId)) {
-    filmy.push({ slug: m.slug, youtube: m.youtubeId, id: youtubeId(m.youtubeId), tytul: `${name} – film na kanale ${site.youtubeChannelName}`, data: m.dataAktualizacji });
+    filmy.push({ slug: m.slug, youtube: m.youtubeId, id: youtubeId(m.youtubeId), tytul: `${name}: film na kanale ${site.youtubeChannelName}`, data: m.dataAktualizacji });
   }
   // artykuły do filmów, w których pojawia się ten model (albo jego generacje / karta zbiorcza)
   for (const w of wpisyDlaKarty([m.slug, ...(m.rodzic ? [m.rodzic] : []), ...(m.generacjeLista || []).map((g) => g.slug)])) {
@@ -289,10 +289,10 @@ export default function KartaModelu({ m }: { m: CarModel }) {
     { etykieta: 'Zarejestrowanych w Polsce', wartosc: `${fmt(c.liczbaWPolsce)} ${sztuk(c.liczbaWPolsce)}`, href: '#statystyki' },
     ...(pal ? [{ etykieta: 'Najczęstsze paliwo', wartosc: `${pal.nazwa} (${Math.round((pal.liczba / sumaPaliw) * 100)}%)`, href: '#statystyki' }] : []),
     ...(m.usterki?.length
-      ? [{ etykieta: 'Typowe usterki', wartosc: `${m.usterki.length} ${odmiana(m.usterki.length, 'opisana', 'opisane', 'opisanych')} – zobacz`, href: '#usterki' }]
+      ? [{ etykieta: 'Typowe usterki', wartosc: `${m.usterki.length} ${odmiana(m.usterki.length, 'opisana', 'opisane', 'opisanych')}, zobacz`, href: '#usterki' }]
       : []),
     ...(oceny[0]
-      ? [{ etykieta: `Ocena: ${oceny[0].generacja}`, wartosc: `${oceny[0].zalety.length} zalet, ${oceny[0].wady.length} wad – zobacz`, href: '#plusy-minusy' }]
+      ? [{ etykieta: `Ocena: ${oceny[0].generacja}`, wartosc: `${oceny[0].zalety.length} zalet, ${oceny[0].wady.length} wad, zobacz`, href: '#plusy-minusy' }]
       : []),
     ...(lpgDobrze.length
       ? [{ etykieta: 'Pod LPG', wartosc: `${lpgDobrze.length} ${odmiana(lpgDobrze.length, 'wersja dobrze znosi', 'wersje dobrze znoszą', 'wersji dobrze znosi')} gaz`, href: '#silniki', kolor: 'zielony' as const }]

@@ -6,7 +6,7 @@ import { RYZYKO_OPIS, STAN_SLOWNIKA, ZWROTY } from '@/lib/narzedzia/slownik';
 import { site } from '@/config/site';
 
 const TYTUL = 'Słownik ogłoszeń motoryzacyjnych i detektor';
-const OPIS = 'Co naprawdę znaczy „sprowadzony, opłacony”, „klima do nabicia” czy „bezwypadkowy”? Wklej ogłoszenie – podświetlimy zwroty do sprawdzenia i podpowiemy pytania.';
+const OPIS = 'Co naprawdę znaczy „sprowadzony, opłacony”, „klima do nabicia” czy „bezwypadkowy”? Wklej ogłoszenie, a podświetlimy zwroty do sprawdzenia i podpowiemy pytania.';
 
 export const metadata: Metadata = {
   title: TYTUL,
@@ -19,19 +19,19 @@ const SEKCJE: Sekcja[] = [
   {
     h2: 'Jak czytać ogłoszenia samochodowe',
     akapity: [
-      'Ogłoszenie to reklama, a nie protokół z oględzin. Większość zwrotów jest prawdziwa albo przynajmniej szczera, ale część ma ukryte drugie dno: „klima do nabicia” zwykle oznacza niedziałającą klimatyzację, a „sprowadzony, opłacony” – auto sprzedawane przez handlarza na cudzą umowę.',
-      'Detektor powyżej szuka w tekście zwrotów z naszego słownika i układa je od najbardziej ryzykownych. Każdy zwrot ma osobną stronę z wyjaśnieniem, listą rzeczy do sprawdzenia i pytaniami, które warto zadać sprzedającemu przed wyjazdem na oględziny.'
+      'Ogłoszenie to reklama, a nie protokół z oględzin. Większość zwrotów jest prawdziwa albo przynajmniej szczera, ale część ma drugie dno. „Klima do nabicia” zwykle oznacza niedziałającą klimatyzację, a „sprowadzony, opłacony” auto sprzedawane przez handlarza na cudzą umowę.',
+      'Detektor powyżej szuka w tekście zwrotów z naszego słownika i układa je od najbardziej ryzykownych. Każdy zwrot ma osobną stronę z wyjaśnieniem, listą rzeczy do sprawdzenia i pytaniami do sprzedającego przed wyjazdem na oględziny.'
     ]
   },
   {
-    h2: 'Trzy pytania, które warto zadać zawsze',
+    h2: 'Trzy pytania, które zadaj zawsze',
     lista: ['Jaki jest numer VIN? (uczciwy sprzedający poda go od razu)', 'Na kogo będzie umowa i czy auto jest zarejestrowane na Pana?', 'Co w aucie wymaga naprawy albo wymiany w najbliższym czasie?']
   }
 ];
 
 const PYTANIA: Pytanie[] = [
   { q: 'Co znaczy „sprowadzony, opłacony”?', a: 'Auto ma zapłaconą akcyzę, ale nie jest zarejestrowane w Polsce. Często sprzedaje je handlarz na umowę z poprzednim zagranicznym właścicielem, co utrudnia reklamację wad.' },
-  { q: 'Co znaczy „klima do nabicia”?', a: 'Najczęściej klimatyzacja nie działa, a przyczyną jest nieszczelność albo uszkodzona sprężarka – a nie sam brak czynnika.' },
+  { q: 'Co znaczy „klima do nabicia”?', a: 'Najczęściej klimatyzacja nie działa, a przyczyną jest nieszczelność albo uszkodzona sprężarka, a nie sam brak czynnika.' },
   { q: 'Czy „bezwypadkowy” to gwarancja?', a: 'Nie. To deklaracja sprzedającego. Sprawdź lakier miernikiem, historię szkód po VIN i poproś o wpisanie tej informacji do umowy.' },
   { q: 'Czy detektor wysyła gdzieś treść ogłoszenia?', a: 'Nie. Tekst jest sprawdzany w Twojej przeglądarce.' }
 ];
@@ -79,7 +79,7 @@ export default function SlownikPage() {
         { n: 'UOKiK – prawa konsumenta', url: 'https://prawakonsumenta.uokik.gov.pl/' }
       ]}
       stan={STAN_SLOWNIKA}
-      uwaga="Opisy zwrotów to omówienie redakcji – nie przesądzają o uczciwości konkretnego sprzedającego."
+      uwaga="Opisy zwrotów to omówienie redakcji. Nie przesądzają o uczciwości konkretnego sprzedającego."
     />
   );
 }

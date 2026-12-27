@@ -16,8 +16,8 @@ export default function KalkulatoryKarty({ m }: { m: CarModel }) {
   if (rodzina && modelMaStroneLpg(rodzina)) linki.push({ href: `/oplacalnosc-lpg/${rodzina.slug}/`, tytul: `${nazwa} na LPG`, opis: 'Po ilu km zwróci się instalacja gazowa?' });
   linki.push(
     { href: '/ile-zbic-cene-auta/', tytul: 'Ile zbić z ceny?', opis: 'Koszt usterek z oględzin i propozycja obniżki.' },
-    { href: '/formalnosci-po-zakupie-auta/', tytul: 'Terminarz po zakupie', opis: 'PCC-3, rejestracja i OC – daty i kary.' },
-    { href: '/kalendarz-napraw/', tytul: 'Kalendarz drogich napraw', opis: 'Rozrząd, sprzęgło, DPF – kiedy i za ile.' },
+    { href: '/formalnosci-po-zakupie-auta/', tytul: 'Terminarz po zakupie', opis: 'PCC-3, rejestracja i OC: daty i kary.' },
+    { href: '/kalendarz-napraw/', tytul: 'Kalendarz drogich napraw', opis: 'Rozrząd, sprzęgło, DPF: kiedy i za ile.' },
     { href: '/kalkulator-felg/', tytul: 'Kalkulator felg i ET', opis: 'Czy nowe koła zmieszczą się w nadkolu.' }
   );
   return (

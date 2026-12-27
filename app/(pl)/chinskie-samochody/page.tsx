@@ -13,7 +13,7 @@ import { site } from '@/config/site';
 const r = rankingChinskich();
 
 export const metadata: Metadata = {
-  title: `Chińskie samochody w Polsce – ranking ${r.rok}`,
+  title: `Chińskie samochody w Polsce: ranking ${r.rok}`,
   description: `Najpopularniejsze chińskie auta w Polsce w ${r.rok} r.: MG, Omoda, BYD, Chery, Jaecoo i inne. Ranking rejestracji z CEPiK, napęd, ceny i porównanie z ${r.rok - 1} r.`,
   alternates: { canonical: '/chinskie-samochody/' }
 };
@@ -25,14 +25,14 @@ export default function ChinskiePage() {
   const faq = [
     {
       q: `Jaki chiński samochód jest najpopularniejszy w Polsce w ${r.rok} r.?`,
-      a: top ? `${top.nazwa} – od stycznia do ${formatDate(r.stanNa)} zarejestrowano w Polsce ${fmt(top.ytd)} sztuk (dane CEPiK).` : 'Brak danych.'
+      a: top ? `${top.nazwa}. Od stycznia do ${formatDate(r.stanNa)} zarejestrowano w Polsce ${fmt(top.ytd)} sztuk (dane CEPiK).` : 'Brak danych.'
     },
     {
       q: 'Które chińskie marki sprzedają się w Polsce najlepiej?',
       a: r.marki
         .slice(0, 5)
         .map((m) => `${m.marka} (${fmt(m.ytd)})`)
-        .join(', ') + ` – liczba pierwszych rejestracji w ${r.rok} r.`
+        .join(', ') + `. Liczba pierwszych rejestracji w ${r.rok} r.`
     },
     {
       q: 'Czy MG to chińska marka?',
@@ -40,14 +40,14 @@ export default function ChinskiePage() {
     },
     {
       q: 'Skąd pochodzą dane w rankingu?',
-      a: 'Z państwowej Centralnej Ewidencji Pojazdów (CEPiK) – liczymy pierwsze rejestracje samochodów osobowych w Polsce. Dane aktualizujemy co miesiąc, a ranking przelicza się automatycznie.'
+      a: 'Z państwowej Centralnej Ewidencji Pojazdów (CEPiK). Liczymy pierwsze rejestracje samochodów osobowych w Polsce. Dane aktualizujemy co miesiąc, a ranking przelicza się automatycznie.'
     }
   ];
   const jsonLd = [
     {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: `Najpopularniejsze chińskie samochody w Polsce – ${r.rok}`,
+      name: `Najpopularniejsze chińskie samochody w Polsce, ${r.rok}`,
       itemListElement: r.pozycje.slice(0, 20).map((p) => ({ '@type': 'ListItem', position: p.pozycja, name: p.nazwa, url: `${site.url}${p.adres}` }))
     },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }
@@ -89,7 +89,7 @@ export default function ChinskiePage() {
           .
         </p>
         <p className="text-xs text-slate-500">
-          Strzałki pokazują zmianę miejsca {r.trendMiesieczny ? 'względem poprzedniego miesiąca' : `względem całego ${r.rok - 1} r.`}. „Nowość” – modelu nie było w rankingu wcześniej.
+          Strzałki pokazują zmianę miejsca {r.trendMiesieczny ? 'względem poprzedniego miesiąca' : `względem całego ${r.rok - 1} r.`}. „Nowość” oznacza, że modelu nie było wcześniej w rankingu.
         </p>
       </section>
 
@@ -157,7 +157,7 @@ export default function ChinskiePage() {
       )}
 
       <p className="text-xs text-slate-500">
-        Dane: CEPiK – pierwsze rejestracje samochodów osobowych w Polsce, stan na {formatDate(r.stanNa)} (nieliczne auta sprowadzone jako używane też się wliczają). Liczymy wszystkie wersje
+        Dane: CEPiK, pierwsze rejestracje samochodów osobowych w Polsce, stan na {formatDate(r.stanNa)} (nieliczne auta sprowadzone jako używane też się wliczają). Liczymy wszystkie wersje
         modelu razem. Ranking obejmuje modele z co najmniej 200 autami w Polsce i 10 rejestracjami w {r.rok} r. Statystyki rynku nowych aut wg IBRM Samar znajdziesz w dziale{' '}
         <Link href="/rynek/" className="underline">
           Rynek nowych aut

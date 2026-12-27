@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ przebieg:
   if (!km || !PRZEBIEGI_KALENDARZA.includes(km)) return {};
   const tytul = `Co wymienić przy ${tys(km)}? Lista i koszty`;
   const lista = naprawyWZakresie(km - 25000, km + 25000);
-  const opis = `Auto zbliża się do ${tys(km)}? ${lista.slice(0, 3).map((x) => x.n.krotko).join(', ')} i inne typowe naprawy – z cenami na 2026 r. i objawami.`.slice(0, 160);
+  const opis = `Auto zbliża się do ${tys(km)}? ${lista.slice(0, 3).map((x) => x.n.krotko).join(', ')} i inne typowe naprawy, z cenami na 2026 r. i objawami.`.slice(0, 160);
   const adres = `/kalendarz-napraw/${slugPrzebiegu(km)}/`;
   return { title: tytul, description: opis, alternates: { canonical: adres }, openGraph: { title: tytul, description: opis, url: `${site.url}${adres}` } };
 }
@@ -39,15 +39,15 @@ export default async function PrzebiegPage({ params }: { params: Promise<{ przeb
     {
       h2: `Typowe naprawy w okolicy ${tys(km)}`,
       akapity: [
-        `Między ${tys(km - 25000)} a ${tys(km + 25000)} w popularnych autach najczęściej trzeba się liczyć z: ${lista.map((x) => x.n.krotko.toLowerCase()).join(', ')}. Nie wszystko dotyczy każdego auta – diesel ma inne pozycje niż benzyna, a automat inne niż skrzynia manualna. Tabela poniżej pokazuje, czego dotyczy każda pozycja.`,
-        `Jeśli żadna z tych napraw nie była robiona, przygotuj ok. ${zl(sumaOd)}–${zl(sumaDo)} (suma dla wszystkich pozycji – w konkretnym aucie zwykle mniej). Kupując auto z takim przebiegiem, pytaj o faktury za każdą z nich.`
+        `Między ${tys(km - 25000)} a ${tys(km + 25000)} w popularnych autach najczęściej trzeba się liczyć z: ${lista.map((x) => x.n.krotko.toLowerCase()).join(', ')}. Nie wszystko dotyczy każdego auta. Diesel ma inne pozycje niż benzyna, a automat inne niż skrzynia manualna. Tabela poniżej pokazuje, czego dotyczy każda pozycja.`,
+        `Jeśli żadna z tych napraw nie była robiona, przygotuj ok. ${zl(sumaOd)}–${zl(sumaDo)} (suma dla wszystkich pozycji, w konkretnym aucie zwykle mniej). Kupując auto z takim przebiegiem, pytaj o faktury za każdą z nich.`
       ]
     },
     ...SEKCJE_KALENDARZ
   ];
   const pytania: Pytanie[] = [
     { q: `Co trzeba wymienić przy ${tys(km)}?`, a: `Najczęściej: ${lista.slice(0, 5).map((x) => x.n.krotko.toLowerCase()).join(', ')}. Sprawdź w książce serwisowej, co już było robione.` },
-    { q: `Czy warto kupić auto z przebiegiem ${tys(km)}?`, a: 'Tak, jeśli ma udokumentowany serwis, a cena uwzględnia zbliżające się naprawy. Brak faktur za rozrząd czy sprzęgło to argument do negocjacji.' },
+    { q: `Czy kupić auto z przebiegiem ${tys(km)}?`, a: 'Tak, jeśli ma udokumentowany serwis, a cena uwzględnia zbliżające się naprawy. Brak faktur za rozrząd czy sprzęgło to argument do negocjacji.' },
     ...PYTANIA_KALENDARZ.slice(1)
   ];
   return (

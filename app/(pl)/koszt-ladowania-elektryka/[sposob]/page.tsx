@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ sposob: s
   const { sposob } = await params;
   const s = SCENARIUSZE_EV.find((x) => x.slug === sposob);
   if (!s) return {};
-  const tytul = `${s.tytul} – koszt 100 km`;
-  const opis = `${CENY_KWH[s.zrodlo].nazwa}: ok. ${CENY_KWH[s.zrodlo].cena.toLocaleString('pl-PL')} zł/kWh. Ile kosztuje 100 km miejskim autem, kompaktem i SUV-em – i jak to wypada przy benzynie.`;
+  const tytul = `${s.tytul}: koszt 100 km`;
+  const opis = `${CENY_KWH[s.zrodlo].nazwa}: ok. ${CENY_KWH[s.zrodlo].cena.toLocaleString('pl-PL')} zł/kWh. Ile kosztuje 100 km miejskim autem, kompaktem i SUV-em i jak to wypada przy benzynie.`;
   const adres = `/koszt-ladowania-elektryka/${s.slug}/`;
   return { title: tytul.slice(0, 60), description: opis, alternates: { canonical: adres }, openGraph: { title: tytul, description: opis, url: `${site.url}${adres}` } };
 }

@@ -7,7 +7,7 @@ import { DROGI, STAN_SPRZEDAZY } from '@/lib/narzedzia/sprzedaz';
 import { site } from '@/config/site';
 
 const TYTUL = 'Gdzie sprzedać auto? Sam, komis czy skup';
-const OPIS = 'Porównaj, ile zostanie Ci na rękę przy sprzedaży samodzielnej, w komisie, u dealera i w skupie aut – i jak szybko dostaniesz pieniądze. Kalkulator 2026.';
+const OPIS = 'Porównaj, ile zostanie Ci na rękę przy sprzedaży samodzielnej, w komisie, u dealera i w skupie aut, i jak szybko dostaniesz pieniądze. Kalkulator 2026.';
 
 export const metadata: Metadata = {
   title: TYTUL,
@@ -20,7 +20,7 @@ const proc = (x: number) => `${Math.round(x * 100)}%`;
 
 const SEKCJE: Sekcja[] = [
   {
-    h2: 'Cztery drogi sprzedaży – porównanie',
+    h2: 'Cztery drogi sprzedaży: porównanie',
     akapity: [
       'Im szybciej i wygodniej chcesz sprzedać auto, tym mniej pieniędzy zostanie Ci w kieszeni. Skup zapłaci od ręki, ale zwykle 15–20% poniżej ceny rynkowej. Samodzielna sprzedaż daje najwięcej, ale trwa tygodnie i wymaga czasu na telefony, oględziny i negocjacje.',
       'Kalkulator uwzględnia też koszt czekania: auto traci na wartości (przyjmujemy ok. 1% miesięcznie), a Ty płacisz za OC. Przy tańszych autach i długiej sprzedaży ta różnica potrafi zjeść przewagę ogłoszenia nad komisem.'
@@ -30,11 +30,11 @@ const SEKCJE: Sekcja[] = [
   {
     h2: 'Jak sprzedać auto samodzielnie szybciej i drożej',
     lista: [
-      'Ustal cenę na podstawie kilkunastu ogłoszeń tego samego modelu, rocznika i przebiegu – za drogie auto wisi tygodniami.',
+      'Ustal cenę na podstawie kilkunastu ogłoszeń tego samego modelu, rocznika i przebiegu. Za drogie auto wisi tygodniami.',
       'Umyj auto i zrób zdjęcia w świetle dziennym, bez tablic rejestracyjnych.',
       'Przygotuj dokumenty: faktury za serwis, rozrząd, opony. Raport historii po VIN w ogłoszeniu buduje zaufanie.',
-      'Napisz uczciwie o znanych usterkach i wpisz je do umowy – kupujący nie będzie mógł z nich zrobić wady ukrytej.',
-      'Przyjmuj przelew natychmiastowy albo gotówkę w banku – nigdy nie wydawaj auta przed zaksięgowaniem pieniędzy.'
+      'Napisz uczciwie o znanych usterkach i wpisz je do umowy. Kupujący nie zrobi z nich potem wady ukrytej.',
+      'Przyjmuj przelew natychmiastowy albo gotówkę w banku. Nigdy nie wydawaj auta przed zaksięgowaniem pieniędzy.'
     ]
   },
   {
@@ -59,12 +59,12 @@ export default function GdzieSprzedacPage() {
       zdjecie="kupujesz"
       nadtytul="Sprzedaż auta"
       tytul="Gdzie sprzedać auto, żeby najwięcej zostało w kieszeni?"
-      opis="Wpisz cenę rynkową i stan auta. Porównamy sprzedaż samodzielną, komis, rozliczenie u dealera i skup – kwotę na rękę i czas."
+      opis="Wpisz cenę rynkową i stan auta. Porównamy sprzedaż samodzielną, komis, rozliczenie u dealera i skup: kwotę na rękę i czas."
       nazwaAplikacji="Kalkulator: gdzie sprzedać auto"
       narzedzie={<KalkulatorSprzedazy />}
       przedTrescia={
         <SiatkaCta>
-          <Odnosnik href="/formalnosci-po-zakupie-auta/po-sprzedazy-auta/" ikona={FileText} tytul="Formalności po sprzedaży" tekst="Zgłoszenie zbycia i powiadomienie ubezpieczyciela – terminy w kalendarzu." />
+          <Odnosnik href="/formalnosci-po-zakupie-auta/po-sprzedazy-auta/" ikona={FileText} tytul="Formalności po sprzedaży" tekst="Zgłoszenie zbycia i powiadomienie ubezpieczyciela. Terminy trafią do kalendarza." />
           <Odnosnik href="/kiedy-sprzedac-auto/" ikona={CalendarClock} tytul="Kiedy sprzedać auto?" tekst="Sprawdź, czy nie zbliżają się drogie naprawy albo zakaz wjazdu do strefy." />
           <CtaVin karta="narzedzie-gdzie-sprzedac" tytul="Raport historii auta przyspiesza sprzedaż" />
           <CtaNiezbednik miejsce="umowa" />
@@ -78,7 +78,7 @@ export default function GdzieSprzedacPage() {
         { n: 'Auto Świat – czas sprzedaży aut używanych', url: 'https://www.auto-swiat.pl/uzywane/coraz-trudniej-sprzedac-uzywany-samochod-sredni-czas-sprzedazy-sie-wydluza/v31ggx6' }
       ]}
       stan={STAN_SPRZEDAZY}
-      uwaga="Procenty i czasy to założenia redakcji – konkretne oferty mogą się różnić."
+      uwaga="Procenty i czasy to założenia redakcji. Konkretne oferty mogą się różnić."
     />
   );
 }

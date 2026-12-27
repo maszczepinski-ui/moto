@@ -245,7 +245,7 @@ function Wpis({ a }: { a: Aktualnosc }) {
         <aside className="rounded-3xl bg-amber-50 dark:bg-amber-950/30 ring-1 ring-amber-200 dark:ring-amber-900 p-5 text-amber-950 dark:text-amber-100 space-y-2">
           <p className="font-extrabold">Czy akcja dotyczy Twojego auta?</p>
           <p className="text-sm">
-            Zgłoszenia w Safety Gate pochodzą z różnych krajów UE. O tym, czy wezwanie obejmuje konkretny egzemplarz, decyduje numer VIN – zadzwoń do autoryzowanego serwisu marki
+            Zgłoszenia w Safety Gate pochodzą z różnych krajów UE. O tym, czy wezwanie obejmuje konkretny egzemplarz, decyduje numer VIN. Zadzwoń do autoryzowanego serwisu marki
             i podaj VIN z dowodu rejestracyjnego. Naprawa w ramach akcji serwisowej jest bezpłatna.
           </p>
         </aside>
@@ -276,9 +276,9 @@ function Wpis({ a }: { a: Aktualnosc }) {
         </ul>
         <p className="text-slate-500">
           {a.typ === 'jakie-auto'
-            ? 'Ocena redakcji MotoRaport. Ceny pochodzą z ogłoszeń i z czasem się zmieniają – przed zakupem sprawdź aktualne oferty. Spalanie: średnie zgłaszane przez kierowców.'
+            ? 'Ocena redakcji MotoRaport. Ceny pochodzą z ogłoszeń i z czasem się zmieniają, więc przed zakupem sprawdź aktualne oferty. Spalanie: średnie zgłaszane przez kierowców.'
             : a.typ === 'wiadomosci'
-            ? 'Tekst redakcyjny MotoRaport. Fakty sprawdziliśmy w źródłach podanych wyżej – komentarz i wnioski są nasze.'
+            ? 'Tekst redakcyjny MotoRaport. Fakty sprawdziliśmy w źródłach podanych wyżej, a komentarz i wnioski są nasze.'
             : a.typ === 'premiery'
             ? 'Tekst redakcyjny MotoRaport napisany na podstawie informacji prasowej producenta.'
             : a.typ === 'akcje-serwisowe'

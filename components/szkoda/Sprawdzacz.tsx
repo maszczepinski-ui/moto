@@ -414,24 +414,24 @@ function Narzedzie({
         <>
           {s.rodzaj === 'czesciowa' ? (
             <Karta>
-              <Naglowek pod="Wpisz tylko to, co widzisz w kosztorysie. Czego nie ma – zostaw puste.">Liczby z kosztorysu</Naglowek>
+              <Naglowek pod="Wpisz tylko to, co widzisz w kosztorysie. Czego nie ma, zostaw puste.">Liczby z kosztorysu</Naglowek>
               <div className="grid sm:grid-cols-2 gap-4">
                 <Kwota l="Stawka za roboczogodzinę (netto)" v={s.stawkaKosztorys} z={u('stawkaKosztorys')} jednostka="zł/h" pod="Szukaj „stawka”, „rbg” albo „roboczogodzina” w części o robociźnie." />
                 <Kwota l="Liczba roboczogodzin (razem)" v={s.rbg} z={u('rbg')} jednostka="h" pod="Suma godzin blacharskich i lakierniczych." />
-                <Kwota l="Stawka podana przez warsztat (opcjonalnie)" v={s.stawkaWarsztat} z={u('stawkaWarsztat')} jednostka="zł/h" pod="Nie masz? Pomiń – pismo poprosi ubezpieczyciela o wskazanie warsztatu. Gotową wiadomość do warsztatu znajdziesz w wyniku." />
+                <Kwota l="Stawka podana przez warsztat (opcjonalnie)" v={s.stawkaWarsztat} z={u('stawkaWarsztat')} jednostka="zł/h" pod="Nie masz? Pomiń. Pismo poprosi ubezpieczyciela o wskazanie warsztatu. Gotową wiadomość do warsztatu znajdziesz w wyniku." />
                 {s.stawkaWarsztat > 0 && <Tekst l="Nazwa warsztatu" v={s.nazwaWarsztatu} z={u('nazwaWarsztatu')} />}
               </div>
               <Pytanie l="Czy przy częściach są zamienniki zamiast oryginałów?" pod="Litery Q, P, PJ przy numerze części albo słowo „zamiennik”." v={s.zamienniki} z={u('zamienniki')} />
               {s.zamienniki && <Kwota l="Ile droższe byłyby części oryginalne? (opcjonalnie)" v={s.roznicaOryginaly} z={u('roznicaOryginaly')} pod="Różnica z wyceny ASO albo katalogu. Bez tej kwoty argument i tak trafi do pisma." />}
               <div className="grid sm:grid-cols-2 gap-4">
-                <Kwota l="Potrącenia od cen części" v={s.potracenia} z={u('potracenia')} pod="„Amortyzacja”, „urealnienie”, „obniżenie wartości” – suma kwot." />
-                <Kwota l="Rabaty na części i lakier" v={s.rabaty} z={u('rabaty')} pod="„Rabat”, „upust” – suma kwot." />
+                <Kwota l="Potrącenia od cen części" v={s.potracenia} z={u('potracenia')} pod="„Amortyzacja”, „urealnienie”, „obniżenie wartości”: suma kwot." />
+                <Kwota l="Rabaty na części i lakier" v={s.rabaty} z={u('rabaty')} pod="„Rabat”, „upust”: suma kwot." />
               </div>
               <Pytanie l="Czy wypłacono kwotę netto (bez VAT)?" v={s.netto} z={u('netto')} />
               {s.netto && (
                 <div className="grid sm:grid-cols-2 gap-4">
                   <Pytanie l="Czy odliczasz VAT od tego auta (firma, VAT)?" v={s.odliczamVat} z={u('odliczamVat')} />
-                  <Pytanie l="Czy auto zostało już naprawione bez faktury z VAT?" pod="Wtedy VAT się nie należy (uchwała SN III CZP 32/24)." v={s.naprawionoBezVat} z={u('naprawionoBezVat')} />
+                  <Pytanie l="Czy auto zostało już naprawione bez faktury z VAT?" pod="Wtedy VAT nie przysługuje (uchwała SN III CZP 32/24)." v={s.naprawionoBezVat} z={u('naprawionoBezVat')} />
                 </div>
               )}
               <Tekst l="Uszkodzenia pominięte w kosztorysie (opcjonalnie)" v={s.pominiete} z={u('pominiete')} wiersze={2} pod="Np. „mocowanie zderzaka, czujnik parkowania lewy”. Zrób zdjęcia z datą." />
@@ -462,11 +462,11 @@ function Narzedzie({
                 </div>
                 {mediana(s.ogloszenia) > 0 && <p className="text-sm text-slate-700 dark:text-slate-300">Środkowa cena z ogłoszeń: <b>{zl(mediana(s.ogloszenia))}</b></p>}
               </div>
-              <Kwota l="Oferta odkupu wraku, którą dostałeś (opcjonalnie)" v={s.wrakWlasny} z={u('wrakWlasny')} pod="Np. ze skupu wraków albo od warsztatu – na piśmie lub mailem." />
+              <Kwota l="Oferta odkupu wraku, którą dostałeś (opcjonalnie)" v={s.wrakWlasny} z={u('wrakWlasny')} pod="Np. ze skupu wraków albo od warsztatu, na piśmie lub mailem." />
             </Karta>
           )}
           <Karta>
-            <Naglowek pod="Opcjonalnie – jeśli te koszty dotyczą Twojej sprawy.">Dodatkowe koszty</Naglowek>
+            <Naglowek pod="Opcjonalnie, jeśli te koszty dotyczą Twojej sprawy.">Dodatkowe koszty</Naglowek>
             <div className="grid sm:grid-cols-2 gap-4">
               <Kwota l="Koszt najmu auta zastępczego" v={s.kosztNajmu} z={u('kosztNajmu')} pod="Jeśli ubezpieczyciel jeszcze go nie zwrócił." />
               {s.kosztNajmu > 0 && <Tekst l="Okres najmu" v={s.okresNajmu} z={u('okresNajmu')} pod="np. 3–17.11.2026" />}
@@ -490,7 +490,7 @@ function Narzedzie({
             <Naglowek pod="Zaznaczone argumenty trafią do pism. Odznacz te, z którymi się nie zgadzasz.">Co znaleźliśmy</Naglowek>
             {pasujace.length === 0 ? (
               <p className="text-slate-700 dark:text-slate-300">
-                Nie widzimy argumentów do odwołania na podstawie wpisanych danych. Sprawdź, czy wszystko przepisałeś z kosztorysu – a jeśli tak, kosztorys może być w porządku.
+                Nie widzimy argumentów do odwołania na podstawie wpisanych danych. Sprawdź, czy wszystko przepisałeś z kosztorysu. Jeśli tak, kosztorys może być w porządku.
               </p>
             ) : (
               <ul className="space-y-3">
@@ -552,7 +552,7 @@ function Narzedzie({
           )}
           {s.rodzaj === 'czesciowa' && !s.stawkaWarsztat && (
             <Karta>
-              <Naglowek pod="Opcjonalnie. Wycena z warsztatu to najmocniejszy dowód przy sporze o stawkę – przyda się zwłaszcza w drugim piśmie.">Zapytaj 1–2 warsztaty o stawkę</Naglowek>
+              <Naglowek pod="Opcjonalnie. Wycena z warsztatu to najmocniejszy dowód przy sporze o stawkę, przyda się zwłaszcza w drugim piśmie.">Zapytaj 1–2 warsztaty o stawkę</Naglowek>
               <p className="text-sm rounded-xl bg-slate-50 dark:bg-slate-950 p-4 text-slate-800 dark:text-slate-200">{wypelnij(dane.wiadomoscWarsztat, w)}</p>
               <KopiujPrzycisk tekst={wypelnij(dane.wiadomoscWarsztat, w)} etykieta="Kopiuj wiadomość" />
             </Karta>
@@ -567,7 +567,7 @@ function Narzedzie({
       {krok === 'pisma' && (
         <>
           <Karta>
-            <Naglowek pod="Wyślij reklamację listem poleconym za potwierdzeniem odbioru albo przez formularz reklamacji ubezpieczyciela. Zapisz datę doręczenia – od niej liczy się 30 dni.">Etap 1 – wysyłasz teraz</Naglowek>
+            <Naglowek pod="Wyślij reklamację listem poleconym za potwierdzeniem odbioru albo przez formularz reklamacji ubezpieczyciela. Zapisz datę doręczenia, bo od niej liczy się 30 dni.">Etap 1: wysyłasz teraz</Naglowek>
             <div className="space-y-3">
               {pisma1.map((p) => (
                 <KartaPisma key={p.id} p={p} s={s} dane={dane} nazwaPliku={`${p.id}-${s.numerSzkody || 'szkoda'}.docx`.replace(/[^\w.-]+/g, '-')} />
@@ -575,7 +575,7 @@ function Narzedzie({
             </div>
           </Karta>
           <Karta>
-            <Naglowek pod="Wróć tutaj po 30 dniach od doręczenia reklamacji albo gdy przyjdzie odpowiedź.">Etap 2 – po odpowiedzi (albo jej braku)</Naglowek>
+            <Naglowek pod="Wróć tutaj po 30 dniach od doręczenia reklamacji albo gdy przyjdzie odpowiedź.">Etap 2: po odpowiedzi (albo jej braku)</Naglowek>
             <div className="grid sm:grid-cols-2 gap-4">
               <Tekst l="Data reklamacji (na piśmie)" typ="date" v={s.dataReklamacji} z={u('dataReklamacji')} />
               <Tekst l="Data doręczenia reklamacji" typ="date" v={s.dataDoreczeniaReklamacji} z={u('dataDoreczeniaReklamacji')} pod="Z potwierdzenia odbioru albo potwierdzenia formularza." />
@@ -598,7 +598,7 @@ function Narzedzie({
             </div>
             {s.odpowiedzWTerminie === 'nie' && !art8Gotowe(s) && (
               <p className="text-sm text-amber-800 dark:text-amber-200 bg-amber-50 dark:bg-amber-950/40 rounded-xl px-3 py-2">
-                {s.dataDoreczeniaReklamacji ? 'Od doręczenia reklamacji nie minęło jeszcze 30 dni – poczekaj z wezwaniem do terminu w kalendarzu.' : 'Wpisz datę doręczenia reklamacji, żeby sprawdzić, czy minęło 30 dni.'}
+                {s.dataDoreczeniaReklamacji ? 'Od doręczenia reklamacji nie minęło jeszcze 30 dni. Poczekaj z wezwaniem do terminu w kalendarzu.' : 'Wpisz datę doręczenia reklamacji, żeby sprawdzić, czy minęło 30 dni.'}
               </p>
             )}
             {s.odpowiedzWTerminie === 'tak' && (
@@ -645,7 +645,7 @@ function Partner({ kancelaria, miejsce }: { kancelaria: { partner: string; url: 
     <aside className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-4 space-y-2">
       <p className="font-bold text-slate-900 dark:text-white">Nie chcesz prowadzić sprawy sam?</p>
       <p className="text-sm text-slate-600 dark:text-slate-300">
-        Możesz przekazać ją kancelarii – razem z pismami, które już masz. Kancelaria zwykle bierze część odzyskanej kwoty, więc przy mniejszych kwotach zwykle bardziej opłaca się działać samodzielnie.
+        Możesz przekazać ją kancelarii razem z pismami, które już masz. Kancelaria zwykle bierze część odzyskanej kwoty, więc przy mniejszych kwotach zwykle bardziej opłaca się działać samemu.
       </p>
       <LinkPartnerski href={kancelaria.url} modul="kancelaria" partner={kancelaria.partner} karta={`po-szkodzie-${miejsce}`} className="inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-slate-700 px-4 py-2.5 text-sm font-semibold hover:border-slate-500">
         Bezpłatna analiza: {kancelaria.partner}

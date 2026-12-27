@@ -22,7 +22,7 @@ const gsc = (process.env.NEXT_PUBLIC_GSC_VERIFICATION || panelDane.seo?.gsc || '
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} – ile aut danego modelu jeździ w Polsce i gdzie`,
+    default: `${site.name}: ile aut danego modelu jeździ w Polsce i gdzie`,
     template: `%s | ${site.name}`
   },
   description:
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   appleWebApp: { capable: true, title: site.name, statusBarStyle: 'default' },
   openGraph: {
     siteName: site.name,
-    title: `${site.name} – ile ich jeździ w Polsce i gdzie`,
+    title: `${site.name}: ile ich jeździ w Polsce i gdzie`,
     description: 'Mapa województw, roczniki, silniki i wymiary popularnych modeli aut.',
     locale: 'pl_PL',
     type: 'website'

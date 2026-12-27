@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ model: st
   if (!m) return {};
   const d = lpgModelu(m);
   const nazwa = `${m.marka} ${m.model}`;
-  const tytul = `${nazwa} na LPG – czy się opłaca?`;
+  const tytul = `${nazwa} na LPG: czy się opłaca?`;
   const opis = `${d.lpg.toLocaleString('pl-PL')} aut ${nazwa} jeździ w Polsce na gazie (${proc(d.udzialLpg)}). Policz zwrot instalacji LPG, oszczędność na 100 km i sprawdź, które silniki ją znoszą.`;
   const adres = `/oplacalnosc-lpg/${m.slug}/`;
   return { title: tytul, description: opis, alternates: { canonical: adres }, openGraph: { title: tytul, description: opis, url: `${site.url}${adres}` } };
@@ -46,9 +46,9 @@ export default async function LpgModeluPage({ params }: { params: Promise<{ mode
   const przyklad = policzLpg({ spalanie, kmRocznie: 15000, cenaPb: c.pb95, cenaLpg: c.lpg, koszt: INSTALACJE[typ].domyslnie, typ });
   const sekcje: Sekcja[] = [
     {
-      h2: `${nazwa} na gazie – dane z CEPiK`,
+      h2: `${nazwa} na gazie: dane z CEPiK`,
       akapity: [
-        `W Polsce jeździ ${d.lpg.toLocaleString('pl-PL')} aut ${nazwa} z instalacją LPG – to ${proc(d.udzialLpg)} wszystkich zarejestrowanych egzemplarzy tego modelu. Na samej benzynie jeździ ${proc(d.udzialBenzyny)} aut. ${d.udzialLpg >= 0.15 ? 'To jeden z modeli, w których gaz jest bardzo popularny – warsztaty dobrze znają te silniki, a części do instalacji są łatwo dostępne.' : 'Gaz nie jest tu dominujący, więc przed montażem warto znaleźć warsztat, który zna konkretny silnik.'}`,
+        `W Polsce jeździ ${d.lpg.toLocaleString('pl-PL')} aut ${nazwa} z instalacją LPG, czyli ${proc(d.udzialLpg)} wszystkich zarejestrowanych egzemplarzy tego modelu. Na samej benzynie jeździ ${proc(d.udzialBenzyny)} aut. ${d.udzialLpg >= 0.15 ? 'To jeden z modeli, w których gaz jest bardzo popularny. Warsztaty dobrze znają te silniki, a części do instalacji są łatwo dostępne.' : 'Gaz nie jest tu popularny, więc przed montażem znajdź warsztat, który zna konkretny silnik.'}`,
         `Najczęstsza pojemność silnika to ${d.pojemnosci[0]?.nazwa ?? 'ok. 1,6 l'}. Dla takiego silnika przyjmujemy spalanie ok. ${spalanie.toLocaleString('pl-PL')} l benzyny na 100 km. Przy 15 tys. km rocznie i obecnych cenach paliw (${c.pb95.toLocaleString('pl-PL')} zł za Pb95, ${c.lpg.toLocaleString('pl-PL')} zł za LPG) oszczędność to ok. ${zl(przyklad.oszczednoscRok)} rocznie, a instalacja zwraca się po ok. ${przyklad.zwrotKm ? `${przyklad.zwrotKm.toLocaleString('pl-PL')} km` : '–'}.`
       ]
     }
@@ -60,7 +60,7 @@ export default async function LpgModeluPage({ params }: { params: Promise<{ mode
       tabela: [['Silnik', 'Moc', 'Wtrysk', 'LPG'], ...d.silniki.map((s) => [s.nazwa, `${s.mocKm} KM`, s.tech?.wtrysk ?? '–', s.tech ? LPG[s.tech.lpg].tekst : '–'])]
     });
   const pytania: Pytanie[] = [
-    { q: `Czy ${nazwa} dobrze znosi LPG?`, a: d.silniki.length ? `To zależy od silnika: ${d.silniki.slice(0, 4).map((s) => `${s.nazwa} ${s.mocKm} KM – ${s.tech ? LPG[s.tech.lpg].krotko.toLowerCase() : '?'}`).join('; ')}. Silniki z wtryskiem pośrednim są najlepsze pod gaz.` : `W Polsce jeździ ${d.lpg.toLocaleString('pl-PL')} aut ${nazwa} na LPG, więc instalacje w tym modelu są sprawdzone. Kluczowy jest typ wtrysku – wtrysk pośredni najlepiej znosi gaz.` },
+    { q: `Czy ${nazwa} dobrze znosi LPG?`, a: d.silniki.length ? `To zależy od silnika: ${d.silniki.slice(0, 4).map((s) => `${s.nazwa} ${s.mocKm} KM: ${s.tech ? LPG[s.tech.lpg].krotko.toLowerCase() : '?'}`).join('; ')}. Silniki z wtryskiem pośrednim są najlepsze pod gaz.` : `W Polsce jeździ ${d.lpg.toLocaleString('pl-PL')} aut ${nazwa} na LPG, więc instalacje w tym modelu są sprawdzone. Najwięcej zależy od typu wtrysku, a wtrysk pośredni najlepiej znosi gaz.` },
     { q: `Ile kosztuje LPG do ${nazwa}?`, a: `Przy silniku z wtryskiem pośrednim zwykle ${zl(INSTALACJE.mpi4.od)}–${zl(INSTALACJE.mpi4.do)}, z wtryskiem bezpośrednim ${zl(INSTALACJE.di.od)}–${zl(INSTALACJE.di.do)}.` },
     { q: `Ile aut ${nazwa} jeździ na gazie?`, a: `Według CEPiK ${d.lpg.toLocaleString('pl-PL')}, czyli ${proc(d.udzialLpg)} zarejestrowanych aut tego modelu.` },
     ...PYTANIA_LPG.slice(1, 3)
@@ -77,7 +77,7 @@ export default async function LpgModeluPage({ params }: { params: Promise<{ mode
       nadtytul={`${nazwa} na LPG`}
       tytul={`Czy LPG w ${nazwa} się opłaca?`}
       opis={`${proc(d.udzialLpg)} aut ${nazwa} w Polsce jeździ na gazie. Policz zwrot instalacji dla swojego przebiegu i aktualnych cen paliw.`}
-      nazwaAplikacji={`Kalkulator LPG – ${nazwa}`}
+      nazwaAplikacji={`Kalkulator LPG: ${nazwa}`}
       narzedzie={<KalkulatorLpg cenaPb={c.pb95} cenaLpg={c.lpg} dataCen={c.data} spalanieStart={spalanie} typStart={typ} />}
       przedTrescia={
         <SiatkaCta>

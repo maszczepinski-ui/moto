@@ -7,7 +7,7 @@ import { partnerKancelaria } from '@/lib/panel';
 
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
-  title: 'Sprawdzacz kosztorysu – Niezbędnik po szkodzie',
+  title: 'Sprawdzacz kosztorysu: Niezbędnik po szkodzie',
   robots: { index: false, follow: false },
   alternates: { canonical: '/po-szkodzie/sprawdzacz/' }
 };

@@ -26,7 +26,7 @@ const PL: TekstyVin = {
   zVinem: 'Wpisz VIN (17 znaków)',
   bezVinu: 'Wpisz VIN (opcjonalnie)',
   blad: 'VIN ma 17 znaków (bez liter I, O, Q).',
-  skopiowano: 'Skopiowaliśmy VIN – wklej go na stronie {partner} (Ctrl+V albo przytrzymaj palec i „Wklej”).',
+  skopiowano: 'Skopiowaliśmy VIN. Wklej go na stronie {partner} (Ctrl+V albo przytrzymaj palec i „Wklej”).',
   rabatTytul: 'Rabat już w linku',
   rabatOpis: 'nalicza się sam, bez kodu',
   partnera: 'partnera'

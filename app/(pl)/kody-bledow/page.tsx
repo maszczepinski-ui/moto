@@ -4,7 +4,7 @@ import Okruszki from '@/components/Okruszki';
 import KodStrony from '@/components/KodStrony';
 
 export const metadata: Metadata = {
-  title: 'Kody błędów OBD-II – co oznaczają, objawy i przyczyny',
+  title: 'Kody błędów OBD-II: co oznaczają, objawy i przyczyny',
   description: 'Najczęstsze kody błędów silnika OBD-II (P0420, P0171, P0300, P0401, P0299 i inne): co oznaczają, jakie dają objawy, co sprawdzić i w jakich autach występują najczęściej.',
   alternates: { canonical: '/kody-bledow/' }
 };
@@ -26,7 +26,7 @@ export default function KodyPage() {
       <header className="max-w-3xl space-y-2">
         <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white">Kody błędów OBD-II</h1>
         <p className="text-slate-600 dark:text-slate-300">
-          Kody zaczynające się od P0 i P2 to kody uniwersalne – znaczą to samo w każdym aucie z gniazdem OBD-II (benzyny od 2001 r., diesle od 2004 r. w UE). Odczytasz je tanim skanerem
+          Kody zaczynające się od P0 i P2 są uniwersalne. Znaczą to samo w każdym aucie z gniazdem OBD-II (benzyny od 2001 r., diesle od 2004 r. w UE). Odczytasz je tanim skanerem
           podłączonym do gniazda pod kierownicą.
         </p>
       </header>

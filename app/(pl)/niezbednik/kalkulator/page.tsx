@@ -6,7 +6,7 @@ import { kalkulatorAktywny } from '@/lib/sklep/kalkulator';
 
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
-  title: 'Kalkulator Niezbędnika – koszty startowe i negocjacje',
+  title: 'Kalkulator Niezbędnika: koszty startowe i negocjacje',
   robots: { index: false, follow: false },
   alternates: { canonical: '/niezbednik/kalkulator/' }
 };

@@ -120,7 +120,7 @@ export default function ListaOpon({ oferty, rozmiar, slug, sezonStart, aktualiza
             </div>
           </div>
           <p className="hidden lg:block text-xs leading-relaxed text-slate-500 dark:text-slate-400 border-t border-slate-200 dark:border-slate-800 pt-4">
-            Podział na klasy to nasza ocena na podstawie pozycji marek na rynku – nie test opon.
+            Podział na klasy to nasza ocena na podstawie pozycji marek na rynku, a nie test opon.
           </p>
         </aside>
 

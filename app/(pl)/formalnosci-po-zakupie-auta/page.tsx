@@ -7,8 +7,8 @@ import { SCENARIUSZE, STAN_FORMALNOSCI } from '@/lib/narzedzia/formalnosci';
 import { SEKCJE_FORMALNOSCI, PYTANIA_FORMALNOSCI, ZRODLA_FORMALNOSCI } from '@/lib/narzedzia/formalnosci-tresc';
 import { site } from '@/config/site';
 
-const TYTUL = 'Kupiłem auto – co dalej? Terminarz';
-const OPIS = 'PCC-3 w 14 dni, rejestracja w 30 dni, OC od razu. Wpisz datę zakupu, a policzymy terminy, podatek i kary – z plikiem do kalendarza. Stan prawny 2026.';
+const TYTUL = 'Kupiłem auto, co dalej? Terminarz';
+const OPIS = 'PCC-3 w 14 dni, rejestracja w 30 dni, OC od razu. Wpisz datę zakupu, a policzymy terminy, podatek i kary. Z plikiem do kalendarza. Stan prawny 2026.';
 
 export const metadata: Metadata = {
   title: TYTUL,

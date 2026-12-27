@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ rozmiar: 
   const info = infoRozmiaru(rozmiar);
   if (!info) return {};
   const n = nazwaRozmiaru(info.r);
-  const tytul = `Opony ${n} – ceny od ${zl(info.od)} zł`;
+  const tytul = `Opony ${n}: ceny od ${zl(info.od)} zł`;
   const sezony = (['z', 'l', 'c'] as Sezon[]).filter((s) => info[s]).map((s) => `${SEZON_PRZYM[s]} (${info[s]})`).join(', ');
   const opis = `Porównaj ${liczbaOfert(info)} opon ${n}: ${sezony}. Ceny od ${zl(info.od)} zł za sztukę, aktualizowane codziennie. Premium, średnia półka i ekonomiczne.`;
   const adres = `/dobor-opon/${rozmiar}/`;
@@ -47,7 +47,7 @@ function opisRozmiaru(n: string, oferty: Oferta[]) {
     if (!l.length) continue;
     const prem = l.filter((o) => o.klasa === 'premium');
     const tekst = `Najtańsza opona ${SEZON_PRZYM[s].replace(/e$/, 'a')} to ${l[0].marka} ${l[0].model} za ${zl(l[0].cena)} zł`;
-    zdania.push(prem.length ? `${tekst}, a najtańsza marki premium – ${prem[0].marka} ${prem[0].model} za ${zl(prem[0].cena)} zł.` : `${tekst}.`);
+    zdania.push(prem.length ? `${tekst}, a najtańsza marki premium to ${prem[0].marka} ${prem[0].model} za ${zl(prem[0].cena)} zł.` : `${tekst}.`);
   }
   return zdania.join(' ');
 }
@@ -62,7 +62,7 @@ export default async function RozmiarOponPage({ params }: { params: Promise<{ ro
   const zamiennik = POPULARNE.some((p) => slugOpony(p) === rozmiar);
   const inne = rozmiaryNaFeldze(info.r[2], rozmiar);
   const pytania = [
-    { q: `Ile kosztują opony ${n}?`, a: `Najtańsza opona ${n} kosztuje teraz ${zl(info.od)} zł za sztukę, czyli komplet od ok. ${zl(info.od * 4)} zł (bez montażu). Ceny zależą od marki, sezonu i indeksów – w zestawieniu porównujesz ${liczbaOfert(info)} ofert.` },
+    { q: `Ile kosztują opony ${n}?`, a: `Najtańsza opona ${n} kosztuje teraz ${zl(info.od)} zł za sztukę, czyli komplet od ok. ${zl(info.od * 4)} zł (bez montażu). Ceny zależą od marki, sezonu i indeksów. W zestawieniu porównujesz ${liczbaOfert(info)} ofert.` },
     { q: `Na jaką felgę pasuje opona ${n}?`, a: `Na felgę ${info.r[2]}-calową. Szerokość opony to ${info.r[0]} mm, a wysokość boku ${info.r[1]}% szerokości, czyli ok. ${Math.round((info.r[0] * info.r[1]) / 100)} mm.` },
     { q: 'Jaki indeks nośności i prędkości wybrać?', a: 'Nie niższy niż w dowodzie rejestracyjnym (pole z oponami) lub instrukcji auta. Wyższy indeks jest dozwolony. Indeksy znajdziesz na boku opony zaraz po rozmiarze, np. 91H.' }
   ];
@@ -70,7 +70,7 @@ export default async function RozmiarOponPage({ params }: { params: Promise<{ ro
     <div className="pb-12">
       <NaglowekOpon
         okruszki={[{ nazwa: 'Opony', adres: '/opony/' }, { nazwa: 'Dobór opon', adres: '/dobor-opon/' }, { nazwa: n, adres: `/dobor-opon/${rozmiar}/` }]}
-        tytul={`Opony ${n} – ceny i porównanie`}
+        tytul={`Opony ${n}: ceny i porównanie`}
         opis={`Opony zimowe, letnie i całoroczne w rozmiarze ${n}: porównaj marki i ceny, filtruj według klasy i przejdź do oferty.`}
         fakty={[`${liczbaOfert(info)} ofert`, `od ${zl(info.od)} zł / szt.`, `ceny z ${dataPl(ix.aktualizacja)}`]}
         plakietka={{ gora: 'Twój rozmiar', dol: n }}

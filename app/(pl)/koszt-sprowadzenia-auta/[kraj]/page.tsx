@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ kraj: str
   const { kraj } = await params;
   const k = krajPoSlugu(kraj);
   if (!k) return {};
-  const tytul = `Sprowadzenie auta ${k.zKraju} – koszty 2026`;
+  const tytul = `Sprowadzenie auta ${k.zKraju}: koszty 2026`;
   const opis = `Ile kosztuje sprowadzenie auta ${k.zKraju} w 2026 r.: transport ${zl(k.transportOd)}–${zl(k.transportDo)}, ${k.skad === 'ue' ? 'akcyza' : 'cło, akcyza i VAT'}, tłumaczenia, rejestracja. Kalkulator i porównanie z Polską.`;
   const adres = `/koszt-sprowadzenia-auta/${k.slug}/`;
   return { title: tytul, description: opis, alternates: { canonical: adres }, openGraph: { title: tytul, description: opis, url: `${site.url}${adres}` } };
@@ -44,20 +44,20 @@ export default async function KrajPage({ params }: { params: Promise<{ kraj: str
   }));
   const sekcje: Sekcja[] = [
     {
-      h2: `Sprowadzenie auta ${k.zKraju} – na co uważać`,
-      akapity: [`Transport lawetą ${k.zKraju} do centralnej Polski kosztuje zwykle ${zl(k.transportOd)}–${zl(k.transportDo)}. ${k.skad === 'ue' ? 'Przy aucie z UE płacisz w Polsce akcyzę – VAT-u nie dopłacasz, jeśli auto jest używane (ponad 6 miesięcy lub 6000 km).' : 'Auto spoza UE przechodzi odprawę celną: cło, akcyza i VAT są liczone od wartości celnej (cena plus transport do granicy UE).'}`],
+      h2: `Sprowadzenie auta ${k.zKraju}: na co uważać`,
+      akapity: [`Transport lawetą ${k.zKraju} do centralnej Polski kosztuje zwykle ${zl(k.transportOd)}–${zl(k.transportDo)}. ${k.skad === 'ue' ? 'Za auto z UE płacisz w Polsce akcyzę. VAT-u nie dopłacasz, jeśli auto jest używane (ponad 6 miesięcy lub 6000 km).' : 'Auto spoza UE przechodzi odprawę celną: cło, akcyzę i VAT liczy się od wartości celnej (cena plus transport do granicy UE).'}`],
       lista: k.uwagi
     },
     {
       h2: 'Przykładowe wyliczenia',
-      akapity: [`Przyjęliśmy kurs ${kurs.toLocaleString('pl-PL')} zł za 1 ${k.waluta}, transport ${zl(transport)} i tłumaczenia ${zl(k.tlumaczenia)}. Zwróć uwagę na skok akcyzy powyżej 2000 cm³.${k.skad === 'spoza-ue' ? ' Przykłady liczą zwykłe cło 10% – auta wyprodukowane w USA mają 0%.' : ''}`],
+      akapity: [`Przyjęliśmy kurs ${kurs.toLocaleString('pl-PL')} zł za 1 ${k.waluta}, transport ${zl(transport)} i tłumaczenia ${zl(k.tlumaczenia)}. Zwróć uwagę na skok akcyzy powyżej 2000 cm³.${k.skad === 'spoza-ue' ? ' Przykłady liczą zwykłe cło 10%, a auta wyprodukowane w USA mają 0%.' : ''}`],
       tabela: [['Cena auta', 'Pojemność', 'Podatki', 'Razem pod domem'], ...przyklady.map((p) => [`${p.cena.toLocaleString('pl-PL')} ${k.waluta}`, `${p.poj} cm³`, zl(p.w.podatki.reduce((s, x) => s + x.kwota, 0)), zl(p.w.razemZAutem)])]
     },
     ...SEKCJE_SPROWADZENIE
   ];
   const pytania: Pytanie[] = [
     { q: `Ile kosztuje transport auta ${k.zKraju}?`, a: `Lawetą zwykle ${zl(k.transportOd)}–${zl(k.transportDo)} do centralnej Polski. Cena zależy od odległości, wielkości auta i tego, czy auto jeździ.` },
-    { q: `Jakie podatki płaci się za auto ${k.zKraju}?`, a: k.skad === 'ue' ? 'Akcyzę: 3,1% dla silników do 2000 cm³, 18,6% powyżej (hybrydy – połowa tych stawek, elektryki – 0%). VAT-u nie płacisz przy aucie używanym.' : 'Cło 10% (auta wyprodukowane w USA – 0% od 1.07.2026), akcyzę od wartości celnej powiększonej o cło i VAT 23% od całości.' },
+    { q: `Jakie podatki płaci się za auto ${k.zKraju}?`, a: k.skad === 'ue' ? 'Akcyzę: 3,1% dla silników do 2000 cm³, 18,6% powyżej (hybrydy połowa tych stawek, elektryki 0%). VAT-u nie płacisz przy aucie używanym.' : 'Cło 10% (auta wyprodukowane w USA 0% od 1.07.2026), akcyzę od wartości celnej powiększonej o cło i VAT 23% od całości.' },
     ...PYTANIA_SPROWADZENIE.slice(1)
   ];
   return (
@@ -71,13 +71,13 @@ export default async function KrajPage({ params }: { params: Promise<{ kraj: str
       zdjecie="trasa"
       nadtytul="Kalkulator sprowadzenia"
       tytul={`Ile kosztuje sprowadzenie auta ${k.zKraju}?`}
-      opis={`Transport, ${k.skad === 'ue' ? 'akcyza' : 'cło, akcyza i VAT'}, tłumaczenia i rejestracja – policz pełny koszt auta ${k.zKraju} i porównaj z ceną w Polsce.`}
+      opis={`Transport, ${k.skad === 'ue' ? 'akcyza' : 'cło, akcyza i VAT'}, tłumaczenia i rejestracja. Policz pełny koszt auta ${k.zKraju} i porównaj z ceną w Polsce.`}
       nazwaAplikacji={`Kalkulator sprowadzenia auta ${k.zKraju}`}
       narzedzie={<KalkulatorSprowadzenia krajStart={k.id} />}
       przedTrescia={
         <SiatkaCta>
           <CtaVin karta="narzedzie-sprowadzenie" tytul={`Auto ${k.zKraju}? Sprawdź historię po VIN`} />
-          <Odnosnik href={k.skad === 'ue' ? '/formalnosci-po-zakupie-auta/auto-z-niemiec/' : '/formalnosci-po-zakupie-auta/auto-z-usa/'} ikona={FileText} tytul="Terminarz formalności po przywozie" tekst="Akcyza w 14 dni, rejestracja w 30 dni – daty w Twoim kalendarzu." />
+          <Odnosnik href={k.skad === 'ue' ? '/formalnosci-po-zakupie-auta/auto-z-niemiec/' : '/formalnosci-po-zakupie-auta/auto-z-usa/'} ikona={FileText} tytul="Terminarz formalności po przywozie" tekst="Akcyza w 14 dni, rejestracja w 30 dni. Daty trafią do Twojego kalendarza." />
         </SiatkaCta>
       }
       sekcje={sekcje}

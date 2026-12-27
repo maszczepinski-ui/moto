@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     'Darmowe wzory do druku (umowa kupna-sprzedaży, darowizny, oświadczenie sprawcy, wypowiedzenie OC) i poradniki: zakup auta, kolizja, przegląd, kontrola drogowa.',
   alternates: { canonical: '/poradniki/', languages: hreflang('/poradniki/') },
-  openGraph: { type: 'website', url: '/poradniki/', title: 'Poradniki kierowcy – formalności i bezpieczeństwo', description: 'Wzory do druku i proste poradniki: kupno i sprzedaż auta, kolizja, bezpieczna jazda.' }
+  openGraph: { type: 'website', url: '/poradniki/', title: 'Poradniki kierowcy: formalności i bezpieczeństwo', description: 'Wzory do druku i proste poradniki: kupno i sprzedaż auta, kolizja, bezpieczna jazda.' }
 };
 
 const KOLORY: Record<KategoriaPoradnika, { akcent: string; tlo: string }> = {

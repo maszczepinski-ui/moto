@@ -90,7 +90,7 @@ function BlokAuta({ a, nr, budzet }: { a: AutoZakupowe; nr: number; budzet: numb
     <section id={kotwica(a)} aria-labelledby={`${kotwica(a)}-h`} className="scroll-mt-20 rounded-3xl bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 p-5 sm:p-6 space-y-4 shadow-[0_12px_32px_-22px_rgba(15,23,42,0.35)]">
       <div className="space-y-1">
         <span className="text-xs font-black uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
-          {nr}. {a.rzadki ? 'rzadki – trudno znaleźć' : `do ${fmt(budzet)} zł`}
+          {nr}. {a.rzadki ? 'rzadki, trudno znaleźć' : `do ${fmt(budzet)} zł`}
         </span>
         <h3 id={`${kotwica(a)}-h`} className="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
           {[a.nazwa, a.generacja].filter(Boolean).join(' ')} ({a.roczniki})
@@ -219,7 +219,7 @@ export default function TrescZakupowa({ a, wstep }: { a: Aktualnosc; wstep?: Rea
 
       <section aria-labelledby="modele" className="space-y-4">
         <h2 id="modele" className="text-2xl font-bold text-slate-900 dark:text-white">
-          {bezLamania(`Polecane modele – ${z.fraza}`)}
+          {bezLamania(`Polecane modele: ${z.fraza}`)}
         </h2>
         {z.auta.map((x, i) => (
           <BlokAuta key={kotwica(x)} a={x} nr={i + 1} budzet={z.budzet} />
@@ -230,7 +230,7 @@ export default function TrescZakupowa({ a, wstep }: { a: Aktualnosc; wstep?: Rea
 
       <section aria-labelledby="pulapki" className="space-y-3">
         <h2 id="pulapki" className="text-2xl font-bold text-slate-900 dark:text-white">
-          Zanim kupisz – pułapki w tym budżecie
+          Zanim kupisz: pułapki w tym budżecie
         </h2>
         <ul className="space-y-2">
           {z.pulapki.map((p) => (

@@ -63,7 +63,7 @@ export default async function PrzedzialPage({ params }: { params: Promise<{ prze
             ? ` Jeśli w ciągu 2 lat zostałeś już ukarany za przekroczenie o ponad 30 km/h, mandat wynosi ${zl(p.recydywa)} (recydywa).`
             : ' Przy takim przekroczeniu nie obowiązuje podwójny mandat za recydywę.'}
           {p.do === null || p.od > 50
-            ? ' W obszarze zabudowanym oraz na drodze jednojezdniowej poza obszarem zabudowanym policja dodatkowo zatrzymuje prawo jazdy na 3 miesiące.'
+            ? ' W obszarze zabudowanym i na drodze jednojezdniowej poza obszarem zabudowanym policja zatrzymuje też prawo jazdy na 3 miesiące.'
             : ''}
         </p>
       </div>

@@ -7,7 +7,7 @@ import Okruszki from '@/components/Okruszki';
 import KodStrony from '@/components/KodStrony';
 
 export const metadata: Metadata = {
-  title: 'Fotoradary i odcinkowe pomiary prędkości – mapa, wpisz miejscowość',
+  title: 'Fotoradary i odcinkowe pomiary prędkości: mapa, wpisz miejscowość',
   description:
     'Gdzie stoją fotoradary i odcinkowe pomiary prędkości? Wpisz miejscowość albo użyj lokalizacji i zobacz urządzenia na mapie. Do tego taryfikator mandatów za prędkość.',
   alternates: { canonical: '/fotoradary/' }
@@ -21,7 +21,7 @@ export default function FotoradaryPage() {
         zdjecie="mandaty"
         nadtytul="W trasie"
         tytul="Fotoradary i odcinkowe pomiary"
-        opis="Wpisz miejscowość albo trasę, a pokażemy fotoradary (czerwone) i odcinkowe pomiary prędkości (fioletowe) w okolicy. Jedź zgodnie z ograniczeniami – to najtańsza opcja."
+        opis="Wpisz miejscowość albo trasę, a pokażemy fotoradary (czerwone) i odcinkowe pomiary prędkości (fioletowe) w okolicy. Najtaniej wychodzi jazda zgodna z ograniczeniami."
       />
 
       <MapaObiektow tryb="fotoradary" />
@@ -30,7 +30,7 @@ export default function FotoradaryPage() {
         <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 space-y-2">
           <h2 className="font-bold text-slate-900 dark:text-white">Skąd są dane?</h2>
           <p className="text-slate-600 dark:text-slate-400">
-            Lokalizacje pochodzą z otwartej mapy OpenStreetMap i aktualizują się same. Mogą nie obejmować najnowszych urządzeń – oficjalną mapę stacjonarnych fotoradarów i
+            Lokalizacje pochodzą z otwartej mapy OpenStreetMap i aktualizują się same. Mogą nie obejmować najnowszych urządzeń. Oficjalną mapę stacjonarnych fotoradarów i
             odcinkowych pomiarów prowadzi CANARD (Główny Inspektorat Transportu Drogowego).
           </p>
           <a href="https://canard.gitd.gov.pl/" target="_blank" rel="noopener" className="inline-flex items-center gap-1 font-semibold text-steel-700 dark:text-steel-300 underline">
@@ -40,7 +40,7 @@ export default function FotoradaryPage() {
         <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 space-y-2">
           <h2 className="font-bold text-slate-900 dark:text-white">Jak działa odcinkowy pomiar?</h2>
           <p className="text-slate-600 dark:text-slate-400">
-            Kamery na początku i na końcu odcinka zapisują czas przejazdu, a system liczy z niego średnią prędkość. Zwolnienie tuż przed kamerą nic nie da – liczy się cały
+            Kamery na początku i na końcu odcinka zapisują czas przejazdu, a system liczy z niego średnią prędkość. Zwolnienie tuż przed kamerą nic nie da, liczy się cały
             odcinek. Mandat i punkty są takie same jak za zwykłe przekroczenie prędkości.
           </p>
           <Link href="/mandaty/" className="inline-flex items-center gap-1 font-semibold text-steel-700 dark:text-steel-300 underline">

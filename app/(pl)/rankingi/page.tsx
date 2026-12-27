@@ -7,8 +7,8 @@ import { formatDate } from '@/lib/format';
 import KodStrony from '@/components/KodStrony';
 
 export const metadata: Metadata = {
-  title: `Rankingi aut w Polsce ${new Date().getFullYear()} – dane CEPiK`,
-  description: 'Najpopularniejsze auta w Polsce, najczęściej sprowadzane, z LPG, elektryczne i chińskie – rankingi modeli liczone z danych CEPiK o zarejestrowanych autach.',
+  title: `Rankingi aut w Polsce ${new Date().getFullYear()}: dane CEPiK`,
+  description: 'Najpopularniejsze auta w Polsce, najczęściej sprowadzane, z LPG, elektryczne i chińskie. Rankingi modeli liczone z danych CEPiK o zarejestrowanych autach.',
   alternates: { canonical: '/rankingi/' }
 };
 

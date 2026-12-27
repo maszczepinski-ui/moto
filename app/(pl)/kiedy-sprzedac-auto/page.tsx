@@ -23,15 +23,15 @@ const SEKCJE: Sekcja[] = [
   {
     h2: 'Trzy momenty, w których auto traci na wartości',
     lista: [
-      `Zakaz wjazdu do strefy czystego transportu – ${MIASTA_SCT.map((m) => m.wMiescie).join(' i ')} kolejne etapy SCT eliminują starsze diesle i benzyniaki. Auto, które za rok nie wjedzie do miasta, mieszkańcy kupią taniej albo wcale.`,
-      'Zbliżająca się droga naprawa – rozrząd, sprzęgło z dwumasą, DPF czy turbo. Rozsądny kupujący odliczy koszt od ceny. Jeśli naprawa jest tuż przed Tobą, sprzedaj wcześniej albo zrób ją i sprzedaj z fakturą.',
-      'Próg przebiegu – kupujący często ustawiają w wyszukiwarce „do 150 tys. km” albo „do 200 tys. km”. Auto z przebiegiem 201 tys. km znika z wielu wyników.'
+      `Zakaz wjazdu do strefy czystego transportu: ${MIASTA_SCT.map((m) => m.wMiescie).join(' i ')} kolejne etapy SCT eliminują starsze diesle i benzyniaki. Auto, które za rok nie wjedzie do miasta, mieszkańcy kupią taniej albo wcale.`,
+      'Zbliżająca się droga naprawa: rozrząd, sprzęgło z dwumasą, DPF czy turbo. Rozsądny kupujący odliczy koszt od ceny. Jeśli naprawa jest tuż przed Tobą, sprzedaj wcześniej albo zrób ją i sprzedaj z fakturą.',
+      'Próg przebiegu: kupujący często ustawiają w wyszukiwarce „do 150 tys. km” albo „do 200 tys. km”. Auto z przebiegiem 201 tys. km znika z wielu wyników.'
     ]
   },
   {
     h2: 'Naprawić przed sprzedażą czy sprzedać „jak jest”?',
     akapity: [
-      'Drobne rzeczy (żarówki, wycieraczki, mycie, kosmetyka lakieru) prawie zawsze się opłacają – podnoszą pierwsze wrażenie. Duże naprawy rzadko zwracają się w całości, ale udokumentowana wymiana rozrządu czy sprzęgła przyspiesza sprzedaż i ułatwia obronę ceny.',
+      'Drobne rzeczy (żarówki, wycieraczki, mycie, kosmetyka lakieru) prawie zawsze się opłacają, bo poprawiają pierwsze wrażenie. Duże naprawy rzadko zwracają się w całości, ale udokumentowana wymiana rozrządu czy sprzęgła przyspiesza sprzedaż i pomaga obronić cenę.',
       'Jeśli auto ma poważną usterkę, uczciwie opisz ją w ogłoszeniu i wpisz do umowy. Kupujący nie będzie mógł później powołać się na wadę, o której wiedział.'
     ]
   }
@@ -39,9 +39,9 @@ const SEKCJE: Sekcja[] = [
 
 const PYTANIA: Pytanie[] = [
   { q: 'Kiedy najlepiej sprzedać auto?', a: 'Zanim zbiegną się trzy rzeczy: zakaz wjazdu do strefy czystego transportu w Twoim mieście, droga naprawa (np. rozrząd, sprzęgło) i przekroczenie progu przebiegu, np. 200 tys. km.' },
-  { q: 'Czy opłaca się wymienić rozrząd przed sprzedażą?', a: 'Jeśli termin wymiany właśnie mija – często tak. Faktura za świeży rozrząd to mocny argument i przyspiesza sprzedaż. Jeśli do wymiany jest jeszcze daleko, nie ma takiej potrzeby.' },
-  { q: 'Czy auto traci na wartości przez strefy czystego transportu?', a: 'W miastach ze strefami – tak. Gdy zbliża się etap, który wyklucza dane auto, mieszkańcy przestają je kupować. Poza miastem popyt zwykle zostaje.' },
-  { q: 'O ile spada cena auta po przekroczeniu 200 tys. km?', a: 'Nie ma jednej liczby, ale auto tuż powyżej progu wypada z części wyszukiwań, więc sprzedaje się wolniej. Dlatego warto sprzedać przed przekroczeniem okrągłego progu.' }
+  { q: 'Czy opłaca się wymienić rozrząd przed sprzedażą?', a: 'Jeśli termin wymiany właśnie mija, często tak. Faktura za świeży rozrząd to mocny argument i przyspiesza sprzedaż. Jeśli do wymiany jest jeszcze daleko, nie ma takiej potrzeby.' },
+  { q: 'Czy auto traci na wartości przez strefy czystego transportu?', a: 'W miastach ze strefami tak. Gdy zbliża się etap, który wyklucza dane auto, mieszkańcy przestają je kupować. Poza miastem popyt zwykle zostaje.' },
+  { q: 'O ile spada cena auta po przekroczeniu 200 tys. km?', a: 'Nie ma jednej liczby, ale auto tuż powyżej progu wypada z części wyszukiwań, więc sprzedaje się wolniej. Dlatego sprzedaj je przed przekroczeniem okrągłego progu.' }
 ];
 
 export default function KiedySprzedacPage() {
@@ -58,7 +58,7 @@ export default function KiedySprzedacPage() {
       narzedzie={<KalkulatorKiedySprzedac rokTeraz={ROK} />}
       przedTrescia={
         <SiatkaCta>
-          <Odnosnik href="/gdzie-sprzedac-auto/" ikona={Banknote} tytul="Gdzie sprzedać auto?" tekst="Sam, komis, dealer czy skup – ile zostanie na rękę." />
+          <Odnosnik href="/gdzie-sprzedac-auto/" ikona={Banknote} tytul="Gdzie sprzedać auto?" tekst="Sam, komis, dealer czy skup: ile zostanie na rękę." />
           <Odnosnik href="/strefy-czystego-transportu/" ikona={Leaf} tytul="Czy wjadę do strefy czystego transportu?" tekst="Szczegóły SCT w Warszawie i Krakowie." />
           <CtaFinansowanie karta="narzedzie-kiedy-sprzedac" tytul="Myślisz o następnym aucie? Porównaj finansowanie" />
         </SiatkaCta>

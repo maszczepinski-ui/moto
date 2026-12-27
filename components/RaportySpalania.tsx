@@ -51,7 +51,7 @@ export default function RaportySpalania({ karta, nazwa, wersje, elektryczny, sza
         setTimeout(wczytaj, 1500);
       } else setKomunikat({ ok: false, tekst: j.blad || 'Nie udało się wysłać raportu.' });
     } catch {
-      setKomunikat({ ok: false, tekst: 'Brak połączenia – spróbuj ponownie.' });
+      setKomunikat({ ok: false, tekst: 'Brak połączenia. Spróbuj ponownie.' });
     } finally {
       setWysylanie(false);
     }

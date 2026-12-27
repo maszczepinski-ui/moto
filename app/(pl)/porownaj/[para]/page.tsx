@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!p) return {};
   const a = nazwaKarty(p.a), b = nazwaKarty(p.b);
   return {
-    title: `${a} czy ${b}? Porównanie – który wybrać`,
+    title: `${a} czy ${b}? Porównanie: który wybrać`,
     description: `${a} czy ${b}? Porównanie na danych CEPiK: ${fmt(p.a.cepik.liczbaWPolsce)} vs ${fmt(p.b.cepik.liczbaWPolsce)} aut w Polsce, silniki, paliwa, wiek, koszty tankowania i dla kogo który.`,
     alternates: { canonical: `/porownaj/${p.id}/` },
     // mniej popularne porównania: dla ludzi tak, dla Google nie (patrz lib/indeksowanie.ts)
@@ -82,7 +82,7 @@ function werdykt(a: CarModel, b: CarModel): string[] {
   const da = udzial(ca.paliwa, 'Diesel'), db = udzial(cb.paliwa, 'Diesel');
   if (Math.abs(da - db) >= 0.15) zd.push(`Diesli jest więcej w ${da > db ? A : B} (${proc(Math.max(da, db))} wobec ${proc(Math.min(da, db))}).`);
   const sa = udzial(ca.pochodzenie, 'Nowy z polskiego salonu'), sb = udzial(cb.pochodzenie, 'Nowy z polskiego salonu');
-  if (Math.abs(sa - sb) >= 0.1) zd.push(`Auto z polskiego salonu łatwiej znaleźć w przypadku ${sa > sb ? A : B} (${proc(Math.max(sa, sb))} egzemplarzy).`);
+  if (Math.abs(sa - sb) >= 0.1) zd.push(`Auto z polskiego salonu łatwiej znaleźć wśród ${sa > sb ? A : B} (${proc(Math.max(sa, sb))} egzemplarzy).`);
   if (a.wymiary && b.wymiary && Math.abs(a.wymiary.dlugoscMm - b.wymiary.dlugoscMm) >= 80)
     zd.push(`${a.wymiary.dlugoscMm > b.wymiary.dlugoscMm ? A : B} jest dłuższy o ${fmt(Math.abs(a.wymiary.dlugoscMm - b.wymiary.dlugoscMm))} mm.`);
   return zd;
@@ -105,7 +105,7 @@ export default async function PorownaniePage({ params }: Props) {
     {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: `${A} czy ${B} – porównanie`,
+      name: `${A} czy ${B}: porównanie`,
       itemListElement: [a, b].map((m, i) => ({
         '@type': 'ListItem',
         position: i + 1,
@@ -185,7 +185,7 @@ export default async function PorownaniePage({ params }: Props) {
 
       <section className="space-y-4">
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
-          {A} czy {B} – dla kogo który?
+          {A} czy {B}: dla kogo który?
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {tekst.dlaKogo.map((d) => (

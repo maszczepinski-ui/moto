@@ -14,8 +14,8 @@ import { bezpiecznyJson } from '@/lib/bezpieczenstwo';
 // przepisy, poradniki, pytania i źródła. Treść pochodzi z pliku działu w lib/akcesoria/.
 
 const GRUPY: { id: Produkt['grupa']; nazwa: string; opis: string }[] = [
-  { id: 'podstawa', nazwa: 'Podstawa – to warto mieć zawsze', opis: 'Niedrogie rzeczy, które rozwiązują większość zimowych kłopotów.' },
-  { id: 'warto', nazwa: 'Warto dokupić', opis: 'Ułatwiają życie, zwłaszcza gdy auto stoi pod chmurką.' },
+  { id: 'podstawa', nazwa: 'Podstawa: to miej zawsze', opis: 'Niedrogie rzeczy, które rozwiązują większość zimowych kłopotów.' },
+  { id: 'warto', nazwa: 'Do dokupienia', opis: 'Ułatwiają życie, zwłaszcza gdy auto stoi pod chmurką.' },
   { id: 'gory', nazwa: 'Na wyjazd w góry', opis: 'Gdy planujesz ferie albo jazdę po zaśnieżonych drogach.' }
 ];
 
@@ -196,7 +196,7 @@ export default function StronaDzialu({ d }: { d: Dzial }) {
             ))}
           </ul>
           <p className="text-xs leading-relaxed text-slate-500">
-            Przyciski „Porównaj ceny na Ceneo” to linki partnerskie. Za przejście do sklepu możemy dostać prowizję – nie zmienia to ceny dla Ciebie. Nie testowaliśmy konkretnych produktów: podajemy
+            Przyciski „Porównaj ceny na Ceneo” to linki partnerskie. Za przejście do sklepu możemy dostać prowizję, ale cena dla Ciebie się nie zmienia. Nie testowaliśmy konkretnych produktów: podajemy
             kryteria wyboru, a oferty porównasz sam.
           </p>
         </section>

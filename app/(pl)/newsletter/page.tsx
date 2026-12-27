@@ -6,7 +6,7 @@ import StatusNewslettera from '@/components/StatusNewslettera';
 import { newsletterWlaczony } from '@/lib/newsletter';
 
 export const metadata: Metadata = {
-  title: 'Newsletter motoryzacyjny – tydzień w motoryzacji co piątek',
+  title: 'Newsletter motoryzacyjny: tydzień w motoryzacji co piątek',
   description: 'Co piątek krótki e-mail z najważniejszymi wiadomościami motoryzacyjnymi: premiery, akcje serwisowe, zmiany w przepisach i cenach paliw. Za darmo, wypisanie jednym kliknięciem.',
   alternates: { canonical: '/newsletter/' }
 };
@@ -20,7 +20,7 @@ export default function NewsletterPage() {
       <StatusNewslettera />
       <p className="text-slate-700 dark:text-slate-300">
         W każdy piątek rano wysyłamy jeden krótki e-mail z najważniejszymi wiadomościami z działu Aktualności: nowe modele i ceny, akcje serwisowe (wezwania do serwisu), komunikaty
-        urzędów i zmiany w przepisach. Gdy w tygodniu nie ma nic nowego – nie piszemy. Bez reklam w treści i bez przekazywania adresów komukolwiek.
+        urzędów i zmiany w przepisach. Gdy w tygodniu nie ma nic nowego, nie piszemy. Bez reklam w treści i bez przekazywania adresów komukolwiek.
       </p>
       {wlaczony ? (
         <ZapisNewslettera zrodlo="strona-newslettera" />

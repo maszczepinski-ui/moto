@@ -8,7 +8,7 @@ import { KATEGORIE_NARZEDZI, NARZEDZIA, type KategoriaNarzedzia } from '@/lib/na
 import { bezpiecznyJson } from '@/lib/bezpieczenstwo';
 import { site } from '@/config/site';
 
-const TYTUL = 'Kalkulatory motoryzacyjne – zakup, koszty, szkoda';
+const TYTUL = 'Kalkulatory motoryzacyjne: zakup, koszty, szkoda';
 const OPIS = 'Darmowe kalkulatory dla kierowców: przebieg, negocjacje ceny, formalności po zakupie, auto w firmie, LPG, ładowanie elektryka, szkoda całkowita, felgi i opony.';
 
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 /** Starsze narzędzia serwisu – też trafiają na listę */
 const INNE = [
-  { nazwa: 'Czy wjadę do strefy czystego transportu?', adres: '/strefy-czystego-transportu/', krotko: 'Warszawa i Kraków – do którego roku wjedziesz.' },
+  { nazwa: 'Czy wjadę do strefy czystego transportu?', adres: '/strefy-czystego-transportu/', krotko: 'Warszawa i Kraków: do którego roku wjedziesz.' },
   { nazwa: 'Kalkulator akcyzy', adres: '/kalkulator-akcyzy/', krotko: 'Akcyza, cło i VAT za auto z zagranicy.' },
   { nazwa: 'Koszt trasy', adres: '/koszt-trasy/', krotko: 'Paliwo i autostrady na trasie.' },
   { nazwa: 'Kalkulator mandatów', adres: '/mandaty/', krotko: 'Ile kosztuje mandat i ile punktów karnych.' },

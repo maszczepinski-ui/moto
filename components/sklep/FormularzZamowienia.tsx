@@ -21,7 +21,7 @@ export default function FormularzZamowienia({ aktywny, cena, regulamin, produkt 
     e.preventDefault();
     setBlad('');
     if (!aktywny) {
-      if (naFirme && !/^\d{10}$/.test(firma.nip.replace(/[^\d]/g, ''))) return setBlad('Sprawdź NIP – powinien mieć 10 cyfr.');
+      if (naFirme && !/^\d{10}$/.test(firma.nip.replace(/[^\d]/g, ''))) return setBlad('Sprawdź NIP, powinien mieć 10 cyfr.');
       if (naFirme && !/^\d{2}-\d{3}$/.test(firma.kod.trim())) return setBlad('Wpisz kod pocztowy w formacie 00-000.');
       return setPodsumowanie(true);
     }
@@ -50,7 +50,7 @@ export default function FormularzZamowienia({ aktywny, cena, regulamin, produkt 
           {[
             ['Produkt', nazwa],
             ['Cena (brutto, bez kosztów dostawy)', cena],
-            ['Dostawa', 'elektronicznie – link do pobrania na stronie i e-mailem, od razu po płatności'],
+            ['Dostawa', 'elektronicznie: link do pobrania na stronie i e-mailem, od razu po płatności'],
             ['E-mail', email],
             ['Dane do faktury', naFirme ? `${firma.firma}, NIP ${firma.nip}, ${firma.adres}, ${firma.kod} ${firma.miasto}` : imieNazwisko],
             ['Płatność', 'Przelewy24: BLIK, szybki przelew lub karta']
@@ -62,7 +62,7 @@ export default function FormularzZamowienia({ aktywny, cena, regulamin, produkt 
           ))}
         </dl>
         <p role="status" className="rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 text-sm px-3 py-2">
-          Płatności online są właśnie uruchamiane. Zamówienie nie zostało złożone i nic nie zostało pobrane – wróć za kilka dni albo napisz do nas, a wyślemy link do płatności.
+          Płatności online są właśnie uruchamiane. Zamówienie nie zostało złożone i nic nie zostało pobrane. Wróć za kilka dni albo napisz do nas, a wyślemy link do płatności.
         </p>
         <button type="button" onClick={() => setPodsumowanie(false)} className="w-full rounded-xl border border-slate-300 dark:border-slate-700 px-4 py-2.5 text-sm font-semibold">
           Wróć do formularza

@@ -38,7 +38,7 @@ export function Vin({ k, tytul }: { k: KontekstKarty; tytul?: string }) {
         <p className="text-sm text-slate-700">Przebieg, szkody i zdjęcia z innych krajów{auto ? ` dla ${auto}` : ''}.</p>
       )}
       <p className="text-xs text-slate-600">
-        Numer VIN znajdziesz w dowodzie rejestracyjnym (pole <strong>E</strong>) i pod przednią szybą – poproś sprzedającego o zdjęcie.
+        Numer VIN znajdziesz w dowodzie rejestracyjnym (pole <strong>E</strong>) i pod przednią szybą. Poproś sprzedającego o zdjęcie.
       </p>
       <VinWidget
         szablon={linkVin(k)}
@@ -156,7 +156,7 @@ const KAFELKI: Record<BoksId | 'zakup', { tytul: string; opis: string; kolor: st
   zakup: { tytul: 'Kupujesz to auto?', opis: 'Asystent zakupu: usterki, oględziny, formalności', kolor: 'bg-rust-600 hover:bg-rust-700 text-white', ikona: ClipboardList, kotwica: '' },
   vin: { tytul: 'Sprawdź VIN', opis: 'Przebieg, szkody, historia z zagranicy', kolor: 'bg-steel-700 hover:bg-steel-800 text-white', ikona: FileSearch, kotwica: '#narzedzie-vin' },
   ubezpieczenia: { tytul: 'Oblicz OC/AC', opis: 'Porównaj ceny polis w kilka minut', kolor: 'bg-sky-600 hover:bg-sky-700 text-white', ikona: ShieldCheck, kotwica: '#narzedzie-oc' },
-  czesci: { tytul: 'Części – porównaj ceny', opis: 'Filtry, klocki, olej do tego modelu', kolor: 'bg-emerald-600 hover:bg-emerald-700 text-white', ikona: Wrench, kotwica: '#narzedzie-czesci' }
+  czesci: { tytul: 'Części: porównaj ceny', opis: 'Filtry, klocki, olej do tego modelu', kolor: 'bg-emerald-600 hover:bg-emerald-700 text-white', ikona: Wrench, kotwica: '#narzedzie-czesci' }
 };
 
 /** Kafelki pod nagłówkiem karty modelu: szybkie wejście do narzędzi */

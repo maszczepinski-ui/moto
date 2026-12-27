@@ -79,8 +79,8 @@ export default function SzybkiTest({ sprzedaz, cena }: { sprzedaz: boolean; cena
                 <CheckCircle2 className="w-6 h-6 flex-shrink-0" aria-hidden="true" /> Nie widzimy typowych sygnałów zaniżenia
               </p>
               <p className="text-sm text-emerald-900 dark:text-emerald-100">
-                Twój kosztorys nie ma najczęstszych powodów niższej wypłaty. Pakiet raczej Ci się nie przyda – chyba że ubezpieczyciel spóźnia się z wypłatą albo nie zgadzasz się z czymś, czego test nie obejmuje.
-                {wynik.niepewne > 0 && ` Przy ${pytaniach(wynik.niepewne)} zaznaczyłeś „nie wiem” – warto to sprawdzić w kosztorysie.`}
+                Twój kosztorys nie ma najczęstszych powodów niższej wypłaty. Pakiet raczej Ci się nie przyda, chyba że ubezpieczyciel spóźnia się z wypłatą albo nie zgadzasz się z czymś, czego test nie obejmuje.
+                {wynik.niepewne > 0 && ` Przy ${pytaniach(wynik.niepewne)} zaznaczyłeś „nie wiem”. Sprawdź to w kosztorysie.`}
               </p>
             </>
           ) : (

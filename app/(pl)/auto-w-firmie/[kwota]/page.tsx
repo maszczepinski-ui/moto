@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ kwota: st
   const k = kwotaZeSlugu(kwota);
   if (!k) return {};
   const w = policzFirme({ cenaNetto: k, naped: 'spalinowy', uzytek: 'mieszany', podatek: 'liniowy', vatowiec: true, eksploatacjaRok: 0, lata: 5 });
-  const tytul = `Auto za ${k.toLocaleString('pl-PL')} zł w firmie – limit 2026`;
+  const tytul = `Auto za ${k.toLocaleString('pl-PL')} zł w firmie: limit 2026`;
   const opis = `Auto spalinowe za ${zl(k)} netto: ${w.ponadLimit > 0 ? `${zl(w.ponadLimit)} ponad limitem 100 tys. zł` : 'mieści się w limicie'}. Ile VAT i PIT odzyskasz na skali, liniowym i ryczałcie.`;
   const adres = `/auto-w-firmie/${slugKwoty(k)}/`;
   return { title: tytul, description: opis, alternates: { canonical: adres }, openGraph: { title: tytul, description: opis, url: `${site.url}${adres}` } };
@@ -37,7 +37,7 @@ export default async function KwotaPage({ params }: { params: Promise<{ kwota: s
   const spal = liniowy[0].w;
   const sekcje: Sekcja[] = [
     {
-      h2: `Auto za ${zl(k)} netto – wyliczenie`,
+      h2: `Auto za ${zl(k)} netto: wyliczenie`,
       akapity: [
         `Auto kosztuje ${zl(k)} netto, czyli ${zl(k * 1.23)} brutto. Przy użytku mieszanym czynny podatnik VAT odliczy połowę VAT (${zl(spal.vatOdliczony)}), a druga połowa powiększa wartość auta do ${zl(spal.wartoscDoLimitu)}.`,
         spal.ponadLimit > 0
@@ -48,12 +48,12 @@ export default async function KwotaPage({ params }: { params: Promise<{ kwota: s
     ...SEKCJE_FIRMA.slice(0, 2)
   ];
   const tabela = [
-    ['Forma opodatkowania', ...napedy.map((n) => `${LIMITY[n].nazwa.split(' (')[0]} – realny koszt`)],
+    ['Forma opodatkowania', ...napedy.map((n) => `${LIMITY[n].nazwa.split(' (')[0]}: realny koszt`)],
     ...PODATKI.map((p) => [p.nazwa, ...napedy.map((n) => zl(policzFirme({ ...baza, naped: n, podatek: p.id }).realnyKosztAuta))])
   ];
   const pytania: Pytanie[] = [
-    { q: `Ile stracę przez limit przy aucie za ${zl(k)}?`, a: spal.ponadLimit > 0 ? `Przy aucie spalinowym i użytku mieszanym ponad limitem jest ${zl(spal.ponadLimit)}. Na podatku liniowym to ${zl(spal.strataLimit)}, na skali 32% – ${zl(policzFirme({ ...baza, naped: 'spalinowy', podatek: 'skala32' }).strataLimit)} więcej podatku.` : 'Nic – auto mieści się w limicie 100 000 zł.' },
-    { q: `Ile VAT odliczę od auta za ${zl(k)} netto?`, a: `Przy użytku mieszanym 50%, czyli ${zl(spal.vatOdliczony)}. Przy użytku wyłącznie firmowym (VAT-26, ewidencja przebiegu) – całe ${zl(spal.vatAuta)}.` },
+    { q: `Ile stracę przez limit przy aucie za ${zl(k)}?`, a: spal.ponadLimit > 0 ? `Przy aucie spalinowym i użytku mieszanym ponad limitem jest ${zl(spal.ponadLimit)}. Na podatku liniowym to ${zl(spal.strataLimit)}, a na skali 32% ${zl(policzFirme({ ...baza, naped: 'spalinowy', podatek: 'skala32' }).strataLimit)} więcej podatku.` : 'Nic, auto mieści się w limicie 100 000 zł.' },
+    { q: `Ile VAT odliczę od auta za ${zl(k)} netto?`, a: `Przy użytku mieszanym 50%, czyli ${zl(spal.vatOdliczony)}. Przy użytku wyłącznie firmowym (VAT-26, ewidencja przebiegu) całe ${zl(spal.vatAuta)}.` },
     ...PYTANIA_FIRMA.slice(0, 3)
   ];
   return (
@@ -66,7 +66,7 @@ export default async function KwotaPage({ params }: { params: Promise<{ kwota: s
       ]}
       zdjecie="glowne"
       nadtytul="Auto w firmie"
-      tytul={`Auto za ${zl(k)} netto w firmie – ile odzyskasz w 2026 r.?`}
+      tytul={`Auto za ${zl(k)} netto w firmie: ile odzyskasz w 2026 r.?`}
       opis="Gotowe wyliczenie dla trzech limitów (100, 150 i 225 tys. zł) i każdej formy opodatkowania. Zmień dane w kalkulatorze, żeby dopasować je do siebie."
       nazwaAplikacji="Kalkulator limitu kosztów auta firmowego"
       narzedzie={<KalkulatorFirmy cenaStart={k} />}

@@ -50,13 +50,13 @@ export default function KalkulatorSzkody() {
         </div>
         {wartosc > 0 && (
           <div className="space-y-4">
-            <Werdykt ton={w.calkowita ? 'zolty' : 'zielony'} tytul={w.calkowita ? `To szkoda całkowita – naprawa to ${Math.round(w.procentNaprawy * 100)}% wartości auta` : `To szkoda częściowa – naprawa to ${Math.round(w.procentNaprawy * 100)}% wartości auta`}>
+            <Werdykt ton={w.calkowita ? 'zolty' : 'zielony'} tytul={w.calkowita ? `To szkoda całkowita: naprawa to ${Math.round(w.procentNaprawy * 100)}% wartości auta` : `To szkoda częściowa: naprawa to ${Math.round(w.procentNaprawy * 100)}% wartości auta`}>
               {w.calkowita
-                ? 'Przy OC sprawcy ubezpieczyciel może orzec szkodę całkowitą dopiero, gdy koszt naprawy przekracza wartość auta sprzed szkody. Należy Ci się różnica: wartość auta minus wartość wraku.'
+                ? 'Przy OC sprawcy ubezpieczyciel może orzec szkodę całkowitą dopiero, gdy koszt naprawy przekracza wartość auta sprzed szkody. Dostajesz różnicę: wartość auta minus wartość wraku.'
                 : 'Przy OC sprawcy ubezpieczyciel powinien pokryć koszt naprawy, nawet jeśli jest bliski wartości auta. Próg 70% dotyczy tylko AC (zależy od umowy).'}
             </Werdykt>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
-              <Liczba etykieta="Należy się" wartosc={zl(w.nalezne)} opis={w.calkowita ? 'wartość auta – wrak' : 'koszt naprawy'} mocna />
+              <Liczba etykieta="Przysługuje" wartosc={zl(w.nalezne)} opis={w.calkowita ? 'wartość auta minus wrak' : 'koszt naprawy'} mocna />
               <Liczba etykieta="Różnica vs propozycja" wartosc={oferta > 0 ? zl(w.roznica) : '–'} opis={w.roznica > 0 ? 'możliwe zaniżenie' : 'brak zaniżenia'} />
               <Liczba etykieta="Razem z wrakiem" wartosc={zl(w.razemZWrakiem)} opis="wypłata + sprzedaż wraku" />
               <Liczba etykieta="Wrak zawyżony o" wartosc={w.zawyzonyWrak ? zl(wrak - wrakRealny) : '–'} opis="tyle tracisz na wraku" />

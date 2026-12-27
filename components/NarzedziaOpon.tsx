@@ -88,7 +88,7 @@ function Wiek() {
     <div id="wiek" className={`${karta} scroll-mt-24`}>
       <Naglowek n="02" ikona={CalendarClock} tytul="Ile lat ma opona?" />
       <label htmlFor="op-dot" className="text-sm text-slate-500">
-        Ostatnie 4 cyfry kodu DOT – w owalnej ramce na boku opony
+        Ostatnie 4 cyfry kodu DOT, w owalnej ramce na boku opony
       </label>
       {/* ilustracja owalu z kodem DOT */}
       <div className="rounded-2xl bg-steel-700 p-4 flex items-center justify-center" aria-hidden="true">
@@ -125,7 +125,7 @@ function Wiek() {
             {w.tydzien}. tydzień {w.rok} r. · ok. {w.lata.toLocaleString('pl-PL', { maximumFractionDigits: 1 })} lat
           </strong>
           {stan === 'czerwony'
-            ? 'Guma jest już twarda – producenci zalecają wymianę niezależnie od bieżnika.'
+            ? 'Guma jest już twarda. Producenci zalecają wymianę niezależnie od bieżnika.'
             : stan === 'zolty'
               ? 'Co roku niech sprawdzi ją wulkanizator (pęknięcia, twardość gumy).'
               : 'Wiek nie jest problemem.'}
@@ -163,10 +163,10 @@ function Bieznik() {
         </div>
         <div className="relative flex-1 h-44 text-xs">
           <span className="absolute left-0 -translate-y-1/2 text-amber-600 font-bold" style={{ bottom: `${(4 / MAX) * 100}%` }}>
-            4 mm – zalecane dla zimowych
+            4 mm: zalecane dla zimowych
           </span>
           <span className="absolute left-0 translate-y-1/2 text-rose-600 font-bold" style={{ bottom: `${(1.6 / MAX) * 100}%` }}>
-            1,6 mm – minimum prawne
+            1,6 mm: minimum prawne
           </span>
           <span className="absolute left-0 top-0 text-slate-400">nowa opona: ok. 8 mm</span>
         </div>
@@ -180,9 +180,9 @@ function Bieznik() {
         >
           <strong className="block text-base">{mm.toLocaleString('pl-PL')} mm</strong>
           {strefa === 'nielegalny'
-            ? 'Niezgodna z przepisami – grozi mandat i zatrzymanie dowodu rejestracyjnego.'
+            ? 'Niezgodna z przepisami. Grozi mandat i zatrzymanie dowodu rejestracyjnego.'
             : strefa === 'wymiana'
-              ? 'Legalna, ale na mokrym traci przyczepność – czas na nowe opony.'
+              ? 'Legalna, ale na mokrym traci przyczepność. Czas na nowe opony.'
               : strefa === 'zimowe'
                 ? 'Letnia w porządku. Zimowa poniżej 4 mm gorzej radzi sobie na śniegu.'
                 : 'Bieżnik w dobrym stanie.'}

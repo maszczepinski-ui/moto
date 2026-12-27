@@ -32,7 +32,7 @@ export default function KalkulatorLpg({ cenaPb, cenaLpg, dataCen, spalanieStart 
       </div>
       {w.zwrotKm !== null ? (
         <Werdykt ton={w.zwrotMies !== null && w.zwrotMies <= 30 ? 'zielony' : w.zwrotMies !== null && w.zwrotMies <= 48 ? 'zolty' : 'czerwony'} tytul={`Instalacja zwróci się po ok. ${w.zwrotKm.toLocaleString('pl-PL')} km${w.zwrotMies !== null ? ` (ok. ${w.zwrotMies} mies.)` : ''}`}>
-          {w.zwrotMies !== null && w.zwrotMies > 48 ? 'Przy tak małym przebiegu albo drogiej instalacji LPG zwraca się bardzo długo – może się nie opłacić, jeśli sprzedasz auto wcześniej.' : 'Każdy kolejny kilometr to już czysty zysk. Pamiętaj o przeglądach instalacji i regulacji zaworów w silnikach, które tego wymagają.'}
+          {w.zwrotMies !== null && w.zwrotMies > 48 ? 'Przy tak małym przebiegu albo drogiej instalacji LPG zwraca się bardzo długo. Może się nie opłacić, jeśli sprzedasz auto wcześniej.' : 'Każdy kolejny kilometr to już czysty zysk. Pamiętaj o przeglądach instalacji i regulacji zaworów w silnikach, które tego wymagają.'}
         </Werdykt>
       ) : (
         <Werdykt ton="czerwony" tytul="Przy tych cenach LPG się nie zwróci">

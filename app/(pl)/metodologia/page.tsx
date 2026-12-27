@@ -75,7 +75,7 @@ export default function MetodologiaPage() {
           Dane techniczne i rysunki
         </h2>
         <p>
-          Wymiary i wersje silnikowe pochodzą z katalogów danych technicznych (źródło podajemy na stronie modelu). Rysunek to sylwetka poglądowa dla danego typu nadwozia, narysowana w proporcjach wynikających z prawdziwych wymiarów modelu. Nie jest to rysunek fabryczny.
+          Wymiary i wersje silnikowe pochodzą z katalogów danych technicznych (źródło podajemy na stronie modelu). Rysunek to sylwetka poglądowa dla danego typu nadwozia, narysowana w proporcjach wynikających z prawdziwych wymiarów modelu. To nie jest rysunek fabryczny.
         </p>
       </section>
       <KodStrony sciezka={'/metodologia/'} />

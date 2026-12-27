@@ -7,18 +7,18 @@ import Okruszki from '@/components/Okruszki';
 import KodStrony from '@/components/KodStrony';
 
 export const metadata: Metadata = {
-  title: 'Sprawdź auto po numerze VIN – historia, przebieg, szkody',
+  title: 'Sprawdź auto po numerze VIN: historia, przebieg, szkody',
   description:
-    'Gdzie znaleźć numer VIN, jak darmowo sprawdzić auto zarejestrowane w Polsce i kiedy warto kupić pełny raport z zagranicznych baz (przebieg, szkody, zdjęcia).',
+    'Gdzie znaleźć numer VIN, jak za darmo sprawdzić auto zarejestrowane w Polsce i kiedy kupić pełny raport z zagranicznych baz (przebieg, szkody, zdjęcia).',
   alternates: { canonical: '/sprawdz-vin/', languages: hreflang('/sprawdz-vin/') }
 };
 
 const K = { slug: 'sprawdz-vin', marka: '', model: '' };
 
 const GDZIE = [
-  { ikona: FileText, t: 'Dowód rejestracyjny', o: 'Pole E – 17 znaków (litery i cyfry, bez I, O i Q).' },
+  { ikona: FileText, t: 'Dowód rejestracyjny', o: 'Pole E: 17 znaków (litery i cyfry, bez I, O i Q).' },
   { ikona: ScanLine, t: 'Pod przednią szybą', o: 'Tabliczka widoczna z zewnątrz, zwykle po stronie kierowcy.' },
-  { ikona: Car, t: 'Na nadwoziu', o: 'Tabliczka znamionowa i numer wybity na karoserii – zwykle w komorze silnika lub pod fotelem.' }
+  { ikona: Car, t: 'Na nadwoziu', o: 'Tabliczka znamionowa i numer wybity na karoserii, zwykle w komorze silnika lub pod fotelem.' }
 ];
 
 export default function SprawdzVinPage() {
@@ -41,7 +41,7 @@ export default function SprawdzVinPage() {
           <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">Historia Pojazdu (gov.pl)</h2>
           <p className="text-sm text-slate-600 dark:text-slate-400">
             Dla aut zarejestrowanych w Polsce: przebiegi z badań technicznych, ważność OC i przeglądu. Potrzebujesz numeru VIN, numeru rejestracyjnego i daty pierwszej rejestracji.
-            Nie pokaże historii sprzed sprowadzenia auta do Polski – do tego służy raport z zagranicznych baz.
+            Nie pokaże historii sprzed sprowadzenia auta do Polski. Do tego służy raport z zagranicznych baz.
           </p>
           <a href="https://historiapojazdu.gov.pl/" target="_blank" rel="noopener" className="inline-flex items-center gap-1 text-sm font-semibold text-steel-700 dark:text-steel-300 underline">
             Otwórz historiapojazdu.gov.pl <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
@@ -66,9 +66,9 @@ export default function SprawdzVinPage() {
       <section className="space-y-3">
         <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Na co patrzeć w raporcie</h2>
         <ul className="list-disc pl-5 space-y-1.5 text-slate-700 dark:text-slate-300">
-          <li>Czy kolejne odczyty przebiegu rosną – spadek albo duża dziura w historii to sygnał ostrzegawczy.</li>
-          <li>Szkody i ich koszt – drobna stłuczka to co innego niż naprawa za kilkadziesiąt tysięcy.</li>
-          <li>Zdjęcia z ogłoszeń i aukcji – czy auto nie było sprzedawane jako uszkodzone.</li>
+          <li>Czy kolejne odczyty przebiegu rosną. Spadek albo duża dziura w historii to sygnał ostrzegawczy.</li>
+          <li>Szkody i ich koszt. Drobna stłuczka to co innego niż naprawa za kilkadziesiąt tysięcy.</li>
+          <li>Zdjęcia z ogłoszeń i aukcji: czy auto nie było sprzedawane jako uszkodzone.</li>
           <li>Kraje, w których auto było zarejestrowane, i liczba właścicieli.</li>
           <li>Zgodność wersji, silnika i wyposażenia z tym, co jest w ogłoszeniu.</li>
         </ul>

@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const o = opisMarki(m.slug);
   if (o) return { title: o.seoTytul, description: o.seoOpis, alternates: { canonical: `/marki/${m.slug}/` } };
   return {
-    title: `${m.nazwa} w Polsce – ${fmt(m.auta)} aut, modele i generacje`,
+    title: `${m.nazwa} w Polsce: ${fmt(m.auta)} aut, modele i generacje`,
     description: `Ile aut ${m.nazwa} jest zarejestrowanych w Polsce: ${fmt(m.auta)} ${sztuk(m.auta)} według CEPiK. Najpopularniejsze modele: ${top}. Ranking modeli, generacje, województwa.`,
     alternates: { canonical: `/marki/${m.slug}/` }
   };
@@ -61,14 +61,14 @@ export default async function MarkaPage({ params }: Props) {
   const etykiety = Object.fromEntries(indeksy.map((w) => [w.teryt, `${w.indeks.toFixed(1).replace('.', ',')}×`]));
   const max = m.modele[0]?.liczba || 1;
   const zdania = [
-    `W Polsce zarejestrowanych jest ${fmt(m.auta)} ${sztuk(m.auta)} marki ${m.nazwa} – to ${miejsce}. miejsce wśród ${marki.length} marek w atlasie.`,
+    `W Polsce zarejestrowanych jest ${fmt(m.auta)} ${sztuk(m.auta)} marki ${m.nazwa}. To ${miejsce}. miejsce wśród ${marki.length} marek w atlasie.`,
     m.modele.length > 1
       ? `Najpopularniejszy model to ${m.modele[0].nazwa} (${fmt(m.modele[0].liczba)} szt.), a za nim ${m.modele[1].nazwa} (${fmt(m.modele[1].liczba)} szt.).`
       : '',
-    m.nowe ? `Od listopada 2019 r. w Polsce zarejestrowano po raz pierwszy ${fmt(m.nowe)} aut tej marki – nowych z salonów i sprowadzonych.${uwagaUzupelnianie() ? ' ' + uwagaUzupelnianie() : ''}` : '',
+    m.nowe ? `Od listopada 2019 r. w Polsce zarejestrowano po raz pierwszy ${fmt(m.nowe)} aut tej marki, nowych z salonów i sprowadzonych.${uwagaUzupelnianie() ? ' ' + uwagaUzupelnianie() : ''}` : '',
     m.hybrydy >= m.auta * 0.05 ? `Hybrydy to ${Math.round((m.hybrydy / m.auta) * 100)}% zarejestrowanych egzemplarzy.` : '',
     lider && lider.indeks >= 1.2
-      ? `Marka jest najpopularniejsza ${wWoj(lider.teryt)} – ${lider.indeks.toFixed(1).replace('.', ',')}× częściej niż średnio w kraju.`
+      ? `Marka jest najpopularniejsza ${wWoj(lider.teryt)}: ${lider.indeks.toFixed(1).replace('.', ',')}× częściej niż średnio w kraju.`
       : ''
   ].filter(Boolean);
   const jsonLd = {

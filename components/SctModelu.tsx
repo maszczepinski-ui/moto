@@ -32,7 +32,7 @@ export default function SctModelu({ d, nazwa }: { d: Dane; nazwa: string }) {
       </h2>
       {d.elektryczny ? (
         <p className="rounded-xl ring-1 p-4 bg-emerald-50 dark:bg-emerald-950/40 ring-emerald-200 dark:ring-emerald-900 text-emerald-900 dark:text-emerald-100">
-          Tak – auta elektryczne wjeżdżają do każdej strefy czystego transportu bez ograniczeń (ustawa o elektromobilności).
+          Tak. Auta elektryczne wjeżdżają do każdej strefy czystego transportu bez ograniczeń (ustawa o elektromobilności).
         </p>
       ) : (
         <>
@@ -56,10 +56,10 @@ export default function SctModelu({ d, nazwa }: { d: Dane; nazwa: string }) {
           </ul>
           <details className="group/sct">
             <summary className="cursor-pointer inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold text-steel-700 dark:text-steel-300 bg-steel-50 dark:bg-slate-800 hover:bg-steel-100 dark:hover:bg-slate-700">
-              Rozpiska rok po roku – Warszawa i Kraków
+              Rozpiska rok po roku: Warszawa i Kraków
             </summary>
           <p className="mt-4 mb-4 text-slate-600 dark:text-slate-300">
-            Roczniki {d.od}–{d.do} według zasad stref w Warszawie i Krakowie. Liczymy po roku produkcji – auto z wyższą normą Euro, niż wynika z rocznika, może wjechać wcześniej.
+            Roczniki {d.od}–{d.do} według zasad stref w Warszawie i Krakowie. Liczymy po roku produkcji. Auto z wyższą normą Euro, niż wynika z rocznika, może wjechać wcześniej.
           </p>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
             {d.grupy.map((g) => (
@@ -85,14 +85,14 @@ export default function SctModelu({ d, nazwa }: { d: Dane; nazwa: string }) {
             ))}
           </div>
           <p className="mt-3 text-xs text-slate-500">
-            „Bez ograniczeń” – według wszystkich zapowiedzianych etapów (Warszawa do 2032 r.). Mieszkańcy obu miast, seniorzy, posiadacze karty parkingowej i auta zabytkowe mogą mieć
+            „Bez ograniczeń” oznacza: według wszystkich zapowiedzianych etapów (Warszawa do 2032 r.). Mieszkańcy obu miast, seniorzy, posiadacze karty parkingowej i auta zabytkowe mogą mieć
             zwolnienia. Stan przepisów: {STAN_SCT}.
           </p>
           </details>
         </>
       )}
       <Link href="/strefy-czystego-transportu/" className="flex items-center justify-between gap-3 bg-steel-700 hover:bg-steel-600 text-white rounded-xl p-4 font-semibold">
-        <span>Sprawdź swoje auto w kalkulatorze SCT – z normą Euro i zwolnieniami</span>
+        <span>Sprawdź swoje auto w kalkulatorze SCT, z normą Euro i zwolnieniami</span>
         <ArrowRight className="w-5 h-5 flex-shrink-0" aria-hidden="true" />
       </Link>
     </section>

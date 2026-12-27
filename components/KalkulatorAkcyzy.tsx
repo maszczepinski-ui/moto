@@ -37,7 +37,7 @@ export default function KalkulatorAkcyzy() {
   const [cena, setCena] = useState('');
   const [waluta, setWaluta] = useState<Waluta>('EUR');
   const [kurs, setKurs] = useState('4,25');
-  const [kursInfo, setKursInfo] = useState('kurs przykładowy – wpisz własny albo pobierz z NBP');
+  const [kursInfo, setKursInfo] = useState('kurs przykładowy: wpisz własny albo pobierz z NBP');
   const [pojemnosc, setPojemnosc] = useState('1998');
   const [naped, setNaped] = useState<Naped>('spalinowy');
   const [lpg, setLpg] = useState(false);
@@ -60,7 +60,7 @@ export default function KalkulatorAkcyzy() {
       setKursInfo(`kurs średni NBP z ${k.effectiveDate.split('-').reverse().join('.')}`);
       sledz('akcyza_kurs_nbp', { waluta: w });
     } catch {
-      setKursInfo('nie udało się pobrać kursu – wpisz go ręcznie');
+      setKursInfo('nie udało się pobrać kursu, wpisz go ręcznie');
     } finally {
       setPobieram(false);
     }

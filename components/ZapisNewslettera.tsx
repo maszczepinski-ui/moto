@@ -31,7 +31,7 @@ export default function ZapisNewslettera({ zrodlo, kompakt = false }: { zrodlo: 
         setStan('');
       }
     } catch {
-      setBlad('Brak połączenia – spróbuj ponownie.');
+      setBlad('Brak połączenia. Spróbuj ponownie.');
       setStan('');
     }
   }
@@ -44,7 +44,7 @@ export default function ZapisNewslettera({ zrodlo, kompakt = false }: { zrodlo: 
         </span>
         <div className="space-y-1">
           <h2 id={`nl-${zrodlo}`} className={`${kompakt ? 'text-lg' : 'text-xl sm:text-2xl'} font-extrabold`}>
-            Tydzień w motoryzacji – co piątek na maila
+            Tydzień w motoryzacji: co piątek na maila
           </h2>
           <p className="text-sm text-slate-300">Premiery, akcje serwisowe i zmiany w przepisach z całego tygodnia w jednym krótkim e-mailu. Za darmo, wypisujesz się jednym kliknięciem.</p>
         </div>

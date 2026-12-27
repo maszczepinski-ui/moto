@@ -31,25 +31,25 @@ const SEKCJE: Sekcja[] = [
     akapity: [
       'Punktem wyjścia są dane porównywarki mubi.pl z lutego 2026 r. o średnim przebiegu aut w Polsce w różnym wieku: auta do 5 lat mają średnio 57 tys. km, 6–10-letnie 141 tys. km, 11–15-letnie 207 tys. km, a 16–20-letnie 248 tys. km. Między tymi punktami liczymy przebieg proporcjonalnie do wieku.',
       'Do tego dokładamy poprawkę na paliwo. To nasze założenie, nie oficjalna statystyka: diesle i auta z LPG kupuje się zwykle do dużych przebiegów, więc dla diesla przyjmujemy o 20% więcej, dla LPG o 15% więcej, a dla benzyny o 10% mniej niż średnia. Kalkulator pokazuje więc punkt odniesienia, a nie wyrok dla konkretnego egzemplarza.',
-      'Wynik dzielimy na strefy. Poniżej połowy typowego przebiegu zapala się czerwone światło, od połowy do trzech czwartych – żółte. Bardzo duży przebieg (ponad 160% typowego) nie wskazuje na oszustwo, ale na intensywne użytkowanie, np. we flocie lub jako taksówka.'
+      'Wynik dzielimy na strefy. Poniżej połowy typowego przebiegu zapala się czerwone światło, od połowy do trzech czwartych żółte. Bardzo duży przebieg (ponad 160% typowego) nie wskazuje na oszustwo, tylko na intensywne użytkowanie, np. we flocie lub jako taksówka.'
     ],
     tabela: [['Wiek auta', 'Benzyna', 'Diesel', 'Benzyna + LPG'], ...tabelaWieku]
   },
   {
     h2: 'Ile aut ma cofnięty licznik?',
     akapity: [
-      'Według badania firmy Carly (dane z ok. 100 tys. sesji diagnostycznych w Polsce, styczeń 2025 – luty 2026) zmanipulowany licznik może mieć co ósme sprawdzone auto, a przebieg cofano średnio o prawie 70 tys. km. To mniej więcej pięć lat jazdy, które znikają z ceny i z planu serwisowego – rozrząd, sprzęgło czy wtryski trzeba wymienić wcześniej, niż wynika z licznika.',
-      'Cofnięcie licznika jest w Polsce przestępstwem (art. 306a Kodeksu karnego). Zagrożone jest karą pozbawienia wolności od 3 miesięcy do 5 lat – dotyczy to także osoby, która takie „usługi” zleca.'
+      'Według badania firmy Carly (dane z ok. 100 tys. sesji diagnostycznych w Polsce, styczeń 2025 – luty 2026) zmanipulowany licznik może mieć co ósme sprawdzone auto, a przebieg cofano średnio o prawie 70 tys. km. To mniej więcej pięć lat jazdy, które znikają z ceny i z planu serwisowego. Rozrząd, sprzęgło czy wtryski trzeba wymienić wcześniej, niż wynika z licznika.',
+      'Cofnięcie licznika jest w Polsce przestępstwem (art. 306a Kodeksu karnego). Grozi za nie kara pozbawienia wolności od 3 miesięcy do 5 lat, także osobie, która takie „usługi” zleca.'
     ]
   },
   {
     h2: 'Jak sprawdzić prawdziwy przebieg za darmo i płatnie',
     lista: [
-      'historiapojazdu.gov.pl – darmowy serwis rządowy. Wpisujesz numer rejestracyjny, VIN i datę pierwszej rejestracji, a dostajesz m.in. stany licznika zapisane na badaniach technicznych w Polsce.',
-      'Auto sprowadzone – polska baza zaczyna się dopiero od rejestracji w kraju. Historię z zagranicy (Niemcy, Belgia, Holandia, Francja) pokazują raporty płatne, np. carVertical.',
-      'Książka serwisowa i faktury – porównaj daty i przebiegi przy wymianach oleju. Brak wpisów przez kilka lat to sygnał ostrzegawczy.',
-      'Elektronika auta – przebieg zapisują też inne sterowniki (np. skrzynia biegów, ABS, kluczyk). Dobry diagnosta odczyta je w kilka minut.',
-      'Naklejki z warsztatów – często pod maską lub na drzwiach. Zdjęcie naklejki z przebiegiem wyższym niż na liczniku kończy dyskusję.'
+      'historiapojazdu.gov.pl: darmowy serwis rządowy. Wpisujesz numer rejestracyjny, VIN i datę pierwszej rejestracji, a dostajesz m.in. stany licznika z badań technicznych w Polsce.',
+      'Auto sprowadzone: polska baza zaczyna się dopiero od rejestracji w kraju. Historię z zagranicy (Niemcy, Belgia, Holandia, Francja) pokazują raporty płatne, np. carVertical.',
+      'Książka serwisowa i faktury: porównaj daty i przebiegi przy wymianach oleju. Brak wpisów przez kilka lat to sygnał ostrzegawczy.',
+      'Elektronika auta: przebieg zapisują też inne sterowniki (np. skrzynia biegów, ABS, kluczyk). Dobry diagnosta odczyta je w kilka minut.',
+      'Naklejki z warsztatów, często pod maską lub na drzwiach. Zdjęcie naklejki z przebiegiem wyższym niż na liczniku kończy dyskusję.'
     ]
   },
   {
@@ -60,7 +60,7 @@ const SEKCJE: Sekcja[] = [
       'zużyte gumy pedałów albo nowe nakładki na pedałach w kilkuletnim aucie,',
       'zapadnięty boczek fotela kierowcy, przetarta tapicerka przy wsiadaniu,',
       'piaskowane przednie lampy i maska, odpryski na przedniej szybie,',
-      'nowe tarcze i klocki „bo tak wyszło” – przy realnie małym przebiegu wymiana nie jest potrzebna,',
+      'nowe tarcze i klocki „bo tak wyszło”, choć przy realnie małym przebiegu wymiana nie jest potrzebna,',
       'sprzedawca nie chce podać numeru VIN przed oględzinami.'
     ]
   }
@@ -68,7 +68,7 @@ const SEKCJE: Sekcja[] = [
 
 const PYTANIA: Pytanie[] = [
   { q: 'Jaki jest średni roczny przebieg auta w Polsce?', a: 'Różne źródła podają od ok. 12 do 18 tys. km rocznie. Mubi.pl podaje 17,9 tys. km, a według danych z badań technicznych opisanych przez Interię to niespełna 17,3 tys. km rocznie. Kalkulator korzysta z krzywej przebiegu według wieku, bo nowe auta jeżdżą więcej niż stare.' },
-  { q: 'Czy niski przebieg zawsze oznacza cofnięty licznik?', a: 'Nie. Zdarzają się auta seniorów, drugie auta w rodzinie czy samochody stojące latami. Niski przebieg to powód, żeby sprawdzić historię i dokumenty – nie dowód oszustwa.' },
+  { q: 'Czy niski przebieg zawsze oznacza cofnięty licznik?', a: 'Nie. Zdarzają się auta seniorów, drugie auta w rodzinie czy samochody stojące latami. Niski przebieg to powód, żeby sprawdzić historię i dokumenty, a nie dowód oszustwa.' },
   { q: 'Gdzie sprawdzić przebieg auta za darmo?', a: 'Na stronie historiapojazdu.gov.pl. Potrzebujesz numeru rejestracyjnego, VIN i daty pierwszej rejestracji. Serwis pokazuje stany licznika z badań technicznych w Polsce.' },
   { q: 'Jak sprawdzić przebieg auta sprowadzonego z Niemiec?', a: 'Polskie bazy zaczynają się od rejestracji w Polsce, więc wcześniejsze lata trzeba sprawdzić w raportach z baz zagranicznych (np. carVertical) albo w dokumentach serwisowych i niemieckich raportach z przeglądów TÜV lub DEKRA.' },
   { q: 'Jaka jest kara za cofnięcie licznika?', a: 'Zgodnie z art. 306a Kodeksu karnego kara pozbawienia wolności od 3 miesięcy do 5 lat. Odpowiada także ten, kto zleca cofnięcie licznika.' }
@@ -87,7 +87,7 @@ export default function PrzebiegPage() {
       zdjecie="kupujesz"
       nadtytul="Kalkulator przebiegu"
       tytul="Czy przebieg z ogłoszenia jest prawdziwy?"
-      opis="Wpisz rok produkcji, paliwo i przebieg. Porównamy go z typowym przebiegiem aut w tym wieku w Polsce i powiemy, czy warto sprawdzić historię."
+      opis="Wpisz rok produkcji, paliwo i przebieg. Porównamy go z typowym przebiegiem aut w tym wieku w Polsce i powiemy, czy sprawdzić historię."
       nazwaAplikacji="Kalkulator przebiegu auta"
       narzedzie={<KalkulatorPrzebiegu rokTeraz={ROK} />}
       przedTrescia={

@@ -56,7 +56,7 @@ export default function FormularzPrzypomnien({ wlaczone, kompaktowy = false }: {
         e.preventDefault();
         setBlad('');
         if (!oc && !przeglad && !opony) return setBlad('Podaj datę końca OC, przeglądu albo zaznacz przypomnienie o oponach.');
-        if (!zgoda) return setBlad('Zaznacz zgodę – bez niej nie możemy wysyłać przypomnień.');
+        if (!zgoda) return setBlad('Zaznacz zgodę. Bez niej nie możemy wysyłać przypomnień.');
         setStan('wysylanie');
         try {
           const r = await fetch('/api/przypomnienia/', {

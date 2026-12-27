@@ -45,7 +45,7 @@ export default function KalkulatorFormalnosci({ scenariusz = 'osoba-prywatna' }:
                   <span className={`inline-flex items-center gap-1.5 text-xs font-bold rounded-full px-2.5 py-1 ${minelo ? 'bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-200' : 'bg-steel-700 text-white dark:bg-white dark:text-slate-900'}`}>
                     <Clock className="w-3.5 h-3.5" aria-hidden="true" />
                     {(t.dni ?? 0) === 0 && !t.miesiace ? 'od razu' : `do ${dataPl(t.data)}`}
-                    {minelo && ' – termin minął'}
+                    {minelo && ', termin minął'}
                   </span>
                 ) : (
                   <span className="text-xs font-bold rounded-full px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">bez sztywnego terminu</span>

@@ -29,16 +29,16 @@ const ZAWARTOSC = [
   { ikona: ClipboardCheck, tytul: 'Check-lista oględzin PRO', opis: '10 etapów: od ogłoszenia, przez silnik na zimno i jazdę próbną, po dokumenty. Czerwone flagi i punkty STOP.' },
   { ikona: FileSignature, tytul: 'Umowa kupna-sprzedaży PRO', opis: 'Oświadczenia sprzedającego o przebiegu, szkodach i obciążeniach, lista znanych wad i rękojmia bez wyłączeń.' },
   { ikona: Phone, tytul: '15 pytań przez telefon', opis: 'Co zapytać, zanim wyjedziesz z domu, i jakie odpowiedzi oznaczają handlarza albo problem.' },
-  { ikona: FileText, tytul: 'Protokół zdawczo-odbiorczy', opis: 'Przebieg, klucze, opony, wyposażenie i uszkodzenia – podpisany przez obie strony.' },
+  { ikona: FileText, tytul: 'Protokół zdawczo-odbiorczy', opis: 'Przebieg, klucze, opony, wyposażenie i uszkodzenia, podpisany przez obie strony.' },
   { ikona: Paintbrush, tytul: 'Ściąga: lakier i karoseria', opis: 'Jak mierzyć lakier i czytać różnice między elementami.' },
   { ikona: CalendarClock, tytul: 'Formalności po zakupie', opis: 'Wszystkie terminy w jednym miejscu, z miejscem na daty.' },
-  { ikona: Users, tytul: 'Zgoda małżonka lub oświadczenie o własności', opis: 'Załącznik do umowy na wypadek, gdy auto należy do majątku wspólnego – albo sprzedający twierdzi, że jest tylko jego.' }
+  { ikona: Users, tytul: 'Zgoda małżonka lub oświadczenie o własności', opis: 'Załącznik do umowy na wypadek, gdy auto należy do majątku wspólnego albo sprzedający twierdzi, że jest tylko jego.' }
 ];
 
 /** Porównanie: co jest za darmo na stronie, a co dodaje pakiet */
 const POROWNANIE: [string, boolean, boolean][] = [
   ['Lista kontrolna na oględziny', true, true],
-  ['Punkty STOP – kiedy na pewno nie kupować', false, true],
+  ['Punkty STOP: kiedy na pewno nie kupować', false, true],
   ['Umowa kupna-sprzedaży', true, true],
   ['Oświadczenia sprzedającego o przebiegu, szkodach i wadach', false, true],
   ['Klauzula z karą umowną za zatajony wypadek lub cofnięty licznik', false, true],
@@ -57,15 +57,15 @@ const STOPY = [
 
 const PYTANIA = [
   { p: 'Czy to zastępuje mechanika albo rzeczoznawcę?', o: 'Nie. Niezbędnik pomaga Ci samodzielnie odsiać złe oferty i dobrze przygotować umowę. Przy poważnych wątpliwościach check-lista sama podpowiada, kiedy umówić auto na przegląd w warsztacie lub stacji diagnostycznej.' },
-  { p: 'W jakiej formie dostanę pliki?', o: 'PDF do druku i wygodnego czytania na telefonie oraz DOCX (Word) – umowę i protokół możesz uzupełnić na komputerze przed spotkaniem.' },
+  { p: 'W jakiej formie dostanę pliki?', o: 'PDF do druku i wygodnego czytania na telefonie oraz DOCX (Word). Umowę i protokół możesz uzupełnić na komputerze przed spotkaniem.' },
   { p: 'Kiedy dostanę pakiet?', o: 'Od razu po płatności: link do pobrania pojawia się na stronie i przychodzi na Twój e-mail. Link działa przez 7 dni.' },
-  { p: 'Czy dostanę fakturę?', o: 'Tak, fakturę wysyłamy e-mailem – także na firmę (z NIP). Sprzedawca jest zwolniony z VAT, więc faktura jest bez VAT.' },
+  { p: 'Czy dostanę fakturę?', o: 'Tak, fakturę wysyłamy e-mailem, także na firmę (z NIP). Sprzedawca jest zwolniony z VAT, więc faktura jest bez VAT.' },
   { p: 'Czy mogę zwrócić pakiet?', o: 'To treść cyfrowa dostarczana od razu po zakupie. Zamawiając, prosisz o natychmiastowy dostęp, dlatego po rozpoczęciu pobierania prawo odstąpienia od umowy wygasa (art. 38 ust. 1 pkt 13 ustawy o prawach konsumenta). Szczegóły w regulaminie.' },
-  { p: 'Czym to się różni od darmowej listy na stronie?', o: 'Darmowa lista to dobry start. Pakiet dodaje punkty STOP, umowę z oświadczeniami sprzedającego i klauzulą kary umownej, protokół odbioru oraz pytania do zadania przez telefon – czyli wszystko, co chroni Cię przy podpisaniu umowy.' }
+  { p: 'Czym to się różni od darmowej listy na stronie?', o: 'Darmowa lista to dobry start. Pakiet dodaje punkty STOP, umowę z oświadczeniami sprzedającego i klauzulą kary umownej, protokół odbioru oraz pytania do zadania przez telefon. Czyli wszystko, co chroni Cię przy podpisaniu umowy.' }
 ];
 
 /** Dodatki pokazywane dopiero, gdy kalkulator jest uruchomiony (Upstash + dane w Vercelu) */
-const KALKULATOR = { ikona: Calculator, tytul: 'Bonus: kalkulator kosztów i negocjacji', opis: 'Na telefonie: ile wydasz po zakupie (podatek, rejestracja, serwis) i o ile zbić cenę za znalezione usterki – z gotową wiadomością do sprzedającego.' };
+const KALKULATOR = { ikona: Calculator, tytul: 'Bonus: kalkulator kosztów i negocjacji', opis: 'Na telefonie: ile wydasz po zakupie (podatek, rejestracja, serwis) i o ile zbić cenę za znalezione usterki. Z gotową wiadomością do sprzedającego.' };
 const PYTANIE_KALK = { p: 'Jak działa kalkulator?', o: 'Po zakupie logujesz się na stronie kodem wysłanym na Twój e-mail. Kalkulator liczy koszty startowe (PCC, rejestracja, przegląd, serwis) i sugerowaną obniżkę ceny za usterki z oględzin. Działa na 3 urządzeniach i pamięta ostatnie dane, gdy stracisz zasięg.' };
 
 export default function NiezbednikPage() {
@@ -134,9 +134,9 @@ export default function NiezbednikPage() {
         <div className="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 lg:grid-cols-4 gap-4 text-center">
           {[
             [`${sprowadzone}%`, 'aut w Polsce to auta sprowadzone jako używane (CEPiK)'],
-            ['10 etapów', 'oględzin – od ogłoszenia po podpis umowy'],
+            ['10 etapów', 'oględzin, od ogłoszenia po podpis umowy'],
             ['15 pytań', 'przez telefon, zanim stracisz dzień na dojazd'],
-            ['7 plików', 'PDF i Word – drukujesz albo wypełniasz na telefonie']
+            ['7 plików', 'PDF i Word: drukujesz albo wypełniasz na telefonie']
           ].map(([l, o]) => (
             <div key={l}>
               <p className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">{l}</p>
@@ -276,7 +276,7 @@ export default function NiezbednikPage() {
         <aside id="zamow" className="lg:sticky lg:top-20 space-y-4 scroll-mt-24">
           <FormularzZamowienia aktywny={aktywny} cena={cena} regulamin="/niezbednik/regulamin/" nazwa={PRODUKT.nazwa} />
           <ul className="space-y-1.5 text-sm text-slate-700 dark:text-slate-300 px-1">
-            {['Pliki PDF i DOCX – drukujesz albo wypełniasz na telefonie', 'Link do pobrania od razu na stronie i w mailu', 'Faktura bez VAT (zwolnienie podmiotowe) mailem', 'Jednorazowa płatność, bez abonamentu'].map((x) => (
+            {['Pliki PDF i DOCX: drukujesz albo wypełniasz na telefonie', 'Link do pobrania od razu na stronie i w mailu', 'Faktura bez VAT (zwolnienie podmiotowe) mailem', 'Jednorazowa płatność, bez abonamentu'].map((x) => (
               <li key={x} className="flex gap-2">
                 <CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-600 flex-shrink-0" aria-hidden="true" />
                 {x}
@@ -287,7 +287,7 @@ export default function NiezbednikPage() {
       </div>
 
       <p className="max-w-6xl mx-auto px-4 pb-10 text-xs text-slate-500">
-        Pakiet to materiały pomocnicze – nie zastępuje porady prawnej ani przeglądu w warsztacie. Darmowa lista na oględziny i wzory umów są nadal dostępne w asystencie zakupu każdego modelu.
+        Pakiet to materiały pomocnicze. Nie zastępuje porady prawnej ani przeglądu w warsztacie. Darmowa lista na oględziny i wzory umów są nadal dostępne w asystencie zakupu każdego modelu.
       </p>
 
       {/* pasek z przyciskiem na telefonie */}

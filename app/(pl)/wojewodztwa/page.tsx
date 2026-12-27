@@ -7,7 +7,7 @@ import { fmt, formatDate } from '@/lib/format';
 import KodStrony from '@/components/KodStrony';
 
 export const metadata: Metadata = {
-  title: 'Auta w województwach – co jeździ w Twoim regionie',
+  title: 'Auta w województwach: co jeździ w Twoim regionie',
   description: 'Najpopularniejsze modele aut w każdym województwie, modele charakterystyczne dla regionu i wiek zarejestrowanych samochodów. Dane CEPiK.',
   alternates: { canonical: '/wojewodztwa/' }
 };

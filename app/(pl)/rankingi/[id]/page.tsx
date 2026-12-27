@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const r = rankingi.find((x) => x.id === id);
   if (!r) return {};
   return {
-    title: `${r.tytul} – ranking ${new Date(tlo.stanNa).getFullYear()}`,
+    title: `${r.tytul}: ranking ${new Date(tlo.stanNa).getFullYear()}`,
     description: `${r.opis} Ranking ${r.pozycje.length} modeli na podstawie danych CEPiK.`,
     alternates: { canonical: `/rankingi/${r.id}/` }
   };

@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!w) return {};
   const lider = w.top[0]?.nazwa;
   return {
-    title: `Jakie auta jeżdżą ${miejscownik(w.teryt)}? Najpopularniejsze modele – ${w.nazwa}`,
+    title: `Jakie auta jeżdżą ${miejscownik(w.teryt)}? Najpopularniejsze modele, ${w.nazwa}`,
     description: `Najpopularniejsze samochody osobowe ${miejscownik(w.teryt)}${lider ? ` (nr 1: ${lider})` : ''}, modele charakterystyczne dla regionu i wiek aut. Dane CEPiK.`,
     alternates: { canonical: `/wojewodztwa/${w.slug}/` }
   };

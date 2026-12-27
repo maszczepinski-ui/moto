@@ -7,7 +7,7 @@ import { STAN_WADY, STRONY_WADY } from '@/lib/narzedzia/wada';
 import { SEKCJE_WADA, PYTANIA_WADA, ZRODLA_WADA } from '@/lib/narzedzia/wada-tresc';
 import { site } from '@/config/site';
 
-const TYTUL = 'Wada ukryta auta – kalkulator terminów';
+const TYTUL = 'Wada ukryta auta: kalkulator terminów';
 const OPIS = 'Kupiłeś auto z wadą? Sprawdź, czy możesz jeszcze reklamować: od osoby prywatnej czy od firmy, wyłączona rękojmia, 2 lata i rok na żądania. Kroki i terminy.';
 
 export const metadata: Metadata = {
@@ -22,10 +22,10 @@ export default function WadaPage() {
     <StronaNarzedzia
       id="wada"
       adres="/wada-ukryta-auta/"
-      okruszki={[{ nazwa: 'Wada ukryta – terminy', adres: '/wada-ukryta-auta/' }]}
+      okruszki={[{ nazwa: 'Wada ukryta: terminy', adres: '/wada-ukryta-auta/' }]}
       zdjecie="kupujesz"
       nadtytul="Reklamacja używanego auta"
-      tytul="Kupione auto ma wadę – czy możesz je jeszcze reklamować?"
+      tytul="Kupione auto ma wadę. Czy możesz je jeszcze reklamować?"
       opis="Odpowiedz na kilka pytań. Pokażemy, jakie przepisy Cię chronią, do kiedy masz czas i co zrobić najpierw."
       nazwaAplikacji="Kalkulator terminów reklamacji auta"
       narzedzie={<KalkulatorWady />}

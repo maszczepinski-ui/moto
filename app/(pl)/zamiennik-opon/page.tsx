@@ -7,7 +7,7 @@ import { POPULARNE, STAN_FELG, nazwaOpony, slugOpony, srednicaKola } from '@/lib
 import { ZRODLA_FELGI } from '@/lib/narzedzia/felgi-tresc';
 import { site } from '@/config/site';
 
-const TYTUL = 'Zamiennik opon – kalkulator rozmiarów';
+const TYTUL = 'Zamiennik opon: kalkulator rozmiarów';
 const OPIS = 'Wpisz rozmiar opony, a pokażemy zamienniki o prawie tej samej średnicy koła (±2% lub ±3%), różnicę w milimetrach i odczyt prędkościomierza. Ponad 70 rozmiarów.';
 
 export const metadata: Metadata = {
@@ -28,7 +28,7 @@ const SEKCJE: Sekcja[] = [
   {
     h2: 'Na co uważać przy zmianie rozmiaru',
     lista: [
-      'Szersza opona może ocierać o nadkole lub zawieszenie – sprawdź to w kalkulatorze felg i ET.',
+      'Szersza opona może ocierać o nadkole lub zawieszenie. Sprawdź to w kalkulatorze felg i ET.',
       'Nowy rozmiar wymaga felgi o odpowiedniej szerokości (J).',
       'Indeks nośności i prędkości nie może być niższy niż wymagany dla auta.',
       'Niższy profil to twardsza jazda i większe ryzyko uszkodzenia felgi na dziurach.',

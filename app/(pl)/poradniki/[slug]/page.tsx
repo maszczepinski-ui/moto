@@ -366,7 +366,7 @@ export default async function PoradnikPage({ params }: { params: Promise<{ slug:
                 Opracował <strong className="text-slate-800 dark:text-slate-200">{site.author}</strong> – {site.authorBio.charAt(0).toLowerCase() + site.authorBio.slice(1)}
               </p>
               <p>
-                Poradnik powstał na podstawie przepisów i źródeł obok – własnymi słowami, z myślą o kierowcach, a nie prawnikach. Stan prawny: {STAN_PORADNIKOW}.
+                Poradnik powstał na podstawie przepisów i źródeł obok. Piszę własnymi słowami, dla kierowców, nie dla prawników. Stan prawny: {STAN_PORADNIKOW}.
               </p>
               <p className="text-xs">To informacja, nie porada prawna. W nietypowej sprawie zapytaj w urzędzie, u ubezpieczyciela albo u prawnika.</p>
             </div>

@@ -338,7 +338,7 @@ export default function MapaObiektow({ tryb }: { tryb: Tryb }) {
         }),
       () =>
         setBlad(
-          "Nie udało się pobrać lokalizacji – zezwól na nią w przeglądarce albo wpisz miejscowość.",
+          "Nie udało się pobrać lokalizacji. Zezwól na nią w przeglądarce albo wpisz miejscowość.",
         ),
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 },
     );
@@ -756,8 +756,8 @@ export default function MapaObiektow({ tryb }: { tryb: Tryb }) {
                     : `do ${promien} km od: ${srodek!.nazwa}`
                 }`
               : trasa
-                ? `Brak ${nazwa} przy tej trasie – poszerz pas.`
-                : `Brak ${nazwa} w promieniu ${promien} km – zwiększ promień.`}
+                ? `Brak ${nazwa} przy tej trasie. Poszerz pas.`
+                : `Brak ${nazwa} w promieniu ${promien} km. Zwiększ promień.`}
           </h2>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {widoczne.slice(0, 60).map((o) => (
@@ -804,12 +804,12 @@ export default function MapaObiektow({ tryb }: { tryb: Tryb }) {
           </ul>
           {widoczne.length > 60 && (
             <p className="text-xs text-slate-500">
-              Na liście pokazujemy pierwsze 60 – wszystkie są na mapie.
+              Na liście pokazujemy pierwsze 60, wszystkie są na mapie.
             </p>
           )}
           {dataDanych && (
             <p className="text-xs text-slate-500">
-              Dane z OpenStreetMap z {new Date(dataDanych).toLocaleDateString('pl-PL')} – odświeżane co tydzień.
+              Dane z OpenStreetMap z {new Date(dataDanych).toLocaleDateString('pl-PL')}, odświeżane co tydzień.
             </p>
           )}
         </div>

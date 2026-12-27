@@ -97,7 +97,7 @@ export function CtaKancelaria({ karta }: { karta: string }) {
       kolor="text-violet-600"
       etykieta="Pomoc prawna"
       tytul="Nie chcesz pisać pism sam?"
-      tekst="Kancelaria partnerska oceni sprawę i poprowadzi ją za Ciebie. Wcześniej warto zebrać dokumenty: umowę, ogłoszenie, korespondencję i dowody."
+      tekst="Kancelaria partnerska oceni sprawę i poprowadzi ją za Ciebie. Wcześniej zbierz dokumenty: umowę, ogłoszenie, korespondencję i dowody."
       przycisk="Zapytaj kancelarię"
       href={p.url}
       modul="kancelaria"

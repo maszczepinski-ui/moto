@@ -37,7 +37,7 @@ function Werdykt({ w }: { w: WynikMiasta }) {
       : v.typ === 'do-roku'
         ? { I: Clock, kolor: 'bg-amber-50 text-amber-950 ring-amber-200 dark:bg-amber-950/40 dark:text-amber-100 dark:ring-amber-900', tekst: `Wjedziesz do końca ${v.rok} r.` }
         : v.typ === 'oplata'
-          ? { I: Ticket, kolor: 'bg-amber-50 text-amber-950 ring-amber-200 dark:bg-amber-950/40 dark:text-amber-100 dark:ring-amber-900', tekst: `Wjazd tylko za opłatą – do końca ${v.doRoku} r.` }
+          ? { I: Ticket, kolor: 'bg-amber-50 text-amber-950 ring-amber-200 dark:bg-amber-950/40 dark:text-amber-100 dark:ring-amber-900', tekst: `Wjazd tylko za opłatą, do końca ${v.doRoku} r.` }
           : { I: CircleX, kolor: 'bg-rose-50 text-rose-900 ring-rose-200 dark:bg-rose-950/40 dark:text-rose-100 dark:ring-rose-900', tekst: 'Zakaz wjazdu' };
   return (
     <div className={`flex items-start gap-3 rounded-2xl ring-1 p-4 ${styl.kolor}`}>
@@ -127,7 +127,7 @@ export default function KalkulatorSct() {
               </select>
             </div>
             <p className="col-span-2 text-[11px] text-slate-500">
-              Wystarczy jedno z dwóch – rocznik albo norma. Normę Euro znajdziesz w dowodzie rejestracyjnym (pole V.9), w świadectwie zgodności (CoC) albo u dealera.
+              Wystarczy jedno z dwóch: rocznik albo norma. Normę Euro znajdziesz w dowodzie rejestracyjnym (pole V.9), w świadectwie zgodności (CoC) albo u dealera.
             </p>
           </div>
         )}
@@ -216,7 +216,7 @@ export default function KalkulatorSct() {
         </div>
         <p className="flex gap-2 text-xs text-slate-500">
           <Info className="w-4 h-4 flex-shrink-0" aria-hidden="true" />
-          Wynik jest orientacyjny – oś czasu obejmuje lata {ROK_OD}–{ROK_DO}. Wiążące są uchwały miast i dane auta w CEPiK. Oficjalnie sprawdzisz auto w miejskich wyszukiwarkach SCT.
+          Wynik jest orientacyjny, oś czasu obejmuje lata {ROK_OD}–{ROK_DO}. Wiążą uchwały miast i dane auta w CEPiK. Oficjalnie sprawdzisz auto w miejskich wyszukiwarkach SCT.
         </p>
       </div>
     </div>

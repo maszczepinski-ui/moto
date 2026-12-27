@@ -27,9 +27,9 @@ const zl = (n: number) => `${n.toLocaleString('pl-PL')} zł`;
 /** Pytania dopasowane do scenariusza (pierwsze dwa) + ogólne */
 function pytaniaScenariusza(id: string): Pytanie[] {
   const wlasne: Record<string, Pytanie[]> = {
-    'osoba-prywatna': [{ q: 'Kto płaci PCC przy zakupie od osoby prywatnej?', a: `Kupujący. Stawka to ${KWOTY.stawkaPcc}% wartości rynkowej auta, termin – 14 dni od umowy.` }],
+    'osoba-prywatna': [{ q: 'Kto płaci PCC przy zakupie od osoby prywatnej?', a: `Kupujący. Stawka to ${KWOTY.stawkaPcc}% wartości rynkowej auta, termin 14 dni od umowy.` }],
     'firma-faktura': [{ q: 'Czy przy zakupie auta na fakturę płaci się PCC?', a: 'Nie. Sprzedaż na fakturę VAT albo VAT-marża jest objęta VAT, więc PCC nie występuje.' }],
-    komis: [{ q: 'Skąd wiem, czy komis jest sprzedawcą?', a: 'Sprawdź dokument zakupu. Faktura wystawiona przez komis oznacza, że to on sprzedaje. Umowa z danymi poprzedniego właściciela oznacza, że komis tylko pośredniczy – wtedy płacisz PCC.' }],
+    komis: [{ q: 'Skąd wiem, czy komis jest sprzedawcą?', a: 'Sprawdź dokument zakupu. Faktura wystawiona przez komis oznacza, że to on sprzedaje. Umowa z danymi poprzedniego właściciela oznacza, że komis tylko pośredniczy i wtedy płacisz PCC.' }],
     'z-ue': [{ q: 'Ile mam czasu na akcyzę za auto z Niemiec?', a: '14 dni na deklarację AKC-U/S, najpóźniej w dniu rejestracji. Bez potwierdzenia zapłaty akcyzy wydział komunikacji nie zarejestruje auta.' }],
     'spoza-ue': [{ q: 'Jakie podatki płaci się za auto z USA?', a: 'Cło (10%, a dla aut wyprodukowanych w USA 0% od 1.07.2026), akcyzę od wartości celnej powiększonej o cło i VAT 23% od całości.' }],
     darowizna: [{ q: 'Czy od darowizny auta od rodziców płaci się podatek?', a: 'Nie, jeśli zgłosisz darowiznę na formularzu SD-Z2 w ciągu 6 miesięcy. Bez zgłoszenia zwolnienie przepada.' }],
@@ -47,7 +47,7 @@ export default async function ScenariuszPage({ params }: { params: Promise<{ sce
   const sekcje: Sekcja[] = [
     {
       h2: `${s.tytulStrony.split(' – ')[0]}: krok po kroku`,
-      akapity: [s.wstep, 'Poniżej pełna lista obowiązków w kolejności. Terminy liczysz od dnia umowy – w kalkulatorze powyżej wpiszesz datę i zobaczysz konkretne dni.']
+      akapity: [s.wstep, 'Poniżej pełna lista obowiązków w kolejności. Terminy liczysz od dnia umowy. W kalkulatorze powyżej wpiszesz datę i zobaczysz konkretne dni.']
     }
   ];
   return (
@@ -67,7 +67,7 @@ export default async function ScenariuszPage({ params }: { params: Promise<{ sce
       przedTrescia={
         <SiatkaCta>
           {s.id === 'sprzedaz' ? <CtaNiezbednik miejsce="umowa" /> : <CtaOc karta="narzedzie-formalnosci" />}
-          {(s.id === 'z-ue' || s.id === 'spoza-ue') && <Odnosnik href="/koszt-sprowadzenia-auta/" ikona={Calculator} tytul="Ile kosztuje sprowadzenie auta?" tekst="Transport, akcyza, tłumaczenia i rejestracja – pełna suma." />}
+          {(s.id === 'z-ue' || s.id === 'spoza-ue') && <Odnosnik href="/koszt-sprowadzenia-auta/" ikona={Calculator} tytul="Ile kosztuje sprowadzenie auta?" tekst="Transport, akcyza, tłumaczenia i rejestracja w jednej sumie." />}
           {s.id === 'osoba-prywatna' && <CtaNiezbednik miejsce="umowa" />}
         </SiatkaCta>
       }

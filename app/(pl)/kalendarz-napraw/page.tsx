@@ -8,7 +8,7 @@ import { SEKCJE_KALENDARZ, PYTANIA_KALENDARZ, ZRODLA_KALENDARZ } from '@/lib/nar
 import { site } from '@/config/site';
 
 const TYTUL = 'Kalendarz napraw: co czeka auto przy przebiegu';
-const OPIS = 'Rozrząd, dwumasa, DPF, turbo – sprawdź, które drogie naprawy zbliżają się w Twoim aucie w ciągu kilku lat i ile przygotować pieniędzy. Ceny 2026.';
+const OPIS = 'Rozrząd, dwumasa, DPF, turbo. Sprawdź, które drogie naprawy zbliżają się w Twoim aucie w ciągu kilku lat i ile odłożyć pieniędzy. Ceny 2026.';
 
 export const metadata: Metadata = {
   title: TYTUL,

@@ -18,12 +18,12 @@ const AKTUALIZACJA_OPON = '2026-11-03';
 export const metadata: Metadata = {
   title: 'Kiedy zmienić opony na zimowe? Bieżnik i ciśnienie',
   description:
-    'Kiedy zmienić opony na zimowe (zasada 7°C), ile mm bieżnika, jak odczytać wiek i oznaczenia opony oraz jakie ciśnienie – gdzie w aucie szukać tabliczki.',
+    'Kiedy zmienić opony na zimowe (zasada 7°C), ile mm bieżnika, jak odczytać wiek i oznaczenia opony, jakie ciśnienie i gdzie w aucie szukać tabliczki.',
   alternates: { canonical: '/opony/' },
   openGraph: {
     type: 'article',
     url: '/opony/',
-    title: 'Opony pod kontrolą – kiedy zmienić, bieżnik, ciśnienie',
+    title: 'Opony pod kontrolą: kiedy zmienić, bieżnik, ciśnienie',
     description: 'Zasada 7°C, bieżnik, wiek z kodu DOT, oznaczenia na boku opony i ciśnienie z tabliczki. Proste testy bez wizyty u wulkanizatora.',
     locale: 'pl_PL',
     modifiedTime: AKTUALIZACJA_OPON
@@ -38,7 +38,7 @@ const FAQ = [
   },
   {
     q: 'Kiedy zmienić opony na zimowe?',
-    a: 'Najczęściej stosowana zasada: gdy średnia temperatura spada poniżej 7°C, zwykle w październiku lub listopadzie. Na wiosnę – gdy przez kilka dni z rzędu jest powyżej 7°C, zwykle w kwietniu.'
+    a: 'Najczęściej stosowana zasada: gdy średnia temperatura spada poniżej 7°C, zwykle w październiku lub listopadzie. Na wiosnę, gdy przez kilka dni z rzędu jest powyżej 7°C, zwykle w kwietniu.'
   },
   {
     q: 'Jaka jest minimalna głębokość bieżnika?',
@@ -50,11 +50,11 @@ const FAQ = [
   },
   {
     q: 'Jakie ciśnienie w oponach?',
-    a: 'Takie, jakie podaje producent auta na tabliczce – najczęściej na słupku przy drzwiach kierowcy albo na klapce wlewu paliwa – i w instrukcji obsługi. Często jest inne dla przodu i tyłu oraz dla pełnego obciążenia. Mierz na zimnych oponach, co 2–4 tygodnie.'
+    a: 'Takie, jakie podaje producent auta na tabliczce (najczęściej na słupku przy drzwiach kierowcy albo na klapce wlewu paliwa) i w instrukcji obsługi. Często jest inne dla przodu i tyłu oraz dla pełnego obciążenia. Mierz na zimnych oponach, co 2–4 tygodnie.'
   },
   {
     q: 'Jak sprawdzić, czy opona jest zimowa?',
-    a: 'Na boku opony szukaj symbolu góry z płatkiem śniegu (3PMSF) – oznacza oponę sprawdzoną w warunkach zimowych. Samo oznaczenie M+S to tylko deklaracja producenta bez testu.'
+    a: 'Na boku opony szukaj symbolu góry z płatkiem śniegu (3PMSF). Oznacza oponę sprawdzoną w warunkach zimowych. Samo M+S to tylko deklaracja producenta bez testu.'
   },
   {
     q: 'Czy opony całoroczne to dobry pomysł?',
@@ -70,7 +70,7 @@ export default function OponyPage() {
     {
       '@context': 'https://schema.org',
       '@type': 'Article',
-      headline: 'Opony pod kontrolą – kiedy zmienić, bieżnik, wiek, oznaczenia i ciśnienie',
+      headline: 'Opony pod kontrolą: kiedy zmienić, bieżnik, wiek, oznaczenia i ciśnienie',
       description: 'Zasada 7°C, minimalny bieżnik, wiek opony z kodu DOT, oznaczenia na boku opony i ciśnienie z tabliczki producenta.',
       inLanguage: 'pl-PL',
       datePublished: '2026-11-02',
@@ -116,11 +116,11 @@ export default function OponyPage() {
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="w-4 h-4" aria-hidden="true" /> 7 min czytania
                 </span>
-                <Udostepnij tytul="Opony pod kontrolą – MotoRaport" jasny />
+                <Udostepnij tytul="Opony pod kontrolą | MotoRaport" jasny />
               </div>
               <nav aria-label="Na tej stronie" className="flex flex-wrap gap-2 text-sm font-bold">
                 {[
-                  ['#wiedza', 'Co warto wiedzieć'],
+                  ['#wiedza', 'Podstawy'],
                   ['#oznaczenia', 'Oznaczenia'],
                   ['#rozmiar', 'Rozmiar'],
                   ['#wiek', 'Wiek opony'],
@@ -181,10 +181,10 @@ export default function OponyPage() {
         </h2>
         <ul className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3">
           {[
-            'Na zimowe zmieniasz, gdy średnia temperatura spada poniżej ok. 7°C – zwykle w październiku lub listopadzie.',
+            'Na zimowe zmieniasz, gdy średnia temperatura spada poniżej ok. 7°C, zwykle w październiku lub listopadzie.',
             'Prawo wymaga 1,6 mm bieżnika, ale zimą bezpieczniej mieć co najmniej 4 mm, a latem 3 mm.',
             'Wiek opony odczytasz z 4 ostatnich cyfr kodu DOT. Producenci zalecają wymianę najpóźniej po 10 latach.',
-            'Ciśnienie bierzesz z tabliczki w aucie, nie z boku opony – i mierzysz je na zimnych oponach.'
+            'Ciśnienie bierzesz z tabliczki w aucie, nie z boku opony, i mierzysz na zimnych oponach.'
           ].map((t) => (
             <li key={t} className="flex gap-3 text-[1.05rem] leading-7 text-slate-800 dark:text-slate-100">
               <CircleCheck className="w-5 h-5 mt-1 flex-shrink-0 text-sky-600 dark:text-sky-400" aria-hidden="true" />
@@ -195,15 +195,15 @@ export default function OponyPage() {
       </section>
 
       <section id="wiedza" className="space-y-5 scroll-mt-24">
-        {naglowek('01', 'Co warto wiedzieć o oponach', 'Przepisy, zasada 7°C i różnica między oponami zimowymi, letnimi i całorocznymi.')}
+        {naglowek('01', 'Opony: podstawy', 'Przepisy, zasada 7°C i różnica między oponami zimowymi, letnimi i całorocznymi.')}
         <div className="grid grid-cols-1 md:grid-cols-6 gap-4">
           <div className="md:col-span-4 relative overflow-hidden rounded-3xl bg-gradient-to-br from-sky-600 to-indigo-700 text-white p-6 sm:p-8">
             <ThermometerSnowflake className="absolute -right-6 -bottom-6 w-44 h-44 text-white/10" aria-hidden="true" />
             <div className="text-[11px] font-black tracking-[0.2em] text-sky-100">ZASADA</div>
             <div className="text-5xl font-black mt-2">7°C</div>
             <p className="mt-3 max-w-md text-sky-50">
-              Poniżej ok. 7°C mieszanka opon letnich twardnieje i traci przyczepność – wtedy pora na zimowe, zwykle w październiku lub listopadzie. Powyżej 7°C przez kilka dni z
-              rzędu – na letnie, zwykle w kwietniu.
+              Poniżej ok. 7°C mieszanka opon letnich twardnieje i traci przyczepność. Wtedy pora na zimowe, zwykle w październiku lub listopadzie. Powyżej 7°C przez kilka dni z
+              rzędu zmieniasz na letnie, zwykle w kwietniu.
             </p>
           </div>
           <div className="md:col-span-2 rounded-3xl bg-steel-700 text-white p-6 flex flex-col justify-between">
@@ -228,12 +228,12 @@ export default function OponyPage() {
       </section>
 
       <section id="oznaczenia" className="space-y-5 scroll-mt-24">
-        {naglowek('02', 'Jak czytać oznaczenia na oponie', 'Wszystko jest na boku opony – rozmiar, rodzaj, data produkcji. Pięć napisów, które warto znać.')}
+        {naglowek('02', 'Jak czytać oznaczenia na oponie', 'Rozmiar, rodzaj i datę produkcji znajdziesz na boku opony. Wystarczy znać pięć napisów.')}
         <BokOpony />
       </section>
 
       <section className="space-y-5">
-        {naglowek('03', 'Sprawdź swoje opony', 'Trzy szybkie testy – potrzebujesz tylko opony przed sobą i telefonu w ręku.')}
+        {naglowek('03', 'Sprawdź swoje opony', 'Trzy szybkie testy. Potrzebujesz tylko opony przed sobą i telefonu w ręku.')}
         <NarzedziaOpon />
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <a href="/kalkulator-felg/" className="rounded-2xl bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 p-5 hover:ring-rust-400">
@@ -254,10 +254,10 @@ export default function OponyPage() {
           {[
             { ikona: CalendarClock, t: 'Jak często', o: 'Co 2–4 tygodnie, przed dłuższą trasą i zawsze, gdy wieziesz pełne auto ludzi lub bagażu.' },
             { ikona: Thermometer, t: 'Na zimnych oponach', o: 'Mierz przed jazdą albo po przejechaniu najwyżej kilku kilometrów. Ciepła opona pokazuje więcej, niż ma naprawdę.' },
-            { ikona: Gauge, t: 'Według tabliczki, nie boku opony', o: 'Napis MAX PRESS na oponie to wartość graniczna. Pompuj do ciśnienia z tabliczki – osobno przód i tył, dla zwykłego lub pełnego obciążenia.' },
+            { ikona: Gauge, t: 'Według tabliczki, nie boku opony', o: 'Napis MAX PRESS na oponie to wartość graniczna. Pompuj do ciśnienia z tabliczki, osobno przód i tył, dla zwykłego lub pełnego obciążenia.' },
             { ikona: Platek, t: 'Zimą sprawdzaj częściej', o: 'Gdy robi się zimno, ciśnienie w oponach spada. Sprawdź je po pierwszych przymrozkach i po zmianie opon na zimowe.' },
             { ikona: CircleAlert, t: 'Za niskie ciśnienie', o: 'Dłuższa droga hamowania (spadek o 0,5 bara może ją wydłużyć nawet o ok. 4 m), gorsza przyczepność, szybsze zużycie opon i większe spalanie.' },
-            { ikona: Gauge, t: 'Kontrolka ciśnienia (TPMS)', o: 'Gdy się zapali – zatrzymaj się, sprawdź opony i dopompuj. Potem, jeśli auto tego wymaga, zresetuj system zgodnie z instrukcją. Sprawdź też koło zapasowe.' }
+            { ikona: Gauge, t: 'Kontrolka ciśnienia (TPMS)', o: 'Gdy się zapali, zatrzymaj się, sprawdź opony i dopompuj. Potem, jeśli auto tego wymaga, zresetuj system według instrukcji. Sprawdź też koło zapasowe.' }
           ].map(({ ikona: I, t, o }) => (
             <div key={t} className="rounded-3xl bg-white dark:bg-slate-900 ring-1 ring-slate-200 dark:ring-slate-800 p-5">
               <I className="w-6 h-6 text-sky-600" aria-hidden="true" />

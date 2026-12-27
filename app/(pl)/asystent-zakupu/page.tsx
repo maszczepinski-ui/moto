@@ -9,18 +9,18 @@ import Okruszki from '@/components/Okruszki';
 import KodStrony from '@/components/KodStrony';
 
 export const metadata: Metadata = {
-  title: 'Asystent zakupu używanego auta – na co uważać, lista kontrolna, formalności',
+  title: 'Asystent zakupu używanego auta: na co uważać, lista kontrolna, formalności',
   description:
     'Kupujesz używane auto? Wpisz model albo wklej link do ogłoszenia: typowe usterki, lista rzeczy do sprawdzenia na oględzinach, historia VIN, koszty utrzymania i formalności po zakupie.',
   alternates: { canonical: '/asystent-zakupu/' }
 };
 
 const KROKI = [
-  { ikona: FileSearch, t: 'Historia egzemplarza', o: 'Darmowo w Historii Pojazdu (gov.pl), a przy aucie sprowadzonym – raport z zagranicznych baz po VIN.' },
-  { ikona: Wrench, t: 'Typowe usterki modelu', o: 'Co psuje się w tym konkretnym modelu i silniku oraz które kody błędów warto znać.' },
-  { ikona: ClipboardCheck, t: 'Oględziny i jazda próbna', o: 'Lista do odhaczania w telefonie – ogólna i dopasowana do napędu (diesel, LPG, hybryda, elektryk).' },
+  { ikona: FileSearch, t: 'Historia egzemplarza', o: 'Za darmo w Historii Pojazdu (gov.pl), a przy aucie sprowadzonym raport z zagranicznych baz po VIN.' },
+  { ikona: Wrench, t: 'Typowe usterki modelu', o: 'Co psuje się w tym konkretnym modelu i silniku oraz które kody błędów znać.' },
+  { ikona: ClipboardCheck, t: 'Oględziny i jazda próbna', o: 'Lista do odhaczania w telefonie, ogólna i dopasowana do napędu (diesel, LPG, hybryda, elektryk).' },
   { ikona: Wallet, t: 'Koszty utrzymania', o: 'Kalkulator paliwa, serwisu i ubezpieczenia dla Twojego przebiegu.' },
-  { ikona: FileText, t: 'Formalności po zakupie', o: 'Umowa, OC, podatek PCC i rejestracja – z terminami.' }
+  { ikona: FileText, t: 'Formalności po zakupie', o: 'Umowa, OC, podatek PCC i rejestracja, z terminami.' }
 ];
 
 export default function AsystentZakupuPage() {

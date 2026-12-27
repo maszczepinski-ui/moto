@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ model: st
   const m = getModelBySlug(model);
   if (!m) return {};
   const nazwa = `${m.marka} ${m.model}`;
-  const tytul = `Przebieg ${nazwa} – jaki jest typowy?`;
+  const tytul = `Przebieg ${nazwa}: jaki jest typowy?`;
   const opis = `Typowy przebieg ${nazwa} dla najczęstszych roczników w Polsce, ile aut jest sprowadzonych i jak sprawdzić, czy licznik nie był cofany. Darmowy kalkulator.`;
   return { title: tytul, description: opis, alternates: { canonical: `/sprawdz-przebieg/${m.slug}/` }, openGraph: { title: tytul, description: opis, url: `${site.url}/sprawdz-przebieg/${m.slug}/` } };
 }
@@ -47,11 +47,11 @@ export default async function PrzebiegModeluPage({ params }: { params: Promise<{
 
   const sekcje: Sekcja[] = [
     {
-      h2: `${d.nazwa} w Polsce – co mówią dane CEPiK`,
+      h2: `${d.nazwa} w Polsce: co mówią dane CEPiK`,
       akapity: [
         `W Polsce jest zarejestrowanych ${d.liczba.toLocaleString('pl-PL')} aut ${d.nazwa} (wszystkie generacje, dane CEPiK).${d.sredniRocznik ? ` Średni rocznik to ${Math.round(d.sredniRocznik)}.` : ''} Najwięcej egzemplarzy pochodzi z rocznika ${najpopularniejszy?.rok} (${najpopularniejszy?.liczba.toLocaleString('pl-PL')} szt.).`,
-        `${proc(sprowadzone)} aut tego modelu, dla których znamy pochodzenie, sprowadzono z zagranicy jako używane. ${sprowadzone >= 0.4 ? 'To dużo – przy takim aucie polska historia przebiegu zaczyna się dopiero od rejestracji w kraju, a wcześniejsze lata trzeba sprawdzić w bazach zagranicznych.' : 'Większość aut ma więc historię z polskich badań technicznych, którą sprawdzisz za darmo w serwisie historiapojazdu.gov.pl.'}`,
-        `Diesel stanowi ${proc(d.udzialDiesla)} aut tego modelu, a auta z instalacją LPG – ${proc(d.udzialLpg)}. ${d.udzialDiesla > 0.4 ? 'Przy dieslach typowy przebieg jest wyższy, a cofanie licznika – częstsze, bo duży przebieg mocno obniża cenę.' : ''}`
+        `${proc(sprowadzone)} aut tego modelu, dla których znamy pochodzenie, sprowadzono z zagranicy jako używane. ${sprowadzone >= 0.4 ? 'To dużo. Przy takim aucie polska historia przebiegu zaczyna się dopiero od rejestracji w kraju, a wcześniejsze lata sprawdzisz w bazach zagranicznych.' : 'Większość aut ma więc historię z polskich badań technicznych, którą sprawdzisz za darmo w serwisie historiapojazdu.gov.pl.'}`,
+        `Diesel stanowi ${proc(d.udzialDiesla)} aut tego modelu, a auta z instalacją LPG ${proc(d.udzialLpg)}. ${d.udzialDiesla > 0.4 ? 'W dieslach typowy przebieg jest wyższy, a cofanie licznika częstsze, bo duży przebieg mocno obniża cenę.' : ''}`
       ]
     },
     {
@@ -65,10 +65,10 @@ export default async function PrzebiegModeluPage({ params }: { params: Promise<{
   const pytania: Pytanie[] = [
     {
       q: `Jaki przebieg ma typowy ${d.nazwa}${najpopularniejszy ? ` z ${najpopularniejszy.rok} r.` : ''}?`,
-      a: przyklad ? `Ok. ${km(przyklad.benzyna)} z silnikiem benzynowym i ok. ${km(przyklad.diesel)} z dieslem (stan na ${ROK} r.). To punkt odniesienia oparty na średnich przebiegach aut w Polsce, a nie dane konkretnego egzemplarza.` : 'Sprawdź w kalkulatorze powyżej – wpisz rocznik, paliwo i przebieg.'
+      a: przyklad ? `Ok. ${km(przyklad.benzyna)} z silnikiem benzynowym i ok. ${km(przyklad.diesel)} z dieslem (stan na ${ROK} r.). To punkt odniesienia oparty na średnich przebiegach aut w Polsce, a nie dane konkretnego egzemplarza.` : 'Sprawdź w kalkulatorze powyżej: wpisz rocznik, paliwo i przebieg.'
     },
     { q: `Ile aut ${d.nazwa} jest sprowadzonych?`, a: `Według danych CEPiK ${proc(sprowadzone)} aut ${d.nazwa} o znanym pochodzeniu sprowadzono z zagranicy jako używane.` },
-    { q: `Jak sprawdzić przebieg ${d.nazwa} przed zakupem?`, a: 'Za darmo w historiapojazdu.gov.pl (stany licznika z polskich badań technicznych). Przy aucie sprowadzonym warto dodatkowo sprawdzić raport z baz zagranicznych po numerze VIN i porównać dokumenty serwisowe.' },
+    { q: `Jak sprawdzić przebieg ${d.nazwa} przed zakupem?`, a: 'Za darmo w historiapojazdu.gov.pl (stany licznika z polskich badań technicznych). Przy aucie sprowadzonym sprawdź też raport z baz zagranicznych po numerze VIN i porównaj dokumenty serwisowe.' },
     { q: 'Czy niski przebieg zawsze oznacza cofnięty licznik?', a: 'Nie, ale to najczęstszy powód, żeby sprawdzić historię. Porównaj też zużycie kierownicy, pedałów i fotela z deklarowanym przebiegiem.' }
   ];
 
@@ -97,7 +97,7 @@ export default async function PrzebiegModeluPage({ params }: { params: Promise<{
         <div className="space-y-8">
           <div className="max-w-3xl">
             <Tabela
-              podpis={`Typowy przebieg w ${ROK} r. – najczęstsze roczniki ${d.nazwa} w Polsce`}
+              podpis={`Typowy przebieg w ${ROK} r.: najczęstsze roczniki ${d.nazwa} w Polsce`}
               wiersze={[
                 ['Rocznik', 'Aut w Polsce', 'Benzyna', 'Diesel'],
                 ...tabela.map((t) => [String(t.rok), (roczniki.find((r) => r.rok === t.rok)?.liczba ?? 0).toLocaleString('pl-PL'), km(t.benzyna), km(t.diesel)])
@@ -108,7 +108,7 @@ export default async function PrzebiegModeluPage({ params }: { params: Promise<{
             <h2 className={H2}>Więcej o {d.nazwa}</h2>
             <SiatkaCta>
               <Odnosnik href={m.adres} ikona={Car} tytul={`Karta modelu ${d.nazwa}`} tekst="Usterki, silniki, roczniki i statystyki z CEPiK." />
-              <Odnosnik href={zakupWGoogle(m) ? `${m.adres}zakup/` : '/asystent-zakupu/'} ikona={ClipboardList} tytul="Lista na oględziny" tekst="Co sprawdzić przed zakupem – do wydruku lub na telefon." />
+              <Odnosnik href={zakupWGoogle(m) ? `${m.adres}zakup/` : '/asystent-zakupu/'} ikona={ClipboardList} tytul="Lista na oględziny" tekst="Co sprawdzić przed zakupem. Do wydruku lub na telefon." />
             </SiatkaCta>
           </section>
         </div>

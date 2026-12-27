@@ -87,7 +87,7 @@ export default function PorownanieKosztow({ a, b, ceny }: { a: Auto; b: Auto; ce
         )}
       </p>
       <p className="text-xs text-slate-500">
-        Zużycie to szacunek dla najczęstszej wersji silnikowej w Polsce – wpisz swoje. Ceny paliw z {new Date(ceny.data).toLocaleDateString('pl-PL')}. Pełne koszty (OC, serwis,
+        Zużycie to szacunek dla najczęstszej wersji silnikowej w Polsce, wpisz swoje. Ceny paliw z {new Date(ceny.data).toLocaleDateString('pl-PL')}. Pełne koszty (OC, serwis,
         opony) policzysz na karcie każdego modelu.
       </p>
     </section>
