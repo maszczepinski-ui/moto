@@ -41,7 +41,7 @@ export const NOWE_4: Poradnik[] = [
     kategoria: 'eksploatacja',
     ikona: 'akumulator',
     aktualizacja: '2026-11-10',
-    tytul: 'Akumulator samochodowy – jak dobrać Ah i prąd rozruchowy, AGM czy EFB, jak sprawdzić i naładować',
+    tytul: 'Akumulator samochodowy: jak dobrać Ah i prąd rozruchowy, AGM czy EFB, jak sprawdzić i naładować',
     krotko: 'Akumulator: dobór i ładowanie',
     opis: 'Praktyczny poradnik: co oznaczają liczby na etykiecie, kiedy potrzebujesz AGM lub EFB, jak sprawdzić akumulator multimetrem, jak bezpiecznie naładować go prostownikiem i jak przygotować go na mróz.',
     liczby: [
@@ -52,7 +52,7 @@ export const NOWE_4: Poradnik[] = [
     sekcje: [
       {
         id: 'wstep',
-        t: 'Dlaczego warto znać swój akumulator',
+        t: 'Po co znać swój akumulator',
         bloki: [
           {
             typ: 'p',
@@ -64,11 +64,11 @@ export const NOWE_4: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'W tym poradniku wyjaśniamy po kolei: jak odczytać etykietę i dobrać akumulator do auta, czym różnią się technologie, jak w 5 minut sprawdzić akumulator zwykłym multimetrem, jak go bezpiecznie naładować i jak dbać o niego zimą. Jeśli auto już nie odpala, zajrzyj od razu do poradnika o odpalaniu z kabli.'
+            t: 'Niżej: jak odczytać etykietę i dobrać akumulator do auta, czym różnią się technologie, jak w 5 minut sprawdzić akumulator zwykłym multimetrem, jak go bezpiecznie naładować i jak dbać o niego zimą. Jeśli auto już nie odpala, przejdź od razu do poradnika o odpalaniu z kabli.'
           },
           {
             typ: 'link',
-            t: 'Akumulator zimą – jak bezpiecznie odpalić auto z kabli',
+            t: 'Akumulator zimą: jak bezpiecznie odpalić auto z kabli',
             o: 'Kolejność podłączania kabli i czego nie robić, żeby nie uszkodzić elektroniki.',
             href: '/poradniki/akumulator-zima-odpalanie-z-kabli/'
           }
@@ -83,9 +83,9 @@ export const NOWE_4: Poradnik[] = [
             naglowki: ['Oznaczenie', 'Co znaczy', 'Na co uważać'],
             wiersze: [
               ['12 V', 'napięcie znamionowe', 'W autach osobowych zawsze 12 V. Musi zgadzać się z instalacją auta.'],
-              ['60 Ah', 'pojemność – ile energii akumulator magazynuje', 'Odpowiada za zasilanie odbiorników i zapas na postoju. Dobieraj według zaleceń producenta auta.'],
-              ['540 A (EN)', 'prąd rozruchowy – ile prądu da przez krótki czas na mrozie', 'Ważny przy rozruchu zimą. Liczy się norma: ta sama liczba według EN, DIN i SAE oznacza co innego.'],
-              ['AGM / EFB', 'technologia wykonania', 'Auto ze start-stop wymaga AGM lub EFB – zwykły akumulator szybko się w nim zużyje.'],
+              ['60 Ah', 'pojemność, czyli ile energii akumulator magazynuje', 'Odpowiada za zasilanie odbiorników i zapas na postoju. Dobieraj według zaleceń producenta auta.'],
+              ['540 A (EN)', 'prąd rozruchowy, czyli ile prądu da przez krótki czas na mrozie', 'Ważny przy rozruchu zimą. Liczy się norma: ta sama liczba według EN, DIN i SAE oznacza co innego.'],
+              ['AGM / EFB', 'technologia wykonania', 'Auto ze start-stop wymaga AGM lub EFB. Zwykły akumulator szybko się w nim zużyje.'],
               ['P+ / L+ (lub 0 / 1)', 'po której stronie jest biegun plus', 'Przy złym układzie kable mogą nie sięgnąć do klem.'],
               ['wymiary i stopka', 'długość × szerokość × wysokość, sposób mocowania', 'Akumulator musi zmieścić się w gnieździe i dać się przykręcić listwą.']
             ],
@@ -93,7 +93,7 @@ export const NOWE_4: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Prąd rozruchowy podaje się według różnych norm. W Europie najczęściej spotkasz normę EN. Ta sama liczba według normy DIN oznacza słabszy akumulator, a według amerykańskiej normy SAE – mocniejszy. Porównując dwa akumulatory, sprawdź więc, czy obie wartości są podane w tej samej normie.'
+            t: 'Prąd rozruchowy podaje się według różnych norm. W Europie najczęściej spotkasz normę EN. Ta sama liczba według normy DIN oznacza słabszy akumulator, a według amerykańskiej normy SAE mocniejszy. Porównując dwa akumulatory, sprawdź więc, czy obie wartości są podane w tej samej normie.'
           }
         ]
       },
@@ -105,9 +105,9 @@ export const NOWE_4: Poradnik[] = [
             typ: 'kroki',
             elementy: [
               { t: 'Sprawdź zalecenia producenta', o: 'Najpewniejszym źródłem jest instrukcja obsługi auta albo etykieta fabrycznego akumulatora. Dobre sklepy mają też wyszukiwarki akumulatorów po marce, modelu i silniku.' },
-              { t: 'Dobierz pojemność (Ah)', o: 'Wybierz taką samą pojemność jak fabryczna albo nieco większą – o kilka procent. Za mały akumulator nie podoła przy wielu włączonych odbiornikach. Dużo większy zwykle nie jest dobrym pomysłem: alternator może nie naładować go do pełna, co skraca jego życie.' },
+              { t: 'Dobierz pojemność (Ah)', o: 'Wybierz taką samą pojemność jak fabryczna albo o kilka procent większą. Za mały akumulator nie podoła przy wielu włączonych odbiornikach. Dużo większy zwykle nie ma sensu, bo alternator może nie naładować go do pełna, a to skraca jego życie.' },
               { t: 'Dobierz prąd rozruchowy (A)', o: 'Wartość powinna być co najmniej taka jak w fabrycznym akumulatorze. Diesel potrzebuje więcej prądu niż benzyna o tej samej pojemności. Wyraźnie wyższy prąd niż potrzebny nie daje praktycznych korzyści.' },
-              { t: 'Wybierz właściwą technologię', o: 'Auto ze start-stop i odzyskiem energii z hamowania – AGM. Prosty start-stop – EFB lub AGM. Auto bez start-stop – zwykły akumulator, chyba że ma dużo elektroniki i jeździ krótkie trasy po mieście.' },
+              { t: 'Wybierz właściwą technologię', o: 'Auto ze start-stop i odzyskiem energii z hamowania: AGM. Prosty start-stop: EFB lub AGM. Auto bez start-stop: zwykły akumulator, chyba że ma dużo elektroniki i jeździ krótkie trasy po mieście.' },
               { t: 'Sprawdź wymiary, bieguny i mocowanie', o: 'Zmierz gniazdo, sprawdź układ biegunów i rodzaj stopki. Akumulator, który nie jest dobrze przykręcony, szybciej się psuje od drgań.' }
             ]
           },
@@ -126,7 +126,7 @@ export const NOWE_4: Poradnik[] = [
       },
       {
         id: 'technologie',
-        t: 'Zwykły, EFB czy AGM – czym się różnią',
+        t: 'Zwykły, EFB czy AGM: czym się różnią',
         bloki: [
           {
             typ: 'tabela',
@@ -135,7 +135,7 @@ export const NOWE_4: Poradnik[] = [
               ['Budowa', 'płyty w płynnym elektrolicie', 'ulepszony zwykły akumulator ze wzmocnionymi płytami', 'elektrolit uwięziony w macie z włókna szklanego'],
               ['Odporność na częste rozruchy', 'niska', 'ok. 2 razy więcej cykli niż zwykły', 'najwyższa'],
               ['Do jakiego auta', 'bez start-stop, prosta elektronika', 'prosty start-stop, dużo jazdy po mieście', 'start-stop z odzyskiem energii, auta z dużą ilością elektroniki'],
-              ['Głębokie rozładowanie', 'szkodzi', 'szkodzi', 'bardzo szkodzi – jedno może zabrać ok. 30% pojemności'],
+              ['Głębokie rozładowanie', 'szkodzi', 'szkodzi', 'bardzo szkodzi, bo jedno może zabrać ok. 30% pojemności'],
               ['Ładowanie prostownikiem', 'zwykły prostownik', 'prostownik z trybem do akumulatorów start-stop', 'tylko tryb AGM, napięcie do 14,4 V'],
               ['Cena', 'najniższa', 'średnia', 'najwyższa']
             ],
@@ -144,17 +144,17 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Akumulator AGM wymieniaj tylko na AGM. EFB możesz wymienić na EFB albo – jeśli producent auta na to pozwala – na AGM. Zwykły akumulator w aucie ze start-stop i odzyskiem energii potrafi zużyć się w kilka miesięcy, a układ start-stop przestaje działać prawidłowo.'
+            t: 'Akumulator AGM wymieniaj tylko na AGM. EFB możesz wymienić na EFB albo, jeśli producent auta na to pozwala, na AGM. Zwykły akumulator w aucie ze start-stop i odzyskiem energii potrafi zużyć się w kilka miesięcy, a start-stop przestaje działać prawidłowo.'
           },
           {
             typ: 'p',
-            t: 'W wielu nowszych autach (szczególnie ze start-stop) akumulator pilnuje czujnik i system zarządzania energią. Po wymianie trzeba go „zarejestrować” testerem diagnostycznym – wpisać do sterownika dane nowego akumulatora. Bez tego auto może źle go ładować, a nowy akumulator szybciej się zużyje. W takim aucie wymianę najlepiej zlecić warsztatowi z odpowiednim testerem.'
+            t: 'W wielu nowszych autach (szczególnie ze start-stop) akumulator pilnuje czujnik i system zarządzania energią. Po wymianie trzeba go „zarejestrować” testerem diagnostycznym, czyli wpisać do sterownika dane nowego akumulatora. Bez tego auto może źle go ładować i nowy akumulator szybciej się zużyje. W takim aucie wymianę zleć warsztatowi z odpowiednim testerem.'
           }
         ]
       },
       {
         id: 'multimetr',
-        t: 'Jak sprawdzić akumulator multimetrem – 3 pomiary',
+        t: 'Jak sprawdzić akumulator multimetrem: 3 pomiary',
         bloki: [
           {
             typ: 'p',
@@ -163,8 +163,8 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Napięcie spoczynkowe', o: 'Mierz przy wyłączonym silniku, najlepiej kilka godzin po jeździe (np. rano). Wynik mówi, w jakim stopniu akumulator jest naładowany – tabela niżej.' },
-              { t: 'Napięcie przy rozruchu', o: 'Poproś kogoś o uruchomienie silnika, gdy trzymasz przewody na klemach. Chwilowy spadek poniżej 10 V oznacza słaby akumulator, a poniżej 9 V – zwykle zużyty.' },
+              { t: 'Napięcie spoczynkowe', o: 'Mierz przy wyłączonym silniku, najlepiej kilka godzin po jeździe (np. rano). Wynik mówi, jak bardzo akumulator jest naładowany. Tabela jest niżej.' },
+              { t: 'Napięcie przy rozruchu', o: 'Poproś kogoś o uruchomienie silnika, gdy trzymasz przewody na klemach. Chwilowy spadek poniżej 10 V oznacza słaby akumulator, a poniżej 9 V zwykle zużyty.' },
               { t: 'Napięcie ładowania', o: 'Przy pracującym silniku napięcie powinno wynosić 13,8–14,4 V. Wyraźnie mniej lub więcej oznacza problem z alternatorem lub regulatorem napięcia, a nie z akumulatorem.' }
             ]
           },
@@ -172,7 +172,7 @@ export const NOWE_4: Poradnik[] = [
             typ: 'tabela',
             naglowki: ['Napięcie w spoczynku', 'Stan akumulatora', 'Co zrobić'],
             wiersze: [
-              ['12,6–12,7 V', 'naładowany', 'nic – wszystko w porządku'],
+              ['12,6–12,7 V', 'naładowany', 'nic, wszystko w porządku'],
               ['ok. 12,4 V', 'częściowo rozładowany', 'doładuj prostownikiem lub dłuższą trasą'],
               ['ok. 12,2 V', 'mniej więcej w połowie', 'naładuj prostownikiem jak najszybciej'],
               ['poniżej 12,0 V', 'głęboko rozładowany', 'naładuj i zleć test obciążeniowy'],
@@ -186,7 +186,7 @@ export const NOWE_4: Poradnik[] = [
           },
           {
             typ: 'uwaga',
-            t: 'Napięcie pokazuje, ile energii jest w akumulatorze, ale nie mówi wszystkiego o jego kondycji. Zużyty akumulator może mieć dobre napięcie, a i tak nie dać rady przy rozruchu. Pewną odpowiedź da tester obciążeniowy – wiele warsztatów i sklepów sprawdza akumulator nim za darmo.'
+            t: 'Napięcie pokazuje, ile energii jest w akumulatorze, ale nie mówi wszystkiego o jego kondycji. Zużyty akumulator może mieć dobre napięcie, a i tak nie dać rady przy rozruchu. Pewną odpowiedź da tester obciążeniowy. Wiele warsztatów i sklepów sprawdza nim akumulator za darmo.'
           }
         ]
       },
@@ -197,9 +197,9 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Wybierz właściwy prostownik', o: 'Najwygodniejszy jest prostownik automatyczny (mikroprocesorowy). Sam dobiera prąd i kończy ładowanie. Do AGM i EFB potrzebujesz prostownika z odpowiednim trybem – zwykły prostownik może przeładować AGM.' },
-              { t: 'Ustaw prąd ładowania', o: 'Bezpieczny prąd to ok. 10% pojemności: przy akumulatorze 60 Ah – do 6 A. Do większości aut osobowych wystarcza prostownik 5 A, choć ładowanie trwa wtedy dłużej.' },
-              { t: 'Podłącz w dobrej kolejności', o: 'Najpierw czerwony przewód do plusa, potem czarny do minusa (albo do masy, jeśli akumulator zostaje w aucie). Dopiero potem włącz prostownik do gniazdka. Po ładowaniu – najpierw wyłącz prostownik z gniazdka, potem zdejmij przewody.' },
+              { t: 'Wybierz właściwy prostownik', o: 'Najwygodniejszy jest prostownik automatyczny (mikroprocesorowy). Sam dobiera prąd i kończy ładowanie. Do AGM i EFB potrzebujesz prostownika z odpowiednim trybem, bo zwykły może przeładować AGM.' },
+              { t: 'Ustaw prąd ładowania', o: 'Bezpieczny prąd to ok. 10% pojemności, czyli przy akumulatorze 60 Ah do 6 A. Do większości aut osobowych wystarcza prostownik 5 A, choć ładowanie trwa wtedy dłużej.' },
+              { t: 'Podłącz w dobrej kolejności', o: 'Najpierw czerwony przewód do plusa, potem czarny do minusa (albo do masy, jeśli akumulator zostaje w aucie). Dopiero potem włącz prostownik do gniazdka. Po ładowaniu najpierw wyłącz prostownik z gniazdka, potem zdejmij przewody.' },
               { t: 'Ładuj w przewiewnym miejscu', o: 'Podczas ładowania zwykły akumulator może wydzielać wodór, który jest łatwopalny. Nie ładuj w zamkniętym, małym pomieszczeniu i trzymaj z dala ogień oraz iskry.' },
               { t: 'Sprawdź efekt', o: 'Odczekaj co najmniej 30 minut po ładowaniu i zmierz napięcie. Dobrze naładowany akumulator pokaże ok. 12,7–12,9 V.' }
             ]
@@ -207,13 +207,13 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Nigdy nie ładuj zamarzniętego akumulatora (wybrzuszona obudowa, lód w środku) – może pęknąć lub wybuchnąć. Najpierw przenieś go do ciepłego pomieszczenia. Przy ładowaniu w aucie bez odłączania klem używaj prostownika automatycznego – w nowszych autach to bezpieczniejsze niż odłączanie akumulatora, po którym trzeba czasem wpisywać kod radia i ponownie ustawiać szyby.'
+            t: 'Nigdy nie ładuj zamarzniętego akumulatora (wybrzuszona obudowa, lód w środku), bo może pęknąć albo wybuchnąć. Najpierw przenieś go do ciepłego pomieszczenia. Gdy ładujesz w aucie bez odłączania klem, używaj prostownika automatycznego. W nowszych autach to bezpieczniejsze niż odłączanie akumulatora, po którym czasem trzeba wpisywać kod radia i na nowo ustawiać szyby.'
           }
         ]
       },
       {
         id: 'zima',
-        t: 'Akumulator zimą – jak nie dać się zaskoczyć',
+        t: 'Akumulator zimą: jak nie dać się zaskoczyć',
         bloki: [
           {
             typ: 'liczby',
@@ -226,12 +226,12 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'sprawdź akumulator przed pierwszymi mrozami – multimetrem albo testerem w warsztacie,',
+              'sprawdź akumulator przed pierwszymi mrozami, multimetrem albo testerem w warsztacie,',
               'przy jeździe na krótkich odcinkach raz na 2–3 tygodnie doładuj akumulator prostownikiem albo przejedź dłuższą trasę,',
-              'przy rozruchu wyłącz ogrzewanie szyb, foteli, dmuchawę i radio – zostaw tylko to, co konieczne,',
-              'w aucie z manualną skrzynią wciśnij sprzęgło przy rozruchu – rozrusznik ma wtedy mniej do zakręcenia,',
-              'jeśli silnik nie zapala, nie kręć rozrusznikiem dłużej niż ok. 10 sekund – odczekaj chwilę i spróbuj ponownie,',
-              'auto, które stoi długo, zabezpiecz prostownikiem z funkcją podtrzymania – VARTA zaleca doładowanie co dwa miesiące przy rzadkim używaniu,',
+              'przy rozruchu wyłącz ogrzewanie szyb i foteli, dmuchawę i radio. Zostaw tylko to, co konieczne,',
+              'w aucie z manualną skrzynią wciśnij sprzęgło przy rozruchu, bo rozrusznik ma wtedy mniej do zakręcenia,',
+              'jeśli silnik nie zapala, nie kręć rozrusznikiem dłużej niż ok. 10 sekund. Odczekaj chwilę i spróbuj ponownie,',
+              'auto, które długo stoi, podłącz do prostownika z funkcją podtrzymania. VARTA zaleca doładowanie co dwa miesiące, gdy rzadko jeździsz,',
               'akumulator starszy niż 5 lat, który zaczyna słabnąć, wymień przed zimą, a nie w pierwszy mroźny poranek.'
             ]
           }
@@ -239,18 +239,18 @@ export const NOWE_4: Poradnik[] = [
       },
       {
         id: 'czego-unikac',
-        t: 'Czego unikać – najczęstsze błędy',
+        t: 'Najczęstsze błędy',
         bloki: [
           {
             typ: 'lista',
             elementy: [
               'montaż zwykłego akumulatora w aucie ze start-stop, które fabrycznie miało AGM lub EFB,',
               'wybór akumulatora tylko po cenie albo tylko po pojemności, bez sprawdzenia prądu rozruchowego, biegunów i wymiarów,',
-              'ładowanie AGM zwykłym prostownikiem bez trybu AGM – przeładowanie szybko go niszczy,',
+              'ładowanie AGM zwykłym prostownikiem bez trybu AGM, bo przeładowanie szybko go niszczy,',
               'dopuszczanie do głębokiego rozładowania, np. przez pozostawione włączone światła czy długi postój bez podtrzymania,',
-              'kupowanie dużo większego akumulatora „na zapas” – w krótkich trasach i tak nie naładuje się do pełna,',
-              'ocena akumulatora wyłącznie po napięciu – zużyty akumulator może mieć dobre napięcie i nie mieć siły,',
-              'wyrzucanie zużytego akumulatora do śmieci – oddaj go przy zakupie nowego. Jeśli nie oddasz starego, sklep pobierze opłatę depozytową 30 zł – odzyskasz ją, gdy oddasz zużyty akumulator w ciągu 30 dni od zakupu.'
+              'kupowanie dużo większego akumulatora „na zapas”, bo przy krótkich trasach i tak nie naładuje się do pełna,',
+              'ocenianie akumulatora tylko po napięciu, bo zużyty może mieć dobre napięcie i nie mieć siły,',
+              'wyrzucanie zużytego akumulatora do śmieci. Oddaj go przy zakupie nowego. Jeśli tego nie zrobisz, sklep pobierze opłatę depozytową 30 zł. Odzyskasz ją, gdy oddasz zużyty akumulator w ciągu 30 dni od zakupu.'
             ]
           }
         ]
@@ -273,8 +273,8 @@ export const NOWE_4: Poradnik[] = [
       }
     ],
     faq: [
-      { q: 'Jak dobrać akumulator do samochodu?', a: 'Sprawdź w instrukcji auta lub na etykiecie fabrycznego akumulatora pojemność (Ah), prąd rozruchowy (A) i technologię. Nowy akumulator powinien mieć taką samą pojemność lub nieco większą, co najmniej taki sam prąd rozruchowy, ten sam układ biegunów i pasować wymiarami. W aucie ze start-stop wybierz AGM lub EFB – tak jak było fabrycznie.' },
-      { q: 'Czy można założyć akumulator o większej pojemności?', a: 'Nieco większy (o kilka procent) – tak. Dużo większy zwykle nie ma sensu: alternator przy krótkich trasach nie naładuje go do pełna, a stale niedoładowany akumulator szybciej się zużywa. Musi też zmieścić się w gnieździe.' },
+      { q: 'Jak dobrać akumulator do samochodu?', a: 'Sprawdź w instrukcji auta albo na etykiecie fabrycznego akumulatora pojemność (Ah), prąd rozruchowy (A) i technologię. Nowy akumulator powinien mieć taką samą pojemność albo nieco większą, co najmniej taki sam prąd rozruchowy, ten sam układ biegunów i pasować wymiarami. W aucie ze start-stop wybierz AGM lub EFB, tak jak było fabrycznie.' },
+      { q: 'Czy można założyć akumulator o większej pojemności?', a: 'Nieco większy, o kilka procent, tak. Dużo większy zwykle nie ma sensu, bo przy krótkich trasach alternator nie naładuje go do pełna, a stale niedoładowany akumulator szybciej się zużywa. Musi też zmieścić się w gnieździe.' },
       { q: 'Czym różni się akumulator AGM od EFB?', a: 'EFB to ulepszony zwykły akumulator, który wytrzymuje ok. dwa razy więcej cykli i nadaje się do prostych układów start-stop. AGM ma elektrolit uwięziony w macie z włókna szklanego, najlepiej znosi częste rozruchy i odzysk energii z hamowania, ale jest droższy i wrażliwy na przeładowanie oraz głębokie rozładowanie.' },
       { q: 'Jakie napięcie powinien mieć sprawny akumulator?', a: 'W spoczynku, kilka godzin po jeździe, naładowany akumulator ma ok. 12,6–12,7 V. Przy pracującym silniku napięcie powinno wynosić 13,8–14,4 V. Podczas rozruchu nie powinno spadać poniżej ok. 10 V.' },
       { q: 'Jakim prądem ładować akumulator prostownikiem?', a: 'Bezpieczny prąd to ok. 10% pojemności akumulatora, czyli przy 60 Ah do 6 A. Akumulatory AGM ładuj tylko prostownikiem z trybem AGM, który nie przekracza napięcia ok. 14,4 V.' }
@@ -287,11 +287,11 @@ export const NOWE_4: Poradnik[] = [
     kategoria: 'eksploatacja',
     ikona: 'olej',
     aktualizacja: '2026-11-15',
-    tytul: 'Olej silnikowy – jak dobrać lepkość i normę, syntetyk czy półsyntetyk, co ile wymieniać',
+    tytul: 'Olej silnikowy: jak dobrać lepkość i normę, syntetyk czy półsyntetyk, co ile wymieniać',
     krotko: 'Olej silnikowy: dobór i wymiana',
     opis: 'Co oznacza 5W-30, czym są normy ACEA, API i normy producentów, który olej wybrać do auta z DPF, co ile naprawdę wymieniać olej i czy gęstszy olej pomaga starszemu silnikowi.',
     liczby: [
-      { w: '15 tys. km', o: 'rozsądny interwał wymiany – albo raz w roku' },
+      { w: '15 tys. km', o: 'rozsądny interwał wymiany albo raz w roku' },
       { w: 'ACEA C', o: 'oleje do aut z filtrem DPF lub GPF' },
       { w: 'MIN–MAX', o: 'poziom oleju sprawdzaj co kilka tankowań' }
     ],
@@ -306,16 +306,16 @@ export const NOWE_4: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Problem w tym, że półka w sklepie wygląda jak test z chemii. 5W-30, 0W-20, ACEA C3, API SP, VW 504.00, dexos2, „syntetyczny”, „long life”… Sprzedawca poleca jedno, mechanik drugie, a znajomy przysięga, że do starego silnika trzeba lać gęsty olej. Łatwo kupić olej, który ma dobrą lepkość, ale złą normę – i nawet o tym nie wiedzieć.'
+            t: 'Półka w sklepie wygląda jak test z chemii. 5W-30, 0W-20, ACEA C3, API SP, VW 504.00, dexos2, „syntetyczny”, „long life”. Sprzedawca poleca jedno, mechanik drugie, a znajomy przysięga, że do starego silnika trzeba lać gęsty olej. Łatwo kupić olej o dobrej lepkości, ale złej normie, i nawet o tym nie wiedzieć.'
           },
           {
             typ: 'p',
-            t: 'Dobra wiadomość: wybór jest prosty, jeśli zrobisz go we właściwej kolejności. Najpierw norma producenta auta, potem lepkość, a dopiero na końcu marka i cena. W tym poradniku wyjaśniamy po kolei wszystkie oznaczenia, podpowiadamy, co ile naprawdę wymieniać olej, i rozprawiamy się z najpopularniejszymi mitami.'
+            t: 'Wybór jest prosty, jeśli zrobisz go we właściwej kolejności. Najpierw norma producenta auta, potem lepkość, a na końcu marka i cena. Niżej znajdziesz wszystkie oznaczenia, to, co ile naprawdę wymieniać olej, i najczęstsze mity.'
           },
           {
             typ: 'uwaga',
             ton: 'info',
-            t: 'Najkrótsza wersja: sprawdź w książce serwisowej (albo w konfiguratorze oleju po numerze VIN) normę producenta, np. VW 507.00 czy MB 229.51. Kup olej, który ma tę normę wypisaną na etykiecie i jedną z dopuszczonych lepkości. Wymieniaj go co ok. 15 tys. km albo raz w roku.'
+            t: 'W skrócie: sprawdź w książce serwisowej (albo w konfiguratorze oleju po numerze VIN) normę producenta, np. VW 507.00 czy MB 229.51. Kup olej, który ma tę normę wypisaną na etykiecie i jedną z dopuszczonych lepkości. Wymieniaj go co ok. 15 tys. km albo raz w roku.'
           }
         ]
       },
@@ -331,7 +331,7 @@ export const NOWE_4: Poradnik[] = [
             typ: 'kroki',
             elementy: [
               { t: 'Liczba przed literą W (np. 5W)', o: 'W to „winter”, czyli zima. Liczba mówi, jak dobrze olej płynie na mrozie: im mniejsza, tym w niższej temperaturze silnik da się uruchomić, a olej szybciej dotrze do wszystkich miejsc. To najważniejsze przy zimnym starcie, kiedy silnik zużywa się najbardziej.' },
-              { t: 'Liczba po kresce (np. 30)', o: 'Opisuje lepkość w temperaturze pracy silnika (mierzoną w 100°C). Im wyższa, tym grubszy film olejowy na gorąco. Niższa oznacza mniejsze opory i nieco mniejsze spalanie, wyższa – lepszą ochronę pod dużym obciążeniem, ale tylko wtedy, gdy silnik był do niej zaprojektowany.' }
+              { t: 'Liczba po kresce (np. 30)', o: 'Opisuje lepkość w temperaturze pracy silnika (mierzoną w 100°C). Im wyższa, tym grubszy film olejowy na gorąco. Niższa to mniejsze opory i trochę mniejsze spalanie. Wyższa to lepsza ochrona pod dużym obciążeniem, ale tylko wtedy, gdy silnik zaprojektowano pod taki olej.' }
             ]
           },
           {
@@ -348,13 +348,13 @@ export const NOWE_4: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Ważne: lepkość sama w sobie nie mówi nic o jakości oleju. Tani olej 5W-30 i drogi olej 5W-30 mają taką samą lepkość, ale mogą mieć zupełnie inne dodatki i spełniać zupełnie inne normy. Dlatego lepkość wybierasz dopiero w drugim kroku – spośród tych, które dopuszcza producent auta.'
+            t: 'Sama lepkość nie mówi nic o jakości oleju. Tani i drogi olej 5W-30 mają taką samą lepkość, ale mogą mieć zupełnie inne dodatki i spełniać zupełnie inne normy. Dlatego lepkość wybierasz dopiero w drugim kroku, spośród tych, które dopuszcza producent auta.'
           }
         ]
       },
       {
         id: 'normy',
-        t: 'Normy ACEA, API i normy producentów – to one decydują',
+        t: 'Normy ACEA, API i normy producentów decydują o wyborze',
         bloki: [
           {
             typ: 'p',
@@ -364,16 +364,16 @@ export const NOWE_4: Poradnik[] = [
             typ: 'tabela',
             naglowki: ['Norma', 'Co oznacza', 'Przykłady'],
             wiersze: [
-              ['ACEA A/B', 'Europejskie normy dla silników benzynowych (A) i diesli (B) bez filtra cząstek stałych. Oleje „pełnopopiołowe”.', 'A3/B4 – wysoka ochrona, starsze auta; A5/B5 – oleje oszczędzające paliwo; A7/B7 – nowsza norma, ochrona turbo i łańcucha rozrządu'],
-              ['ACEA C', 'Oleje o obniżonej zawartości popiołu, siarki i fosforu (low/mid SAPS) – do aut z filtrem DPF lub GPF i nowoczesnymi katalizatorami.', 'C2, C3 (bardzo popularna w VW, BMW i Mercedesie), C4 (Renault), C5, C6 – niska lepkość'],
+              ['ACEA A/B', 'Europejskie normy dla silników benzynowych (A) i diesli (B) bez filtra cząstek stałych. Oleje „pełnopopiołowe”.', 'A3/B4: wysoka ochrona, starsze auta. A5/B5: oleje oszczędzające paliwo. A7/B7: nowsza norma, ochrona turbo i łańcucha rozrządu'],
+              ['ACEA C', 'Oleje o obniżonej zawartości popiołu, siarki i fosforu (low/mid SAPS), do aut z filtrem DPF lub GPF i nowoczesnymi katalizatorami.', 'C2, C3 (bardzo popularna w VW, BMW i Mercedesie), C4 (Renault), C5, C6: niska lepkość'],
               ['API S… / C…', 'Amerykańskie normy: S dla silników benzynowych, C dla diesli. Im dalsza litera, tym nowsza norma.', 'API SP (od 2020 r., ochrona małych silników turbo przed przedwczesnym zapłonem), API SN, CK-4'],
-              ['Norma producenta', 'Dopuszczenie konkretnego producenta aut – najważniejsza ze wszystkich.', 'VW 504.00/507.00, VW 508.00/509.00, MB 229.51/229.52, BMW Longlife-04, GM dexos2, Ford WSS-M2C913-D, Renault RN17']
+              ['Norma producenta', 'Dopuszczenie konkretnego producenta aut. Najważniejsza ze wszystkich.', 'VW 504.00/507.00, VW 508.00/509.00, MB 229.51/229.52, BMW Longlife-04, GM dexos2, Ford WSS-M2C913-D, Renault RN17']
             ],
             podpis: 'Najważniejsze normy jakościowe olejów silnikowych.'
           },
           {
             typ: 'p',
-            t: 'Normy producentów aut są najbardziej szczegółowe: producent sprawdza, czy olej sprawdza się w jego silnikach, często przez wiele tysięcy godzin testów. Jeśli w książce serwisowej jest wpisana norma producenta, szukaj jej na etykiecie – sama klasa ACEA i lepkość to za mało.'
+            t: 'Normy producentów aut są najbardziej szczegółowe. Producent sprawdza, czy olej sprawdza się w jego silnikach, często przez wiele tysięcy godzin testów. Jeśli w książce serwisowej jest wpisana norma producenta, szukaj jej na etykiecie. Sama klasa ACEA i lepkość to za mało.'
           },
           {
             typ: 'uwaga',
@@ -402,21 +402,21 @@ export const NOWE_4: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'W praktyce o wyborze rodzaju oleju decyduje norma producenta: nowoczesne normy (np. VW 504/507, MB 229.51, dexos2) spełniają wyłącznie oleje syntetyczne o niskiej lepkości. Warto wiedzieć, że większość olejów sprzedawanych jako „syntetyczne” ma bazę hydrokrakowaną – to normalne i nie jest wadą, o ile olej ma właściwe normy.'
+            t: 'W praktyce o rodzaju oleju decyduje norma producenta. Nowoczesne normy (np. VW 504/507, MB 229.51, dexos2) spełniają tylko oleje syntetyczne o niskiej lepkości. Większość olejów sprzedawanych jako „syntetyczne” ma bazę hydrokrakowaną. To normalne i nie jest wadą, jeśli olej ma właściwe normy.'
           }
         ]
       },
       {
         id: 'dobor',
-        t: 'Jak dobrać olej do swojego auta – krok po kroku',
+        t: 'Jak dobrać olej do swojego auta krok po kroku',
         bloki: [
           {
             typ: 'kroki',
             elementy: [
               { t: 'Znajdź normę producenta', o: 'Jest w książce serwisowej, instrukcji obsługi albo w konfiguratorach olejowych producentów olejów, gdzie wystarczy wpisać markę, model i silnik (albo numer VIN). To punkt wyjścia.' },
               { t: 'Wybierz lepkość z dopuszczonych', o: 'Producent zwykle podaje jedną lub dwie lepkości, np. 5W-30 lub 5W-40. Obie są dobre, jeśli olej ma właściwą normę. W chłodnym klimacie i przy krótkich trasach lepsza jest niższa liczba przed W.' },
-              { t: 'Sprawdź, czy auto ma DPF lub GPF', o: 'Jeśli tak – olej musi spełniać normę ACEA C albo normę producenta przewidzianą dla aut z filtrem (np. VW 507.00 dla diesli z DPF).' },
-              { t: 'Przy LPG i dużych przebiegach – bez eksperymentów', o: 'Instalacja gazowa nie wymaga specjalnego oleju, jeśli producent auta tego nie wskazuje. Ważniejszy jest krótszy interwał wymiany, bo olej w silniku na gazie szybciej się starzeje.' },
+              { t: 'Sprawdź, czy auto ma DPF lub GPF', o: 'Jeśli tak, olej musi spełniać normę ACEA C albo normę producenta przewidzianą dla aut z filtrem (np. VW 507.00 dla diesli z DPF).' },
+              { t: 'LPG i duże przebiegi: bez eksperymentów', o: 'Instalacja gazowa nie wymaga specjalnego oleju, jeśli producent auta tego nie wskazuje. Ważniejszy jest krótszy interwał wymiany, bo olej w silniku na gazie szybciej się starzeje.' },
               { t: 'Kupuj w pewnym miejscu', o: 'Podróbki znanych marek olejów to realny problem. Kupuj u autoryzowanych dystrybutorów i w zaufanych sklepach, a nie najtańszy olej z niepewnego ogłoszenia.' }
             ]
           }
@@ -428,7 +428,7 @@ export const NOWE_4: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Wielu producentów pozwala dziś na tzw. serwis long life: wymianę oleju nawet co 30 tys. km lub co 2 lata, gdy komputer auta uzna, że czas na serwis. Taki interwał zakłada jednak idealne warunki: długie trasy, rozgrzany silnik i wysokiej jakości paliwo. Większość kierowców w Polsce jeździ inaczej – krótkie odcinki po mieście, korki, start-stop.'
+            t: 'Wielu producentów pozwala dziś na tzw. serwis long life: wymianę oleju nawet co 30 tys. km albo co 2 lata, gdy komputer auta uzna, że czas na serwis. Taki interwał zakłada jednak idealne warunki: długie trasy, rozgrzany silnik i dobre paliwo. Większość kierowców w Polsce jeździ inaczej: krótkie odcinki po mieście, korki, start-stop.'
           },
           {
             typ: 'tabela',
@@ -440,16 +440,16 @@ export const NOWE_4: Poradnik[] = [
               ['Instalacja LPG', 'co ok. 10 tys. km', 'Olej szybciej traci właściwości (spada jego odczyn pH).'],
               ['Mały przebieg roczny', 'raz w roku, nawet przy kilku tysiącach km', 'Olej starzeje się także wtedy, gdy auto stoi.']
             ],
-            podpis: 'Interwały wymiany oleju zalecane przez mechaników – zwykle krótsze niż w serwisie long life.'
+            podpis: 'Interwały wymiany oleju zalecane przez mechaników, zwykle krótsze niż w serwisie long life.'
           },
           {
             typ: 'p',
-            t: 'Mechanicy są tu zgodni: krótszy interwał to jeden z najtańszych sposobów na trwały silnik. Szczególnie dotyczy to małych silników turbo z niewielką miską olejową – olej nagrzewa się w nich mocniej i szybciej się zużywa. Przy każdej wymianie oleju wymieniaj też filtr oleju.'
+            t: 'Mechanicy są tu zgodni: krótszy interwał to jeden z najtańszych sposobów na trwały silnik. Szczególnie w małych silnikach turbo z niewielką miską olejową, gdzie olej mocniej się nagrzewa i szybciej zużywa. Przy każdej wymianie oleju wymieniaj też filtr oleju.'
           },
           {
             typ: 'uwaga',
             ton: 'info',
-            t: 'Jeśli auto jest na gwarancji, trzymaj się zaleceń producenta (to warunek gwarancji), ale możesz wymieniać olej częściej – dodatkowa wymiana gwarancji nie narusza, jeśli robisz ją z właściwym olejem i masz na to rachunek.'
+            t: 'Jeśli auto jest na gwarancji, trzymaj się zaleceń producenta, bo to warunek gwarancji. Możesz jednak wymieniać olej częściej. Dodatkowa wymiana nie narusza gwarancji, jeśli robisz ją z właściwym olejem i masz rachunek.'
           }
         ]
       },
@@ -465,7 +465,7 @@ export const NOWE_4: Poradnik[] = [
             typ: 'lista',
             elementy: [
               'Gęstszy olej wolniej płynie przy zimnym starcie, a to właśnie wtedy silnik zużywa się najbardziej. Olej później dociera do turbosprężarki, wałków rozrządu i napinaczy łańcucha.',
-              'Gęstszy olej gorzej odprowadza ciepło – elementy takie jak pierścienie tłokowe i łożyska turbosprężarki mogą pracować w wyższej temperaturze.',
+              'Gęstszy olej gorzej odprowadza ciepło, więc pierścienie tłokowe i łożyska turbosprężarki mogą pracować w wyższej temperaturze.',
               'Olej spoza norm producenta może nie chronić przed przedwczesnym zapłonem w małych silnikach turbo, może sprzyjać osadom i szkodzić filtrowi DPF lub GPF.',
               'Hydrauliczne popychacze, zmienne fazy rozrządu i napinacze łańcucha są projektowane pod konkretną lepkość. Zbyt gęsty olej potrafi zaburzyć ich działanie.'
             ]
@@ -476,7 +476,7 @@ export const NOWE_4: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Jeśli silnik zaczął brać olej, gęstszy olej czy „uszczelniacze” zwykle tylko maskują problem. Lepiej ustalić przyczynę (pierścienie, uszczelniacze zaworowe, turbosprężarka, odma) i skrócić interwał wymiany – zużyty silnik szybciej zanieczyszcza olej.'
+            t: 'Jeśli silnik zaczął brać olej, gęstszy olej czy „uszczelniacze” zwykle tylko maskują problem. Ustal przyczynę (pierścienie, uszczelniacze zaworowe, turbosprężarka, odma) i skróć interwał wymiany, bo zużyty silnik szybciej brudzi olej.'
           }
         ]
       },
@@ -490,16 +490,16 @@ export const NOWE_4: Poradnik[] = [
               { t: 'Ustaw auto na płaskim terenie', o: 'Na pochyłości bagnet pokaże fałszywy wynik.' },
               { t: 'Odczekaj kilka minut po zgaszeniu silnika', o: 'Olej musi spłynąć do miski. Najlepiej sprawdzać rozgrzany silnik po ok. 5–10 minutach postoju, zgodnie z instrukcją auta.' },
               { t: 'Wyciągnij bagnet, wytrzyj i włóż ponownie', o: 'Dopiero drugi odczyt jest wiarygodny. Poziom powinien być między znacznikami MIN i MAX.' },
-              { t: 'Dolewaj po trochu', o: 'Różnica między MIN a MAX to zwykle ok. 1 litr. Dolej pół litra, odczekaj i sprawdź ponownie. Zbyt dużo oleju też szkodzi – może się pienić i trafiać do układu dolotowego.' }
+              { t: 'Dolewaj po trochu', o: 'Między MIN a MAX jest zwykle ok. 1 litra. Dolej pół litra, odczekaj i sprawdź ponownie. Za dużo oleju też szkodzi, bo może się pienić i trafiać do układu dolotowego.' }
             ]
           },
           {
             typ: 'p',
-            t: 'Do dolewki najlepiej użyć tego samego oleju, który jest w silniku. Jeśli go nie masz, dolej olej o tej samej lepkości i normie, nawet innej marki – oleje spełniające te same normy można ze sobą mieszać. Unikaj mieszania oleju mineralnego z syntetycznym i dolewania „czegokolwiek” ze stacji. Wiele nowszych aut nie ma bagnetu – wtedy poziom oleju sprawdzisz w menu komputera pokładowego.'
+            t: 'Do dolewki najlepiej użyj tego samego oleju, który jest w silniku. Jeśli go nie masz, dolej olej o tej samej lepkości i normie, nawet innej marki. Oleje spełniające te same normy można ze sobą mieszać. Nie mieszaj oleju mineralnego z syntetycznym i nie dolewaj „czegokolwiek” ze stacji. Wiele nowszych aut nie ma bagnetu. Wtedy poziom oleju sprawdzisz w menu komputera pokładowego.'
           },
           {
             typ: 'link',
-            t: 'Kontrolki w samochodzie – co oznaczają',
+            t: 'Kontrolki w samochodzie: co oznaczają',
             o: 'Czerwona kontrolka ciśnienia oleju oznacza natychmiastowe zatrzymanie auta. Sprawdź, które kontrolki są groźne.',
             href: '/poradniki/kontrolki-w-samochodzie/'
           }
@@ -515,10 +515,10 @@ export const NOWE_4: Poradnik[] = [
               'Wybierania oleju tylko po lepkości. Liczy się przede wszystkim norma producenta auta.',
               'Pełnopopiołowego oleju (ACEA A/B) w aucie z filtrem DPF lub GPF.',
               'Bezkrytycznego trzymania się interwału long life 30 tys. km przy jeździe po mieście, z turbo albo na LPG.',
-              'Wlewania gęstszego oleju „bo silnik ma przebieg” – zwłaszcza w nowoczesnych silnikach turbo.',
+              'Wlewania gęstszego oleju „bo silnik ma przebieg”, zwłaszcza w nowoczesnych silnikach turbo.',
               'Dosypywania dodatków i „uszczelniaczy” zamiast szukania przyczyny ubytków oleju.',
-              'Jazdy z zapaloną czerwoną kontrolką ciśnienia oleju – nawet kilka minut może zniszczyć silnik.',
-              'Kupowania najtańszego oleju z niepewnego źródła – podróbki znanych marek się zdarzają.',
+              'Jazdy z zapaloną czerwoną kontrolką ciśnienia oleju. Nawet kilka minut może zniszczyć silnik.',
+              'Kupowania najtańszego oleju z niepewnego źródła, bo podróbki znanych marek się zdarzają.',
               'Zostawiania starego filtra oleju przy wymianie oleju.'
             ]
           }
@@ -535,17 +535,17 @@ export const NOWE_4: Poradnik[] = [
               { nazwa: 'Filtr oleju', o: 'Wymieniaj go przy każdej wymianie oleju. Dobierz filtr do konkretnego silnika (po numerze katalogowym lub VIN).', szukaj: 'filtr oleju' },
               { nazwa: 'Lejek z giętką końcówką', o: 'Ułatwia dolewanie oleju bez rozlewania na gorący silnik i paski. Kosztuje kilka złotych, a oszczędza sporo sprzątania.', szukaj: 'lejek do oleju z giętką końcówką' },
               { nazwa: 'Klucz do filtra oleju', o: 'Przydaje się, jeśli wymieniasz olej samodzielnie. Wybierz klucz pasujący do średnicy filtra albo uniwersalny klucz taśmowy.', szukaj: 'klucz do filtra oleju' },
-              { nazwa: 'Raport historii auta przed zakupem', o: 'Kupując używane auto, sprawdź historię serwisową i przebieg po numerze VIN – regularne wymiany oleju to jeden z najlepszych sygnałów, że auto było zadbane.', partner: 'vin' }
+              { nazwa: 'Raport historii auta przed zakupem', o: 'Kupując używane auto, sprawdź historię serwisową i przebieg po numerze VIN. Regularne wymiany oleju to jeden z najlepszych sygnałów, że ktoś o auto dbał.', partner: 'vin' }
             ]
           }
         ]
       }
     ],
     faq: [
-      { q: 'Co oznacza oznaczenie oleju 5W-30?', a: 'To lepkość według normy SAE J300. „5W” mówi, jak olej zachowuje się na mrozie (pozwala uruchomić silnik do ok. −30°C), a „30” – jaką lepkość ma w temperaturze pracy silnika. Lepkość nie mówi nic o jakości – o tej decydują normy ACEA, API i normy producenta.' },
+      { q: 'Co oznacza oznaczenie oleju 5W-30?', a: 'To lepkość według normy SAE J300. „5W” mówi, jak olej zachowuje się na mrozie (pozwala uruchomić silnik do ok. −30°C), a „30”, jaką lepkość ma w temperaturze pracy silnika. Lepkość nie mówi nic o jakości. O tej decydują normy ACEA, API i normy producenta.' },
       { q: 'Czy mogę zmienić olej 5W-30 na 5W-40?', a: 'Tak, jeśli producent auta dopuszcza obie lepkości, a olej ma wymaganą normę producenta. Jeśli w instrukcji jest tylko 5W-30 (albo 0W-20), nie zmieniaj lepkości na własną rękę.' },
-      { q: 'Co ile wymieniać olej w silniku?', a: 'Mechanicy zalecają zwykle co ok. 15 tys. km albo raz w roku – co nastąpi pierwsze. Przy jeździe po mieście, z turbo albo na LPG lepiej co ok. 10 tys. km. Serwis long life co 30 tys. km zakłada idealne warunki, rzadko spotykane w praktyce.' },
-      { q: 'Jaki olej do auta z filtrem DPF?', a: 'Olej o obniżonej zawartości popiołu, siarki i fosforu – z normą ACEA C (np. C3) albo normą producenta przewidzianą dla aut z filtrem, np. VW 507.00 czy MB 229.51. Zwykły olej pełnopopiołowy przyspiesza zapychanie filtra.' },
+      { q: 'Co ile wymieniać olej w silniku?', a: 'Mechanicy zalecają zwykle co ok. 15 tys. km albo raz w roku, co nastąpi pierwsze. Przy jeździe po mieście, z turbo albo na LPG lepiej co ok. 10 tys. km. Serwis long life co 30 tys. km zakłada idealne warunki, rzadkie w praktyce.' },
+      { q: 'Jaki olej do auta z filtrem DPF?', a: 'Olej o obniżonej zawartości popiołu, siarki i fosforu, z normą ACEA C (np. C3) albo normą producenta przewidzianą dla aut z filtrem, np. VW 507.00 czy MB 229.51. Zwykły olej pełnopopiołowy szybciej zapycha filtr.' },
       { q: 'Czy do starego silnika trzeba lać gęstszy olej?', a: 'Nie jako ogólna zasada. Gęstszy olej wolniej dociera do elementów silnika przy zimnym starcie i gorzej odprowadza ciepło. Zmieniaj lepkość tylko w granicach dopuszczonych przez producenta, a przy ubytkach oleju szukaj ich przyczyny.' }
     ],
     powiazane: ['kontrolki-w-samochodzie', 'benzyna-diesel-lpg-czy-hybryda', 'zima-w-samochodzie'],
@@ -556,7 +556,7 @@ export const NOWE_4: Poradnik[] = [
     kategoria: 'eksploatacja',
     ikona: 'klima',
     aktualizacja: '2026-11-15',
-    tytul: 'Klimatyzacja w samochodzie – jak działa, objawy nieszczelności, odgrzybianie (ozon czy ultradźwięki) i filtr kabinowy',
+    tytul: 'Klimatyzacja w samochodzie: jak działa, objawy nieszczelności, odgrzybianie (ozon czy ultradźwięki) i filtr kabinowy',
     krotko: 'Klimatyzacja: serwis i odgrzybianie',
     opis: 'Jak działa klimatyzacja w aucie, po czym poznać nieszczelność, ile kosztuje serwis z czynnikiem R134a i R1234yf, czym różni się ozonowanie od ultradźwięków, jak wyczyścić parownik i kiedy wymienić filtr kabinowy.',
     liczby: [
@@ -571,20 +571,20 @@ export const NOWE_4: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Pierwszy upalny dzień, wsiadasz do auta, włączasz klimatyzację – a z nawiewów leci ciepłe powietrze o zapachu piwnicy. To jeden z najczęstszych powodów wizyt w warsztatach na wiosnę. Kłopot w tym, że wielu kierowców myśli o klimatyzacji dopiero wtedy, gdy przestaje działać, a wtedy naprawa bywa już droga.'
+            t: 'Pierwszy upalny dzień. Wsiadasz do auta, włączasz klimatyzację, a z nawiewów leci ciepłe powietrze o zapachu piwnicy. To jeden z najczęstszych powodów wiosennych wizyt w warsztatach. Wielu kierowców myśli o klimatyzacji dopiero wtedy, gdy przestaje działać, a wtedy naprawa bywa już droga.'
           },
           {
             typ: 'p',
-            t: 'Klimatyzacja ubywa po cichu: nawet szczelny układ traci co roku część czynnika chłodniczego, a razem z nim olej, który smaruje sprężarkę – najdroższy element całego układu. Wilgotny parownik schowany pod deską rozdzielczą jest z kolei idealnym miejscem dla grzybów i bakterii, którymi oddychasz w czasie jazdy.'
+            t: 'Czynnika ubywa po cichu. Nawet szczelny układ traci co roku jego część, a razem z nim olej, który smaruje sprężarkę, najdroższy element całego układu. Wilgotny parownik pod deską rozdzielczą to z kolei idealne miejsce dla grzybów i bakterii, którymi oddychasz w czasie jazdy.'
           },
           {
             typ: 'p',
-            t: 'Dobra wiadomość: kilka prostych nawyków i jeden serwis w roku wystarczą, żeby klimatyzacja działała sprawnie i nie śmierdziała. W tym poradniku wyjaśniamy, jak działa układ, po czym poznać nieszczelność, ile kosztuje serwis, którą metodę odgrzybiania wybrać i kiedy wymienić filtr kabinowy.'
+            t: 'Kilka prostych nawyków i jeden serwis w roku wystarczą, żeby klimatyzacja działała sprawnie i nie śmierdziała. Niżej: jak działa układ, po czym poznać nieszczelność, ile kosztuje serwis, którą metodę odgrzybiania wybrać i kiedy wymienić filtr kabinowy.'
           },
           {
             typ: 'uwaga',
             ton: 'info',
-            t: 'Najkrótsza wersja: włączaj klimatyzację regularnie, także zimą. Raz w roku – najlepiej wiosną – zrób serwis z kontrolą szczelności, odgrzybianie i wymianę filtra kabinowego. Jeśli klimatyzacja słabo chłodzi, nie „dobijaj” czynnika bez szukania przyczyny.'
+            t: 'W skrócie: włączaj klimatyzację regularnie, także zimą. Raz w roku, najlepiej wiosną, zrób serwis z kontrolą szczelności, odgrzybianie i wymianę filtra kabinowego. Jeśli klimatyzacja słabo chłodzi, nie „dobijaj” czynnika bez szukania przyczyny.'
           }
         ]
       },
@@ -594,16 +594,16 @@ export const NOWE_4: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Klimatyzacja nie „produkuje zimna”. Przenosi ciepło z wnętrza auta na zewnątrz – tak jak lodówka. Robi to czynnik chłodniczy, który krąży w zamkniętym obiegu i na zmianę paruje (zabiera ciepło) i skrapla się (oddaje ciepło).'
+            t: 'Klimatyzacja nie „produkuje zimna”. Przenosi ciepło z wnętrza auta na zewnątrz, tak jak lodówka. Robi to czynnik chłodniczy, który krąży w zamkniętym obiegu i na zmianę paruje (zabiera ciepło) i się skrapla (oddaje ciepło).'
           },
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Sprężarka', o: 'Napędzana przez silnik (w hybrydach i elektrykach – elektrycznie). Spręża gazowy czynnik, który przy tym mocno się nagrzewa. To najdroższy element układu – smaruje ją olej krążący razem z czynnikiem.' },
+              { t: 'Sprężarka', o: 'Napędza ją silnik (w hybrydach i elektrykach prąd). Spręża gazowy czynnik, który przy tym mocno się nagrzewa. To najdroższy element układu. Smaruje ją olej krążący razem z czynnikiem.' },
               { t: 'Skraplacz', o: 'Chłodnica klimatyzacji z przodu auta, zwykle przed chłodnicą silnika. Tu gorący czynnik oddaje ciepło do otoczenia i zamienia się w ciecz.' },
               { t: 'Osuszacz (filtr osuszacz)', o: 'Wyłapuje wilgoć i zanieczyszczenia z czynnika. Wilgoć w układzie powoduje korozję i obniża wydajność, dlatego osuszacz wymienia się po rozszczelnieniu układu.' },
               { t: 'Zawór rozprężny', o: 'Gwałtownie obniża ciśnienie ciekłego czynnika. Czynnik się rozpręża i mocno ochładza.' },
-              { t: 'Parownik', o: 'Mała chłodnica schowana pod deską rozdzielczą. Zimny czynnik paruje w niej i odbiera ciepło z powietrza, które dmuchawa wpycha do kabiny. Na zimnym parowniku skrapla się wilgoć – dlatego pod autem z włączoną klimatyzacją kapie woda, a parownik jest stale wilgotny.' }
+              { t: 'Parownik', o: 'Mała chłodnica pod deską rozdzielczą. Zimny czynnik paruje w niej i odbiera ciepło z powietrza, które dmuchawa wpycha do kabiny. Na zimnym parowniku skrapla się wilgoć. Dlatego spod auta z włączoną klimatyzacją kapie woda, a parownik jest stale wilgotny.' }
             ]
           },
           {
@@ -614,11 +614,11 @@ export const NOWE_4: Poradnik[] = [
       },
       {
         id: 'czynnik',
-        t: 'R134a czy R1234yf – jaki czynnik masz w aucie i ile kosztuje serwis',
+        t: 'R134a czy R1234yf: jaki czynnik masz w aucie i ile kosztuje serwis',
         bloki: [
           {
             typ: 'p',
-            t: 'Starsze auta mają czynnik R134a. Nowsze – produkowane mniej więcej od 2017 roku – nowszy czynnik R1234yf, mniej szkodliwy dla klimatu, ale wyraźnie droższy. Jaki czynnik jest w Twoim aucie, sprawdzisz na naklejce pod maską (zwykle na pasie przednim) – podana jest tam też ilość czynnika w gramach.'
+            t: 'Starsze auta mają czynnik R134a. Nowsze, produkowane mniej więcej od 2017 roku, mają R1234yf. Jest mniej szkodliwy dla klimatu, ale wyraźnie droższy. Jaki czynnik jest w Twoim aucie, sprawdzisz na naklejce pod maską (zwykle na pasie przednim). Jest tam też ilość czynnika w gramach.'
           },
           {
             typ: 'tabela',
@@ -639,7 +639,7 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Hybrydy i auta elektryczne mają sprężarkę elektryczną i wymagają specjalnego oleju, który nie przewodzi prądu. Serwis klimatyzacji w takim aucie zlecaj tylko warsztatowi, który ma do tego odpowiedni sprzęt – pomyłka może zniszczyć sprężarkę.'
+            t: 'Hybrydy i auta elektryczne mają sprężarkę elektryczną i potrzebują specjalnego oleju, który nie przewodzi prądu. Serwis klimatyzacji w takim aucie zlecaj tylko warsztatowi z odpowiednim sprzętem, bo pomyłka może zniszczyć sprężarkę.'
           }
         ]
       },
@@ -649,7 +649,7 @@ export const NOWE_4: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Nawet całkiem sprawny układ traci rocznie ok. 10% czynnika przez uszczelki i węże. Po 2–3 latach bez serwisu klimatyzacja wyraźnie słabiej chłodzi, a sprężarka pracuje z niedoborem oleju. Gdy ubytek jest szybszy – czynnik ucieka w ciągu kilku tygodni – układ jest nieszczelny.'
+            t: 'Nawet sprawny układ traci rocznie ok. 10% czynnika przez uszczelki i węże. Po 2–3 latach bez serwisu klimatyzacja wyraźnie słabiej chłodzi, a sprężarka pracuje z niedoborem oleju. Jeśli czynnik ucieka szybciej, w ciągu kilku tygodni, układ jest nieszczelny.'
           },
           {
             typ: 'tabela',
@@ -657,16 +657,16 @@ export const NOWE_4: Poradnik[] = [
             wiersze: [
               ['Słabe chłodzenie', 'Za mało czynnika, brudny skraplacz lub zapchany filtr kabinowy', 'Serwis z kontrolą ilości czynnika, wymiana filtra'],
               ['Chłodzi tylko chwilami', 'Wilgoć lub zanieczyszczenia w układzie, kłopot z zaworem', 'Diagnostyka w warsztacie, często wymiana osuszacza'],
-              ['Wcale nie chłodzi', 'Brak czynnika, awaria sprężarki lub jej sprzęgła, zawory', 'Nie dobijaj czynnika na ślepo – najpierw test szczelności'],
+              ['Wcale nie chłodzi', 'Brak czynnika, awaria sprężarki lub jej sprzęgła, zawory', 'Nie dobijaj czynnika na ślepo. Najpierw test szczelności'],
               ['Szybko ubywa czynnika po serwisie', 'Nieszczelność: węże, uszczelki, skraplacz, parownik', 'Szukanie wycieku barwnikiem UV lub azotem, naprawa'],
-              ['Hałas po włączeniu klimatyzacji', 'Ślizgający się pasek, zużyte sprzęgło lub łożysko sprężarki', 'Pilnie do warsztatu – zatarta sprężarka to koszt kilku tysięcy zł'],
+              ['Hałas po włączeniu klimatyzacji', 'Ślizgający się pasek, zużyte sprzęgło lub łożysko sprężarki', 'Pilnie do warsztatu, bo zatarta sprężarka to koszt kilku tysięcy zł'],
               ['Nieprzyjemny zapach z nawiewów', 'Grzyby i bakterie na parowniku', 'Odgrzybianie i wymiana filtra kabinowego']
             ],
             podpis: 'Typowe objawy usterek klimatyzacji samochodowej.'
           },
           {
             typ: 'p',
-            t: 'Nieszczelność warsztat szuka zwykle na trzy sposoby: próbą próżni (czy układ utrzymuje podciśnienie), barwnikiem UV dodanym do czynnika (wyciek świeci w świetle lampy UV) albo napełniając układ azotem pod ciśnieniem. Czasem nieszczelność widać gołym okiem – jako oleisty nalot na złączkach lub na skraplaczu.'
+            t: 'Warsztat szuka nieszczelności zwykle na trzy sposoby: próbą próżni (czy układ utrzymuje podciśnienie), barwnikiem UV dodanym do czynnika (wyciek świeci w świetle lampy UV) albo azotem pod ciśnieniem. Czasem wyciek widać gołym okiem jako oleisty nalot na złączkach albo na skraplaczu.'
           }
         ]
       },
@@ -676,7 +676,7 @@ export const NOWE_4: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Parownik jest stale wilgotny i ciemny – idealne miejsce dla grzybów i bakterii. Objaw to stęchły zapach z nawiewów, zwłaszcza zaraz po włączeniu dmuchawy. Odgrzybianie warto robić raz w roku, najlepiej wiosną. Metody różnią się tym, czy działają tylko w kabinie, czy docierają do parownika.'
+            t: 'Parownik jest stale wilgotny i ciemny, więc grzyby i bakterie mają tam idealne warunki. Objaw to stęchły zapach z nawiewów, zwłaszcza zaraz po włączeniu dmuchawy. Odgrzybiaj raz w roku, najlepiej wiosną. Metody różnią się tym, czy działają tylko w kabinie, czy docierają do parownika.'
           },
           {
             typ: 'tabela',
@@ -696,31 +696,31 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Ozon w dużym stężeniu jest szkodliwy dla ludzi i zwierząt. W czasie ozonowania nikt nie może przebywać w aucie, a po zabiegu trzeba je dokładnie przewietrzyć. Nie ozonuj też auta zbyt często i zbyt długo – ozon przyspiesza starzenie się gumy i niektórych tworzyw.'
+            t: 'Ozon w dużym stężeniu szkodzi ludziom i zwierzętom. W czasie ozonowania nikt nie może być w aucie, a po zabiegu trzeba je dobrze przewietrzyć. Nie ozonuj też auta zbyt często i zbyt długo, bo ozon przyspiesza starzenie się gumy i niektórych tworzyw.'
           }
         ]
       },
       {
         id: 'filtr',
-        t: 'Filtr kabinowy – mała część, duża różnica',
+        t: 'Filtr kabinowy: mała część, duża różnica',
         bloki: [
           {
             typ: 'p',
-            t: 'Filtr kabinowy oczyszcza powietrze, które wpada do wnętrza auta: z kurzu, pyłków i spalin. Zapchany filtr ogranicza przepływ powietrza, przez co klimatyzacja słabiej chłodzi, szyby dłużej parują, a z nawiewów może brzydko pachnieć. Wymieniaj go co najmniej raz w roku albo co ok. 15–20 tys. km – częściej, jeśli jeździsz po szutrowych drogach, w dużym mieście lub masz alergię.'
+            t: 'Filtr kabinowy oczyszcza powietrze wpadające do auta z kurzu, pyłków i spalin. Zapchany filtr ogranicza przepływ powietrza. Klimatyzacja słabiej wtedy chłodzi, szyby dłużej parują, a z nawiewów może brzydko pachnieć. Wymieniaj go co najmniej raz w roku albo co ok. 15–20 tys. km. Częściej, jeśli jeździsz po szutrze, w dużym mieście albo masz alergię.'
           },
           {
             typ: 'tabela',
             naglowki: ['Rodzaj filtra', 'Co zatrzymuje', 'Dla kogo'],
             wiersze: [
               ['Zwykły (przeciwpyłkowy)', 'Kurz, pyłki, zarodniki', 'Najtańszy, wystarczy przy jeździe poza dużymi miastami'],
-              ['Z węglem aktywnym', 'Dodatkowo zapachy i część szkodliwych gazów ze spalin', 'Jazda w mieście i w korkach – najczęściej polecany'],
+              ['Z węglem aktywnym', 'Do tego zapachy i część szkodliwych gazów ze spalin', 'Jazda w mieście i w korkach: najczęściej polecany'],
               ['Antysmogowy / antyalergiczny', 'Bardzo drobne cząstki pyłu (np. PM2,5), alergeny, często z warstwą antybakteryjną', 'Alergicy i osoby jeżdżące w smogu']
             ],
             podpis: 'Rodzaje filtrów kabinowych.'
           },
           {
             typ: 'p',
-            t: 'W wielu autach filtr kabinowy wymienisz sam w kilka minut – zwykle jest za schowkiem pasażera albo pod podszybiem przed szybą. Zamiennik dobrej firmy kosztuje zwykle kilkadziesiąt do ok. 100 zł. Najlepiej wymieniać go wiosną, przed sezonem pylenia, a jeśli dwa razy w roku – to drugi raz jesienią.'
+            t: 'W wielu autach filtr kabinowy wymienisz sam w kilka minut. Zwykle jest za schowkiem pasażera albo pod podszybiem przed szybą. Zamiennik dobrej firmy kosztuje zwykle od kilkudziesięciu do ok. 100 zł. Wymieniaj go wiosną, przed sezonem pylenia. Jeśli robisz to dwa razy w roku, drugi raz jesienią.'
           }
         ]
       },
@@ -731,12 +731,12 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'Włączaj klimatyzację regularnie przez cały rok, także zimą – przynajmniej raz w tygodniu na kilkanaście minut. Długi postój szkodzi sprężarce i uszczelkom.',
+              'Włączaj klimatyzację regularnie przez cały rok, także zimą, przynajmniej raz w tygodniu na kilkanaście minut. Długi postój szkodzi sprężarce i uszczelkom.',
               'Kilka minut przed końcem jazdy wyłącz klimatyzację, ale zostaw dmuchawę. Parownik przeschnie i grzyby będą miały gorsze warunki do rozwoju.',
               'W upał najpierw przewietrz nagrzane auto (otwórz okna na chwilę), a dopiero potem zamknij je i włącz klimatyzację.',
-              'Nie ustawiaj bardzo niskiej temperatury. Duża różnica między wnętrzem a otoczeniem sprzyja przeziębieniom – rozsądnie jest chłodzić o kilka stopni, a nie do 16°C.',
-              'Nie kieruj zimnego nawiewu prosto na twarz i szyję – lepiej na szybę i w stronę sufitu.',
-              'Jesienią i zimą używaj klimatyzacji do osuszania powietrza – szyby szybciej odparują.'
+              'Nie ustawiaj bardzo niskiej temperatury. Duża różnica między wnętrzem a otoczeniem sprzyja przeziębieniom. Chłodź o kilka stopni, a nie do 16°C.',
+              'Nie kieruj zimnego nawiewu prosto na twarz i szyję. Lepiej na szybę i w stronę sufitu.',
+              'Jesienią i zimą używaj klimatyzacji do osuszania powietrza, bo szyby szybciej odparują.'
             ]
           }
         ]
@@ -748,12 +748,12 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'Samego „dobijania” czynnika bez sprawdzenia szczelności – za kilka tygodni klimatyzacja znów przestanie chłodzić, a pieniądze ulecą razem z czynnikiem.',
-              'Jazdy z hałasującą sprężarką – zatarcie może rozsypać opiłki po całym układzie, a naprawa kosztuje wtedy kilka tysięcy zł.',
+              'Samego „dobijania” czynnika bez sprawdzenia szczelności. Za kilka tygodni klimatyzacja znów przestanie chłodzić, a pieniądze ulecą razem z czynnikiem.',
+              'Jazdy z hałasującą sprężarką. Zatarcie może rozsypać opiłki po całym układzie, a naprawa kosztuje wtedy kilka tysięcy zł.',
               'Wyłączania klimatyzacji na całą zimę i jesień.',
-              'Ozonowania jako jedynego sposobu na zapach – bez czyszczenia parownika i nowego filtra efekt będzie krótkotrwały.',
+              'Ozonowania jako jedynego sposobu na zapach. Bez czyszczenia parownika i nowego filtra efekt będzie krótki.',
               'Przebywania w aucie w czasie ozonowania i jazdy bez przewietrzenia kabiny po zabiegu.',
-              'Puszek z czynnikiem „do samodzielnego nabicia” – łatwo przeładować układ albo wprowadzić wilgoć, a w hybrydzie można uszkodzić sprężarkę.',
+              'Puszek z czynnikiem „do samodzielnego nabicia”. Łatwo przeładować układ albo wprowadzić wilgoć, a w hybrydzie można uszkodzić sprężarkę.',
               'Zostawiania starego, zapchanego filtra kabinowego na kolejne lata.'
             ]
           }
@@ -769,7 +769,7 @@ export const NOWE_4: Poradnik[] = [
               { nazwa: 'Filtr kabinowy z węglem aktywnym', o: 'Zatrzymuje pył, pyłki i zapachy spalin. Dobierz go do modelu auta (po numerze katalogowym lub VIN) i wymieniaj co najmniej raz w roku.', szukaj: 'filtr kabinowy węglowy' },
               { nazwa: 'Pianka do czyszczenia klimatyzacji z sondą', o: 'Preparat z długą rurką, którą wprowadzasz do parownika (przez odpływ skroplin lub otwór przy dmuchawie). Wystarczy raz w roku, razem z wymianą filtra.', szukaj: 'pianka do czyszczenia klimatyzacji z sondą' },
               { nazwa: 'Termometr do nawiewów', o: 'Mały termometr szpilkowy pozwala sprawdzić, jak zimne powietrze leci z nawiewów. Sprawna klimatyzacja daje zwykle kilka stopni Celsjusza na środkowym nawiewie przy pełnej mocy.', szukaj: 'termometr szpilkowy do klimatyzacji' },
-              { nazwa: 'Raport historii auta przed zakupem', o: 'Kupując używane auto, sprawdź po numerze VIN jego historię – auta po powodzi i poważnych stłuczkach przodu często mają uszkodzony skraplacz i problemy z klimatyzacją.', partner: 'vin' }
+              { nazwa: 'Raport historii auta przed zakupem', o: 'Kupując używane auto, sprawdź po numerze VIN jego historię. Auta po powodzi i poważnych stłuczkach przodu często mają uszkodzony skraplacz i kłopoty z klimatyzacją.', partner: 'vin' }
             ]
           }
         ]
@@ -777,9 +777,9 @@ export const NOWE_4: Poradnik[] = [
     ],
     faq: [
       { q: 'Jak często serwisować klimatyzację w samochodzie?', a: 'Raz w roku, najlepiej wiosną przed sezonem upałów. Nawet sprawny układ traci ok. 10% czynnika rocznie, a razem z nim olej smarujący sprężarkę.' },
-      { q: 'Ile kosztuje nabicie klimatyzacji?', a: 'W 2026 roku pełny serwis z czynnikiem R134a (starsze auta) kosztuje ok. 250–400 zł, a z czynnikiem R1234yf (auta mniej więcej od 2017 roku) ok. 500–700 zł. Z odgrzybianiem i wymianą filtra – odpowiednio ok. 350–500 zł i 600–800 zł.' },
+      { q: 'Ile kosztuje nabicie klimatyzacji?', a: 'W 2026 roku pełny serwis z czynnikiem R134a (starsze auta) kosztuje ok. 250–400 zł, a z czynnikiem R1234yf (auta mniej więcej od 2017 roku) ok. 500–700 zł. Z odgrzybianiem i wymianą filtra odpowiednio ok. 350–500 zł i 600–800 zł.' },
       { q: 'Co jest lepsze: ozonowanie czy ultradźwięki?', a: 'Ultradźwięki uchodzą za skuteczniejsze, bo mgiełka z płynem dezynfekującym dociera do parownika i kanałów nawiewu. Ozonowanie dobrze usuwa zapachy i drobnoustroje w kabinie, ale słabiej czyści sam parownik. Najlepszy efekt daje czyszczenie parownika, nowy filtr kabinowy i dopiero potem ozonowanie.' },
-      { q: 'Dlaczego klimatyzacja śmierdzi?', a: 'Najczęściej z powodu grzybów i bakterii na wilgotnym parowniku pod deską rozdzielczą oraz starego filtra kabinowego. Pomaga odgrzybianie i wymiana filtra, a na co dzień – wyłączanie klimatyzacji kilka minut przed końcem jazdy przy włączonej dmuchawie.' },
+      { q: 'Dlaczego klimatyzacja śmierdzi?', a: 'Najczęściej przez grzyby i bakterie na wilgotnym parowniku pod deską rozdzielczą i stary filtr kabinowy. Pomaga odgrzybianie i wymiana filtra, a na co dzień wyłączanie klimatyzacji kilka minut przed końcem jazdy przy włączonej dmuchawie.' },
       { q: 'Czy włączać klimatyzację zimą?', a: 'Tak. Regularna praca chroni sprężarkę i uszczelki przed skutkami długiego postoju, a klimatyzacja osusza powietrze, dzięki czemu szyby szybciej odparowują.' }
     ],
     powiazane: ['olej-silnikowy-jak-dobrac', 'zima-w-samochodzie', 'kontrolki-w-samochodzie'],
@@ -790,7 +790,7 @@ export const NOWE_4: Poradnik[] = [
     kategoria: 'eksploatacja',
     ikona: 'lakier',
     aktualizacja: '2026-11-19',
-    tytul: 'Jak myć auto, żeby nie rysować lakieru – metoda dwóch wiader, myjnia bezdotykowa czy szczotkowa, wosk czy ceramika',
+    tytul: 'Jak myć auto, żeby nie rysować lakieru: metoda dwóch wiader, myjnia bezdotykowa czy szczotkowa, wosk czy ceramika',
     krotko: 'Mycie auta i pielęgnacja lakieru',
     opis: 'Jak bezpiecznie umyć samochód krok po kroku, metoda dwóch wiader, myjnia bezdotykowa czy szczotkowa, jak usunąć ptasie odchody i żywicę, czym zabezpieczyć lakier (wosk, sealant, powłoka ceramiczna) i czy wolno myć auto pod domem.',
     liczby: [
@@ -801,24 +801,24 @@ export const NOWE_4: Poradnik[] = [
     sekcje: [
       {
         id: 'wstep',
-        t: 'Najwięcej rys robimy sami – w czasie mycia',
+        t: 'Najwięcej rys robimy sami, w czasie mycia',
         bloki: [
           {
             typ: 'p',
-            t: 'Wyjedź umytym autem w słoneczny dzień i spójrz na lakier pod kątem. Jeśli widzisz pajęczynę drobnych, okrągłych rysek, to najpewniej nie jest to „zużycie” ani wina lakieru. To ślady mycia: piasku przesuwanego gąbką, brudnych szczotek na myjni albo ściereczki, którą wycierano zakurzone auto.'
+            t: 'Wyjedź umytym autem w słoneczny dzień i spójrz na lakier pod kątem. Jeśli widzisz pajęczynę drobnych, okrągłych rysek, to najpewniej nie „zużycie” ani wina lakieru. To ślady mycia: piasek przesuwany gąbką, brudne szczotki na myjni albo ściereczka, którą wycierano zakurzone auto.'
           },
           {
             typ: 'p',
-            t: 'Lakier w nowoczesnych samochodach jest cienki, a jego zewnętrzna, przezroczysta warstwa (lakier bezbarwny) łatwo się rysuje. Głębokich rys nie da się „zmyć” – usuwa się je polerowaniem, czyli ścieraniem cienkiej warstwy lakieru. Dlatego dużo taniej jest po prostu nie robić ich w trakcie mycia.'
+            t: 'Lakier w nowoczesnych autach jest cienki, a jego zewnętrzna, przezroczysta warstwa (lakier bezbarwny) łatwo się rysuje. Głębokich rys nie zmyjesz. Usuwa się je polerowaniem, czyli ścieraniem cienkiej warstwy lakieru. Dużo taniej jest po prostu nie robić ich przy myciu.'
           },
           {
             typ: 'p',
-            t: 'Dobra wiadomość: bezpieczne mycie nie wymaga drogiego sprzętu ani wiedzy detailera. Wystarczy kilka zasad – spłukać piasek, zanim dotkniesz lakieru, płukać rękawicę w osobnym wiadrze, nie myć w pełnym słońcu i raz na jakiś czas zabezpieczyć lakier woskiem lub sealantem. W tym poradniku wyjaśniamy wszystko krok po kroku.'
+            t: 'Bezpieczne mycie nie wymaga drogiego sprzętu ani wiedzy detailera. Wystarczy kilka zasad: spłucz piasek, zanim dotkniesz lakieru, płucz rękawicę w osobnym wiadrze, nie myj w pełnym słońcu i co jakiś czas zabezpiecz lakier woskiem albo sealantem. Niżej wszystko krok po kroku.'
           },
           {
             typ: 'uwaga',
             ton: 'info',
-            t: 'Najkrótsza wersja: najpierw dokładnie spłucz auto, myj od góry do dołu rękawicą z mikrofibry i szamponem samochodowym, płucz rękawicę w drugim wiadrze z czystą wodą, osusz ręcznikiem z mikrofibry. Ptasie odchody usuwaj od razu, a lakier zabezpieczaj co kilka miesięcy.'
+            t: 'W skrócie: najpierw dokładnie spłucz auto, myj od góry do dołu rękawicą z mikrofibry i szamponem samochodowym, płucz rękawicę w drugim wiadrze z czystą wodą, osusz ręcznikiem z mikrofibry. Ptasie odchody usuwaj od razu, a lakier zabezpieczaj co kilka miesięcy.'
           }
         ]
       },
@@ -828,27 +828,27 @@ export const NOWE_4: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Każdy sposób ma swoje miejsce. Najważniejsze to wiedzieć, co który robi z lakierem, i dobrać go do sytuacji – zimą chodzi głównie o spłukanie soli, latem o połysk i usunięcie owadów.'
+            t: 'Każdy sposób ma swoje miejsce. Trzeba wiedzieć, co który robi z lakierem, i dobrać go do sytuacji. Zimą chodzi głównie o spłukanie soli, latem o połysk i usunięcie owadów.'
           },
           {
             typ: 'tabela',
             naglowki: ['Sposób', 'Dla lakieru', 'Skuteczność', 'Kiedy wybrać'],
             wiersze: [
-              ['Myjnia automatyczna (szczotkowa)', 'Najbardziej ryzykowna – szczotki zbierają piasek z wcześniejszych aut i zostawiają mikrorysy, zwłaszcza na ciemnych lakierach', 'Szybka i wygodna, ale nie domywa zakamarków i felg', 'Gdy liczy się czas i auto nie jest mocno zapiaszczone; lepiej tam, gdzie pracownik najpierw spłukuje auto lancą'],
-              ['Myjnia bezdotykowa (samoobsługowa)', 'Bezpieczniejsza, bo nic nie trze lakieru – ale mocna chemia może z czasem zmywać wosk i powłoki', 'Spłukuje piasek, sól i błoto, ale cienkiego „filmu” brudu nie zdejmie bez dotyku', 'Zimą do spłukania soli, przed myciem ręcznym, w podróży'],
+              ['Myjnia automatyczna (szczotkowa)', 'Najbardziej ryzykowna, bo szczotki zbierają piasek z wcześniejszych aut i zostawiają mikrorysy, zwłaszcza na ciemnych lakierach', 'Szybka i wygodna, ale nie domywa zakamarków i felg', 'Gdy liczy się czas i auto nie jest mocno zapiaszczone; lepiej tam, gdzie pracownik najpierw spłukuje auto lancą'],
+              ['Myjnia bezdotykowa (samoobsługowa)', 'Bezpieczniejsza, bo nic nie trze lakieru. Mocna chemia może jednak z czasem zmywać wosk i powłoki', 'Spłukuje piasek, sól i błoto, ale cienkiego „filmu” brudu nie zdejmie bez dotyku', 'Zimą do spłukania soli, przed myciem ręcznym, w podróży'],
               ['Mycie ręczne (dwa wiadra)', 'Najbezpieczniejsze, jeśli najpierw spłuczesz piasek i używasz czystej rękawicy', 'Najdokładniejsze', 'Gdy chcesz dobrze domyć auto i nie robić rys; przed woskowaniem'],
-              ['Ręczna myjnia z obsługą', 'Zależy od staranności pracowników – zapytaj, czy myją na dwa wiadra i czystymi rękawicami', 'Zwykle dobra', 'Gdy nie masz gdzie myć auta sam']
+              ['Ręczna myjnia z obsługą', 'Zależy od staranności pracowników. Zapytaj, czy myją na dwa wiadra i czystymi rękawicami', 'Zwykle dobra', 'Gdy nie masz gdzie myć auta sam']
             ],
             podpis: 'Porównanie sposobów mycia samochodu pod kątem bezpieczeństwa lakieru.'
           },
           {
             typ: 'p',
-            t: 'Rozsądny kompromis, który stosuje wielu kierowców: myjnia bezdotykowa do spłukania piasku i soli, a potem mycie rękawicą metodą dwóch wiader. Niektóre myjnie samoobsługowe mają stanowiska, na których wolno myć auto własnym wiadrem i rękawicą – warto zapytać.'
+            t: 'Rozsądny kompromis, który stosuje wielu kierowców: myjnia bezdotykowa do spłukania piasku i soli, a potem mycie rękawicą metodą dwóch wiader. Niektóre myjnie samoobsługowe mają stanowiska, na których możesz myć auto własnym wiadrem i rękawicą. Zapytaj o to.'
           },
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Na myjni bezdotykowej omijaj program ze szczotką. Szczotka wisi na stanowisku cały dzień i zbiera piasek z kół i progów kolejnych aut – a potem trze nim Twój lakier.'
+            t: 'Na myjni bezdotykowej omijaj program ze szczotką. Szczotka wisi na stanowisku cały dzień, zbiera piasek z kół i progów kolejnych aut, a potem trze nim Twój lakier.'
           }
         ]
       },
@@ -858,18 +858,18 @@ export const NOWE_4: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Metoda dwóch wiader polega na tym, że brud z rękawicy nie wraca do wody z szamponem. W jednym wiadrze masz wodę z szamponem, w drugim czystą wodę do płukania rękawicy. Najlepiej, żeby wiadra miały różne kolory, a na dnie każdego leżał separator – plastikowa kratka, pod którą opada piasek.'
+            t: 'W metodzie dwóch wiader brud z rękawicy nie wraca do wody z szamponem. W jednym wiadrze masz wodę z szamponem, w drugim czystą wodę do płukania rękawicy. Najlepiej, żeby wiadra miały różne kolory, a na dnie każdego leżał separator, czyli plastikowa kratka, pod którą opada piasek.'
           },
           {
             typ: 'kroki',
             elementy: [
               { t: 'Ustaw auto w cieniu', o: 'Lakier powinien być chłodny. W pełnym słońcu szampon i woda zasychają, zostawiając plamy i zacieki, które potem trudno usunąć.' },
-              { t: 'Zacznij od kół', o: 'Felgi i opony są najbrudniejsze. Myj je osobną szczotką i osobnym wiadrem lub gąbką – nigdy tą samą rękawicą, którą później dotkniesz lakieru.' },
-              { t: 'Dokładnie spłucz całe auto', o: 'Wodą z węża albo myjką ciśnieniową, od góry do dołu. Celem jest zmycie jak największej ilości piasku, zanim cokolwiek dotknie lakieru. Jeśli masz pianownicę lub jesteś na myjni – nałóż aktywną pianę na kilka minut (nie dopuść, by zaschła) i spłucz.' },
+              { t: 'Zacznij od kół', o: 'Felgi i opony są najbrudniejsze. Myj je osobną szczotką i osobnym wiadrem albo gąbką, nigdy tą samą rękawicą, którą potem dotkniesz lakieru.' },
+              { t: 'Dokładnie spłucz całe auto', o: 'Wodą z węża albo myjką ciśnieniową, od góry do dołu. Chodzi o to, żeby zmyć jak najwięcej piasku, zanim cokolwiek dotknie lakieru. Jeśli masz pianownicę albo jesteś na myjni, nałóż aktywną pianę na kilka minut (nie daj jej zaschnąć) i spłucz.' },
               { t: 'Myj od góry do dołu', o: 'Zanurz rękawicę w wiadrze z szamponem i myj dach, szyby, maskę i klapę, potem boki, a na końcu najbrudniejsze dolne partie: progi i zderzaki. Prowadź rękawicę prostymi ruchami, bez mocnego dociskania.' },
               { t: 'Płucz rękawicę po każdym elemencie', o: 'Po umyciu jednego fragmentu (np. połowy maski) wypłucz rękawicę w wiadrze z czystą wodą, potrzyj nią o separator, odciśnij i dopiero wtedy zanurz w szamponie.' },
-              { t: 'Spłucz szampon na bieżąco', o: 'Nie pozwól, żeby piana zaschła – w ciepły dzień spłukuj kolejne fragmenty od razu. Ostatnie płukanie zrób delikatnym strumieniem, wtedy woda spływa całymi płatami.' },
-              { t: 'Osusz auto', o: 'Dużym, chłonnym ręcznikiem z mikrofibry – przykładaj go i lekko przeciągaj, zamiast trzeć. Zostawiona woda wysycha w plamy z kamienia, zwłaszcza przy twardej wodzie.' }
+              { t: 'Spłucz szampon na bieżąco', o: 'Nie pozwól, żeby piana zaschła. W ciepły dzień spłukuj kolejne fragmenty od razu. Ostatnie płukanie zrób delikatnym strumieniem, wtedy woda spływa całymi płatami.' },
+              { t: 'Osusz auto', o: 'Dużym, chłonnym ręcznikiem z mikrofibry. Przykładaj go i lekko przeciągaj zamiast trzeć. Zostawiona woda wysycha w plamy z kamienia, zwłaszcza twarda.' }
             ]
           },
           {
@@ -880,11 +880,11 @@ export const NOWE_4: Poradnik[] = [
       },
       {
         id: 'zabrudzenia',
-        t: 'Ptasie odchody, owady, żywica i smoła – jak je usunąć',
+        t: 'Ptasie odchody, owady, żywica i smoła: jak je usunąć',
         bloki: [
           {
             typ: 'p',
-            t: 'Niektóre zabrudzenia nie mogą czekać na weekendowe mycie. Najgroźniejsze są ptasie odchody – są żrące, a w słońcu potrafią w kilka dni zostawić na lakierze matowy, wżarty ślad, którego nie usunie się już samym myciem.'
+            t: 'Niektóre zabrudzenia nie poczekają do weekendowego mycia. Najgroźniejsze są ptasie odchody. Są żrące i w słońcu potrafią w kilka dni zostawić na lakierze matowy, wżarty ślad, którego samo mycie już nie usunie.'
           },
           {
             typ: 'tabela',
@@ -894,14 +894,14 @@ export const NOWE_4: Poradnik[] = [
               ['Owady', 'Zasychają i są coraz trudniejsze do zmycia', 'Preparat do usuwania owadów przed myciem, odczekać chwilę i spłukać. Nie skrob na sucho'],
               ['Żywica z drzew', 'Twardnieje i trzyma się lakieru', 'Specjalny zmywacz do żywicy lub smoły na miękkiej ściereczce, potem umyć to miejsce szamponem'],
               ['Smoła i asfalt', 'Czarne kropki na progach i za kołami', 'Zmywacz do smoły, delikatnie, bez szorowania'],
-              ['Rdzawe kropki (opiłki z hamulców)', 'Drobiny metalu wbijają się w lakier, zwłaszcza na jasnych autach', 'Deironizer (preparat do usuwania zanieczyszczeń metalicznych) – zmienia kolor na fioletowy, gdy działa'],
-              ['Sól drogowa', 'Przyspiesza korozję podwozia, progów i nadkoli', 'Zimą regularnie spłukuj auto, także od spodu – myjnia bezdotykowa dobrze się do tego nadaje']
+              ['Rdzawe kropki (opiłki z hamulców)', 'Drobiny metalu wbijają się w lakier, zwłaszcza na jasnych autach', 'Deironizer (preparat do usuwania zanieczyszczeń metalicznych). Gdy działa, zmienia kolor na fioletowy'],
+              ['Sól drogowa', 'Przyspiesza korozję podwozia, progów i nadkoli', 'Zimą regularnie spłukuj auto, także od spodu. Myjnia bezdotykowa dobrze się do tego nadaje']
             ],
             podpis: 'Najczęstsze uporczywe zabrudzenia lakieru i bezpieczne sposoby ich usuwania.'
           },
           {
             typ: 'p',
-            t: 'Zasada ogólna: zaschnięty brud najpierw zmiękcz, potem zdejmij. Siła i paznokieć robią więcej szkody niż sam brud. Nie przykładaj też dyszy myjki ciśnieniowej tuż do zaschniętego zabrudzenia – strumień pod wysokim ciśnieniem z bliska może uszkodzić lakier, a na krawędziach odpryśniętego lakieru potrafi go podważyć.'
+            t: 'Zasada ogólna: zaschnięty brud najpierw zmiękcz, potem zdejmij. Siła i paznokieć robią więcej szkody niż sam brud. Nie przykładaj też dyszy myjki ciśnieniowej tuż do zaschniętego zabrudzenia. Mocny strumień z bliska może uszkodzić lakier, a przy odpryskach potrafi go podważyć.'
           }
         ]
       },
@@ -911,26 +911,26 @@ export const NOWE_4: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Umyty lakier warto co jakiś czas zabezpieczyć. Warstwa ochronna sprawia, że woda spływa kropelkami, brud gorzej się trzyma, a kolejne mycie jest łatwiejsze i wymaga mniej tarcia. Trzeba tylko wiedzieć, czego się po niej spodziewać: żaden preparat nie usuwa rys i żaden nie chroni przed odpryskami od kamieni.'
+            t: 'Umyty lakier co jakiś czas zabezpiecz. Dzięki warstwie ochronnej woda spływa kropelkami, brud gorzej się trzyma, a kolejne mycie idzie łatwiej i z mniejszym tarciem. Nie oczekuj jednak cudów: żaden preparat nie usuwa rys i żaden nie chroni przed odpryskami od kamieni.'
           },
           {
             typ: 'tabela',
             naglowki: ['Preparat', 'Trwałość', 'Praca', 'Dla kogo'],
             wiersze: [
-              ['Szampon z woskiem / szybki wosk w sprayu', 'Kilka dni do kilku tygodni', 'Minimalna – przy okazji mycia', 'Odświeżenie połysku między „prawdziwym” zabezpieczeniem'],
-              ['Wosk naturalny (twardy, np. carnauba)', 'Zwykle do kilku miesięcy', 'Duża – nakładanie ręczne, najlepiej po glinkowaniu', 'Dla lubiących dłubać przy aucie; daje ładny, głęboki połysk'],
-              ['Sealant (spray polimerowy)', 'Zwykle kilka miesięcy', 'Mała – ok. pół godziny na całe auto', 'Najlepszy stosunek pracy do efektu dla większości kierowców'],
-              ['Powłoka ceramiczna', 'W praktyce zwykle 12–24 miesiące, mniej przy częstym myciu na myjniach', 'Bardzo duża – wymaga wcześniejszego polerowania i starannej aplikacji', 'Nowe lub świeżo wypolerowane auta; u detailera zwykle od ok. 1000 zł wzwyż']
+              ['Szampon z woskiem / szybki wosk w sprayu', 'Kilka dni do kilku tygodni', 'Minimalna, przy okazji mycia', 'Odświeżenie połysku między „prawdziwym” zabezpieczeniem'],
+              ['Wosk naturalny (twardy, np. carnauba)', 'Zwykle do kilku miesięcy', 'Duża: nakładanie ręczne, najlepiej po glinkowaniu', 'Dla lubiących dłubać przy aucie; daje ładny, głęboki połysk'],
+              ['Sealant (spray polimerowy)', 'Zwykle kilka miesięcy', 'Mała: ok. pół godziny na całe auto', 'Najlepszy stosunek pracy do efektu dla większości kierowców'],
+              ['Powłoka ceramiczna', 'W praktyce zwykle 12–24 miesiące, mniej przy częstym myciu na myjniach', 'Bardzo duża: najpierw polerowanie, potem staranna aplikacja', 'Nowe lub świeżo wypolerowane auta; u detailera zwykle od ok. 1000 zł wzwyż']
             ],
-            podpis: 'Porównanie popularnych zabezpieczeń lakieru (trwałość orientacyjna – zależy od mycia, garażowania i pogody).'
+            podpis: 'Porównanie popularnych zabezpieczeń lakieru. Trwałość orientacyjna, zależy od mycia, garażowania i pogody.'
           },
           {
             typ: 'p',
-            t: 'Producenci ceramiki często obiecują ochronę na 3–5 lat, ale w normalnym użytkowaniu to zwykle przesada. Powłokę skraca przede wszystkim mycie mocną, zasadową chemią na myjniach bezdotykowych oraz myjnie szczotkowe. Ceramika nie maskuje też rys – „konserwuje” lakier w takim stanie, w jakim był w dniu aplikacji. Dlatego przed jej nałożeniem robi się korektę lakieru (polerowanie), co stanowi dużą część ceny.'
+            t: 'Producenci ceramiki często obiecują ochronę na 3–5 lat, ale przy normalnym używaniu auta to zwykle przesada. Powłokę skraca przede wszystkim mocna, zasadowa chemia na myjniach bezdotykowych i myjnie szczotkowe. Ceramika nie maskuje też rys. „Konserwuje” lakier w stanie z dnia aplikacji. Dlatego przed jej nałożeniem robi się korektę lakieru (polerowanie), a to spora część ceny.'
           },
           {
             typ: 'p',
-            t: 'Dla większości kierowców, którzy jeżdżą autem na co dzień i myją je na zmianę ręcznie i na myjni, najrozsądniejszy jest sealant nakładany 2–3 razy w roku – np. wiosną po zimie i jesienią przed sezonem soli. Kto chce więcej, może raz w roku zrobić glinkowanie (usunięcie wbitych zanieczyszczeń specjalną glinką) i nałożyć wosk.'
+            t: 'Jeśli jeździsz autem na co dzień i myjesz je na zmianę ręcznie i na myjni, najrozsądniejszy jest sealant 2–3 razy w roku, np. wiosną po zimie i jesienią przed sezonem soli. Jeśli chcesz więcej, raz w roku zrób glinkowanie (usunięcie wbitych zanieczyszczeń specjalną glinką) i nałóż wosk.'
           }
         ]
       },
@@ -940,12 +940,12 @@ export const NOWE_4: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'W Polsce nie ma jednego ogólnokrajowego przepisu o myciu aut poza myjnią. Zasady ustala każda gmina w „Regulaminie utrzymania czystości i porządku na terenie gminy” – wynika to z art. 4 ustawy o utrzymaniu czystości i porządku w gminach z 1996 r.'
+            t: 'W Polsce nie ma jednego ogólnokrajowego przepisu o myciu aut poza myjnią. Zasady ustala każda gmina w „Regulaminie utrzymania czystości i porządku na terenie gminy”. Wynika to z art. 4 ustawy o utrzymaniu czystości i porządku w gminach z 1996 r.'
           },
           {
             typ: 'lista',
             elementy: [
-              'W wielu gminach mycie auta jest dozwolone na własnej posesji, ale pod warunkami – najczęściej na utwardzonym podłożu, a brudna woda nie może spływać do ziemi, rowu ani kanalizacji deszczowej.',
+              'W wielu gminach możesz myć auto na własnej posesji, ale pod warunkami. Najczęściej na utwardzonym podłożu i tak, żeby brudna woda nie spływała do ziemi, rowu ani kanalizacji deszczowej.',
               'Część gmin pozwala myć tylko nadwozie, wymaga środków biodegradowalnych albo zakazuje używania detergentów.',
               'Na parkingach osiedlowych i ulicach mycie jest zwykle zakazane.',
               'Za złamanie regulaminu straż miejska lub policja może wystawić mandat do 500 zł.'
@@ -953,7 +953,7 @@ export const NOWE_4: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Regulamin swojej gminy znajdziesz w Biuletynie Informacji Publicznej (BIP) urzędu – wpisz w wyszukiwarkę „BIP”, nazwę gminy i „regulamin utrzymania czystości i porządku”, a w dokumencie poszukaj fragmentu o myciu i naprawach pojazdów. Jeśli nie masz gdzie myć zgodnie z przepisami, użyj myjni samoobsługowej, która pozwala na mycie własną rękawicą.'
+            t: 'Regulamin swojej gminy znajdziesz w Biuletynie Informacji Publicznej (BIP) urzędu. Wpisz w wyszukiwarkę „BIP”, nazwę gminy i „regulamin utrzymania czystości i porządku”, a w dokumencie poszukaj fragmentu o myciu i naprawach pojazdów. Jeśli nie masz gdzie myć zgodnie z przepisami, jedź na myjnię samoobsługową, która pozwala myć własną rękawicą.'
           }
         ]
       },
@@ -964,13 +964,13 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'Myj auto regularnie – zimą częściej (sól), latem przynajmniej co 2–3 tygodnie. Gruba warstwa brudu to więcej piasku pod rękawicą.',
-              'Nie wycieraj kurzu z suchego lakieru ręką, rękawem ani ściereczką – to jak papier ścierny.',
+              'Myj auto regularnie: zimą częściej (sól), latem przynajmniej co 2–3 tygodnie. Gruba warstwa brudu to więcej piasku pod rękawicą.',
+              'Nie wycieraj kurzu z suchego lakieru ręką, rękawem ani ściereczką. To działa jak papier ścierny.',
               'Nie parkuj pod drzewami, z których kapie żywica, i tam, gdzie siadają ptaki.',
               'Trzymaj w bagażniku czystą ściereczkę z mikrofibry i preparat do szybkiego usuwania ptasich odchodów.',
-              'Rękawice i ręczniki z mikrofibry pierz osobno, bez płynu do zmiękczania – płyn zatyka włókna.',
+              'Rękawice i ręczniki z mikrofibry pierz osobno, bez płynu do zmiękczania, bo zatyka włókna.',
               'Odpryski od kamieni zabezpiecz zaprawką lakierniczą, zanim pojawi się rdza.',
-              'Zimą nie zdrapuj śniegu i lodu z lakieru skrobaczką – zmiataj śnieg miękką szczotką.'
+              'Zimą nie zdrapuj śniegu i lodu z lakieru skrobaczką. Zmiataj śnieg miękką szczotką.'
             ]
           }
         ]
@@ -982,12 +982,12 @@ export const NOWE_4: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'Mycia na sucho lub na zakurzonym lakierze – zawsze najpierw spłucz piasek.',
+              'Mycia na sucho albo na zakurzonym lakierze. Zawsze najpierw spłucz piasek.',
               'Jednego wiadra, w którym płuczesz brudną gąbkę i nabierasz szampon.',
-              'Mycia w pełnym słońcu i na gorącym lakierze – zasychający szampon zostawia plamy.',
+              'Mycia w pełnym słońcu i na gorącym lakierze, bo zasychający szampon zostawia plamy.',
               'Płynu do naczyń, proszków i „domowej chemii” zamiast szamponu samochodowego.',
               'Tej samej rękawicy do felg i do lakieru.',
-              'Rękawicy, która spadła na ziemię – bez dokładnego wypłukania nie dotykaj nią auta.',
+              'Rękawicy, która spadła na ziemię. Nie dotykaj nią auta, dopóki jej dokładnie nie wypłuczesz.',
               'Szczotki na myjni bezdotykowej i częstych wizyt na myjni szczotkowej, zwłaszcza przy ciemnym lakierze.',
               'Przykładania dyszy myjki ciśnieniowej tuż do lakieru, uszczelek, naklejek i odprysków.',
               'Zostawiania ptasich odchodów „do weekendu”.',
@@ -1006,7 +1006,7 @@ export const NOWE_4: Poradnik[] = [
               { nazwa: 'Dwa wiadra z separatorami brudu', o: 'Podstawa bezpiecznego mycia. Wybierz dwa wiadra w różnych kolorach (szampon i płukanie) z kratką na dnie, pod którą opada piasek.', szukaj: 'wiadro z separatorem do mycia auta' },
               { nazwa: 'Szampon samochodowy o neutralnym pH', o: 'Śliski, dobrze się pieni i nie zmywa wosku ani sealantu. Koncentrat starcza na wiele myć.', szukaj: 'szampon samochodowy ph neutralne' },
               { nazwa: 'Rękawica i ręcznik do osuszania z mikrofibry', o: 'Rękawica z długim włosiem wciąga brud do środka, zamiast przesuwać go po lakierze. Duży, gruby ręcznik osuszy auto bez tarcia.', szukaj: 'rękawica mikrofibra ręcznik do osuszania auta' },
-              { nazwa: 'Sealant (wosk syntetyczny w sprayu)', o: 'Najprostsze zabezpieczenie lakieru na kilka miesięcy – nakładasz na umyte i suche auto, rozcierasz i polerujesz ściereczką.', szukaj: 'sealant do lakieru spray' },
+              { nazwa: 'Sealant (wosk syntetyczny w sprayu)', o: 'Najprostsze zabezpieczenie lakieru na kilka miesięcy. Nakładasz na umyte i suche auto, rozcierasz i polerujesz ściereczką.', szukaj: 'sealant do lakieru spray' },
               { nazwa: 'Preparat do owadów i ptasich odchodów', o: 'Zmiękcza zaschnięty brud, dzięki czemu zdejmiesz go bez szorowania. Przydaje się zwłaszcza latem.', szukaj: 'preparat do usuwania owadów z lakieru' },
               { nazwa: 'Raport historii auta przed zakupem', o: 'Lśniący lakier w ogłoszeniu nie zawsze znaczy „bezwypadkowy”. Przed zakupem sprawdź po numerze VIN historię szkód i przebiegu.', partner: 'vin' }
             ]
@@ -1017,8 +1017,8 @@ export const NOWE_4: Poradnik[] = [
     faq: [
       { q: 'Czy myjnia automatyczna niszczy lakier?', a: 'Może. Szczotki zbierają piasek z wcześniej mytych aut i zostawiają na lakierze mikrorysy, najbardziej widoczne na ciemnych kolorach w słońcu. Jeśli korzystasz z myjni szczotkowej, wybieraj taką, gdzie auto jest najpierw spłukiwane lancą, i nie wjeżdżaj na nią mocno zapiaszczonym autem.' },
       { q: 'Na czym polega mycie na dwa wiadra?', a: 'W jednym wiadrze jest woda z szamponem, w drugim czysta woda. Po umyciu każdego fragmentu auta płuczesz rękawicę w czystej wodzie, dzięki czemu piasek nie wraca do szamponu i na lakier. Najlepiej, gdy na dnie wiader leżą separatory brudu.' },
-      { q: 'Czy można myć auto płynem do naczyń?', a: 'Nie warto. Płyn do naczyń zostawia zacieki, zmywa wosk i inne zabezpieczenia, a używany regularnie może przyspieszać szarzenie gumy i plastików. Szampon samochodowy kosztuje niewiele i starcza na wiele myć.' },
-      { q: 'Co jest lepsze: wosk czy powłoka ceramiczna?', a: 'Powłoka ceramiczna jest trwalsza – w praktyce zwykle 12–24 miesiące – ale wymaga wcześniejszego polerowania i jest droga. Wosk i sealant chronią krócej (zwykle kilka miesięcy), za to nałożysz je sam w krótkim czasie. Dla większości kierowców sealant 2–3 razy w roku to najrozsądniejszy wybór.' },
+      { q: 'Czy można myć auto płynem do naczyń?', a: 'Nie. Płyn do naczyń zostawia zacieki, zmywa wosk i inne zabezpieczenia, a używany regularnie może przyspieszać szarzenie gumy i plastików. Szampon samochodowy kosztuje niewiele i starcza na wiele myć.' },
+      { q: 'Co jest lepsze: wosk czy powłoka ceramiczna?', a: 'Powłoka ceramiczna jest trwalsza, w praktyce zwykle 12–24 miesiące, ale wymaga wcześniejszego polerowania i jest droga. Wosk i sealant chronią krócej (zwykle kilka miesięcy), za to nałożysz je sam w krótkim czasie. Dla większości kierowców sealant 2–3 razy w roku to najrozsądniejszy wybór.' },
       { q: 'Czy za mycie auta pod domem grozi mandat?', a: 'Zależy od regulaminu utrzymania czystości i porządku w Twojej gminie. Wiele gmin pozwala myć auto na własnej posesji pod warunkiem, że brudna woda nie trafia do ziemi ani kanalizacji deszczowej. Za złamanie regulaminu grozi mandat do 500 zł.' },
       { q: 'Jak usunąć zaschnięte ptasie odchody z lakieru?', a: 'Nie zdrapuj ich na sucho. Połóż na nich mokry ręcznik lub psiknij preparatem do owadów i odczekaj kilka minut, aż zmiękną, a potem zdejmij delikatnie miękką ściereczką i spłucz. Jeśli po usunięciu został matowy ślad, lakier jest już nadtrawiony i może pomóc tylko polerowanie.' }
     ],
@@ -1038,30 +1038,30 @@ export const DODATKI_4: Record<string, DodatekSeo> = {
     ]
   },
   'akumulator-samochodowy-jak-dobrac-i-naladowac': {
-    seoTytul: 'Akumulator – jak dobrać Ah i A, AGM czy EFB',
+    seoTytul: 'Akumulator: jak dobrać Ah i A, AGM czy EFB',
     seoOpis: 'Jak dobrać akumulator samochodowy (Ah, prąd rozruchowy, bieguny), AGM czy EFB, jak sprawdzić go multimetrem i naładować prostownikiem. Napięcia i błędy.',
     skrot: [
-      'Dobieraj pojemność i prąd rozruchowy według producenta auta – nieco więcej jest OK, dużo więcej nie ma sensu.',
+      'Dobieraj pojemność i prąd rozruchowy według producenta auta. Trochę więcej jest OK, dużo więcej nie ma sensu.',
       'Auto ze start-stop wymaga AGM lub EFB. AGM wymieniasz tylko na AGM.',
       'Naładowany akumulator ma ok. 12,6 V w spoczynku, a przy pracującym silniku 13,8–14,4 V.'
     ]
   },
   'olej-silnikowy-jak-dobrac': {
-    seoTytul: 'Olej silnikowy – jak dobrać, co ile wymieniać',
+    seoTytul: 'Olej silnikowy: jak dobrać, co ile wymieniać',
     seoOpis: 'Co oznacza 5W-30, normy ACEA, API i producentów, olej do auta z DPF, syntetyk czy półsyntetyk, co ile wymieniać olej i czy gęstszy olej pomaga starszemu silnikowi.',
     skrot: [
       'Najpierw norma producenta auta (np. VW 507.00, MB 229.51), potem lepkość, na końcu marka i cena.',
       'Auto z filtrem DPF lub GPF wymaga oleju z normą ACEA C.',
-      'Rozsądny interwał to ok. 15 tys. km lub raz w roku, przy mieście, turbo i LPG – ok. 10 tys. km.'
+      'Rozsądny interwał to ok. 15 tys. km albo raz w roku, a przy mieście, turbo i LPG ok. 10 tys. km.'
     ]
   },
   'klimatyzacja-samochodowa-serwis-odgrzybianie': {
-    seoTytul: 'Klimatyzacja w aucie – serwis i odgrzybianie',
+    seoTytul: 'Klimatyzacja w aucie: serwis i odgrzybianie',
     seoOpis: 'Jak działa klimatyzacja w aucie, objawy nieszczelności, ceny serwisu R134a i R1234yf, ozonowanie czy ultradźwięki, czyszczenie parownika i wymiana filtra kabinowego.',
     skrot: [
-      'Serwis, odgrzybianie i wymiana filtra kabinowego – raz w roku, najlepiej wiosną.',
-      'Nie dobijaj czynnika bez testu szczelności – sprawny układ traci ok. 10% rocznie, szybszy ubytek to nieszczelność.',
-      'Ultradźwięki docierają do parownika, ozon głównie odświeża kabinę – najlepiej łączyć je z czyszczeniem parownika.'
+      'Serwis, odgrzybianie i wymiana filtra kabinowego raz w roku, najlepiej wiosną.',
+      'Nie dobijaj czynnika bez testu szczelności. Sprawny układ traci ok. 10% rocznie, szybszy ubytek to nieszczelność.',
+      'Ultradźwięki docierają do parownika, a ozon głównie odświeża kabinę. Najlepiej łączyć je z czyszczeniem parownika.'
     ]
   }
 };

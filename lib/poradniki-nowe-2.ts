@@ -26,7 +26,7 @@ export const NOWE_2: Poradnik[] = [
     slug: 'punkty-karne-jak-sprawdzic',
     kategoria: 'codzienne',
     ikona: 'punkty',
-    tytul: 'Punkty karne – jak sprawdzić, kiedy znikają i jak działa kurs',
+    tytul: 'Punkty karne: jak sprawdzić, kiedy znikają i jak działa kurs',
     krotko: 'Punkty karne',
     opis: 'Punkty karne kasują się po roku od zapłaty mandatu, a limit to 24 punkty (20 w pierwszym roku z prawem jazdy). Zobacz, jak sprawdzić swoje punkty w mObywatelu i co zmieniło się w kursach redukujących od 3 czerwca 2026 r.',
     liczby: [
@@ -61,20 +61,20 @@ export const NOWE_2: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Punkty kasują się po roku – ale nie od dnia wykroczenia, tylko od dnia zapłaty mandatu. W 2022 r. ten okres wydłużono do dwóch lat, a we wrześniu 2023 r. wrócił roczny termin. Dlatego wielu kierowców wciąż powtarza nieaktualne informacje.'
+            t: 'Punkty kasują się po roku, ale liczonym od dnia zapłaty mandatu, nie od dnia wykroczenia. W 2022 r. ten okres wydłużono do dwóch lat, a we wrześniu 2023 r. wrócił roczny termin. Dlatego wielu kierowców wciąż powtarza nieaktualne informacje.'
           },
           {
             typ: 'lista',
             elementy: [
-              'płacisz mandat w ratach – rok liczy się od zapłaty ostatniej raty,',
-              'odmówiłeś przyjęcia mandatu – punkty są tymczasowe, dopóki sąd nie wyda prawomocnego wyroku,',
-              'nie zapłaciłeś mandatu – punkty nie znikną, dopóki tego nie zrobisz.'
+              'płacisz mandat w ratach, a rok liczy się od zapłaty ostatniej raty,',
+              'odmówiłeś przyjęcia mandatu. Punkty są wtedy tymczasowe do prawomocnego wyroku sądu,',
+              'nie zapłaciłeś mandatu. Punkty nie znikną, dopóki tego nie zrobisz.'
             ]
           },
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Płać mandaty od razu. Zwlekanie z zapłatą przesuwa w czasie moment, w którym punkty znikną – a w tym czasie możesz zebrać kolejne.'
+            t: 'Płać mandaty od razu. Gdy zwlekasz, punkty znikną później, a w tym czasie możesz zebrać kolejne.'
           }
         ]
       },
@@ -89,7 +89,7 @@ export const NOWE_2: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'młody kierowca po przekroczeniu 20 punktów traci prawo jazdy i musi przejść całą procedurę od nowa – z kursem i egzaminem,',
+              'młody kierowca po przekroczeniu 20 punktów traci prawo jazdy i przechodzi całą procedurę od nowa, z kursem i egzaminem,',
               'doświadczony kierowca po przekroczeniu 24 punktów dostaje skierowanie na egzamin kontrolny, a często także na badanie psychologiczne,',
               'niezależnie od punktów prawo jazdy traci się na 3 miesiące za przekroczenie prędkości o ponad 50 km/h w terenie zabudowanym, a od 3 marca 2026 r. także na drodze jednojezdniowej dwukierunkowej poza terenem zabudowanym.'
             ]
@@ -98,7 +98,7 @@ export const NOWE_2: Poradnik[] = [
       },
       {
         id: 'kurs',
-        t: 'Kurs redukujący punkty – zasady od 3 czerwca 2026',
+        t: 'Kurs redukujący punkty: zasady od 3 czerwca 2026',
         bloki: [
           {
             typ: 'liczby',
@@ -115,7 +115,7 @@ export const NOWE_2: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'info',
-            t: 'Od 3 czerwca 2026 r. kurs obejmuje tylko punkty za wykroczenia z zamkniętej listy. Za przekroczenie prędkości o więcej niż 30 km/h punktów nie zredukujesz – zostaną na koncie do czasu, aż same znikną.'
+            t: 'Od 3 czerwca 2026 r. kurs obejmuje tylko punkty za wykroczenia z zamkniętej listy. Punktów za przekroczenie prędkości o więcej niż 30 km/h nie zredukujesz. Zostaną na koncie, aż same znikną.'
           }
         ]
       }
@@ -135,7 +135,7 @@ export const NOWE_2: Poradnik[] = [
     slug: 'mandat-z-fotoradaru-co-zrobic',
     kategoria: 'codzienne',
     ikona: 'fotoradar',
-    tytul: 'Mandat z fotoradaru – co zrobić z listem i wezwaniem',
+    tytul: 'Mandat z fotoradaru: co zrobić z listem i wezwaniem',
     krotko: 'Mandat z fotoradaru',
     opis: 'List z fotoradaru to zwykle najpierw wezwanie do wskazania kierowcy, a nie mandat. Zobacz, ile masz czasu na odpowiedź, jakie masz trzy możliwości i co grozi za zignorowanie pisma.',
     liczby: [
@@ -154,26 +154,26 @@ export const NOWE_2: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'List przychodzi najczęściej po 2–6 tygodniach. Brak listu po kilku tygodniach nie oznacza, że sprawa przepadła – GITD ma 180 dni od wykroczenia na rozpoczęcie postępowania. Jeśli auto jest w leasingu albo z wypożyczalni, pismo najpierw trafia do firmy, więc trwa to dłużej.'
+            t: 'List przychodzi najczęściej po 2–6 tygodniach. Brak listu po kilku tygodniach nie oznacza, że sprawa przepadła. GITD ma 180 dni od wykroczenia na rozpoczęcie postępowania. Jeśli auto jest w leasingu albo z wypożyczalni, pismo najpierw trafia do firmy, więc trwa to dłużej.'
           }
         ]
       },
       {
         id: 'trzy-mozliwosci',
-        t: 'Dostałeś wezwanie – masz trzy możliwości',
+        t: 'Dostałeś wezwanie? Masz trzy możliwości',
         bloki: [
           {
             typ: 'kroki',
             elementy: [
               { t: 'Przyznajesz, że to Ty prowadziłeś', o: 'Wypełniasz oświadczenie i przyjmujesz mandat. Dostaniesz go pocztą (albo elektronicznie) z numerem konta do zapłaty. Punkty trafiają na Twoje konto po uprawomocnieniu mandatu.' },
-              { t: 'Wskazujesz innego kierowcę', o: 'Podajesz dane osoby, która prowadziła auto. Wezwanie trafi do niej. Właściciel ma obowiązek wskazać, komu powierzył auto – wynika to z Prawa o ruchu drogowym.' },
+              { t: 'Wskazujesz innego kierowcę', o: 'Podajesz dane osoby, która prowadziła auto, i wezwanie trafia do niej. Właściciel musi wskazać, komu powierzył auto. Tego wymaga Prawo o ruchu drogowym.' },
               { t: 'Odmawiasz wskazania kierowcy', o: 'To osobne wykroczenie. Sprawa trafia do sądu, a grzywna może być wyższa niż sam mandat za prędkość. Punktów karnych za to nie ma, ale kosztów jest zwykle więcej.' }
             ]
           },
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Odeślij oświadczenie w ciągu 7 dni. Zignorowanie pisma nie zamyka sprawy – zwykle kończy się wnioskiem do sądu.'
+            t: 'Odeślij oświadczenie w ciągu 7 dni. Jeśli zignorujesz pismo, sprawa się nie zamknie. Zwykle kończy się wnioskiem do sądu.'
           }
         ]
       },
@@ -188,12 +188,12 @@ export const NOWE_2: Poradnik[] = [
           {
             typ: 'link',
             t: 'Kalkulator mandatu za prędkość',
-            o: 'Wpisz, o ile przekroczyłeś prędkość – pokażemy kwotę i punkty.',
+            o: 'Wpisz, o ile przekroczyłeś prędkość, a pokażemy kwotę i punkty.',
             href: '/mandaty/'
           },
           {
             typ: 'p',
-            t: 'Mandat płacisz wyłącznie na konto podane w piśmie – przelewem, w banku albo na poczcie. W sierpniu 2026 r. trwały prace nad przepisami, które obniżyłyby mandat z fotoradaru o 25% przy szybkiej zapłacie, ale na razie to tylko projekt.'
+            t: 'Mandat płacisz tylko na konto podane w piśmie: przelewem, w banku albo na poczcie. W sierpniu 2026 r. trwały prace nad przepisami, które obniżyłyby mandat z fotoradaru o 25% przy szybkiej zapłacie, ale na razie to tylko projekt.'
           }
         ]
       },
@@ -203,7 +203,7 @@ export const NOWE_2: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Karalność wykroczenia ustaje po roku od jego popełnienia. Jeśli w tym czasie wszczęto postępowanie, termin wydłuża się do dwóch lat. Nie licz jednak na przedawnienie – GITD zwykle zdąża z pismem.'
+            t: 'Karalność wykroczenia ustaje po roku od jego popełnienia. Jeśli w tym czasie wszczęto postępowanie, termin wydłuża się do dwóch lat. Nie licz jednak na przedawnienie, bo GITD zwykle zdąża z pismem.'
           },
           {
             typ: 'link',
@@ -218,7 +218,7 @@ export const NOWE_2: Poradnik[] = [
       { q: 'Ile czasu mam na odpowiedź na list z fotoradaru?', a: 'Oświadczenie o tym, kto prowadził auto, odeślij w ciągu 7 dni od otrzymania wezwania.' },
       { q: 'Co grozi za niewskazanie kierowcy?', a: 'To osobne wykroczenie. Sprawa trafia do sądu, a grzywna może być wyższa niż mandat za samą prędkość.' },
       { q: 'Czy straż miejska może wysłać mandat z fotoradaru?', a: 'Nie. Od 2016 r. straż miejska i gminna nie mierzy prędkości fotoradarami. Mandaty z fotoradarów wystawia GITD (CANARD) lub policja.' },
-      { q: 'Kiedy mandat z fotoradaru się przedawnia?', a: 'Po roku od wykroczenia, a jeśli wszczęto postępowanie – po dwóch latach.' }
+      { q: 'Kiedy mandat z fotoradaru się przedawnia?', a: 'Po roku od wykroczenia, a jeśli wszczęto postępowanie, po dwóch latach.' }
     ],
     powiazane: ['punkty-karne-jak-sprawdzic', 'kontrola-drogowa-prawa-kierowcy', 'wyjazd-autem-za-granice'],
     zrodla: [Z.fotoradarUniqa, Z.canard, Z.prd, Z.kw, Z.fotoradarProjekt]
@@ -229,9 +229,9 @@ export const NOWE_2: Poradnik[] = [
     slug: 'kontrolki-w-samochodzie',
     kategoria: 'eksploatacja',
     ikona: 'kontrolka',
-    tytul: 'Kontrolki w samochodzie – co oznaczają kolory i kiedy natychmiast się zatrzymać',
+    tytul: 'Kontrolki w samochodzie: co znaczą kolory i kiedy od razu się zatrzymać',
     krotko: 'Kontrolki na desce',
-    opis: 'Czerwona kontrolka to sygnał „zatrzymaj się”, żółta – „sprawdź wkrótce”, zielona i niebieska – informacja. Zobacz, które kontrolki są groźne, co oznacza migający check engine i jak nie dopuścić do kosztownej awarii.',
+    opis: 'Czerwona kontrolka znaczy „zatrzymaj się”, żółta „sprawdź wkrótce”, a zielona i niebieska tylko informują. Zobacz, które kontrolki są groźne, co oznacza migający check engine i jak nie dopuścić do drogiej awarii.',
     liczby: [
       { w: 'czerwona', o: 'zatrzymaj się bezpiecznie i wyłącz silnik' },
       { w: 'żółta', o: 'jedź spokojnie i umów warsztat' },
@@ -240,30 +240,30 @@ export const NOWE_2: Poradnik[] = [
     sekcje: [
       {
         id: 'kolory',
-        t: 'Kolory kontrolek – prosta zasada',
+        t: 'Kolory kontrolek: prosta zasada',
         bloki: [
           {
             typ: 'p',
-            t: 'Producenci aut stosują ten sam kod kolorów co na sygnalizatorze. Czerwony oznacza poważny problem, który może uszkodzić silnik albo zagrażać bezpieczeństwu. Żółty lub pomarańczowy – usterkę, którą trzeba sprawdzić, ale zwykle można dojechać do warsztatu. Zielony i niebieski tylko informują, że coś działa, np. światła mijania albo drogowe.'
+            t: 'Producenci aut stosują ten sam kod kolorów co na sygnalizatorze. Czerwony oznacza poważny problem, który może uszkodzić silnik albo zagraża bezpieczeństwu. Żółty lub pomarańczowy to usterka do sprawdzenia, ale zwykle dojedziesz z nią do warsztatu. Zielony i niebieski tylko informują, że coś działa, np. światła mijania albo drogowe.'
           },
           {
             typ: 'uwaga',
             ton: 'info',
-            t: 'Po przekręceniu kluczyka większość kontrolek zapala się na chwilę – to test żarówek i czujników. Niepokój powinna budzić kontrolka, która nie gaśnie po uruchomieniu silnika albo zapala się w czasie jazdy.'
+            t: 'Po przekręceniu kluczyka większość kontrolek zapala się na chwilę. To test żarówek i czujników. Niepokój powinna budzić kontrolka, która nie gaśnie po uruchomieniu silnika albo zapala się w czasie jazdy.'
           }
         ]
       },
       {
         id: 'czerwone',
-        t: 'Czerwone kontrolki – zatrzymaj się',
+        t: 'Czerwone kontrolki: zatrzymaj się',
         bloki: [
           {
             typ: 'kroki',
             elementy: [
               { t: 'Ciśnienie oleju (olejarka)', o: 'Silnik może się zatrzeć w ciągu kilku minut. Zatrzymaj się, wyłącz silnik i sprawdź poziom oleju. Nie jedź dalej, jeśli kontrolka nie gaśnie.' },
-              { t: 'Temperatura płynu chłodzącego', o: 'Silnik się przegrzewa. Zatrzymaj się i wyłącz silnik. Nie odkręcaj zbiorniczka na gorąco – płyn jest pod ciśnieniem i może poparzyć.' },
+              { t: 'Temperatura płynu chłodzącego', o: 'Silnik się przegrzewa. Zatrzymaj się i wyłącz silnik. Nie odkręcaj zbiorniczka na gorąco, bo płyn jest pod ciśnieniem i może poparzyć.' },
               { t: 'Akumulator (ładowanie)', o: 'Alternator nie ładuje akumulatora. Auto pojedzie jeszcze chwilę na zapasie prądu. Wyłącz zbędne odbiorniki i jedź prosto do warsztatu, jeśli to blisko.' },
-              { t: 'Hamulce (wykrzyknik w kółku)', o: 'Może oznaczać zaciągnięty hamulec ręczny, ale też za niski poziom płynu hamulcowego. Jeśli hamulec ręczny jest zwolniony – nie jedź dalej.' },
+              { t: 'Hamulce (wykrzyknik w kółku)', o: 'Może oznaczać zaciągnięty hamulec ręczny, ale też za niski poziom płynu hamulcowego. Jeśli hamulec ręczny jest zwolniony, nie jedź dalej.' },
               { t: 'Poduszka powietrzna', o: 'System może nie zadziałać przy wypadku. Auto jest jezdne, ale usterkę trzeba usunąć jak najszybciej.' }
             ]
           }
@@ -271,18 +271,18 @@ export const NOWE_2: Poradnik[] = [
       },
       {
         id: 'zolte',
-        t: 'Żółte kontrolki – sprawdź w warsztacie',
+        t: 'Żółte kontrolki: sprawdź w warsztacie',
         bloki: [
           {
             typ: 'lista',
             elementy: [
-              'check engine (silnik) świeci stale – usterka układu silnika lub emisji spalin; jedź spokojnie i podłącz auto do komputera diagnostycznego,',
-              'check engine miga – zwykle wypadanie zapłonów; zwolnij i nie przyspieszaj gwałtownie, bo niespalone paliwo może zniszczyć katalizator,',
-              'ABS – hamulce działają, ale bez systemu zapobiegającego blokowaniu kół; zachowaj większy odstęp,',
-              'ESP / kontrola trakcji – miganie w czasie jazdy oznacza, że system właśnie działa (np. na śliskiej drodze); stałe świecenie – usterkę,',
-              'ciśnienie w oponach (TPMS) – sprawdź ciśnienie przy najbliższej okazji; spadek może oznaczać przebitą oponę,',
-              'świece żarowe (spiralka w dieslu) – miganie w czasie jazdy oznacza usterkę silnika, a nie świec,',
-              'filtr cząstek stałych (DPF) – filtr jest zapchany; zwykle pomaga dłuższa jazda trasą ze stałą prędkością.'
+              'check engine (silnik) świeci stale: usterka silnika albo układu wydechowego. Jedź spokojnie i podłącz auto do komputera diagnostycznego,',
+              'check engine miga: zwykle wypadanie zapłonów. Zwolnij i nie przyspieszaj gwałtownie, bo niespalone paliwo może zniszczyć katalizator,',
+              'ABS: hamulce działają, ale bez systemu, który zapobiega blokowaniu kół. Zachowaj większy odstęp,',
+              'ESP / kontrola trakcji: miganie w czasie jazdy oznacza, że system właśnie pracuje (np. na śliskiej drodze), a stałe świecenie to usterka,',
+              'ciśnienie w oponach (TPMS): sprawdź ciśnienie przy najbliższej okazji, bo spadek może oznaczać przebitą oponę,',
+              'świece żarowe (spiralka w dieslu): miganie w czasie jazdy oznacza usterkę silnika, a nie świec,',
+              'filtr cząstek stałych (DPF): filtr jest zapchany. Zwykle pomaga dłuższa jazda trasą ze stałą prędkością.'
             ]
           },
           {
@@ -300,7 +300,7 @@ export const NOWE_2: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Sprawdź kolor', o: 'Czerwona – szukaj bezpiecznego miejsca, żeby się zatrzymać. Żółta – możesz jechać dalej, ale spokojnie.' },
+              { t: 'Sprawdź kolor', o: 'Czerwona: szukaj bezpiecznego miejsca, żeby się zatrzymać. Żółta: możesz jechać dalej, ale spokojnie.' },
               { t: 'Zatrzymaj się bezpiecznie', o: 'Na autostradzie zjedź na pas awaryjny tylko wtedy, gdy musisz. Włącz światła awaryjne i postaw trójkąt.' },
               { t: 'Zajrzyj do instrukcji', o: 'Symbol może różnić się między markami. Instrukcja (często też w wersji elektronicznej w aucie) mówi dokładnie, co robić.' },
               { t: 'Zapisz kod błędu', o: 'Warsztat odczyta go komputerem. Tanie czytniki OBD pozwalają sprawdzić kod samemu.' }
@@ -308,7 +308,7 @@ export const NOWE_2: Poradnik[] = [
           },
           {
             typ: 'link',
-            t: 'Awaria na autostradzie – jak się zachować',
+            t: 'Awaria na autostradzie: jak się zachować',
             o: 'Pas awaryjny, trójkąt, kamizelka i bezpieczne miejsce za barierą.',
             href: '/poradniki/awaria-na-autostradzie/'
           }
@@ -316,7 +316,7 @@ export const NOWE_2: Poradnik[] = [
       }
     ],
     faq: [
-      { q: 'Czy mogę jechać z zapaloną kontrolką check engine?', a: 'Jeśli świeci stale, a auto jedzie normalnie – zwykle tak, spokojnie do warsztatu. Jeśli miga albo auto traci moc, zwolnij i jak najszybciej zatrzymaj się, bo może dojść do uszkodzenia katalizatora.' },
+      { q: 'Czy mogę jechać z zapaloną kontrolką check engine?', a: 'Jeśli świeci stale, a auto jedzie normalnie, zwykle tak, spokojnie do warsztatu. Jeśli miga albo auto traci moc, zwolnij i jak najszybciej się zatrzymaj, bo może uszkodzić się katalizator.' },
       { q: 'Co oznacza czerwona kontrolka oleju?', a: 'Za niskie ciśnienie oleju. Silnik może się szybko zatrzeć, dlatego od razu zatrzymaj się i wyłącz silnik.' },
       { q: 'Dlaczego miga kontrolka ESP?', a: 'Miganie w czasie jazdy oznacza, że system właśnie stabilizuje auto, np. na śliskiej nawierzchni. Stałe świecenie oznacza usterkę albo wyłączony system.' },
       { q: 'Co oznacza kontrolka z wykrzyknikiem w oponie?', a: 'System kontroli ciśnienia (TPMS) wykrył spadek ciśnienia w co najmniej jednym kole. Sprawdź ciśnienie i oglądnij opony.' }
@@ -330,7 +330,7 @@ export const NOWE_2: Poradnik[] = [
     slug: 'akumulator-zima-odpalanie-z-kabli',
     kategoria: 'eksploatacja',
     ikona: 'akumulator',
-    tytul: 'Akumulator zimą – jak sprawdzić i jak bezpiecznie odpalić auto z kabli',
+    tytul: 'Akumulator zimą: jak go sprawdzić i bezpiecznie odpalić auto z kabli',
     krotko: 'Akumulator i kable',
     opis: 'Mróz to największy wróg akumulatora. Zobacz, jak sprawdzić jego stan zwykłym miernikiem, w jakiej kolejności podłączyć kable rozruchowe i czego nie robić, żeby nie uszkodzić elektroniki.',
     liczby: [
@@ -349,7 +349,7 @@ export const NOWE_2: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Najbardziej narażone są auta jeżdżące na krótkich odcinkach. Alternator nie zdąży wtedy uzupełnić energii zużytej na rozruch. Przy jeździe głównie po mieście warto raz na jakiś czas pojechać dłuższą trasą albo doładować akumulator prostownikiem.'
+            t: 'Najbardziej narażone są auta jeżdżące na krótkich odcinkach. Alternator nie zdąży wtedy uzupełnić energii zużytej na rozruch. Jeśli jeździsz głównie po mieście, raz na jakiś czas pojedź dłuższą trasą albo doładuj akumulator prostownikiem.'
           }
         ]
       },
@@ -365,8 +365,8 @@ export const NOWE_2: Poradnik[] = [
             typ: 'liczby',
             elementy: [
               { w: '12,6–12,7 V', o: 'akumulator naładowany' },
-              { w: 'ok. 12,4 V', o: 'warto doładować' },
-              { w: 'poniżej 12,2 V', o: 'mocno rozładowany – naładuj i sprawdź' }
+              { w: 'ok. 12,4 V', o: 'doładuj' },
+              { w: 'poniżej 12,2 V', o: 'mocno rozładowany, naładuj i sprawdź' }
             ]
           },
           {
@@ -377,7 +377,7 @@ export const NOWE_2: Poradnik[] = [
       },
       {
         id: 'kable',
-        t: 'Jak odpalić auto z kabli – kolejność',
+        t: 'Jak odpalić auto z kabli: kolejność',
         bloki: [
           {
             typ: 'kroki',
@@ -395,21 +395,21 @@ export const NOWE_2: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Nie dopuść do zetknięcia końcówek kabli. Nie podłączaj minusa bezpośrednio do rozładowanego akumulatora – może wydzielać łatwopalny gaz. Nigdy nie próbuj ładować ani odpalać zamarzniętego akumulatora (wybrzuszona obudowa, lód w środku).'
+            t: 'Nie dopuść, żeby końcówki kabli się zetknęły. Nie podłączaj minusa bezpośrednio do rozładowanego akumulatora, bo może wydzielać łatwopalny gaz. Nigdy nie ładuj ani nie odpalaj zamarzniętego akumulatora (wybrzuszona obudowa, lód w środku).'
           }
         ]
       },
       {
         id: 'po-odpaleniu',
-        t: 'Po odpaleniu – co dalej',
+        t: 'Po odpaleniu: co dalej',
         bloki: [
           {
             typ: 'lista',
             elementy: [
-              'jedź co najmniej 20–30 minut, najlepiej trasą – krótki odcinek nie naładuje akumulatora,',
+              'jedź co najmniej 20–30 minut, najlepiej trasą, bo krótki odcinek nie naładuje akumulatora,',
               'jeśli problem się powtarza, naładuj akumulator prostownikiem i sprawdź go testerem,',
               'sprawdź, czy coś nie pobiera prądu po wyłączeniu auta (oświetlenie bagażnika, ładowarka, dodatkowe urządzenia),',
-              'akumulator zwykle wytrzymuje kilka lat – przy wymianie dobierz pojemność i prąd rozruchu z instrukcji auta, a w autach ze start-stop typ AGM lub EFB.'
+              'akumulator zwykle wytrzymuje kilka lat. Przy wymianie dobierz pojemność i prąd rozruchu z instrukcji auta, a w autach ze start-stop typ AGM lub EFB.'
             ]
           },
           {
@@ -420,7 +420,7 @@ export const NOWE_2: Poradnik[] = [
           },
           {
             typ: 'link',
-            t: 'Zima w samochodzie – co trzeba wiedzieć',
+            t: 'Zima w samochodzie: co trzeba wiedzieć',
             o: 'Odśnieżanie, mandaty, płyn do spryskiwaczy i co wozić w bagażniku.',
             href: '/poradniki/zima-w-samochodzie/'
           }
@@ -428,7 +428,7 @@ export const NOWE_2: Poradnik[] = [
       }
     ],
     faq: [
-      { q: 'Jakie napięcie powinien mieć sprawny akumulator?', a: 'Naładowany akumulator w spoczynku ma ok. 12,6–12,7 V. Przy ok. 12,4 V warto go doładować, a poniżej 12,2 V jest mocno rozładowany.' },
+      { q: 'Jakie napięcie powinien mieć sprawny akumulator?', a: 'Naładowany akumulator w spoczynku ma ok. 12,6–12,7 V. Przy ok. 12,4 V doładuj go, a poniżej 12,2 V jest mocno rozładowany.' },
       { q: 'W jakiej kolejności podłączyć kable rozruchowe?', a: 'Czerwony do plusa rozładowanego akumulatora, potem do plusa sprawnego. Czarny do minusa sprawnego akumulatora, a drugi koniec do masy (metalu silnika) w aucie z rozładowanym akumulatorem. Odłączasz w odwrotnej kolejności.' },
       { q: 'Ile trzeba jeździć po odpaleniu z kabli?', a: 'Co najmniej 20–30 minut, najlepiej w trasie. Krótka jazda po mieście nie naładuje akumulatora.' },
       { q: 'Czy mogę odpalać z kabli auto hybrydowe lub elektryczne?', a: 'Tylko według instrukcji producenta. W wielu hybrydach jest specjalny punkt do podłączenia kabli, a niektóre auta nie mogą służyć jako dawca prądu.' }
@@ -442,7 +442,7 @@ export const NOWE_2: Poradnik[] = [
     slug: 'kiedy-wymienic-opony-bieznik',
     kategoria: 'eksploatacja',
     ikona: 'opona',
-    tytul: 'Kiedy wymienić opony – minimalny bieżnik, wiek opony i data DOT',
+    tytul: 'Kiedy wymienić opony: minimalny bieżnik, wiek opony i data DOT',
     krotko: 'Kiedy wymienić opony',
     opis: 'Prawo pozwala jeździć na oponach z bieżnikiem 1,6 mm, ale na mokrej lub zaśnieżonej drodze to za mało. Zobacz, jak zmierzyć bieżnik, jak odczytać wiek opony z kodu DOT i kiedy wymiana jest naprawdę potrzebna.',
     liczby: [
@@ -453,15 +453,15 @@ export const NOWE_2: Poradnik[] = [
     sekcje: [
       {
         id: 'bieznik',
-        t: 'Minimalny bieżnik – przepisy i rozsądek',
+        t: 'Minimalny bieżnik: przepisy i zdrowy rozsądek',
         bloki: [
           {
             typ: 'p',
-            t: 'Zgodnie z przepisami o warunkach technicznych pojazdów opona w samochodzie osobowym musi mieć bieżnik głębszy niż 1,6 mm. Na każdej oponie są wskaźniki zużycia (oznaczenie TWI na boku i małe wypustki w rowkach) – gdy bieżnik zrówna się z nimi, opona nadaje się do wymiany.'
+            t: 'Według przepisów o warunkach technicznych pojazdów opona w aucie osobowym musi mieć bieżnik głębszy niż 1,6 mm. Każda opona ma wskaźniki zużycia (oznaczenie TWI na boku i małe wypustki w rowkach). Gdy bieżnik zrówna się z nimi, oponę trzeba wymienić.'
           },
           {
             typ: 'p',
-            t: 'Bieżnik odprowadza wodę i błoto pośniegowe. Im jest płytszy, tym łatwiej o poślizg i tym dłuższa droga hamowania na mokrym. Dlatego producenci opon i kluby motoryzacyjne zalecają wymianę opon letnich przy ok. 3 mm, a zimowych – przy ok. 4 mm.'
+            t: 'Bieżnik odprowadza wodę i błoto pośniegowe. Im jest płytszy, tym łatwiej o poślizg i tym dłużej hamujesz na mokrym. Dlatego producenci opon i kluby motoryzacyjne zalecają wymianę opon letnich przy ok. 3 mm, a zimowych przy ok. 4 mm.'
           },
           {
             typ: 'uwaga',
@@ -477,8 +477,8 @@ export const NOWE_2: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Głębokościomierz', o: 'Kosztuje kilka złotych. Wsuń go w główny rowek bieżnika w kilku miejscach opony – po środku i przy krawędziach.' },
-              { t: 'Wskaźniki TWI', o: 'Znajdź oznaczenie TWI lub trójkąt na boku opony i obejrzyj rowek naprzeciw. Jeśli wypustka jest na równi z bieżnikiem – czas na wymianę.' },
+              { t: 'Głębokościomierz', o: 'Kosztuje kilka złotych. Wsuń go w główny rowek bieżnika w kilku miejscach opony: po środku i przy krawędziach.' },
+              { t: 'Wskaźniki TWI', o: 'Znajdź oznaczenie TWI lub trójkąt na boku opony i obejrzyj rowek naprzeciw. Jeśli wypustka jest na równi z bieżnikiem, czas na wymianę.' },
               { t: 'Sprawdź zużycie po bokach', o: 'Opona starta z jednej strony to znak złej geometrii kół albo złego ciśnienia. Nowe opony też szybko się zużyją, jeśli nie usuniesz przyczyny.' }
             ]
           }
@@ -486,11 +486,11 @@ export const NOWE_2: Poradnik[] = [
       },
       {
         id: 'dot',
-        t: 'Wiek opony – jak odczytać kod DOT',
+        t: 'Wiek opony: jak odczytać kod DOT',
         bloki: [
           {
             typ: 'p',
-            t: 'Na boku opony znajdziesz napis DOT i ciąg znaków. Ostatnie cztery cyfry to data produkcji: dwie pierwsze to tydzień, dwie ostatnie – rok. Na przykład 3224 oznacza 32. tydzień 2024 r.'
+            t: 'Na boku opony znajdziesz napis DOT i ciąg znaków. Ostatnie cztery cyfry to data produkcji: dwie pierwsze to tydzień, dwie ostatnie rok. Na przykład 3224 oznacza 32. tydzień 2024 r.'
           },
           {
             typ: 'p',
@@ -499,7 +499,7 @@ export const NOWE_2: Poradnik[] = [
           {
             typ: 'link',
             t: 'Jak czytać oznaczenia na oponie i ciśnienie z naklejki',
-            o: 'Rozmiar, indeks nośności i prędkości, symbol zimowy – z grafikami.',
+            o: 'Rozmiar, indeks nośności i prędkości, symbol zimowy. Z grafikami.',
             href: '/opony/'
           }
         ]
@@ -510,15 +510,15 @@ export const NOWE_2: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Nie. W listopadzie 2026 r. w Polsce nadal nie ma przepisu, który nakazuje jazdę na oponach zimowych w określonych miesiącach. Branża oponiarska od lat apeluje o taki obowiązek, ale nie został on wprowadzony. Obowiązek opon zimowych istnieje za to w części krajów, do których często jeździmy, m.in. w Niemczech i w Czechach – tam zimowe opony są wymagane, gdy na drodze panują zimowe warunki.'
+            t: 'Nie. W listopadzie 2026 r. w Polsce nadal nie ma przepisu, który nakazuje jazdę na oponach zimowych w określonych miesiącach. Branża oponiarska od lat o to apeluje, ale obowiązku nie wprowadzono. Mają go za to kraje, do których często jeździmy, m.in. Niemcy i Czechy. Tam zimowe opony są wymagane, gdy na drodze panują zimowe warunki.'
           },
           {
             typ: 'p',
-            t: 'Mimo braku obowiązku przy temperaturze poniżej ok. 7°C opony letnie twardnieją i gorzej trzymają drogę. Dlatego wymianę na zimowe warto zaplanować, gdy poranki zaczynają być chłodne.'
+            t: 'Choć obowiązku nie ma, poniżej ok. 7°C opony letnie twardnieją i gorzej trzymają drogę. Zaplanuj wymianę na zimowe, gdy poranki robią się chłodne.'
           },
           {
             typ: 'link',
-            t: 'Wyjazd autem za granicę – przepisy w Europie',
+            t: 'Wyjazd autem za granicę: przepisy w Europie',
             o: 'Opony zimowe, winiety, wyposażenie obowiązkowe w popularnych krajach.',
             href: '/poradniki/wyjazd-autem-za-granice/'
           }
@@ -526,7 +526,7 @@ export const NOWE_2: Poradnik[] = [
       }
     ],
     faq: [
-      { q: 'Jaki jest minimalny bieżnik opony w Polsce?', a: '1,6 mm. To minimum prawne. Dla bezpieczeństwa opony letnie warto wymienić przy ok. 3 mm, a zimowe przy ok. 4 mm.' },
+      { q: 'Jaki jest minimalny bieżnik opony w Polsce?', a: '1,6 mm. To minimum prawne. Dla bezpieczeństwa opony letnie wymień przy ok. 3 mm, a zimowe przy ok. 4 mm.' },
       { q: 'Jak sprawdzić rok produkcji opony?', a: 'Znajdź na boku opony napis DOT. Ostatnie cztery cyfry to tydzień i rok produkcji, np. 3224 to 32. tydzień 2024 r.' },
       { q: 'Ile lat można jeździć na tych samych oponach?', a: 'Nie ma przepisu, który to określa. Producenci radzą uważnie sprawdzać opony po 5–6 latach i zwykle nie używać ich dłużej niż ok. 10 lat od produkcji.' },
       { q: 'Czy w Polsce jest obowiązek opon zimowych?', a: 'Nie. W listopadzie 2026 r. nie ma takiego przepisu. Zimowe opony są jednak wymagane w niektórych krajach Europy, np. w Niemczech i w Czechach przy zimowych warunkach na drodze.' }
@@ -540,7 +540,7 @@ export const NOWE_2: Poradnik[] = [
     slug: 'strefa-czystego-transportu',
     kategoria: 'codzienne',
     ikona: 'strefa',
-    tytul: 'Strefa czystego transportu – które miasta i jakie auta mogą wjechać',
+    tytul: 'Strefa czystego transportu: które miasta i jakie auta mogą wjechać',
     krotko: 'Strefy czystego transportu',
     opis: 'Strefy czystego transportu działają w Warszawie i w Krakowie. Sprawdź, jakie wymagania musi spełnić Twoje auto, kto jest zwolniony, ile kosztuje wjazd starym autem i jaka grozi kara.',
     liczby: [
@@ -555,7 +555,7 @@ export const NOWE_2: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Strefa czystego transportu (SCT) to obszar miasta, do którego mogą wjeżdżać tylko auta spełniające określone normy emisji spalin – albo auta zwolnione z zasad. Kontrolę prowadzą straż miejska i policja na podstawie danych z centralnej ewidencji pojazdów (CEPiK). Auta spełniające wymagania nie potrzebują żadnej naklejki ani zgłoszenia.'
+            t: 'Strefa czystego transportu (SCT) to obszar miasta, do którego wjadą tylko auta spełniające określone normy emisji spalin albo zwolnione z zasad. Sprawdzają to straż miejska i policja na podstawie danych z centralnej ewidencji pojazdów (CEPiK). Auta, które spełniają wymagania, nie potrzebują naklejki ani zgłoszenia.'
           },
           {
             typ: 'p',
@@ -565,7 +565,7 @@ export const NOWE_2: Poradnik[] = [
       },
       {
         id: 'warszawa',
-        t: 'Warszawa – zasady w 2026 i 2027 r.',
+        t: 'Warszawa: zasady w 2026 i 2027 r.',
         bloki: [
           {
             typ: 'lista',
@@ -585,15 +585,15 @@ export const NOWE_2: Poradnik[] = [
       },
       {
         id: 'krakow',
-        t: 'Kraków – zasady od 1 stycznia 2026 r.',
+        t: 'Kraków: zasady od 1 stycznia 2026 r.',
         bloki: [
           {
             typ: 'lista',
             elementy: [
-              'strefa obejmuje obszar wewnątrz IV obwodnicy – ok. 60% miasta,',
+              'strefa obejmuje obszar wewnątrz IV obwodnicy, czyli ok. 60% miasta,',
               'auta benzynowe: co najmniej Euro 4 (zwykle rocznik 2005 i nowsze),',
               'diesle: co najmniej Euro 6,',
-              'mieszkańcy z meldunkiem w Krakowie są zwolnieni bezterminowo dla aut kupionych przed 26 czerwca 2025 r. – trzeba je zgłosić w systemie SCT,',
+              'mieszkańcy zameldowani w Krakowie są zwolnieni bezterminowo dla aut kupionych przed 26 czerwca 2025 r. Auto trzeba zgłosić w systemie SCT,',
               'auta zarejestrowane za granicą trzeba zgłosić przed pierwszym wjazdem.'
             ]
           },
@@ -607,7 +607,7 @@ export const NOWE_2: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Osoby spoza Krakowa mogą wjeżdżać autem niespełniającym norm za opłatą do końca 2028 r. W 2026 r. dzienna opłata to 5 zł, a w 2027 r. – 15 zł. Od 2029 r. płatny wjazd ma zniknąć. Miasto zapowiadało korekty tych zasad, więc przed wyjazdem sprawdź aktualne stawki na stronie strefy.'
+            t: 'Osoby spoza Krakowa mogą wjeżdżać autem niespełniającym norm za opłatą do końca 2028 r. W 2026 r. dzienna opłata to 5 zł, a w 2027 r. 15 zł. Od 2029 r. płatny wjazd ma zniknąć. Miasto zapowiadało korekty tych zasad, więc przed wyjazdem sprawdź aktualne stawki na stronie strefy.'
           }
         ]
       },
@@ -622,9 +622,9 @@ export const NOWE_2: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'kupujesz używane auto i często jeździsz do Warszawy lub Krakowa – sprawdź normę Euro przed zakupem, zwłaszcza w dieslu,',
+              'kupujesz używane auto i często jeździsz do Warszawy lub Krakowa? Sprawdź normę Euro przed zakupem, zwłaszcza w dieslu,',
               'w Krakowie niezwłocznie zgłoś auto do zwolnienia, jeśli Ci przysługuje,',
-              'progi z lat 2028–2032 wpływają na cenę używanych aut – starszy diesel może trudniej się sprzedawać.'
+              'progi z lat 2028–2032 wpływają na cenę używanych aut. Starszy diesel może trudniej się sprzedawać.'
             ]
           },
           {
@@ -638,7 +638,7 @@ export const NOWE_2: Poradnik[] = [
     ],
     faq: [
       { q: 'W których miastach działa strefa czystego transportu?', a: 'W listopadzie 2026 r. strefy działają w Warszawie (od 2024 r., drugi etap od 2026 r.) i w Krakowie (od 1 stycznia 2026 r.).' },
-      { q: 'Czy moje auto może wjechać do SCT w Warszawie?', a: 'W 2026 r. tak, jeśli auto benzynowe spełnia normę Euro 3 (lub jest z 2000 r. albo nowsze), a diesel – Euro 5 (lub jest z 2009 r. albo nowszy). Mieszkańcy płacący podatki w Warszawie mają zwolnienie do końca 2027 r.' },
+      { q: 'Czy moje auto może wjechać do SCT w Warszawie?', a: 'W 2026 r. tak, jeśli auto benzynowe spełnia normę Euro 3 (albo jest z 2000 r. lub nowsze), a diesel Euro 5 (albo jest z 2009 r. lub nowszy). Mieszkańcy płacący podatki w Warszawie mają zwolnienie do końca 2027 r.' },
       { q: 'Ile wynosi kara za wjazd do strefy czystego transportu?', a: 'Do 500 zł.' },
       { q: 'Czy w Krakowie mieszkańcy muszą zgłaszać auto?', a: 'Tak. Żeby skorzystać ze zwolnienia dla aut kupionych przed 26 czerwca 2025 r., trzeba zgłosić auto w systemie SCT.' }
     ],
@@ -649,37 +649,37 @@ export const NOWE_2: Poradnik[] = [
 
 export const DODATKI_2: Record<string, DodatekSeo> = {
   'punkty-karne-jak-sprawdzic': {
-    seoTytul: 'Punkty karne 2026 – jak sprawdzić i kasować',
+    seoTytul: 'Punkty karne 2026: jak sprawdzić i kasować',
     seoOpis: 'Punkty karne znikają po roku od zapłaty mandatu. Jak sprawdzić punkty w mObywatelu, jakie są limity 24 i 20 pkt i co zmieniło się w kursie redukującym od czerwca 2026.',
     skrot: [
       'Punkty kasują się po roku od zapłaty mandatu, a nie od dnia wykroczenia.',
-      'Limit to 24 punkty, a w pierwszym roku z prawem jazdy – 20.',
+      'Limit to 24 punkty, a w pierwszym roku z prawem jazdy 20.',
       'Od 3 czerwca 2026 r. kurs w WORD nie kasuje punktów za przekroczenie prędkości o ponad 30 km/h.'
     ]
   },
   'mandat-z-fotoradaru-co-zrobic': {
-    seoTytul: 'Mandat z fotoradaru – co zrobić z wezwaniem',
+    seoTytul: 'Mandat z fotoradaru: co zrobić z wezwaniem',
     seoOpis: 'Dostałeś list z fotoradaru? Masz 7 dni na wskazanie kierowcy. Trzy możliwe odpowiedzi, kwoty mandatów, punkty, przedawnienie i co grozi za zignorowanie pisma.',
     skrot: [
       'Pierwszy list to zwykle wezwanie do wskazania kierowcy, a nie mandat.',
-      'Odpowiedz w 7 dni: przyjmij mandat, wskaż kierowcę albo odmów – odmowa kończy się w sądzie.',
+      'Odpowiedz w 7 dni: przyjmij mandat, wskaż kierowcę albo odmów. Odmowa kończy się w sądzie.',
       'GITD ma 180 dni na wszczęcie sprawy, więc brak listu po kilku tygodniach nic nie oznacza.'
     ]
   },
   'kontrolki-w-samochodzie': {
-    seoTytul: 'Kontrolki w samochodzie – co oznaczają',
+    seoTytul: 'Kontrolki w samochodzie: co oznaczają',
     seoOpis: 'Czerwona, żółta czy zielona kontrolka? Co oznaczają najważniejsze kontrolki na desce rozdzielczej, kiedy natychmiast się zatrzymać i co zrobić, gdy miga check engine.',
     skrot: [
       'Czerwona kontrolka oznacza: zatrzymaj się bezpiecznie i wyłącz silnik.',
-      'Żółta oznacza usterkę do sprawdzenia – zwykle można spokojnie dojechać do warsztatu.',
-      'Migający check engine to sygnał, żeby zwolnić – może dojść do uszkodzenia katalizatora.'
+      'Żółta oznacza usterkę do sprawdzenia. Zwykle spokojnie dojedziesz do warsztatu.',
+      'Migający check engine to sygnał, żeby zwolnić, bo może uszkodzić się katalizator.'
     ]
   },
   'akumulator-zima-odpalanie-z-kabli': {
     seoTytul: 'Jak odpalić auto z kabli? Akumulator zimą',
     seoOpis: 'Jak sprawdzić akumulator miernikiem, w jakiej kolejności podłączyć kable rozruchowe i czego nie robić, żeby nie uszkodzić elektroniki. Prosty poradnik na zimę.',
     skrot: [
-      'Naładowany akumulator w spoczynku ma ok. 12,6 V – poniżej 12,2 V jest mocno rozładowany.',
+      'Naładowany akumulator w spoczynku ma ok. 12,6 V. Poniżej 12,2 V jest mocno rozładowany.',
       'Kable: czerwony plus–plus, czarny minus dawcy, a drugi koniec do masy w aucie z rozładowanym akumulatorem.',
       'Po odpaleniu jedź co najmniej 20–30 minut, najlepiej trasą.'
     ]
@@ -694,10 +694,10 @@ export const DODATKI_2: Record<string, DodatekSeo> = {
     ]
   },
   'strefa-czystego-transportu': {
-    seoTytul: 'Strefa czystego transportu – zasady 2026',
+    seoTytul: 'Strefa czystego transportu: zasady 2026',
     seoOpis: 'Strefy czystego transportu w Warszawie i Krakowie: jakie auta mogą wjechać w 2026 r., kto jest zwolniony, ile kosztuje wjazd starszym autem i jaka grozi kara.',
     skrot: [
-      'SCT działają w Warszawie i w Krakowie – w innych miastach na razie ich nie ma.',
+      'SCT działają w Warszawie i w Krakowie. W innych miastach na razie ich nie ma.',
       'W Warszawie w 2026 r. wystarczy benzyna z normą Euro 3 lub diesel z Euro 5, a mieszkańcy mają zwolnienie do końca 2027 r.',
       'W Krakowie mieszkańcy muszą zgłosić auto, żeby skorzystać ze zwolnienia. Kara za wjazd bez uprawnień to do 500 zł.'
     ]

@@ -70,13 +70,13 @@ export interface Poradnik {
 }
 
 export const KATEGORIE: Record<KategoriaPoradnika, { nazwa: string; opis: string }> = {
-  kupno: { nazwa: 'Kupno i sprzedaż auta', opis: 'Umowa, podatek, rejestracja, OC – terminy i kary w jednym miejscu.' },
-  sprawdzenie: { nazwa: 'Sprawdzanie auta przed zakupem', opis: 'VIN, przebieg, kradzież, oszustwa i uczciwa cena – zanim zapłacisz za używane auto.' },
-  ubezpieczenie: { nazwa: 'Ubezpieczenie auta', opis: 'Cena OC, zniżki, AC i szkoda całkowita – jak płacić mniej i nie stracić przy szkodzie.' },
+  kupno: { nazwa: 'Kupno i sprzedaż auta', opis: 'Umowa, podatek, rejestracja i OC. Terminy i kary w jednym miejscu.' },
+  sprawdzenie: { nazwa: 'Sprawdzanie auta przed zakupem', opis: 'VIN, przebieg, kradzież, oszustwa i uczciwa cena. Sprawdź to, zanim zapłacisz za używane auto.' },
+  ubezpieczenie: { nazwa: 'Ubezpieczenie auta', opis: 'Cena OC, zniżki, AC i szkoda całkowita. Jak płacić mniej i nie stracić przy szkodzie.' },
   kolizja: { nazwa: 'Kolizja, wypadek i szkody', opis: 'Co zrobić na miejscu, kiedy wezwać policję i jak dostać odszkodowanie.' },
-  bezpieczenstwo: { nazwa: 'Bezpieczeństwo na drodze', opis: 'Jak się zachować w trudnych sytuacjach – przepisy i proste zasady, które ratują życie.' },
-  codzienne: { nazwa: 'Kierowca na co dzień', opis: 'Przegląd, dokumenty, kontrola drogowa i wyjazd za granicę – sprawy, które prędzej czy później dotyczą każdego.' },
-  eksploatacja: { nazwa: 'Eksploatacja i koszty', opis: 'Kontrolki, akumulator, opony, paliwo i auto elektryczne – jak dbać o auto i ile to naprawdę kosztuje.' }
+  bezpieczenstwo: { nazwa: 'Bezpieczeństwo na drodze', opis: 'Jak się zachować w trudnych sytuacjach na drodze. Przepisy i proste zasady, które ratują życie.' },
+  codzienne: { nazwa: 'Kierowca na co dzień', opis: 'Przegląd, dokumenty, kontrola drogowa i wyjazd za granicę. Sprawy, które prędzej czy później dotyczą każdego kierowcy.' },
+  eksploatacja: { nazwa: 'Eksploatacja i koszty', opis: 'Kontrolki, akumulator, opony, paliwo i auto elektryczne. Jak dbać o auto i ile to naprawdę kosztuje.' }
 };
 
 const Z = {
@@ -146,9 +146,9 @@ const STALE: Poradnik[] = [
     slug: 'umowa-kupna-sprzedazy-samochodu',
     kategoria: 'kupno',
     ikona: 'umowa',
-    tytul: 'Umowa kupna-sprzedaży samochodu – wzór do wypełnienia',
+    tytul: 'Umowa kupna-sprzedaży samochodu: wzór do wypełnienia',
     krotko: 'Umowa kupna-sprzedaży',
-    opis: 'Wypełnij pola, sprawdź podgląd i wydrukuj umowę w dwóch egzemplarzach. Dane nie są nigdzie wysyłane – wszystko dzieje się w Twojej przeglądarce.',
+    opis: 'Wypełnij pola, sprawdź podgląd i wydrukuj umowę w dwóch egzemplarzach. Dane zostają w Twojej przeglądarce, nigdzie ich nie wysyłamy.',
     generator: 'umowa',
     liczby: [
       { w: '2 egz.', o: 'po jednym dla każdej strony' },
@@ -163,7 +163,7 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'datę i miejsce zawarcia – od daty liczą się terminy na podatek, rejestrację i zgłoszenie zbycia,',
+              'datę i miejsce zawarcia, bo od daty liczą się terminy na podatek, rejestrację i zgłoszenie zbycia,',
               'dane sprzedającego i kupującego (imię, nazwisko, adres, numer dowodu osobistego lub PESEL),',
               'dane auta: marka, model, rok produkcji, numer VIN, numer rejestracyjny i przebieg w chwili sprzedaży,',
               'cenę i sposób zapłaty,',
@@ -181,7 +181,7 @@ const STALE: Poradnik[] = [
       },
       {
         id: 'rekojmia',
-        t: 'Rękojmia – czy sprzedający odpowiada za wady',
+        t: 'Rękojmia: czy sprzedający odpowiada za wady',
         bloki: [
           {
             typ: 'p',
@@ -189,19 +189,19 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Gdy kupujesz od firmy (komis, dealer) jako konsument, rękojmi nie da się wyłączyć ani ograniczyć – wtedy obowiązują przepisy o prawach konsumenta.'
+            t: 'Gdy kupujesz od firmy (komis, dealer) jako konsument, rękojmi nie da się wyłączyć ani ograniczyć. Chronią Cię wtedy przepisy o prawach konsumenta.'
           }
         ]
       },
       {
         id: 'przy-podpisaniu',
-        t: 'Przy podpisaniu – sprawdź',
+        t: 'Przy podpisaniu sprawdź',
         bloki: [
           {
             typ: 'kroki',
             elementy: [
               { t: 'VIN w dokumentach i na aucie', o: 'Numer w dowodzie rejestracyjnym musi się zgadzać z numerem na nadwoziu i pod szybą.' },
-              { t: 'Czy sprzedający jest właścicielem', o: 'Porównaj dane z dowodu osobistego z dowodem rejestracyjnym. Jeśli właścicieli jest kilku – podpisać muszą wszyscy.' },
+              { t: 'Czy sprzedający jest właścicielem', o: 'Porównaj dane z dowodu osobistego z dowodem rejestracyjnym. Jeśli właścicieli jest kilku, podpisać muszą wszyscy.' },
               { t: 'Historię auta', o: 'Bezpłatnie: historiapojazdu.gov.pl (przebiegi z przeglądów, ważność OC). Szerzej: raport z historią szkód po numerze VIN.' },
               { t: 'Dokumenty do przekazania', o: 'Dowód rejestracyjny, karta pojazdu (jeśli była wydana), polisa OC, klucze, tablice rejestracyjne.' }
             ]
@@ -211,7 +211,7 @@ const STALE: Poradnik[] = [
     ],
     faq: [
       { q: 'Czy umowę kupna-sprzedaży auta trzeba spisać u notariusza?', a: 'Nie. Wystarczy zwykła umowa na piśmie podpisana przez obie strony, w dwóch egzemplarzach.' },
-      { q: 'Kto płaci podatek PCC przy kupnie auta?', a: 'Kupujący – 2% wartości rynkowej auta, w ciągu 14 dni od podpisania umowy, jeśli wartość przekracza 1000 zł. Nie płacisz PCC, gdy kupujesz od firmy na fakturę z VAT (także VAT-marża).' },
+      { q: 'Kto płaci podatek PCC przy kupnie auta?', a: 'Kupujący. Płacisz 2% wartości rynkowej auta w ciągu 14 dni od podpisania umowy, jeśli wartość przekracza 1000 zł. PCC nie płacisz, gdy kupujesz od firmy na fakturę z VAT (także VAT-marża).' },
       { q: 'Czy można wyłączyć rękojmię w umowie między osobami prywatnymi?', a: 'Tak, art. 558 Kodeksu cywilnego na to pozwala. Wyłączenie nie chroni jednak sprzedającego, który podstępnie zataił wadę auta.' }
     ],
     powiazane: ['kupilem-auto-co-dalej', 'sprzedalem-auto-co-dalej', 'wypowiedzenie-oc'],
@@ -221,8 +221,8 @@ const STALE: Poradnik[] = [
     slug: 'kupilem-auto-co-dalej',
     kategoria: 'kupno',
     ikona: 'kluczyk',
-    tytul: 'Kupiłem auto – co dalej? Podatek, rejestracja, OC',
-    krotko: 'Kupiłem auto – co dalej',
+    tytul: 'Kupiłem auto, co dalej? Podatek, rejestracja, OC',
+    krotko: 'Kupiłem auto, co dalej',
     opis: 'Trzy obowiązki po zakupie używanego auta od osoby prywatnej, ich terminy i kary za spóźnienie.',
     liczby: [
       { w: '14 dni', o: 'na PCC-3 (2% wartości rynkowej)' },
@@ -243,18 +243,18 @@ const STALE: Poradnik[] = [
               },
               {
                 t: 'Od razu: sprawdź OC',
-                o: 'Polisa OC sprzedającego przechodzi na Ciebie razem z autem i chroni do końca okresu, na który ją zawarto. Ta polisa nie przedłuża się sama – przed jej końcem musisz kupić nową. Możesz ją też wypowiedzieć wcześniej i od razu kupić własną (art. 31).'
+                o: 'Polisa OC sprzedającego przechodzi na Ciebie razem z autem i chroni do końca okresu, na który ją zawarto. Sama się nie przedłuża, więc przed jej końcem kup nową. Możesz ją też wypowiedzieć wcześniej i od razu kupić własną (art. 31).'
               },
               {
                 t: 'Do 30 dni: wniosek o rejestrację',
-                o: 'Złóż wniosek w wydziale komunikacji właściwym dla Twojego miejsca zamieszkania (wiele urzędów przyjmuje go też przez internet). Potrzebujesz: umowy lub faktury, dowodu rejestracyjnego, karty pojazdu (jeśli była wydana), tablic rejestracyjnych i dowodu osobistego. Tablice zwykle zostają przy aucie – także wtedy, gdy mieszkasz w innym powiecie niż poprzedni właściciel.'
+                o: 'Złóż wniosek w wydziale komunikacji właściwym dla Twojego miejsca zamieszkania (wiele urzędów przyjmuje go też przez internet). Potrzebujesz umowy lub faktury, dowodu rejestracyjnego, karty pojazdu (jeśli była wydana), tablic rejestracyjnych i dowodu osobistego. Tablice zwykle zostają przy aucie, także wtedy, gdy mieszkasz w innym powiecie niż poprzedni właściciel.'
               }
             ]
           },
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Kara za brak wniosku o rejestrację w ciągu 30 dni to 500 zł, a po 180 dniach – 1000 zł. Termin na PCC biegnie niezależnie od rejestracji.'
+            t: 'Kara za brak wniosku o rejestrację w ciągu 30 dni to 500 zł, a po 180 dniach 1000 zł. Termin na PCC biegnie niezależnie od rejestracji.'
           }
         ]
       },
@@ -267,12 +267,12 @@ const STALE: Poradnik[] = [
             elementy: [
               'kupujesz od firmy, a sprzedaż jest objęta VAT (również VAT-marża),',
               'wartość rynkowa auta nie przekracza 1000 zł,',
-              'kupujesz jako osoba z niepełnosprawnością samochód osobowy na własne potrzeby – na warunkach z ustawy o PCC.'
+              'kupujesz jako osoba z niepełnosprawnością samochód osobowy na własne potrzeby, na warunkach z ustawy o PCC.'
             ]
           },
           {
             typ: 'p',
-            t: 'Uwaga na komisy: jeśli komis działa tylko jako pośrednik, a sprzedawcą w umowie jest osoba prywatna, PCC zwykle trzeba zapłacić. Darowizna (np. od rodzica) to osobna sprawa – zgłasza się ją na formularzu SD-Z2, a nie PCC-3.'
+            t: 'Uważaj na komisy. Jeśli komis jest tylko pośrednikiem, a sprzedawcą w umowie jest osoba prywatna, PCC zwykle trzeba zapłacić. Darowiznę (np. od rodzica) zgłaszasz osobno, na formularzu SD-Z2, a nie PCC-3.'
           }
         ]
       },
@@ -282,15 +282,15 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Złóż zaległą deklarację i zapłać podatek z odsetkami jak najszybciej. Razem z deklaracją możesz złożyć czynny żal – działa, dopóki urząd sam nie zaczął sprawy.'
+            t: 'Złóż zaległą deklarację i zapłać podatek z odsetkami jak najszybciej. Razem z deklaracją możesz złożyć czynny żal. Działa, dopóki urząd sam nie zaczął sprawy.'
           }
         ]
       }
     ],
     faq: [
-      { q: 'Ile mam czasu na przerejestrowanie auta po zakupie?', a: '30 dni od dnia zakupu. Za spóźnienie grozi kara administracyjna 500 zł, a po 180 dniach – 1000 zł.' },
+      { q: 'Ile mam czasu na przerejestrowanie auta po zakupie?', a: '30 dni od dnia zakupu. Za spóźnienie grozi kara administracyjna 500 zł, a po 180 dniach 1000 zł.' },
       { q: 'Ile mam czasu na zapłacenie PCC po kupnie auta?', a: '14 dni od podpisania umowy. Podatek to 2% wartości rynkowej auta, jeśli przekracza ona 1000 zł.' },
-      { q: 'Czy OC poprzedniego właściciela jest ważne?', a: 'Tak, przechodzi na kupującego i jest ważne do końca okresu ubezpieczenia. Nie odnawia się automatycznie – po jego końcu musisz mieć własną polisę.' }
+      { q: 'Czy OC poprzedniego właściciela jest ważne?', a: 'Tak, przechodzi na kupującego i chroni do końca okresu ubezpieczenia. Nie odnawia się sama, więc po jego końcu musisz mieć własną polisę.' }
     ],
     powiazane: ['umowa-kupna-sprzedazy-samochodu', 'wypowiedzenie-oc', 'sprzedalem-auto-co-dalej'],
     zrodla: [Z.pcc, Z.starostwo, Z.wypowiedzenie, Z.prd]
@@ -299,8 +299,8 @@ const STALE: Poradnik[] = [
     slug: 'sprzedalem-auto-co-dalej',
     kategoria: 'kupno',
     ikona: 'sprzedaz',
-    tytul: 'Sprzedałem auto – co muszę zgłosić i komu',
-    krotko: 'Sprzedałem auto – co dalej',
+    tytul: 'Sprzedałem auto: co muszę zgłosić i komu',
+    krotko: 'Sprzedałem auto, co dalej',
     opis: 'Dwa zgłoszenia, które chronią Cię przed mandatami i składkami za auto, którego już nie masz.',
     liczby: [
       { w: '30 dni', o: 'na zgłoszenie zbycia w urzędzie' },
@@ -317,7 +317,7 @@ const STALE: Poradnik[] = [
             elementy: [
               {
                 t: 'Do 30 dni: zawiadom urząd o zbyciu',
-                o: 'Zawiadom wydział komunikacji (starostę) o sprzedaży auta – osobiście albo przez internet na gov.pl. Dołącz kopię umowy. Przy współwłasności wystarczy zgłoszenie jednego współwłaściciela. Kara za brak zgłoszenia: 250 zł.'
+                o: 'Zawiadom wydział komunikacji (starostę) o sprzedaży auta, osobiście albo przez internet na gov.pl. Dołącz kopię umowy. Przy współwłasności wystarczy zgłoszenie jednego współwłaściciela. Za brak zgłoszenia grozi 250 zł kary.'
               },
               {
                 t: 'Do 14 dni: powiadom ubezpieczyciela OC',
@@ -331,7 +331,7 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'uwaga',
-            t: 'Jeśli kupujący wypowie przejętą polisę OC, niewykorzystaną część składki ubezpieczyciel zwraca Tobie – sprzedającemu.'
+            t: 'Jeśli kupujący wypowie przejętą polisę OC, ubezpieczyciel zwraca niewykorzystaną część składki Tobie, czyli sprzedającemu.'
           }
         ]
       },
@@ -344,7 +344,7 @@ const STALE: Poradnik[] = [
             elementy: [
               'umowę kupna-sprzedaży (jeden z dwóch egzemplarzy),',
               'dowód rejestracyjny i kartę pojazdu (jeśli była wydana),',
-              'tablice rejestracyjne – zostają przy aucie,',
+              'tablice rejestracyjne, bo zostają przy aucie,',
               'potwierdzenie polisy OC,',
               'wszystkie klucze, książkę serwisową, instrukcję, kartę radia.'
             ]
@@ -373,7 +373,7 @@ const STALE: Poradnik[] = [
     slug: 'wypowiedzenie-oc',
     kategoria: 'kupno',
     ikona: 'oc',
-    tytul: 'Wypowiedzenie OC – wzór i kiedy możesz wypowiedzieć polisę',
+    tytul: 'Wypowiedzenie OC: wzór i kiedy możesz wypowiedzieć polisę',
     krotko: 'Wypowiedzenie OC',
     opis: 'Trzy sytuacje, w których możesz wypowiedzieć OC, i gotowe pismo do wydrukowania.',
     generator: 'wypowiedzenie',
@@ -386,15 +386,15 @@ const STALE: Poradnik[] = [
             typ: 'kroki',
             elementy: [
               {
-                t: 'Art. 28 – nie chcesz przedłużenia na kolejny rok',
+                t: 'Art. 28: nie chcesz przedłużenia na kolejny rok',
                 o: 'Polisa OC sama przedłuża się o 12 miesięcy, jeśli jej nie wypowiesz. Pismo złóż najpóźniej dzień przed końcem okresu ubezpieczenia.'
               },
               {
-                t: 'Art. 28a – masz dwa OC na to samo auto',
-                o: 'Gdy kupiłeś nową polisę, a stara przedłużyła się automatycznie. Wypowiedz ją jak najszybciej – ubezpieczyciel zatrzyma składkę za czas, w którym faktycznie chronił auto, resztę zwróci.'
+                t: 'Art. 28a: masz dwa OC na to samo auto',
+                o: 'Gdy kupiłeś nową polisę, a stara przedłużyła się sama. Wypowiedz ją jak najszybciej. Ubezpieczyciel zatrzyma składkę za czas, w którym naprawdę chronił auto, a resztę zwróci.'
               },
               {
-                t: 'Art. 31 – kupiłeś auto z OC poprzedniego właściciela',
+                t: 'Art. 31: kupiłeś auto z OC poprzedniego właściciela',
                 o: 'Możesz wypowiedzieć przejętą polisę w dowolnym momencie. Od 10 września 2025 r. możesz wskazać dzień rozwiązania umowy, nie wcześniejszy niż dzień złożenia wypowiedzenia. Niewykorzystana składka wraca do sprzedającego.'
               }
             ]
@@ -412,14 +412,14 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Wypowiedzenie musi mieć formę pisemną i Twój podpis. Możesz je złożyć osobiście u ubezpieczyciela lub agenta, wysłać pocztą albo – jeśli ubezpieczyciel na to pozwala – wysłać e-mailem skan podpisanego pisma lub użyć formularza online. Sam tekst w mailu bez podpisanego dokumentu nie wystarcza. Zachowaj potwierdzenie nadania lub złożenia.'
+            t: 'Wypowiedzenie musi być na piśmie i z Twoim podpisem. Złóż je osobiście u ubezpieczyciela lub agenta, wyślij pocztą albo, jeśli ubezpieczyciel na to pozwala, wyślij mailem skan podpisanego pisma lub użyj formularza online. Sam tekst w mailu bez podpisanego dokumentu nie wystarcza. Zachowaj potwierdzenie nadania lub złożenia.'
           }
         ]
       }
     ],
     faq: [
       { q: 'Do kiedy trzeba wypowiedzieć OC, żeby się nie przedłużyło?', a: 'Najpóźniej dzień przed końcem okresu ubezpieczenia (art. 28 ustawy o ubezpieczeniach obowiązkowych).' },
-      { q: 'Czy można wypowiedzieć OC mailem?', a: 'Tylko jeśli ubezpieczyciel to dopuszcza – jako skan podpisanego pisma albo przez jego formularz online. Sam tekst wiadomości nie wystarcza.' },
+      { q: 'Czy można wypowiedzieć OC mailem?', a: 'Tylko jeśli ubezpieczyciel na to pozwala: jako skan podpisanego pisma albo przez jego formularz online. Sam tekst wiadomości nie wystarcza.' },
       { q: 'Komu przysługuje zwrot składki po wypowiedzeniu OC przez kupującego?', a: 'Sprzedającemu, czyli osobie, która tę polisę opłaciła. Ubezpieczyciel zwraca ją w ciągu 14 dni.' }
     ],
     powiazane: ['kupilem-auto-co-dalej', 'sprzedalem-auto-co-dalej'],
@@ -432,7 +432,7 @@ const STALE: Poradnik[] = [
     kategoria: 'kolizja',
     ikona: 'kolizja',
     tytul: 'Kolizja bez policji: co zrobić i jak spisać oświadczenie sprawcy',
-    krotko: 'Kolizja – oświadczenie sprawcy',
+    krotko: 'Kolizja i oświadczenie sprawcy',
     opis: 'Stłuczkę bez rannych załatwisz bez policji. Zobacz, kiedy jednak trzeba ją wezwać i co wpisać do oświadczenia, żeby ubezpieczyciel sprawcy wypłacił pieniądze.',
     generator: 'oswiadczenie',
     liczby: [
@@ -560,11 +560,11 @@ const STALE: Poradnik[] = [
     slug: 'sprawca-uciekl-brak-oc',
     kategoria: 'kolizja',
     ikona: 'ucieczka',
-    tytul: 'Sprawca uciekł albo nie ma OC – kto zapłaci (UFG)',
+    tytul: 'Sprawca uciekł albo nie ma OC: kto zapłaci (UFG)',
     krotko: 'Sprawca uciekł lub bez OC',
     opis: 'Gdy sprawca jest nieznany albo nieubezpieczony, odszkodowanie wypłaca Ubezpieczeniowy Fundusz Gwarancyjny. Sprawdź, na jakich warunkach.',
     liczby: [
-      { w: '14 dni', o: 'leczenia – próg dla szkód w aucie od nieznanego sprawcy' },
+      { w: '14 dni', o: 'leczenia, czyli próg dla szkód w aucie od nieznanego sprawcy' },
       { w: '300 €', o: 'potrącane od szkody częściowej w aucie' },
       { w: '30 dni', o: 'na decyzję po otrzymaniu dokumentów' }
     ],
@@ -576,10 +576,10 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Wezwij policję', o: 'Notatka policji jest bardzo ważna, gdy sprawca uciekł albo nie ma OC – zwłaszcza gdy nie ma świadków ani nagrań.' },
+              { t: 'Wezwij policję', o: 'Notatka policji jest bardzo ważna, gdy sprawca uciekł albo nie ma OC. Zwłaszcza gdy nie ma świadków ani nagrań.' },
               { t: 'Zapisz wszystko, co pamiętasz', o: 'Nawet fragment numeru rejestracyjnego, kolor i model auta, kierunek ucieczki. Poszukaj świadków i kamer (sklepy, stacje, wideorejestratory innych kierowców).' },
               { t: 'Zrób zdjęcia', o: 'Miejsce zdarzenia, uszkodzenia, ślady, odłamki.' },
-              { t: 'Zgłoś szkodę', o: 'Do dowolnego ubezpieczyciela, który sprzedaje OC komunikacyjne – nie może odmówić przyjęcia zgłoszenia, nawet jeśli nie masz u niego polisy. Ubezpieczyciel przekaże sprawę do UFG.' }
+              { t: 'Zgłoś szkodę', o: 'U dowolnego ubezpieczyciela, który sprzedaje OC komunikacyjne. Nie może odmówić przyjęcia zgłoszenia, nawet jeśli nie masz u niego polisy. Sam przekaże sprawę do UFG.' }
             ]
           }
         ]
@@ -594,7 +594,7 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'uwaga',
-            t: 'Jeśli masz AC – zgłoś szkodę najpierw z AC. UFG może wtedy wyrównać to, czego AC nie pokryło (np. utracone zniżki).'
+            t: 'Jeśli masz AC, zgłoś szkodę najpierw z AC. UFG może wtedy wyrównać to, czego AC nie pokryło (np. utracone zniżki).'
           }
         ]
       },
@@ -608,14 +608,14 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Właściciel auta bez ważnego OC płaci też do UFG opłatę karną – niezależnie od tego, czy spowodował szkodę.'
+            t: 'Właściciel auta bez ważnego OC płaci też do UFG opłatę karną, nawet jeśli nie spowodował żadnej szkody.'
           }
         ]
       }
     ],
     faq: [
       { q: 'Kto płaci, gdy sprawca kolizji uciekł?', a: 'Ubezpieczeniowy Fundusz Gwarancyjny. Za szkody w aucie tylko wtedy, gdy ktoś zginął lub leczył się ponad 14 dni; od szkody częściowej w aucie odejmuje równowartość 300 euro.' },
-      { q: 'Gdzie zgłosić szkodę do UFG?', a: 'U dowolnego ubezpieczyciela sprzedającego OC komunikacyjne – musi przyjąć zgłoszenie i przekazać je do UFG.' }
+      { q: 'Gdzie zgłosić szkodę do UFG?', a: 'U dowolnego ubezpieczyciela sprzedającego OC komunikacyjne. Musi przyjąć zgłoszenie i przekazać je do UFG.' }
     ],
     powiazane: ['kolizja-bez-policji', 'wypadek-z-rannymi'],
     zrodla: [Z.ufg, Z.ufgStrona, Z.ustawaOC]
@@ -624,7 +624,7 @@ const STALE: Poradnik[] = [
     slug: 'zderzenie-ze-zwierzeciem',
     kategoria: 'kolizja',
     ikona: 'zwierze',
-    tytul: 'Zderzenie z dzikim zwierzęciem – co zrobić i kto zapłaci',
+    tytul: 'Zderzenie z dzikim zwierzęciem: co zrobić i kto zapłaci',
     krotko: 'Zderzenie ze zwierzęciem',
     opis: 'Sarna, dzik czy łoś na drodze: jak się zachować po zderzeniu i od kogo możesz dostać odszkodowanie. OC sprawcy tu nie pomoże.',
     sekcje: [
@@ -638,7 +638,7 @@ const STALE: Poradnik[] = [
               { t: 'Nie odjeżdżaj', o: 'Zatrzymaj się w bezpiecznym miejscu, włącz światła awaryjne, załóż kamizelkę i ustaw trójkąt.' },
               { t: 'Wezwij policję', o: 'Dzwoń na 112. Notatka policji jest podstawą do starania się o odszkodowanie z AC lub od zarządcy drogi.' },
               { t: 'Nie podchodź do rannego zwierzęcia', o: 'Ranne zwierzę może zaatakować. Służby powiadomią myśliwych lub weterynarza.' },
-              { t: 'Nie zabieraj zwierzęcia', o: 'Dzikie zwierzęta łowne należą do Skarbu Państwa – nie wolno ich zabierać.' },
+              { t: 'Nie zabieraj zwierzęcia', o: 'Dzikie zwierzęta łowne należą do Skarbu Państwa. Nie wolno ich zabierać.' },
               { t: 'Zrób zdjęcia', o: 'Uszkodzenia auta, sierść i krew na karoserii, zwierzę, miejsce zdarzenia i znaki w okolicy (albo ich brak).' }
             ]
           }
@@ -651,8 +651,8 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Twoje AC', o: 'Najpewniejsza droga – nie musisz udowadniać niczyjej winy. Sprawdź w warunkach, czy polisa (zwłaszcza tańsze „mini AC”) obejmuje zderzenie ze zwierzęciem.' },
-              { t: 'Zarządca drogi', o: 'Możliwe, gdy w miejscu częstych przejść zwierząt zabrakło ostrzeżenia. Jeśli stał znak A-18b „uwaga zwierzęta dzikie”, odszkodowanie od zarządcy jest praktycznie wykluczone – kierowca był ostrzeżony.' },
+              { t: 'Twoje AC', o: 'To najpewniejsza droga, bo nie musisz udowadniać niczyjej winy. Sprawdź w warunkach, czy polisa (zwłaszcza tańsze „mini AC”) obejmuje zderzenie ze zwierzęciem.' },
+              { t: 'Zarządca drogi', o: 'Możliwe, gdy w miejscu częstych przejść zwierząt zabrakło ostrzeżenia. Jeśli stał znak A-18b „uwaga zwierzęta dzikie”, odszkodowania od zarządcy praktycznie nie dostaniesz, bo kierowca był ostrzeżony.' },
               { t: 'Koło łowieckie', o: 'Gdy zwierzę wybiegło spłoszone polowaniem w okolicy. Trzeba to udowodnić.' }
             ]
           },
@@ -669,7 +669,7 @@ const STALE: Poradnik[] = [
       }
     ],
     faq: [
-      { q: 'Czy po zderzeniu z sarną trzeba wzywać policję?', a: 'Tak, warto zawsze – notatka policji jest podstawą do odszkodowania z AC lub od zarządcy drogi.' },
+      { q: 'Czy po zderzeniu z sarną trzeba wzywać policję?', a: 'Tak, zawsze. Notatka policji to podstawa do odszkodowania z AC albo od zarządcy drogi.' },
       { q: 'Kto płaci za szkodę po zderzeniu z dzikiem?', a: 'Najczęściej Twoje AC. Zarządca drogi tylko wtedy, gdy zabrakło wymaganego ostrzeżenia; koło łowieckie, gdy zwierzę spłoszyło polowanie.' }
     ],
     powiazane: ['kolizja-bez-policji', 'wypadek-z-rannymi'],
@@ -680,7 +680,7 @@ const STALE: Poradnik[] = [
     slug: 'korytarz-zycia-jazda-na-suwak',
     kategoria: 'bezpieczenstwo',
     ikona: 'korytarz',
-    tytul: 'Korytarz życia i jazda na suwak – jak to robić poprawnie',
+    tytul: 'Korytarz życia i jazda na suwak: jak to robić poprawnie',
     krotko: 'Korytarz życia i jazda na suwak',
     opis: 'Dwie zasady, które od grudnia 2019 r. są obowiązkowe. Dzięki nim karetka szybciej dojeżdża do wypadku, a korki przy zwężeniach są krótsze.',
     liczby: [
@@ -695,14 +695,14 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Na autostradzie, drodze ekspresowej i każdej drodze z co najmniej dwoma pasami w jednym kierunku robisz korytarz, gdy auta zwalniają i tworzy się zator. Nie czekaj na syrenę – karetka czy straż mogą być już w drodze, a w zatorze nie ma potem miejsca na manewry.'
+            t: 'Na autostradzie, ekspresówce i każdej drodze z co najmniej dwoma pasami w jednym kierunku robisz korytarz, gdy auta zwalniają i tworzy się zator. Nie czekaj na syrenę. Karetka czy straż mogą już jechać, a w zatorze nie będzie potem miejsca na manewry.'
           },
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Jedziesz lewym pasem – zjedź w lewo', o: 'Jak najbliżej lewej krawędzi jezdni lub bariery.' },
-              { t: 'Jedziesz każdym innym pasem – zjedź w prawo', o: 'Także środkowym pasem przy trzech pasach. Wolno przy tym wjechać na pas awaryjny.' },
-              { t: 'Zostaw miejsce z przodu', o: 'Stań tak, żeby mieć jeszcze miejsce na dokończenie manewru – nie przyklejaj się do auta przed sobą.' },
+              { t: 'Jedziesz lewym pasem? Zjedź w lewo', o: 'Jak najbliżej lewej krawędzi jezdni lub bariery.' },
+              { t: 'Jedziesz każdym innym pasem? Zjedź w prawo', o: 'Także środkowym pasem przy trzech pasach. Wolno przy tym wjechać na pas awaryjny.' },
+              { t: 'Zostaw miejsce z przodu', o: 'Stań tak, żeby mieć jeszcze miejsce na dokończenie manewru. Nie przyklejaj się do auta przed sobą.' },
               { t: 'Nie jedź za karetką', o: 'Korytarz jest tylko dla służb. Wracasz na pas dopiero, gdy ruch znów rusza.' }
             ]
           }
@@ -714,18 +714,18 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Gdy pas się kończy (roboty drogowe, zwężenie) i tworzy się zator, kierowcy z kończącego się pasa jadą nim do samego zwężenia i dopiero tam włączają się do ruchu. Kierowcy na pasie, który biegnie dalej, wpuszczają ich naprzemiennie – jedno auto z jednego pasa, jedno z drugiego.'
+            t: 'Gdy pas się kończy (roboty drogowe, zwężenie) i tworzy się zator, kierowcy z kończącego się pasa jadą nim do samego zwężenia i dopiero tam włączają się do ruchu. Kierowcy na pasie, który biegnie dalej, wpuszczają ich na zmianę: jedno auto z jednego pasa, jedno z drugiego.'
           },
           {
             typ: 'uwaga',
-            t: 'Zjeżdżanie na wolny pas kilkaset metrów przed zwężeniem wydłuża korek. Jazda kończącym się pasem do samego zwężenia nie jest „cwaniactwem” – tak mówią przepisy.'
+            t: 'Zjeżdżanie na wolny pas kilkaset metrów przed zwężeniem wydłuża korek. Jazda kończącym się pasem do samego zwężenia to nie „cwaniactwo”, tylko to, czego wymagają przepisy.'
           }
         ]
       }
     ],
     faq: [
-      { q: 'Kiedy trzeba tworzyć korytarz życia?', a: 'Gdy na drodze z co najmniej dwoma pasami w jednym kierunku auta zwalniają i tworzy się zator – od razu, nie dopiero po usłyszeniu syreny.' },
-      { q: 'Jak tworzyć korytarz życia na trzech pasach?', a: 'Lewy pas zjeżdża w lewo, a środkowy i prawy – w prawo. Korytarz powstaje między lewym a środkowym pasem.' },
+      { q: 'Kiedy trzeba tworzyć korytarz życia?', a: 'Gdy na drodze z co najmniej dwoma pasami w jednym kierunku auta zwalniają i tworzy się zator. Od razu, nie dopiero po usłyszeniu syreny.' },
+      { q: 'Jak tworzyć korytarz życia na trzech pasach?', a: 'Lewy pas zjeżdża w lewo, a środkowy i prawy w prawo. Korytarz powstaje między lewym a środkowym pasem.' },
       { q: 'Czy jazda na suwak jest obowiązkowa?', a: 'Tak, od 6 grudnia 2019 r. Przy zwężeniu i zatorze kierowcy włączają się naprzemiennie w miejscu, w którym kończy się pas.' }
     ],
     powiazane: ['awaria-na-autostradzie', 'odstep-na-autostradzie', 'wypadek-z-rannymi'],
@@ -735,7 +735,7 @@ const STALE: Poradnik[] = [
     slug: 'odstep-na-autostradzie',
     kategoria: 'bezpieczenstwo',
     ikona: 'odstep',
-    tytul: 'Minimalny odstęp na autostradzie – zasada „pół licznika”',
+    tytul: 'Minimalny odstęp na autostradzie: zasada „pół licznika”',
     krotko: 'Odstęp na autostradzie',
     opis: 'Na autostradzie i drodze ekspresowej odstęp od auta przed Tobą musi wynosić w metrach co najmniej połowę Twojej prędkości. Zobacz, ile to w praktyce.',
     liczby: [
@@ -759,7 +759,7 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Przepis dotyczy autostrad i dróg ekspresowych. Nie stosuje się go w czasie wyprzedzania. Za zbyt mały odstęp grozi mandat 300–500 zł i 5 punktów karnych – policja mierzy go m.in. z wiaduktów.'
+            t: 'Przepis dotyczy autostrad i dróg ekspresowych. Nie stosuje się go w czasie wyprzedzania. Za zbyt mały odstęp grozi mandat 300–500 zł i 5 punktów karnych. Policja mierzy go m.in. z wiaduktów.'
           }
         ]
       },
@@ -770,8 +770,8 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Policz sekundy', o: 'Gdy auto przed Tobą mija słupek lub znak, policz „jeden, dwa”. Jeśli mijasz ten punkt wcześniej niż po 2 sekundach – jesteś za blisko. Dwie sekundy to zawsze więcej niż połowa licznika w metrach.' },
-              { t: 'Zwiększ odstęp w złych warunkach', o: 'W deszczu, we mgle i na śliskiej drodze droga hamowania jest dłuższa – zostaw co najmniej dwa razy więcej miejsca.' },
+              { t: 'Policz sekundy', o: 'Gdy auto przed Tobą mija słupek lub znak, policz „jeden, dwa”. Jeśli mijasz ten punkt przed upływem 2 sekund, jesteś za blisko. Dwie sekundy to zawsze więcej niż połowa licznika w metrach.' },
+              { t: 'Zwiększ odstęp w złych warunkach', o: 'W deszczu, we mgle i na śliskiej drodze hamujesz dłużej. Zostaw co najmniej dwa razy więcej miejsca.' },
               { t: 'Nie daj się „pchać”', o: 'Gdy ktoś jedzie Ci na zderzaku, nie hamuj gwałtownie. Zjedź na prawy pas, kiedy to bezpieczne, i przepuść go.' }
             ]
           }
@@ -779,7 +779,7 @@ const STALE: Poradnik[] = [
       }
     ],
     faq: [
-      { q: 'Jaki jest minimalny odstęp na autostradzie?', a: 'W metrach co najmniej połowa prędkości w km/h – np. 60 m przy 120 km/h. Dotyczy też dróg ekspresowych, nie dotyczy wyprzedzania.' },
+      { q: 'Jaki jest minimalny odstęp na autostradzie?', a: 'W metrach co najmniej połowa prędkości w km/h, np. 60 m przy 120 km/h. Dotyczy też dróg ekspresowych, nie dotyczy wyprzedzania.' },
       { q: 'Jaki jest mandat za brak odstępu na autostradzie?', a: '300–500 zł i 5 punktów karnych.' }
     ],
     powiazane: ['korytarz-zycia-jazda-na-suwak', 'jazda-we-mgle'],
@@ -789,7 +789,7 @@ const STALE: Poradnik[] = [
     slug: 'fotelik-dla-dziecka-przepisy',
     kategoria: 'bezpieczenstwo',
     ikona: 'fotelik',
-    tytul: 'Fotelik dla dziecka – przepisy: do jakiego wzrostu i jakie kary',
+    tytul: 'Fotelik dla dziecka: do jakiego wzrostu i jakie kary',
     krotko: 'Foteliki dla dzieci',
     opis: 'O tym, czy dziecko musi jechać w foteliku, decyduje wzrost, a nie wiek. Najważniejsze zasady, wyjątki i kary.',
     liczby: [
@@ -805,16 +805,16 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'dziecko poniżej 150 cm wzrostu jedzie w foteliku lub na podstawce dopasowanej do wzrostu i wagi – bez względu na wiek,',
+              'dziecko poniżej 150 cm wzrostu jedzie w foteliku albo na podstawce dopasowanej do wzrostu i wagi, bez względu na wiek,',
               'fotelika tyłem do kierunku jazdy nie wolno montować na przednim siedzeniu z włączoną poduszką powietrzną pasażera,',
-              'niemowlę jedzie tyłem do kierunku jazdy – zaleca się co najmniej do 15. miesiąca życia, a najlepiej jak najdłużej,',
-              'fotelik musi mieć homologację (ECE R44/04 albo nowszą R129 „i-Size”) i być zamontowany zgodnie z instrukcją – pasami albo ISOFIX.'
+              'niemowlę jedzie tyłem do kierunku jazdy, najlepiej co najmniej do 15. miesiąca życia, a jeszcze lepiej jak najdłużej,',
+              'fotelik musi mieć homologację (ECE R44/04 albo nowszą R129 „i-Size”) i być zamontowany zgodnie z instrukcją, pasami albo ISOFIX.'
             ]
           },
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Za przewożenie dziecka bez fotelika albo w źle zamontowanym foteliku: 300 zł i 5 punktów karnych – za każde dziecko. Przy trojgu dzieci to 15 punktów.'
+            t: 'Za przewożenie dziecka bez fotelika albo w źle zamontowanym foteliku grozi 300 zł i 5 punktów karnych za każde dziecko. Przy trojgu dzieci to 15 punktów.'
           }
         ]
       },
@@ -825,10 +825,10 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'dziecko ma co najmniej 135 cm, a waga lub budowa nie pozwala mu wygodnie siedzieć w foteliku – może jechać na tylnym siedzeniu zapięte pasami,',
-              'na tylnej kanapie mieszczą się tylko dwa foteliki – trzecie dziecko (co najmniej 3-letnie) może jechać z tyłu zapięte pasami,',
+              'dziecko ma co najmniej 135 cm, a waga lub budowa nie pozwala mu wygodnie siedzieć w foteliku. Może wtedy jechać na tylnym siedzeniu zapięte pasami,',
+              'na tylnej kanapie mieszczą się tylko dwa foteliki, więc trzecie dziecko (co najmniej 3-letnie) może jechać z tyłu zapięte pasami,',
               'dziecko ma zaświadczenie lekarskie o przeciwwskazaniach do jazdy w foteliku,',
-              'taksówka – dziecko może jechać z tyłu zapięte pasami, choć fotelik jest zalecany.'
+              'taksówka: dziecko może jechać z tyłu zapięte pasami, choć fotelik jest zalecany.'
             ]
           }
         ]
@@ -840,16 +840,16 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Fotelik się nie przesuwa', o: 'Złap go przy pasie lub mocowaniu ISOFIX i spróbuj poruszyć – nie powinien się wyraźnie przesuwać ani przechylać.' },
-              { t: 'Szelki przylegają', o: 'Szelki mają ściśle przylegać do ciała dziecka – nie mogą być luźne ani skręcone. Zimą zdejmij dziecku grubą kurtkę.' },
-              { t: 'Fotelik po wypadku – do wymiany', o: 'Nawet jeśli nie widać uszkodzeń. Nie kupuj używanego fotelika o nieznanej historii.' }
+              { t: 'Fotelik się nie przesuwa', o: 'Złap go przy pasie lub mocowaniu ISOFIX i spróbuj poruszyć. Nie powinien się wyraźnie przesuwać ani przechylać.' },
+              { t: 'Szelki przylegają', o: 'Szelki mają ściśle przylegać do ciała dziecka, bez luzu i bez skręceń. Zimą zdejmij dziecku grubą kurtkę.' },
+              { t: 'Fotelik po wypadku wymień', o: 'Nawet jeśli nie widać uszkodzeń. Nie kupuj używanego fotelika o nieznanej historii.' }
             ]
           }
         ]
       }
     ],
     faq: [
-      { q: 'Do jakiego wzrostu dziecko musi jeździć w foteliku?', a: 'Do 150 cm. Wyjątek: dziecko od 135 cm, któremu waga lub budowa nie pozwala wygodnie siedzieć w foteliku – wtedy jedzie z tyłu zapięte pasami.' },
+      { q: 'Do jakiego wzrostu dziecko musi jeździć w foteliku?', a: 'Do 150 cm. Wyjątek: dziecko od 135 cm, któremu waga lub budowa nie pozwala wygodnie siedzieć w foteliku. Wtedy jedzie z tyłu zapięte pasami.' },
       { q: 'Jaka jest kara za brak fotelika?', a: '300 zł i 5 punktów karnych za każde dziecko przewożone niezgodnie z przepisami.' },
       { q: 'Czy dziecko może jechać z przodu w foteliku?', a: 'Tak, ale fotelik tyłem do kierunku jazdy tylko przy wyłączonej poduszce powietrznej pasażera.' }
     ],
@@ -860,7 +860,7 @@ const STALE: Poradnik[] = [
     slug: 'awaria-na-autostradzie',
     kategoria: 'bezpieczenstwo',
     ikona: 'awaria',
-    tytul: 'Awaria na autostradzie lub ekspresówce – co zrobić krok po kroku',
+    tytul: 'Awaria na autostradzie lub ekspresówce: co zrobić krok po kroku',
     krotko: 'Awaria na autostradzie',
     opis: 'Najbardziej niebezpieczne jest stanie przy aucie na pasie awaryjnym, obok aut jadących ponad 100 km/h. Zrób to w tej kolejności.',
     liczby: [
@@ -877,7 +877,7 @@ const STALE: Poradnik[] = [
             typ: 'kroki',
             elementy: [
               { t: 'Zjedź na pas awaryjny', o: 'Jak najbliżej bariery, koła skręć w prawo. Włącz światła awaryjne, a po zmroku i przy złej widoczności także pozycyjne.' },
-              { t: 'Wysiądź prawą stroną', o: 'Wszyscy pasażerowie – po stronie bariery. Załóż kamizelkę odblaskową (nie jest obowiązkowym wyposażeniem, ale bardzo pomaga po zmroku).' },
+              { t: 'Wysiądź prawą stroną', o: 'Wszyscy pasażerowie wychodzą za barierę. Załóż kamizelkę odblaskową. Nie jest obowiązkowa, ale po zmroku bardzo pomaga.' },
               { t: 'Przejdź za barierę', o: 'Czekaj za barierą energochłonną, z dala od auta. Nie stój na pasie awaryjnym i nie wracaj do auta.' },
               { t: 'Ustaw trójkąt 100 m za autem', o: 'Idź za barierą. Słupki przy autostradzie stoją co 100 m, więc łatwo odmierzyć odległość. Brak trójkąta to mandat 300 zł i 1 punkt.' },
               { t: 'Wezwij pomoc', o: 'Zadzwoń do zarządcy drogi (drogi GDDKiA: 19 111) lub na 112. Z kolumny SOS operator od razu wie, gdzie jesteś. Przyda się też numer assistance z polisy.' },
@@ -887,7 +887,7 @@ const STALE: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Na autostradzie nie wolno holować auta na lince – wyjątkiem są pojazdy pomocy drogowej, które zabierają auto do najbliższego zjazdu lub MOP-u. Pas awaryjny nie służy do odpoczynku ani rozmowy przez telefon.'
+            t: 'Na autostradzie nie wolno holować auta na lince. Wyjątkiem są pojazdy pomocy drogowej, które zabierają auto do najbliższego zjazdu lub MOP-u. Pas awaryjny nie służy do odpoczynku ani rozmowy przez telefon.'
           }
         ]
       }
@@ -895,7 +895,7 @@ const STALE: Poradnik[] = [
     faq: [
       { q: 'Gdzie ustawić trójkąt na autostradzie?', a: '100 m za autem. Do miejsca ustawienia idź po drugiej stronie bariery.' },
       { q: 'Czy można holować auto na autostradzie?', a: 'Nie, poza pojazdami pomocy drogowej, które przewożą auto do najbliższego zjazdu lub MOP-u.' },
-      { q: 'Jaki numer przy awarii na autostradzie?', a: 'Na drogach zarządzanych przez GDDKiA – 19 111, w nagłej sytuacji – 112. Można też skorzystać z kolumny SOS, które stoją co ok. 2 km.' }
+      { q: 'Jaki numer przy awarii na autostradzie?', a: 'Na drogach zarządzanych przez GDDKiA dzwoń na 19 111, w nagłej sytuacji na 112. Możesz też skorzystać z kolumny SOS. Stoją co ok. 2 km.' }
     ],
     powiazane: ['korytarz-zycia-jazda-na-suwak', 'wypadek-z-rannymi', 'odstep-na-autostradzie'],
     zrodla: [Z.awaria, Z.prd]
@@ -904,11 +904,11 @@ const STALE: Poradnik[] = [
     slug: 'jazda-we-mgle',
     kategoria: 'bezpieczenstwo',
     ikona: 'mgla',
-    tytul: 'Jazda we mgle – jakie światła włączyć i kiedy tylne przeciwmgłowe',
+    tytul: 'Jazda we mgle: jakie światła włączyć i kiedy tylne przeciwmgłowe',
     krotko: 'Jazda we mgle',
     opis: 'Jakie światła są obowiązkowe, kiedy wolno włączyć tylne przeciwmgłowe i jak jechać bezpiecznie.',
     liczby: [
-      { w: '< 50 m', o: 'widoczność – dopiero wtedy tylne przeciwmgłowe' },
+      { w: '< 50 m', o: 'widoczności, od której wolno włączyć tylne przeciwmgłowe' },
       { w: '100 zł', o: 'przednie przeciwmgłowe przy dobrej widoczności' },
       { w: '2 pkt', o: 'punkty karne za to samo' }
     ],
@@ -920,8 +920,8 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Światła mijania lub przednie przeciwmgłowe', o: 'Przy zmniejszonej przejrzystości powietrza (mgła, gęsty opad) musisz mieć włączone światła mijania albo przednie przeciwmgłowe – albo oba naraz (art. 30 ust. 1 Prawa o ruchu drogowym). Same światła do jazdy dziennej nie wystarczą – zwykle nie świecą z tyłu.' },
-              { t: 'Tylne przeciwmgłowe – tylko poniżej 50 m', o: 'Wolno je włączyć, gdy widoczność spada poniżej 50 m. Gdy mgła się przerzedzi – od razu je wyłącz, bo oślepiają kierowcę za Tobą (art. 30 ust. 3).' },
+              { t: 'Światła mijania lub przednie przeciwmgłowe', o: 'Gdy powietrze jest mniej przejrzyste (mgła, gęsty opad), musisz mieć włączone światła mijania albo przednie przeciwmgłowe, albo oba naraz (art. 30 ust. 1 Prawa o ruchu drogowym). Same światła do jazdy dziennej nie wystarczą, bo zwykle nie świecą z tyłu.' },
+              { t: 'Tylne przeciwmgłowe tylko poniżej 50 m', o: 'Wolno je włączyć, gdy widoczność spada poniżej 50 m. Gdy mgła się przerzedzi, od razu je wyłącz, bo oślepiają kierowcę za Tobą (art. 30 ust. 3).' },
               { t: 'Przednich przeciwmgłowych nie używaj przy dobrej widoczności', o: 'Także w zwykłym deszczu. Grozi za to 100 zł i 2 punkty karne.' }
             ]
           }
@@ -935,10 +935,10 @@ const STALE: Poradnik[] = [
             typ: 'lista',
             elementy: [
               'zwolnij tak, żeby zatrzymać się na odcinku, który widzisz,',
-              'zwiększ odstęp od auta przed sobą – nie „trzymaj się” jego tylnych świateł,',
+              'zwiększ odstęp od auta przed sobą i nie „trzymaj się” jego tylnych świateł,',
               'nie wyprzedzaj, jeśli nie widzisz, co jedzie z naprzeciwka,',
-              'nie włączaj świateł drogowych – odbijają się od mgły i oślepiają Ciebie,',
-              'gdy musisz się zatrzymać – zjedź jak najdalej od jezdni i włącz światła awaryjne.'
+              'nie włączaj świateł drogowych, bo odbijają się od mgły i oślepiają Ciebie,',
+              'gdy musisz się zatrzymać, zjedź jak najdalej od jezdni i włącz światła awaryjne.'
             ]
           }
         ]
@@ -956,9 +956,9 @@ const STALE: Poradnik[] = [
     slug: 'sprowadzenie-auta-z-zagranicy',
     kategoria: 'kupno',
     ikona: 'import',
-    tytul: 'Auto z Niemiec krok po kroku – dokumenty, tablice, akcyza i rejestracja bez pułapek',
+    tytul: 'Auto z Niemiec krok po kroku: dokumenty, tablice, akcyza i rejestracja',
     krotko: 'Sprowadzenie auta z Niemiec',
-    opis: 'Kompletny poradnik: jak sprawdzić Brief i historię auta, czym wrócić do Polski, ile zapłacisz akcyzy, jak przejść badanie i rejestrację w terminie – oraz jak nie kupić auta z cofniętym licznikiem.',
+    opis: 'Jak sprawdzić Brief i historię auta, czym wrócić do Polski, ile zapłacisz akcyzy, jak zdążyć z badaniem i rejestracją. I jak nie kupić auta z cofniętym licznikiem.',
     aktualizacja: '2026-11-10',
     liczby: [
       { w: '14 / 30 dni', o: 'akcyza: deklaracja / zapłata od wjazdu do Polski' },
@@ -976,7 +976,7 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Problem rzadko leży w samym imporcie. Kłopoty biorą się z trzech rzeczy: kupna auta bez sprawdzenia historii, powrotu na tablicach, które nie obowiązują poza Niemcami, oraz przegapienia terminów w Polsce. Każdy z tych błędów kosztuje – od kilkuset złotych kary po kilkanaście tysięcy za ukrytą szkodę.'
+            t: 'Sam import rzadko sprawia kłopot. Problemy biorą się z trzech rzeczy: kupna auta bez sprawdzenia historii, powrotu na tablicach, które nie obowiązują poza Niemcami, i przegapienia terminów w Polsce. Każdy z tych błędów kosztuje, od kilkuset złotych kary po kilkanaście tysięcy za ukrytą szkodę.'
           },
           {
             typ: 'p',
@@ -1000,9 +1000,9 @@ const STALE: Poradnik[] = [
               { t: 'Podpisz umowę i odbierz komplet', o: 'Umowa najlepiej dwujęzyczna. Odbierz obie części dowodu rejestracyjnego, wszystkie kluczyki, raport HU i potwierdzenie wyrejestrowania.' },
               { t: 'Przywieź auto do Polski', o: 'Na niemieckich tablicach wywozowych (z czerwonym paskiem), na lawecie albo na polskich tablicach czasowych. Żółte tablice krótkoterminowe obowiązują tylko w Niemczech.' },
               { t: 'Złóż deklarację akcyzową (14 dni)', o: 'Deklarację AKC-U/S składasz w ciągu 14 dni od wjazdu auta do Polski, najprościej online przez portal PUESC.' },
-              { t: 'Zapłać akcyzę (30 dni)', o: 'Podatek płacisz w ciągu 30 dni od wjazdu auta do Polski – i zawsze przed rejestracją. Potwierdzenie zapłaty będzie potrzebne w urzędzie.' },
+              { t: 'Zapłać akcyzę (30 dni)', o: 'Podatek płacisz w ciągu 30 dni od wjazdu auta do Polski, zawsze przed rejestracją. Potwierdzenie zapłaty pokażesz w urzędzie.' },
               { t: 'Przetłumacz umowę', o: 'Umowę spisaną tylko po niemiecku przetłumacz u tłumacza przysięgłego. Dwujęzyczna umowa zwykle tego nie wymaga.' },
-              { t: 'Zrób badanie techniczne w Polsce', o: 'Przed pierwszą rejestracją auto musi przejść badanie w polskiej stacji kontroli pojazdów – nawet z ważnym niemieckim przeglądem.' },
+              { t: 'Zrób badanie techniczne w Polsce', o: 'Przed pierwszą rejestracją auto musi przejść badanie w polskiej stacji kontroli pojazdów, nawet z ważnym niemieckim przeglądem.' },
               { t: 'Kup OC i zarejestruj auto (30 dni)', o: 'Wniosek o rejestrację składasz w ciągu 30 dni od wjazdu do Polski. Polskie OC musisz mieć najpóźniej w dniu rejestracji.' }
             ]
           }
@@ -1014,7 +1014,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Najwięcej ofert znajdziesz na niemieckich portalach mobile.de i AutoScout24. Filtruj po pierwszym właścicielu, historii serwisowej i ważnym przeglądzie. Zanim zadzwonisz, poproś o numer VIN – uczciwy sprzedawca poda go bez problemu. Odmowa to pierwszy sygnał ostrzegawczy.'
+            t: 'Najwięcej ofert znajdziesz na niemieckich portalach mobile.de i AutoScout24. Filtruj po pierwszym właścicielu, historii serwisowej i ważnym przeglądzie. Zanim zadzwonisz, poproś o numer VIN. Uczciwy sprzedawca poda go bez problemu, a odmowa to pierwszy sygnał ostrzegawczy.'
           },
           {
             typ: 'tabela',
@@ -1022,11 +1022,11 @@ const STALE: Poradnik[] = [
             wiersze: [
               ['Unfallfrei', 'bez wypadku', 'To tylko deklaracja sprzedawcy. Zawsze sprawdź raport VIN i grubość lakieru.'],
               ['Scheckheftgepflegt', 'serwisowany według książki', 'Poproś o zdjęcia wpisów albo wydruk historii z autoryzowanego serwisu.'],
-              ['HU neu / TÜV neu', 'świeży przegląd techniczny', 'Dobra wiadomość – raport z przeglądu pokazuje też przebieg.'],
+              ['HU neu / TÜV neu', 'świeży przegląd techniczny', 'Raport z przeglądu pokazuje też przebieg.'],
               ['1. Hand / Erstbesitz', 'pierwszy właściciel', 'Liczbę poprzednich posiadaczy widać w Briefie.'],
               ['Export / Gewerbe', 'sprzedaż tylko na eksport lub dla firm', 'Sprzedawca wyłącza odpowiedzialność za wady. Często auta z usterkami.'],
               ['Bastlerfahrzeug', 'auto „dla majsterkowicza”', 'Auto z poważnymi usterkami, często bez przeglądu. Tylko dla znających się na mechanice.'],
-              ['Motorschaden / Getriebeschaden', 'uszkodzony silnik / skrzynia', 'Auto do naprawy – nie wróci do Polski na kołach.'],
+              ['Motorschaden / Getriebeschaden', 'uszkodzony silnik / skrzynia', 'Auto do naprawy, nie wróci do Polski na kołach.'],
               ['Vorführwagen / Jahreswagen', 'auto demonstracyjne / roczne', 'Zwykle dobry wybór. Uwaga na VAT, jeśli auto ma mniej niż 6000 km lub 6 miesięcy.']
             ],
             podpis: 'Najczęstsze określenia w niemieckich ogłoszeniach samochodowych.'
@@ -1040,33 +1040,33 @@ const STALE: Poradnik[] = [
       },
       {
         id: 'dokumenty',
-        t: 'Brief, Fahrzeugschein i reszta papierów – co sprawdzić',
+        t: 'Brief, Fahrzeugschein i reszta papierów: co sprawdzić',
         bloki: [
           {
             typ: 'p',
-            t: 'Niemiecki dowód rejestracyjny ma dwie części. Część I (Zulassungsbescheinigung Teil I, potocznie Fahrzeugschein) kierowca wozi w aucie. Część II (Zulassungsbescheinigung Teil II, potocznie Brief) zostaje w domu i jest najważniejszym dokumentem przy sprzedaży. W starszych autach (sprzed 2005 r.) zamiast nich spotkasz stary Fahrzeugbrief i Fahrzeugschein – działają tak samo.'
+            t: 'Niemiecki dowód rejestracyjny ma dwie części. Część I (Zulassungsbescheinigung Teil I, potocznie Fahrzeugschein) kierowca wozi w aucie. Część II (Zulassungsbescheinigung Teil II, potocznie Brief) zostaje w domu i jest najważniejszym dokumentem przy sprzedaży. W starszych autach (sprzed 2005 r.) zamiast nich spotkasz stary Fahrzeugbrief i Fahrzeugschein. Działają tak samo.'
           },
           {
             typ: 'lista',
             elementy: [
               'numer VIN w obu częściach dowodu musi być identyczny jak na aucie: na tabliczce znamionowej, pod szybą i na nadwoziu,',
-              'osoba w Briefie (posiadacz) powinna zgadzać się z dowodem osobistym sprzedawcy – jeśli nie, poproś o umowę, na podstawie której on sam kupił auto,',
+              'osoba w Briefie (posiadacz) powinna zgadzać się z dowodem osobistym sprzedawcy. Jeśli nie, poproś o umowę, na podstawie której on sam kupił auto,',
               'brak Briefu to sygnał alarmowy: często oznacza, że auto jest na kredyt lub w leasingu i dokument trzyma bank,',
-              'w Briefie sprawdź liczbę poprzednich posiadaczy – pomaga ocenić, czy historia z ogłoszenia jest prawdziwa,',
-              'poproś o raport z ostatniego przeglądu technicznego (HU-Prüfbericht) – zawiera datę, wynik i stan licznika,',
+              'w Briefie sprawdź liczbę poprzednich posiadaczy, bo pomaga ocenić, czy historia z ogłoszenia jest prawdziwa,',
+              'poproś o raport z ostatniego przeglądu technicznego (HU-Prüfbericht). Ma datę, wynik i stan licznika,',
               'książka serwisowa lub wydruk historii z autoryzowanego serwisu powinny mieć daty i przebiegi, które rosną równomiernie,',
-              'auto powinno być wyrejestrowane (Außerbetriebsetzung) – sprzedawca dostaje wtedy pieczątkę w części I albo osobne zaświadczenie.'
+              'auto powinno być wyrejestrowane (Außerbetriebsetzung). Sprzedawca dostaje wtedy pieczątkę w części I albo osobne zaświadczenie.'
             ]
           },
           {
             typ: 'uwaga',
-            t: 'W Niemczech Brief nie jest formalnym dowodem własności – potwierdza tylko, kto był zarejestrowany jako posiadacz. Dlatego tak ważna jest umowa z poprawnymi danymi sprzedawcy i zgodność danych z jego dokumentem tożsamości.'
+            t: 'W Niemczech Brief nie jest formalnym dowodem własności. Pokazuje tylko, kto był zarejestrowany jako posiadacz. Dlatego tak ważna jest umowa z poprawnymi danymi sprzedawcy, zgodnymi z jego dokumentem tożsamości.'
           }
         ]
       },
       {
         id: 'licznik',
-        t: 'Cofnięty licznik i ukryte szkody – jak się nie dać',
+        t: 'Cofnięty licznik i ukryte szkody: jak się nie dać',
         bloki: [
           {
             typ: 'liczby',
@@ -1104,7 +1104,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Najwygodniejsza jest umowa dwujęzyczna, polsko-niemiecka. Po pierwsze, sprzedawca rozumie, co podpisuje. Po drugie, w Polsce zwykle nie trzeba jej tłumaczyć. Przy zakupie od niemieckiego dealera dostaniesz fakturę (Rechnung) – sprawdź na niej numer VIN, cenę i swoje dane.'
+            t: 'Najwygodniejsza jest umowa dwujęzyczna, polsko-niemiecka. Sprzedawca rozumie, co podpisuje, a w Polsce zwykle nie musisz jej tłumaczyć. Od niemieckiego dealera dostaniesz fakturę (Rechnung). Sprawdź na niej numer VIN, cenę i swoje dane.'
           },
           {
             typ: 'lista',
@@ -1113,7 +1113,7 @@ const STALE: Poradnik[] = [
               'marka, model, numer VIN, numer Briefu i przebieg w dniu sprzedaży,',
               'cena i sposób zapłaty, data i godzina przekazania auta,',
               'lista przekazanych rzeczy: kluczyki, Brief, część I dowodu, raport HU, książka serwisowa,',
-              'oświadczenie sprzedawcy o znanych wadach i o tym, że auto nie było powypadkowe – jeśli zgodzi się je podpisać.'
+              'oświadczenie sprzedawcy o znanych wadach i o tym, że auto nie było powypadkowe, jeśli zgodzi się je podpisać.'
             ]
           },
           {
@@ -1125,16 +1125,16 @@ const STALE: Poradnik[] = [
       },
       {
         id: 'transport',
-        t: 'Tablice wywozowe, laweta czy tablice czasowe – czym wrócić do Polski',
+        t: 'Tablice wywozowe, laweta czy tablice czasowe: czym wrócić do Polski',
         bloki: [
           {
             typ: 'tabela',
             naglowki: ['Sposób', 'Ważność', 'Koszt (orientacyjnie)', 'Dla kogo'],
             wiersze: [
               ['Niemieckie tablice wywozowe (Ausfuhrkennzeichen, czerwony pasek)', 'od kilku dni do 12 miesięcy, zwykle 15–30 dni', '150–250 € z ubezpieczeniem', 'sprawne auto z ważnym przeglądem HU na cały okres ważności tablic'],
-              ['Niemieckie tablice krótkoterminowe (Kurzzeitkennzeichen, żółty pasek)', 'do 5 dni', '60–180 € z ubezpieczeniem', 'tylko jazda po Niemczech – nie nadają się do powrotu do Polski'],
+              ['Niemieckie tablice krótkoterminowe (Kurzzeitkennzeichen, żółty pasek)', 'do 5 dni', '60–180 € z ubezpieczeniem', 'tylko jazda po Niemczech, nie nadają się do powrotu do Polski'],
               ['Laweta lub przyczepa', 'bez ograniczeń', 'ok. 1500–3000 zł', 'auto bez przeglądu, uszkodzone albo gdy nie chcesz załatwiać tablic'],
-              ['Polskie tablice czasowe (czerwone znaki)', 'do 30 dni', '61,50 zł + ubezpieczenie', 'gdy wcześniej zdobędziesz dokumenty auta i zapłacisz akcyzę – w praktyce rzadko wygodne']
+              ['Polskie tablice czasowe (czerwone znaki)', 'do 30 dni', '61,50 zł + ubezpieczenie', 'gdy wcześniej zdobędziesz dokumenty auta i zapłacisz akcyzę. W praktyce rzadko to wygodne']
             ],
             podpis: 'Ceny tablic i ubezpieczenia różnią się między niemieckimi urzędami i ubezpieczycielami.'
           },
@@ -1145,17 +1145,17 @@ const STALE: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Żółte tablice krótkoterminowe są przeznaczone do jazdy po Niemczech. Według ADAC poza Niemcami nie ma ogólnego prawa do jazdy na nich – honoruje je tylko kilka krajów, a Polski wśród nich nie ma. Jazda na nich przez Polskę może skończyć się mandatem i problemem z ubezpieczeniem przy kolizji.'
+            t: 'Żółte tablice krótkoterminowe są do jazdy po Niemczech. Według ADAC poza Niemcami nie ma ogólnego prawa do jazdy na nich. Honoruje je tylko kilka krajów, a Polski wśród nich nie ma. Jazda na nich przez Polskę może skończyć się mandatem i kłopotem z ubezpieczeniem przy kolizji.'
           },
           {
             typ: 'p',
-            t: 'Jeśli przywozisz auto na lawecie i nie wyjeżdżasz nim na drogę, polskie OC nie jest jeszcze potrzebne. Musisz je wykupić najpóźniej w dniu rejestracji – zagraniczne ubezpieczenie wygasa, gdy auto dostaje polskie tablice.'
+            t: 'Jeśli przywozisz auto na lawecie i nie wyjeżdżasz nim na drogę, polskie OC nie jest jeszcze potrzebne. Kup je najpóźniej w dniu rejestracji, bo zagraniczne ubezpieczenie wygasa, gdy auto dostaje polskie tablice.'
           }
         ]
       },
       {
         id: 'akcyza',
-        t: 'Akcyza – ile zapłacisz i do kiedy',
+        t: 'Akcyza: ile zapłacisz i do kiedy',
         bloki: [
           {
             typ: 'tabela',
@@ -1170,17 +1170,17 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Podstawą jest kwota, którą zapłaciłeś za auto, przeliczona na złote po średnim kursie NBP. Jeśli cena w umowie jest dużo niższa niż ceny podobnych aut, urząd skarbowy może ją zakwestionować i policzyć akcyzę od wartości rynkowej. Gdy auto jest tanie, bo ma usterki lub szkodę, zachowaj zdjęcia i opis – przydadzą się jako wyjaśnienie.'
+            t: 'Podstawą jest kwota, którą zapłaciłeś za auto, przeliczona na złote po średnim kursie NBP. Jeśli cena w umowie jest dużo niższa niż ceny podobnych aut, urząd skarbowy może ją zakwestionować i policzyć akcyzę od wartości rynkowej. Gdy auto jest tanie, bo ma usterki lub szkodę, zachowaj zdjęcia i opis. Przydadzą się jako wyjaśnienie.'
           },
           {
             typ: 'p',
-            t: 'Terminy liczysz zwykle od dnia, w którym auto wjechało do Polski (jeśli kupiłeś je wcześniej). Deklarację AKC-U/S składasz w ciągu 14 dni, a akcyzę płacisz w ciągu 30 dni – w obu przypadkach najpóźniej w dniu rejestracji. Deklarację najszybciej złożysz online przez portal PUESC. Zwolnienie z akcyzy (np. dla auta elektrycznego) też trzeba potwierdzić w urzędzie skarbowym.'
+            t: 'Terminy liczysz zwykle od dnia, w którym auto wjechało do Polski (jeśli kupiłeś je wcześniej). Deklarację AKC-U/S składasz w ciągu 14 dni, a akcyzę płacisz w ciągu 30 dni, w obu przypadkach najpóźniej w dniu rejestracji. Deklarację najszybciej złożysz przez internet, w portalu PUESC. Zwolnienie z akcyzy (np. dla auta elektrycznego) też musisz potwierdzić w urzędzie skarbowym.'
           },
           {
             typ: 'p',
-            t: 'Przykład: auto za 30 000 zł z silnikiem 1.6 to akcyza 930 zł. To samo auto z silnikiem 2.2 kosztowałoby już 5580 zł podatku. Dlatego pojemność silnika warto sprawdzić, zanim zaczniesz negocjować cenę.'
+            t: 'Przykład: auto za 30 000 zł z silnikiem 1.6 to akcyza 930 zł. To samo auto z silnikiem 2.2 to już 5580 zł podatku. Sprawdź więc pojemność silnika, zanim zaczniesz negocjować cenę.'
           },
-          { typ: 'link', t: 'Kalkulator akcyzy i kosztów sprowadzenia', o: 'Wpisz cenę, walutę i pojemność – policzymy akcyzę i opłaty rejestracyjne.', href: '/kalkulator-akcyzy/' }
+          { typ: 'link', t: 'Kalkulator akcyzy i kosztów sprowadzenia', o: 'Wpisz cenę, walutę i pojemność, a policzymy akcyzę i opłaty rejestracyjne.', href: '/kalkulator-akcyzy/' }
         ]
       },
       {
@@ -1190,10 +1190,10 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Badanie techniczne – 149 zł', o: 'Każde auto sprowadzone z zagranicy przechodzi przed rejestracją badanie w polskiej stacji kontroli pojazdów. Diagnosta sprawdza też numer VIN i dane techniczne. Za instalację LPG dopłacasz 96 zł.' },
-              { t: 'Tłumaczenia – ok. 100–250 zł', o: 'Tłumaczysz umowę spisaną tylko po niemiecku i ewentualne dopiski w dowodzie. Dane w niemieckim dowodzie rejestracyjnym są zapisane unijnymi kodami, więc samego dowodu zwykle tłumaczyć nie trzeba.' },
-              { t: 'Polskie OC', o: 'Polisa musi działać najpóźniej od dnia rejestracji. Kup ją wcześniej i porównaj oferty – ceny dla tego samego auta potrafią różnić się o kilkaset złotych.' },
-              { t: 'Wniosek w wydziale komunikacji – 160 zł', o: 'Zabierz: wniosek, dowód osobisty, umowę (z tłumaczeniem, jeśli trzeba), obie części niemieckiego dowodu, potwierdzenie wyrejestrowania, niemieckie tablice (jeśli są), zaświadczenie z badania technicznego i potwierdzenie zapłaty akcyzy.' }
+              { t: 'Badanie techniczne: 149 zł', o: 'Każde auto sprowadzone z zagranicy przechodzi przed rejestracją badanie w polskiej stacji kontroli pojazdów. Diagnosta sprawdza też numer VIN i dane techniczne. Za instalację LPG dopłacasz 96 zł.' },
+              { t: 'Tłumaczenia: ok. 100–250 zł', o: 'Tłumaczysz umowę spisaną tylko po niemiecku i ewentualne dopiski w dowodzie. Dane w niemieckim dowodzie rejestracyjnym są zapisane unijnymi kodami, więc samego dowodu zwykle tłumaczyć nie trzeba.' },
+              { t: 'Polskie OC', o: 'Polisa musi działać najpóźniej od dnia rejestracji. Kup ją wcześniej i porównaj oferty, bo ceny dla tego samego auta różnią się nawet o kilkaset złotych.' },
+              { t: 'Wniosek w wydziale komunikacji: 160 zł', o: 'Zabierz: wniosek, dowód osobisty, umowę (z tłumaczeniem, jeśli trzeba), obie części niemieckiego dowodu, potwierdzenie wyrejestrowania, niemieckie tablice (jeśli są), zaświadczenie z badania technicznego i potwierdzenie zapłaty akcyzy.' }
             ]
           },
           {
@@ -1203,15 +1203,15 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'link',
-            t: 'Kupiłem auto – co dalej?',
-            o: 'Terminy, OC i rejestracja po zakupie auta – w jednym miejscu.',
+            t: 'Kupiłem auto, co dalej?',
+            o: 'Terminy, OC i rejestracja po zakupie auta w jednym miejscu.',
             href: '/poradniki/kupilem-auto-co-dalej/'
           }
         ]
       },
       {
         id: 'koszty',
-        t: 'Ile kosztuje sprowadzenie auta z Niemiec – przykład',
+        t: 'Ile kosztuje sprowadzenie auta z Niemiec: przykład',
         bloki: [
           {
             typ: 'tabela',
@@ -1233,17 +1233,17 @@ const STALE: Poradnik[] = [
       },
       {
         id: 'czego-unikac',
-        t: 'Czego unikać – najczęstsze błędy',
+        t: 'Najczęstsze błędy',
         bloki: [
           {
             typ: 'lista',
             elementy: [
-              'jazda do Niemiec bez sprawdzenia VIN – to najczęstszy sposób na kupno auta z cofniętym licznikiem lub po szkodzie,',
+              'jazda do Niemiec bez sprawdzenia VIN. Tak najczęściej kupuje się auto z cofniętym licznikiem albo po szkodzie,',
               'wpłata zaliczki przed obejrzeniem auta i dokumentów,',
               'powrót na żółtych tablicach krótkoterminowych, które obowiązują tylko w Niemczech,',
               'kupno auta bez Briefu albo od osoby, której nie ma w dokumentach,',
-              'zaniżanie ceny w umowie „żeby zapłacić mniej akcyzy” – urząd może to zakwestionować, a Ty tracisz dowód faktycznej ceny przy reklamacji,',
-              'liczenie terminu akcyzy od daty zakupu zamiast od wjazdu do Polski – albo odwrotnie: przegapienie 14 dni na deklarację,',
+              'zaniżanie ceny w umowie „żeby zapłacić mniej akcyzy”. Urząd może to zakwestionować, a Ty tracisz dowód prawdziwej ceny przy reklamacji,',
+              'liczenie terminu akcyzy od daty zakupu zamiast od wjazdu do Polski albo przegapienie 14 dni na deklarację,',
               'kupno od polskiego handlarza na „umowę na Niemca”,',
               'brak polskiego OC w dniu rejestracji.'
             ]
@@ -1261,7 +1261,7 @@ const STALE: Poradnik[] = [
               { nazwa: 'Miernik grubości lakieru', o: 'Pokazuje, które elementy były szpachlowane lub lakierowane. Na oględzinach w Niemczech to najszybszy sposób, żeby sprawdzić deklarację „Unfallfrei”.', szukaj: 'miernik grubości lakieru' },
               { nazwa: 'Interfejs diagnostyczny OBD2 (Bluetooth)', o: 'Odczytuje błędy silnika i skrzyni, także te skasowane tuż przed sprzedażą. Działa z darmowymi aplikacjami na telefon.', szukaj: 'interfejs OBD2 bluetooth' },
               { nazwa: 'Porównywarka OC', o: 'Polisę musisz mieć najpóźniej w dniu rejestracji. Porównanie ofert przed wizytą w urzędzie zajmuje kilka minut i często oszczędza kilkaset złotych.', partner: 'oc' },
-              { nazwa: 'Latarka inspekcyjna', o: 'Przydaje się do oglądania podwozia, progów i komory silnika – szczególnie gdy oględziny przeciągną się do wieczora.', szukaj: 'latarka inspekcyjna warsztatowa' }
+              { nazwa: 'Latarka inspekcyjna', o: 'Przydaje się do oglądania podwozia, progów i komory silnika, zwłaszcza gdy oględziny przeciągną się do wieczora.', szukaj: 'latarka inspekcyjna warsztatowa' }
             ]
           }
         ]
@@ -1269,7 +1269,7 @@ const STALE: Poradnik[] = [
     ],
     faq: [
       { q: 'Ile kosztuje sprowadzenie auta z Niemiec?', a: 'Przy aucie za 30 000 zł z silnikiem do 2,0 l łączne koszty w Polsce i transportu to zwykle ok. 1900–2600 zł przy powrocie na tablicach wywozowych i ok. 2800–4500 zł przy lawecie. Największą pozycją jest akcyza (3,1% wartości auta) lub koszt lawety. Do tego dochodzi pierwsza polisa OC.' },
-      { q: 'Ile mam czasu na akcyzę i rejestrację auta z Niemiec?', a: 'Deklarację akcyzową AKC-U/S składasz w ciągu 14 dni, a podatek płacisz w ciągu 30 dni – zwykle licząc od dnia, w którym auto wjechało do Polski, i zawsze najpóźniej w dniu rejestracji. Wniosek o rejestrację składasz w ciągu 30 dni od wjazdu do Polski.' },
+      { q: 'Ile mam czasu na akcyzę i rejestrację auta z Niemiec?', a: 'Deklarację akcyzową AKC-U/S składasz w ciągu 14 dni, a podatek płacisz w ciągu 30 dni. Liczysz zwykle od dnia, w którym auto wjechało do Polski, i zawsze najpóźniej do dnia rejestracji. Wniosek o rejestrację składasz w ciągu 30 dni od wjazdu do Polski.' },
       { q: 'Czy można wrócić z Niemiec na żółtych tablicach?', a: 'Nie powinno się. Żółte tablice krótkoterminowe (Kurzzeitkennzeichen) są ważne tylko na terenie Niemiec. Do wywozu auta za granicę służą tablice wywozowe z czerwonym paskiem (Ausfuhrkennzeichen) albo transport na lawecie.' },
       { q: 'Czy trzeba tłumaczyć dokumenty auta z Niemiec?', a: 'Umowę spisaną tylko po niemiecku trzeba przetłumaczyć u tłumacza przysięgłego. Dwujęzycznej umowy zwykle nie. Niemiecki dowód rejestracyjny jest wystawiony według unijnego wzoru z kodami, więc najczęściej tłumaczy się tylko dodatkowe adnotacje.' },
       { q: 'Jak sprawdzić, czy auto z Niemiec ma cofnięty licznik?', a: 'Zamów raport historii po numerze VIN, porównaj przebieg z raportem ostatniego przeglądu HU i z historią z autoryzowanego serwisu, a na oględzinach oceń zużycie kierownicy, pedałów i fotela kierowcy. Spadek przebiegu między kolejnymi zapisami oznacza cofnięty licznik.' }
@@ -1281,7 +1281,7 @@ const STALE: Poradnik[] = [
     slug: 'darowizna-samochodu',
     kategoria: 'kupno',
     ikona: 'darowizna',
-    tytul: 'Darowizna samochodu w rodzinie – umowa, SD-Z2 i podatek',
+    tytul: 'Darowizna samochodu w rodzinie: umowa, SD-Z2 i podatek',
     krotko: 'Darowizna auta w rodzinie',
     opis: 'Przekazujesz auto dziecku, rodzicom albo rodzeństwu? Zobacz, kiedy nie zapłacisz podatku, jak spisać umowę darowizny i o jakim terminie nie wolno zapomnieć.',
     generator: 'darowizna',
@@ -1297,7 +1297,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Darowizna między najbliższymi – tak zwana „grupa zerowa” – jest zwolniona z podatku bez względu na wartość auta. Warunek: obdarowany zgłasza ją w urzędzie skarbowym na formularzu SD-Z2 w ciągu 6 miesięcy od podpisania umowy.'
+            t: 'Darowizna między najbliższymi, czyli tak zwana „grupa zerowa”, jest zwolniona z podatku bez względu na wartość auta. Warunek: obdarowany zgłasza ją w urzędzie skarbowym na formularzu SD-Z2 w ciągu 6 miesięcy od podpisania umowy.'
           },
           {
             typ: 'lista',
@@ -1306,7 +1306,7 @@ const STALE: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Spóźnione zgłoszenie oznacza utratę zwolnienia – wtedy podatek liczy się jak dla zwykłej darowizny w pierwszej grupie podatkowej.'
+            t: 'Gdy zgłosisz ją za późno, tracisz zwolnienie. Podatek liczy się wtedy jak dla zwykłej darowizny w pierwszej grupie podatkowej.'
           },
           {
             typ: 'p',
@@ -1316,24 +1316,24 @@ const STALE: Poradnik[] = [
       },
       {
         id: 'umowa',
-        t: 'Umowa darowizny – co w niej musi być',
+        t: 'Co musi być w umowie darowizny',
         bloki: [
           {
             typ: 'p',
-            t: 'Do darowizny auta nie potrzebujesz notariusza – wystarczy umowa na piśmie w dwóch egzemplarzach, podpisana przez obie strony. Wypełnisz ją niżej.'
+            t: 'Do darowizny auta nie potrzebujesz notariusza. Wystarczy umowa na piśmie w dwóch egzemplarzach, podpisana przez obie strony. Wypełnisz ją niżej.'
           },
           {
             typ: 'lista',
             elementy: [
               'dane darczyńcy i obdarowanego oraz stopień pokrewieństwa,',
               'dokładny opis auta: marka, model, rok, numer VIN i numer rejestracyjny,',
-              'wartość rynkowa auta – potrzebna do zgłoszenia w urzędzie skarbowym,',
+              'wartość rynkowa auta, potrzebna do zgłoszenia w urzędzie skarbowym,',
               'datę, miejsce i podpisy.'
             ]
           },
           {
             typ: 'uwaga',
-            t: 'Darowizna to nie sprzedaż – nie płacisz od niej PCC. Nie wpisuj w umowie symbolicznej ceny „za 1 zł”, bo taka umowa staje się sprzedażą i urząd może naliczyć PCC od wartości rynkowej.'
+            t: 'Darowizna to nie sprzedaż, więc nie płacisz od niej PCC. Nie wpisuj w umowie symbolicznej ceny „za 1 zł”. Taka umowa staje się sprzedażą i urząd może naliczyć PCC od wartości rynkowej.'
           }
         ]
       },
@@ -1345,8 +1345,8 @@ const STALE: Poradnik[] = [
             typ: 'kroki',
             elementy: [
               { t: 'Obdarowany: SD-Z2 w 6 miesięcy', o: 'Najprościej przez e-Urząd Skarbowy. Zachowaj potwierdzenie złożenia.' },
-              { t: 'Obdarowany: rejestracja w 30 dni', o: 'Tak samo jak po kupnie auta – za spóźnienie grozi 500 zł kary.' },
-              { t: 'Darczyńca: zgłoszenie zbycia w 30 dni', o: 'Darowizna to też „zbycie” auta – zawiadom wydział komunikacji. Kara za brak zgłoszenia: 250 zł.' },
+              { t: 'Obdarowany: rejestracja w 30 dni', o: 'Tak samo jak po kupnie auta. Za spóźnienie grozi 500 zł kary.' },
+              { t: 'Darczyńca: zgłoszenie zbycia w 30 dni', o: 'Darowizna to też „zbycie” auta, więc zawiadom wydział komunikacji. Za brak zgłoszenia grozi 250 zł kary.' },
               { t: 'OC przechodzi na obdarowanego', o: 'Polisa chroni do końca okresu, ale nie odnowi się sama. Obdarowany może ją też wypowiedzieć i kupić własną.' }
             ]
           }
@@ -1367,13 +1367,13 @@ const STALE: Poradnik[] = [
     slug: 'odszkodowanie-z-oc-sprawcy',
     kategoria: 'kolizja',
     ikona: 'szkoda',
-    tytul: 'Odszkodowanie z OC sprawcy – terminy, auto zastępcze, zaniżona wycena',
+    tytul: 'Odszkodowanie z OC sprawcy: terminy, auto zastępcze, zaniżona wycena',
     krotko: 'Szkoda z OC sprawcy',
-    opis: 'Ktoś uderzył w Twoje auto. Jak zgłosić szkodę, ile ubezpieczyciel ma czasu na wypłatę, kiedy należy się auto zastępcze i co zrobić, gdy wycena jest za niska.',
+    opis: 'Ktoś uderzył w Twoje auto. Jak zgłosić szkodę, ile ubezpieczyciel ma czasu na wypłatę, kiedy dostaniesz auto zastępcze i co zrobić, gdy wycena jest za niska.',
     liczby: [
       { w: '30 dni', o: 'na wypłatę od zgłoszenia szkody' },
       { w: '3 lata', o: 'na zgłoszenie szkody w aucie' },
-      { w: '7%', o: 'rocznie – odsetki za spóźnioną wypłatę' }
+      { w: '7%', o: 'rocznie, tyle wynoszą odsetki za spóźnioną wypłatę' }
     ],
     sekcje: [
       {
@@ -1383,7 +1383,7 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Do ubezpieczyciela sprawcy', o: 'Telefonicznie, przez formularz online albo w oddziale. Potrzebujesz numeru polisy sprawcy – jest w oświadczeniu albo w notatce policji (sprawdzisz ją też na ufg.pl po numerze rejestracyjnym).' },
+              { t: 'Do ubezpieczyciela sprawcy', o: 'Telefonicznie, przez formularz online albo w oddziale. Potrzebujesz numeru polisy sprawcy. Znajdziesz go w oświadczeniu albo w notatce policji, a sprawdzisz też na ufg.pl po numerze rejestracyjnym.' },
               { t: 'Dołącz dokumenty', o: 'Oświadczenie sprawcy lub dane z notatki policji, zdjęcia z miejsca zdarzenia, dowód rejestracyjny, prawo jazdy i numer konta.' },
               { t: 'Oględziny auta', o: 'Rzeczoznawca ubezpieczyciela ogląda uszkodzenia i przygotowuje kosztorys. Nie naprawiaj auta przed oględzinami.' },
               { t: 'Wybierz sposób rozliczenia', o: 'Gotówka według kosztorysu albo naprawa w warsztacie, który rozlicza się bezpośrednio z ubezpieczycielem (bezgotówkowo).' }
@@ -1397,7 +1397,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Ubezpieczyciel ma 30 dni od zgłoszenia szkody. Jeśli w tym czasie nie da się ustalić odpowiedzialności lub wysokości szkody, musi Cię o tym poinformować na piśmie – wtedy płaci w ciągu 14 dni od wyjaśnienia sprawy, ale nie później niż 90 dni od zgłoszenia (dłużej tylko przy toczącym się postępowaniu karnym lub cywilnym). Bezsporną część odszkodowania wypłaca w terminie 30 dni.'
+            t: 'Ubezpieczyciel ma 30 dni od zgłoszenia szkody. Jeśli w tym czasie nie da się ustalić odpowiedzialności lub wysokości szkody, musi Cię o tym powiadomić na piśmie. Płaci wtedy w ciągu 14 dni od wyjaśnienia sprawy, ale nie później niż 90 dni od zgłoszenia (dłużej tylko przy toczącym się postępowaniu karnym lub cywilnym). Część odszkodowania, która nie budzi wątpliwości, wypłaca w ciągu 30 dni.'
           },
           {
             typ: 'uwaga',
@@ -1412,17 +1412,17 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'należy się także osobie prywatnej, nie tylko firmie – gdy brak auta jest dla Ciebie realnym problemem,',
-              'przy szkodzie częściowej – na czas naprawy, razem z czekaniem na części; przy szkodzie całkowitej – do wypłaty odszkodowania,',
+              'przysługuje także osobie prywatnej, nie tylko firmie, gdy brak auta jest dla Ciebie realnym problemem,',
+              'przy szkodzie częściowej na czas naprawy, razem z czekaniem na części, a przy szkodzie całkowitej do wypłaty odszkodowania,',
               'powinno być tej samej lub niższej klasy co Twoje auto i wynajęte po rynkowej stawce,',
-              'nie musisz brać auta z wypożyczalni wskazanej przez ubezpieczyciela – zachowaj wtedy umowę najmu, fakturę i dowód zapłaty.'
+              'nie musisz brać auta z wypożyczalni wskazanej przez ubezpieczyciela. Zachowaj wtedy umowę najmu, fakturę i dowód zapłaty.'
             ]
           }
         ]
       },
       {
         id: 'zanizona-wycena',
-        t: 'Wycena jest za niska – co zrobić',
+        t: 'Wycena jest za niska? Co zrobić',
         bloki: [
           {
             typ: 'kroki',
@@ -1430,7 +1430,7 @@ const STALE: Poradnik[] = [
               { t: 'Poproś o kosztorys i uzasadnienie', o: 'Masz prawo zobaczyć, jakie ceny części i roboczogodzin przyjął ubezpieczyciel.' },
               { t: 'Złóż reklamację', o: 'Na piśmie, z własnym kosztorysem z warsztatu albo opinią rzeczoznawcy. Ubezpieczyciel odpowiada w 30 dni, w skomplikowanych sprawach do 60 dni.' },
               { t: 'Rzecznik Finansowy', o: 'Gdy reklamacja nie pomoże, możesz złożyć wniosek o interwencję lub postępowanie polubowne u Rzecznika Finansowego.' },
-              { t: 'Sąd', o: 'Ostatni krok – pozew o dopłatę. Odszkodowanie ma pokryć koszt przywrócenia auta do stanu sprzed szkody.' }
+              { t: 'Sąd', o: 'Ostatni krok to pozew o dopłatę. Odszkodowanie ma pokryć koszt przywrócenia auta do stanu sprzed szkody.' }
             ]
           },
           {
@@ -1442,9 +1442,9 @@ const STALE: Poradnik[] = [
       }
     ],
     faq: [
-      { q: 'Ile ubezpieczyciel ma czasu na wypłatę odszkodowania z OC?', a: '30 dni od zgłoszenia szkody. Gdy wyjaśnienie sprawy trwa dłużej – 14 dni od wyjaśnienia, ale nie później niż 90 dni od zgłoszenia.' },
-      { q: 'Czy osobie prywatnej należy się auto zastępcze z OC sprawcy?', a: 'Tak, jeśli brak auta jest uzasadnioną niedogodnością. Przy naprawie – na czas naprawy, przy szkodzie całkowitej – do wypłaty odszkodowania.' },
-      { q: 'Co zrobić, gdy odszkodowanie z OC jest za niskie?', a: 'Złożyć reklamację z własnym kosztorysem. Gdy to nie pomoże – zwrócić się do Rzecznika Finansowego albo do sądu.' }
+      { q: 'Ile ubezpieczyciel ma czasu na wypłatę odszkodowania z OC?', a: '30 dni od zgłoszenia szkody. Gdy wyjaśnienie sprawy trwa dłużej, 14 dni od wyjaśnienia, ale nie później niż 90 dni od zgłoszenia.' },
+      { q: 'Czy osobie prywatnej przysługuje auto zastępcze z OC sprawcy?', a: 'Tak, jeśli brak auta jest dla Ciebie realną niedogodnością. Przy naprawie na czas naprawy, przy szkodzie całkowitej do wypłaty odszkodowania.' },
+      { q: 'Co zrobić, gdy odszkodowanie z OC jest za niskie?', a: 'Złóż reklamację z własnym kosztorysem. Gdy to nie pomoże, zwróć się do Rzecznika Finansowego albo do sądu.' }
     ],
     powiazane: ['kolizja-bez-policji', 'sprawca-uciekl-brak-oc', 'odszkodowanie-za-dziure-w-drodze'],
     zrodla: [Z.wyplataOc, Z.autoZastepcze, Z.przedawnienie, Z.rf]
@@ -1453,9 +1453,9 @@ const STALE: Poradnik[] = [
     slug: 'odszkodowanie-za-dziure-w-drodze',
     kategoria: 'kolizja',
     ikona: 'dziura',
-    tytul: 'Dziura w drodze uszkodziła auto – jak dostać odszkodowanie (wzór pisma)',
+    tytul: 'Dziura w drodze uszkodziła auto: jak dostać odszkodowanie (wzór pisma)',
     krotko: 'Odszkodowanie za dziurę',
-    opis: 'Felga, opona, zawieszenie – za szkody spowodowane dziurą może zapłacić zarządca drogi. Jak to udokumentować, do kogo napisać i jak wygląda wniosek.',
+    opis: 'Felga, opona, zawieszenie. Za szkody przez dziurę może zapłacić zarządca drogi. Jak to udokumentować, do kogo napisać i jak wygląda wniosek.',
     generator: 'dziura',
     liczby: [
       { w: '30 dni', o: 'na decyzję ubezpieczyciela zarządcy' },
@@ -1470,9 +1470,9 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Zatrzymaj się bezpiecznie', o: 'Włącz światła awaryjne. Gdy uszkodzone jest koło, nie jedź dalej – możesz dodatkowo zniszczyć felgę.' },
+              { t: 'Zatrzymaj się bezpiecznie', o: 'Włącz światła awaryjne. Gdy uszkodzone jest koło, nie jedź dalej, bo zniszczysz jeszcze felgę.' },
               { t: 'Sfotografuj dziurę z bliska i z daleka', o: 'Połóż obok coś, co pokaże skalę (np. butelkę albo miarkę). Zrób też zdjęcia otoczenia: znaków (lub ich braku), numeru drogi, pobliskich budynków.' },
-              { t: 'Sfotografuj uszkodzenia auta', o: 'Oponę, felgę, zderzak – tak, żeby było widać, że to świeże uszkodzenia.' },
+              { t: 'Sfotografuj uszkodzenia auta', o: 'Oponę, felgę, zderzak. Tak, żeby było widać, że to świeże uszkodzenia.' },
               { t: 'Wezwij policję lub straż miejską', o: 'Notatka służb to najmocniejszy dowód. Zapisz też dane świadków.' }
             ]
           }
@@ -1493,7 +1493,7 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'p',
-            t: 'Na płatnych odcinkach autostrad zarządcą jest koncesjonariusz. Jeśli nie wiesz, czyja jest droga, zapytaj w urzędzie gminy – albo wpisz to do notatki policji.'
+            t: 'Na płatnych odcinkach autostrad zarządcą jest koncesjonariusz. Jeśli nie wiesz, czyja jest droga, zapytaj w urzędzie gminy albo poproś o wpisanie tego do notatki policji.'
           }
         ]
       },
@@ -1505,7 +1505,7 @@ const STALE: Poradnik[] = [
             typ: 'kroki',
             elementy: [
               { t: 'Napisz do zarządcy drogi', o: 'Opisz miejsce, datę i przebieg zdarzenia, uszkodzenia i żądaną kwotę. Dołącz zdjęcia, notatkę policji, kosztorys lub faktury za naprawę. Wzór wypełnisz niżej.' },
-              { t: 'Zarządca przekaże sprawę ubezpieczycielowi', o: 'Większość zarządców ma OC. Możesz też zgłosić szkodę bezpośrednio do jego ubezpieczyciela – ma 30 dni na decyzję.' },
+              { t: 'Zarządca przekaże sprawę ubezpieczycielowi', o: 'Większość zarządców ma OC. Możesz też zgłosić szkodę wprost jego ubezpieczycielowi, który ma 30 dni na decyzję.' },
               { t: 'Zachowaj kopie', o: 'Wniosek wyślij listem poleconym albo złóż w kancelarii urzędu i weź potwierdzenie.' }
             ]
           },
@@ -1524,15 +1524,15 @@ const STALE: Poradnik[] = [
             typ: 'lista',
             elementy: [
               'złóż odwołanie z dodatkowymi dowodami (np. zgłoszenia mieszkańców o tej samej dziurze),',
-              'skorzystaj z AC, jeśli je masz – ubezpieczyciel sam dochodzi potem pieniędzy od zarządcy, ale możesz stracić zniżki,',
-              'ostatnia droga to pozew – roszczenie przedawnia się co do zasady po 3 latach.'
+              'skorzystaj z AC, jeśli je masz. Ubezpieczyciel sam odzyska potem pieniądze od zarządcy, ale możesz stracić zniżki,',
+              'ostatnia droga to pozew. Roszczenie przedawnia się co do zasady po 3 latach.'
             ]
           }
         ]
       }
     ],
     faq: [
-      { q: 'Kto płaci za uszkodzenie auta na dziurze?', a: 'Zarządca drogi (gmina, powiat, województwo lub GDDKiA) albo jego ubezpieczyciel – jeśli zaniedbał utrzymanie drogi.' },
+      { q: 'Kto płaci za uszkodzenie auta na dziurze?', a: 'Zarządca drogi (gmina, powiat, województwo lub GDDKiA) albo jego ubezpieczyciel, jeśli zaniedbał utrzymanie drogi.' },
       { q: 'Jak udokumentować szkodę na dziurze?', a: 'Zdjęcia dziury ze skalą i otoczenia, zdjęcia uszkodzeń, notatka policji lub straży miejskiej, dane świadków i kosztorys naprawy.' },
       { q: 'Ile czasu jest na zgłoszenie szkody z dziury?', a: 'Co do zasady 3 lata. Im szybciej jednak zgłosisz szkodę, tym łatwiej ją udowodnić.' }
     ],
@@ -1545,7 +1545,7 @@ const STALE: Poradnik[] = [
     slug: 'przeglad-techniczny-terminy-koszt',
     kategoria: 'codzienne',
     ikona: 'przeglad',
-    tytul: 'Przegląd techniczny auta – terminy, cena 2026 i co gdy auto nie przejdzie',
+    tytul: 'Przegląd techniczny auta: terminy, cena w 2026 i co, gdy auto nie przejdzie',
     krotko: 'Przegląd techniczny',
     opis: 'Kiedy robić badanie techniczne, ile kosztuje w 2026 roku, co się dzieje przy negatywnym wyniku i czym grozi jazda bez ważnego przeglądu.',
     liczby: [
@@ -1563,7 +1563,7 @@ const STALE: Poradnik[] = [
             elementy: [
               { t: 'Nowe auto: po 3 latach', o: 'Pierwsze badanie przed upływem 3 lat od pierwszej rejestracji.' },
               { t: 'Potem: po 2 latach', o: 'Drugie badanie przed upływem kolejnych 2 lat.' },
-              { t: 'Dalej: co roku', o: 'Każde następne badanie – raz w roku.' },
+              { t: 'Dalej: co roku', o: 'Każde następne badanie raz w roku.' },
               { t: 'Auto z LPG: zawsze co roku', o: 'Bez względu na wiek auta, bo badana jest też instalacja gazowa.' }
             ]
           },
@@ -1573,7 +1573,7 @@ const STALE: Poradnik[] = [
           },
           {
             typ: 'uwaga',
-            t: 'Badanie zrobione wcześniej skraca ważność – kolejny termin liczy się od dnia badania, nie od starej daty.'
+            t: 'Badanie zrobione wcześniej skraca ważność. Kolejny termin liczysz od dnia badania, nie od starej daty.'
           }
         ]
       },
@@ -1583,7 +1583,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Badanie auta osobowego kosztuje 149 zł, a z instalacją gazową 245 zł (149 zł plus 96 zł za sprawdzenie LPG). Płacisz przed badaniem i pieniądze nie wracają, jeśli auto nie przejdzie. Za spóźniony przegląd nie ma dodatkowej opłaty – głośne zapowiedzi „podwójnej ceny” to wciąż tylko projekty.'
+            t: 'Badanie auta osobowego kosztuje 149 zł, a z instalacją gazową 245 zł (149 zł plus 96 zł za sprawdzenie LPG). Płacisz przed badaniem i pieniądze nie wracają, jeśli auto nie przejdzie. Za spóźniony przegląd nie ma dodatkowej opłaty. Głośne zapowiedzi „podwójnej ceny” to wciąż tylko projekty.'
           }
         ]
       },
@@ -1607,10 +1607,10 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'grozi mandat, a policja może zatrzymać dowód rejestracyjny – dziś zwykle elektronicznie, wpisem w systemie,',
+              'grozi mandat, a policja może zatrzymać dowód rejestracyjny. Dziś robi to zwykle elektronicznie, wpisem w systemie,',
               'gdy auto zagraża bezpieczeństwu, może zostać odholowane na koszt właściciela,',
               'ubezpieczyciel z AC może obniżyć lub odmówić wypłaty, jeśli usterka przyczyniła się do szkody,',
-              'z OC poszkodowany i tak dostanie pieniądze – ale przy ewidentnej usterce (np. hamulców) sprawa może się skomplikować.'
+              'z OC poszkodowany i tak dostanie pieniądze, ale przy oczywistej usterce (np. hamulców) sprawa może się skomplikować.'
             ]
           }
         ]
@@ -1618,7 +1618,7 @@ const STALE: Poradnik[] = [
     ],
     faq: [
       { q: 'Ile kosztuje przegląd samochodu w 2026 roku?', a: '149 zł za auto osobowe i 245 zł za auto z instalacją LPG.' },
-      { q: 'Co ile lat robi się przegląd nowego samochodu?', a: 'Pierwszy przed upływem 3 lat od rejestracji, drugi po kolejnych 2 latach, a potem co roku. Auta z LPG – co roku.' },
+      { q: 'Co ile lat robi się przegląd nowego samochodu?', a: 'Pierwszy przed upływem 3 lat od rejestracji, drugi po kolejnych 2 latach, a potem co roku. Auta z LPG co roku.' },
       { q: 'Czy za przegląd po terminie płaci się więcej?', a: 'Nie, cena jest taka sama. Jazda bez ważnego badania grozi jednak mandatem i zatrzymaniem dowodu rejestracyjnego.' }
     ],
     powiazane: ['zgubiony-dowod-rejestracyjny-prawo-jazdy', 'kontrola-drogowa-prawa-kierowcy', 'zima-w-samochodzie'],
@@ -1628,7 +1628,7 @@ const STALE: Poradnik[] = [
     slug: 'zgubiony-dowod-rejestracyjny-prawo-jazdy',
     kategoria: 'codzienne',
     ikona: 'dokumenty',
-    tytul: 'Zgubiony dowód rejestracyjny lub prawo jazdy – co zrobić i ile to kosztuje',
+    tytul: 'Zgubiony dowód rejestracyjny lub prawo jazdy: co zrobić i ile to kosztuje',
     krotko: 'Zgubione dokumenty auta',
     opis: 'Zgubiłeś albo ktoś ukradł Ci dowód rejestracyjny lub prawo jazdy? Gdzie to zgłosić, jak dostać wtórnik i czy w międzyczasie możesz jeździć.',
     liczby: [
@@ -1646,17 +1646,17 @@ const STALE: Poradnik[] = [
             elementy: [
               { t: 'Kradzież? Najpierw policja', o: 'Gdy dokument (albo tablice) ukradziono, zgłoś to na policji.' },
               { t: 'Wniosek o wtórnik w 30 dni', o: 'W wydziale komunikacji, w którym auto jest zarejestrowane. Zabierz dowód osobisty i podpisz oświadczenie o utracie dokumentu.' },
-              { t: 'Pozwolenie czasowe', o: 'Na czas oczekiwania możesz dostać pozwolenie czasowe ważne 30 dni – oddajesz je przy odbiorze nowego dowodu.' },
+              { t: 'Pozwolenie czasowe', o: 'Na czas czekania możesz dostać pozwolenie czasowe ważne 30 dni. Oddajesz je przy odbiorze nowego dowodu.' },
               { t: 'Odbiór', o: 'Nowy dowód zwykle jest gotowy w ciągu 30 dni. Status sprawdzisz na info-car.pl.' }
             ]
           },
           {
             typ: 'p',
-            t: 'Przykładowe opłaty (Warszawa): 54 zł za nowy dowód i 18,50 zł za pozwolenie czasowe. Stawki mogą się zmieniać – sprawdź je w swoim urzędzie przed wizytą.'
+            t: 'Przykładowe opłaty (Warszawa): 54 zł za nowy dowód i 18,50 zł za pozwolenie czasowe. Stawki się zmieniają, więc sprawdź je w swoim urzędzie przed wizytą.'
           },
           {
             typ: 'uwaga',
-            t: 'W Polsce nie musisz wozić dowodu rejestracyjnego – policja sprawdza dane w systemie. Ale za granicę bez papierowego dokumentu (lub pozwolenia czasowego) nie wyjedziesz.'
+            t: 'W Polsce nie musisz wozić dowodu rejestracyjnego, bo policja sprawdza dane w systemie. Za granicę bez papierowego dokumentu (albo pozwolenia czasowego) jednak nie wyjedziesz.'
           }
         ]
       },
@@ -1667,8 +1667,8 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Złóż wniosek o wtórnik', o: 'Przez internet (usługa „Wydanie wtórnika prawa jazdy”, profil zaufany) albo w urzędzie – starostwie, urzędzie miasta lub dzielnicy.' },
-              { t: 'Przygotuj zdjęcie i opłatę', o: 'Opłata wynosi 100 zł. Online potrzebne jest zdjęcie w formie pliku – wymagania są opisane na gov.pl.' },
+              { t: 'Złóż wniosek o wtórnik', o: 'Przez internet (usługa „Wydanie wtórnika prawa jazdy”, profil zaufany) albo w urzędzie: starostwie, urzędzie miasta lub dzielnicy.' },
+              { t: 'Przygotuj zdjęcie i opłatę', o: 'Opłata wynosi 100 zł. Online wgrywasz zdjęcie jako plik. Wymagania znajdziesz na gov.pl.' },
               { t: 'Poczekaj na dokument', o: 'Zwykle do 9 dni roboczych. Gotowość sprawdzisz na info-car.pl.' }
             ]
           },
@@ -1683,7 +1683,7 @@ const STALE: Poradnik[] = [
     faq: [
       { q: 'Ile kosztuje wtórnik dowodu rejestracyjnego?', a: 'W Warszawie 54 zł za dowód i 18,50 zł za pozwolenie czasowe na czas oczekiwania. Stawki sprawdź w swoim urzędzie.' },
       { q: 'Ile kosztuje wtórnik prawa jazdy i jak długo się czeka?', a: '100 zł. Urząd wydaje dokument zwykle w ciągu 9 dni roboczych.' },
-      { q: 'Czy muszę wozić dowód rejestracyjny?', a: 'W Polsce nie – wystarczy dokument tożsamości, a policja sprawdzi dane w systemie. Za granicą potrzebny jest papierowy dokument.' }
+      { q: 'Czy muszę wozić dowód rejestracyjny?', a: 'W Polsce nie. Wystarczy dokument tożsamości, a policja sprawdzi dane w systemie. Za granicą potrzebujesz papierowego dokumentu.' }
     ],
     powiazane: ['kontrola-drogowa-prawa-kierowcy', 'wyjazd-autem-za-granice', 'przeglad-techniczny-terminy-koszt'],
     zrodla: [Z.wtornikDowodu, Z.wtornikPj, Z.dokumentyKierowcy]
@@ -1692,11 +1692,11 @@ const STALE: Poradnik[] = [
     slug: 'kontrola-drogowa-prawa-kierowcy',
     kategoria: 'codzienne',
     ikona: 'kontrola',
-    tytul: 'Kontrola drogowa – prawa i obowiązki kierowcy, dokumenty, mandat',
+    tytul: 'Kontrola drogowa: prawa i obowiązki kierowcy, dokumenty, mandat',
     krotko: 'Kontrola drogowa',
     opis: 'Jak zachować się po zatrzymaniu przez policję, jakie dokumenty musisz mieć, kto w ogóle może Cię zatrzymać i co się dzieje, gdy nie przyjmiesz mandatu.',
     liczby: [
-      { w: '1 dokument', o: 'wystarczy w Polsce – dowód tożsamości' },
+      { w: '1 dokument', o: 'wystarczy w Polsce: dowód tożsamości' },
       { w: 'po cywilnemu', o: 'policjant zatrzyma Cię tylko w terenie zabudowanym' },
       { w: 'sąd', o: 'rozstrzyga, gdy odmówisz mandatu' }
     ],
@@ -1711,7 +1711,7 @@ const STALE: Poradnik[] = [
               { t: 'Zatrzymaj się w bezpiecznym miejscu', o: 'Zwolnij, zjedź na pobocze lub zatokę i włącz światła awaryjne.' },
               { t: 'Zostań w aucie', o: 'Wysiadasz tylko na polecenie. Uchyl szybę i trzymaj ręce na kierownicy, żeby policjant je widział.' },
               { t: 'Wysłuchaj powodu kontroli', o: 'Policjant przedstawia się, podaje stopień i powód zatrzymania. Masz prawo poprosić o legitymację służbową.' },
-              { t: 'Okaż dokument tożsamości', o: 'Dowód osobisty, paszport albo dokument w mObywatelu. Spokojnie, bez sporów – zastrzeżenia zgłosisz później.' }
+              { t: 'Okaż dokument tożsamości', o: 'Dowód osobisty, paszport albo dokument w mObywatelu. Spokojnie i bez kłótni. Zastrzeżenia zgłosisz później.' }
             ]
           }
         ]
@@ -1723,10 +1723,10 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'policjant w mundurze – wszędzie,',
-              'policjant po cywilnemu – tylko w obszarze zabudowanym; musi od razu okazać legitymację, a w nocy używać tarczy lub latarki z czerwonym światłem,',
-              'w nocy poza obszarem zabudowanym – tylko umundurowany policjant przy oznakowanym radiowozie,',
-              'także inne służby, np. Inspekcja Transportu Drogowego czy Straż Graniczna – w swoim zakresie.'
+              'policjant w mundurze: wszędzie,',
+              'policjant po cywilnemu tylko w obszarze zabudowanym. Musi od razu pokazać legitymację, a w nocy używać tarczy lub latarki z czerwonym światłem,',
+              'w nocy poza obszarem zabudowanym tylko umundurowany policjant przy oznakowanym radiowozie,',
+              'także inne służby, np. Inspekcja Transportu Drogowego czy Straż Graniczna, w swoim zakresie.'
             ]
           }
         ]
@@ -1737,26 +1737,26 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'W Polsce wystarczy dokument tożsamości. Prawa jazdy, dowodu rejestracyjnego i potwierdzenia OC nie musisz wozić – policja sprawdza je w systemie CEPiK. Wyjątek: auta firmowe i sytuacje, w których dane trudno sprawdzić – wtedy papiery przyspieszą kontrolę. Za granicą zawsze potrzebujesz fizycznych dokumentów.'
+            t: 'W Polsce wystarczy dokument tożsamości. Prawa jazdy, dowodu rejestracyjnego i potwierdzenia OC nie musisz wozić, bo policja sprawdza je w systemie CEPiK. Wyjątek to auta firmowe i sytuacje, w których dane trudno sprawdzić. Wtedy papiery przyspieszą kontrolę. Za granicą zawsze potrzebujesz papierowych dokumentów.'
           }
         ]
       },
       {
         id: 'mandat',
-        t: 'Mandat – przyjąć czy nie',
+        t: 'Mandat: przyjąć czy nie',
         bloki: [
           {
             typ: 'p',
-            t: 'Masz prawo odmówić przyjęcia mandatu. Wtedy policja kieruje wniosek o ukaranie do sądu, który rozpatrzy sprawę – i może wymierzyć karę niższą albo wyższą niż mandat, a do tego doliczyć koszty postępowania.'
+            t: 'Możesz odmówić przyjęcia mandatu. Policja kieruje wtedy wniosek o ukaranie do sądu. Sąd może dać karę niższą albo wyższą niż mandat i doliczyć koszty postępowania.'
           },
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Przyjęty mandat jest od razu prawomocny. Sąd może go uchylić tylko wtedy, gdy czyn w ogóle nie był wykroczeniem – wniosek trzeba złożyć w ciągu 7 dni.'
+            t: 'Przyjęty mandat od razu jest prawomocny. Sąd uchyli go tylko wtedy, gdy czyn w ogóle nie był wykroczeniem. Wniosek złożysz w ciągu 7 dni.'
           },
           {
             typ: 'p',
-            t: 'Policjant może też poprzestać na pouczeniu. Gdy uważasz, że funkcjonariusz złamał przepisy, możesz złożyć skargę – pisemnie lub elektronicznie, najlepiej z opisem i dowodami.'
+            t: 'Policjant może też skończyć na pouczeniu. Jeśli uważasz, że złamał przepisy, złóż skargę na piśmie albo elektronicznie, najlepiej z opisem i dowodami.'
           }
         ]
       }
@@ -1773,12 +1773,12 @@ const STALE: Poradnik[] = [
     slug: 'wyjazd-autem-za-granice',
     kategoria: 'codzienne',
     ikona: 'granica',
-    tytul: 'Wyjazd autem za granicę – Zielona Karta, winiety, obowiązkowe wyposażenie',
+    tytul: 'Wyjazd autem za granicę: Zielona Karta, winiety, obowiązkowe wyposażenie',
     krotko: 'Autem za granicę',
     opis: 'Lista rzeczy do sprawdzenia przed wyjazdem samochodem za granicę: dokumenty, Zielona Karta, winiety i wyposażenie wymagane w popularnych krajach.',
     liczby: [
       { w: '8 krajów', o: 'wymaga Zielonej Karty (m.in. Turcja, Albania)' },
-      { w: 'papierowe', o: 'prawo jazdy i dowód – mObywatel za granicą nie działa' },
+      { w: 'papierowe', o: 'prawo jazdy i dowód, bo mObywatel za granicą nie działa' },
       { w: 'e-winieta', o: 'Czechy, Słowacja, Austria' }
     ],
     sekcje: [
@@ -1789,10 +1789,10 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'fizyczne prawo jazdy – za granicą aplikacja mObywatel nie jest uznawana,',
+              'papierowe prawo jazdy, bo za granicą aplikacja mObywatel nie jest uznawana,',
               'dowód rejestracyjny i potwierdzenie ważnego OC,',
               'dowód osobisty lub paszport dla każdego pasażera,',
-              'przy aucie firmowym lub leasingowym – dokument potwierdzający prawo do korzystania z auta.'
+              'przy aucie firmowym lub leasingowym dokument, który potwierdza Twoje prawo do korzystania z auta.'
             ]
           }
         ]
@@ -1808,7 +1808,7 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Poproś swojego ubezpieczyciela OC', o: 'Zielonej Karty nie kupuje się osobno – wydaje ją towarzystwo, w którym masz OC. Wiele robi to za darmo, część pobiera kilkanaście–kilkadziesiąt złotych.' },
+              { t: 'Poproś swojego ubezpieczyciela OC', o: 'Zielonej Karty nie kupujesz osobno. Wydaje ją firma, w której masz OC. Wiele robi to za darmo, część bierze kilkanaście–kilkadziesiąt złotych.' },
               { t: 'Sprawdź ważność', o: 'Zielona Karta nie może być ważna dłużej niż Twoja polisa OC.' },
               { t: 'Nie masz jej na granicy?', o: 'Trzeba będzie kupić tzw. OC graniczne. W niektórych krajach (np. Białoruś) to jedyna możliwość.' }
             ]
@@ -1822,10 +1822,10 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'Czechy – elektroniczna winieta na płatne autostrady,',
-              'Słowacja – elektroniczna winieta przypisana do numeru rejestracyjnego,',
-              'Austria – winieta elektroniczna lub naklejana, a na wybranych odcinkach dodatkowe opłaty,',
-              'Włochy i Chorwacja – bez winiet, płacisz na bramkach za przejechany odcinek.'
+              'Czechy: elektroniczna winieta na płatne autostrady,',
+              'Słowacja: elektroniczna winieta przypisana do numeru rejestracyjnego,',
+              'Austria: winieta elektroniczna albo naklejana, a na wybranych odcinkach dodatkowe opłaty,',
+              'Włochy i Chorwacja: bez winiet, płacisz na bramkach za przejechany odcinek.'
             ]
           },
           {
@@ -1857,7 +1857,7 @@ const STALE: Poradnik[] = [
     faq: [
       { q: 'W jakich krajach potrzebna jest Zielona Karta?', a: 'M.in. w Albanii, Azerbejdżanie, Maroku, Mołdawii, Macedonii Północnej, Tunezji, Turcji i Ukrainie. W krajach UE wystarczy polskie OC.' },
       { q: 'Czy za granicą wystarczy prawo jazdy w mObywatelu?', a: 'Nie. Za granicą potrzebujesz fizycznego prawa jazdy i dowodu rejestracyjnego.' },
-      { q: 'Ile kosztuje Zielona Karta?', a: 'Zależy od ubezpieczyciela OC – wiele firm wydaje ją bezpłatnie, inne pobierają zwykle kilkanaście–kilkadziesiąt złotych.' }
+      { q: 'Ile kosztuje Zielona Karta?', a: 'Zależy od ubezpieczyciela OC. Wiele firm wydaje ją za darmo, inne biorą zwykle kilkanaście–kilkadziesiąt złotych.' }
     ],
     powiazane: ['zgubiony-dowod-rejestracyjny-prawo-jazdy', 'awaria-na-autostradzie', 'zima-w-samochodzie'],
     zrodla: [Z.zielonaKarta, Z.wakacjeAutem, Z.dokumentyKierowcy]
@@ -1866,9 +1866,9 @@ const STALE: Poradnik[] = [
     slug: 'zima-w-samochodzie',
     kategoria: 'bezpieczenstwo',
     ikona: 'zima',
-    tytul: 'Zima w samochodzie – mandat za nieodśnieżone auto, akumulator, kable',
+    tytul: 'Zima w samochodzie: mandat za nieodśnieżone auto, akumulator, kable',
     krotko: 'Zima w aucie',
-    opis: 'Mandat za nieodśnieżone auto, rozładowany akumulator i zamarznięte zamki – jak przygotować auto do zimy i co zrobić, gdy rano nie chce odpalić.',
+    opis: 'Mandat za nieodśnieżone auto, rozładowany akumulator i zamarznięte zamki. Jak przygotować auto do zimy i co zrobić, gdy rano nie chce odpalić.',
     liczby: [
       { w: '3000 zł', o: 'mandatu może kosztować nieodśnieżone auto' },
       { w: '1 min', o: 'maks. pracy silnika na postoju w mieście' },
@@ -1877,40 +1877,40 @@ const STALE: Poradnik[] = [
     sekcje: [
       {
         id: 'odsniezanie',
-        t: 'Odśnieżanie – co i dlaczego',
+        t: 'Co odśnieżyć i dlaczego',
         bloki: [
           {
             typ: 'lista',
             elementy: [
-              'wszystkie szyby i lusterka – kierowca musi mieć dostateczne pole widzenia,',
-              'dach i maskę – zsuwający się śnieg i lód zasłoni Ci szybę albo uderzy w auto za Tobą,',
-              'światła – zaklejone śniegiem lampy to osobne wykroczenie,',
-              'tablice rejestracyjne – muszą być czytelne.'
+              'wszystkie szyby i lusterka, bo musisz dobrze widzieć wszystko wokół auta,',
+              'dach i maskę, bo zsuwający się śnieg i lód zasłoni Ci szybę albo uderzy w auto za Tobą,',
+              'światła, bo zaklejone śniegiem lampy to osobne wykroczenie,',
+              'tablice rejestracyjne, bo muszą być czytelne.'
             ]
           },
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'Za jazdę nieodśnieżonym autem mandat może sięgnąć 3000 zł, a do tego dochodzą punkty karne. Nie zostawiaj też pracującego silnika na postoju w terenie zabudowanym dłużej niż minutę – to również wykroczenie.'
+            t: 'Za jazdę nieodśnieżonym autem mandat może sięgnąć 3000 zł, do tego punkty karne. Nie zostawiaj też pracującego silnika na postoju w terenie zabudowanym dłużej niż minutę. To również wykroczenie.'
           }
         ]
       },
       {
         id: 'kable',
-        t: 'Rozładowany akumulator – odpalanie z kabli',
+        t: 'Rozładowany akumulator: odpalanie z kabli',
         bloki: [
           {
             typ: 'kroki',
             elementy: [
               { t: 'Wyłącz oba auta i odbiorniki', o: 'Ogrzewanie, radio, światła. Ustaw auta tak, żeby się nie stykały.' },
-              { t: 'Czerwony kabel: plus – plus', o: 'Najpierw do plusa sprawnego akumulatora, potem do plusa rozładowanego.' },
-              { t: 'Czarny kabel: minus – masa', o: 'Do minusa sprawnego akumulatora, a drugi koniec do metalowej, niemalowanej części silnika rozładowanego auta – z dala od akumulatora.' },
-              { t: 'Odpal dawcę, potem swoje auto', o: 'Odczekaj kilka minut. Kręć rozrusznikiem kilkanaście sekund, z przerwami – najwyżej 4–5 prób. Odłącz kable w odwrotnej kolejności.' }
+              { t: 'Czerwony kabel: plus do plusa', o: 'Najpierw do plusa sprawnego akumulatora, potem do plusa rozładowanego.' },
+              { t: 'Czarny kabel: minus do masy', o: 'Do minusa sprawnego akumulatora, a drugi koniec do metalowej, niemalowanej części silnika rozładowanego auta, z dala od akumulatora.' },
+              { t: 'Odpal dawcę, potem swoje auto', o: 'Odczekaj kilka minut. Kręć rozrusznikiem po kilkanaście sekund, z przerwami, najwyżej 4–5 razy. Odłącz kable w odwrotnej kolejności.' }
             ]
           },
           {
             typ: 'uwaga',
-            t: 'Uważaj na iskry przy akumulatorze – może wydzielać łatwopalny wodór. Dawca powinien mieć silnik na to samo paliwo i podobny akumulator. W hybrydzie i elektryku sprawdź w instrukcji, czy wolno odpalać (lub pomagać) z kabli.'
+            t: 'Uważaj na iskry przy akumulatorze, bo może wydzielać łatwopalny wodór. Auto, które pomaga, powinno mieć silnik na to samo paliwo i podobny akumulator. W hybrydzie i elektryku sprawdź w instrukcji, czy wolno odpalać z kabli albo pomagać innym.'
           }
         ]
       },
@@ -1925,21 +1925,21 @@ const STALE: Poradnik[] = [
               'zimowy płyn do spryskiwaczy (zapasowy),',
               'kable rozruchowe albo ładowany booster (powerbank rozruchowy),',
               'koc, rękawiczki, latarkę i naładowany powerbank do telefonu,',
-              'odmrażacz do zamków – trzymaj go w domu lub w kieszeni, nie w zamarzniętym aucie.'
+              'odmrażacz do zamków. Trzymaj go w domu albo w kieszeni, nie w zamarzniętym aucie.'
             ]
           },
           {
             typ: 'p',
-            t: 'Zamarzniętych drzwi i szyb nie polewaj gorącą wodą – szyba może pęknąć od różnicy temperatur. Lepiej użyć odmrażacza albo poczekać, aż nawiew rozgrzeje szybę od środka.'
+            t: 'Nie polewaj zamarzniętych drzwi i szyb gorącą wodą, bo szyba może pęknąć od różnicy temperatur. Użyj odmrażacza albo poczekaj, aż nawiew rozgrzeje szybę od środka.'
           },
-          { typ: 'link', t: 'Akcesoria zimowe – co kupić i na co uważać', o: 'Skrobaczka, booster, prostownik, łańcuchy – na co patrzeć przy zakupie i gdzie porównać ceny.', href: '/akcesoria/zimowe/' }
+          { typ: 'link', t: 'Akcesoria zimowe: co kupić i na co uważać', o: 'Skrobaczka, booster, prostownik, łańcuchy. Na co patrzeć przy zakupie i gdzie porównać ceny.', href: '/akcesoria/zimowe/' }
         ]
       }
     ],
     faq: [
-      { q: 'Jaki jest mandat za nieodśnieżony samochód?', a: 'Może sięgnąć nawet 3000 zł, a do tego dochodzą punkty karne – zależnie od tego, czy chodzi o widoczność, zsuwający się śnieg, światła czy tablice.' },
-      { q: 'Jak podłączyć kable rozruchowe?', a: 'Czerwony: plus sprawnego – plus rozładowanego. Czarny: minus sprawnego – masa (metal silnika) w rozładowanym aucie. Odłączasz w odwrotnej kolejności.' },
-      { q: 'Czy można odśnieżać auto z włączonym silnikiem?', a: 'W terenie zabudowanym silnik na postoju może pracować najwyżej minutę – dłuższe grzanie auta jest wykroczeniem.' }
+      { q: 'Jaki jest mandat za nieodśnieżony samochód?', a: 'Nawet 3000 zł, do tego punkty karne. Zależy, czy chodzi o widoczność, zsuwający się śnieg, światła czy tablice.' },
+      { q: 'Jak podłączyć kable rozruchowe?', a: 'Czerwony łączy plus sprawnego akumulatora z plusem rozładowanego. Czarny łączy minus sprawnego z masą (metalem silnika) w rozładowanym aucie. Odłączasz w odwrotnej kolejności.' },
+      { q: 'Czy można odśnieżać auto z włączonym silnikiem?', a: 'W terenie zabudowanym silnik na postoju może pracować najwyżej minutę. Dłuższe grzanie auta to wykroczenie.' }
     ],
     powiazane: ['jazda-we-mgle', 'awaria-na-autostradzie', 'przeglad-techniczny-terminy-koszt'],
     zrodla: [Z.zimaInteria, Z.kable, Z.prd]
@@ -1949,13 +1949,13 @@ const STALE: Poradnik[] = [
     slug: 'jak-sprawdzic-czy-auto-jest-kradzione',
     kategoria: 'sprawdzenie',
     ikona: 'kradziez',
-    tytul: 'Jak sprawdzić, czy auto nie jest kradzione – 6 kroków przed zakupem',
+    tytul: 'Jak sprawdzić, czy auto nie jest kradzione: 6 kroków przed zakupem',
     krotko: 'Czy auto nie jest kradzione',
     opis: 'Zanim zapłacisz za używane auto, sprawdź w kilku miejscach jego numer VIN i dokumenty. Pokazujemy, gdzie patrzeć, jakie sygnały powinny zapalić czerwoną lampkę i co zrobić, gdy coś się nie zgadza.',
     liczby: [
-      { w: '17 znaków', o: 'numer VIN – musi być wszędzie taki sam' },
+      { w: '17 znaków', o: 'numer VIN, wszędzie taki sam' },
       { w: '0 zł', o: 'sprawdzenie w Historii Pojazdu (gov.pl)' },
-      { w: '2 komplety', o: 'kluczyków – brak jednego to sygnał ostrzegawczy' }
+      { w: '2 komplety', o: 'kluczyków. Brak jednego to sygnał ostrzegawczy' }
     ],
     sekcje: [
       {
@@ -1968,9 +1968,9 @@ const STALE: Poradnik[] = [
               { t: 'Porównaj VIN w kilku miejscach', o: 'Numer pod przednią szybą, na tabliczce znamionowej (często na słupku drzwi), na nadwoziu i w dowodzie rejestracyjnym (pole E) musi być identyczny. Każda różnica, ślady szlifowania czy przyklejona tabliczka to powód, żeby odpuścić.' },
               { t: 'Sprawdź auto w Historii Pojazdu', o: 'Na historiapojazdu.gov.pl wpisz numer rejestracyjny, VIN i datę pierwszej rejestracji. Porównaj markę, model, silnik i kolor z autem, które oglądasz.' },
               { t: 'Sprawdź OC w bazie UFG', o: 'Na ufg.pl sprawdzisz po numerze rejestracyjnym lub VIN, czy auto ma ważne OC. Brak polisy przy aucie „na co dzień jeżdżonym” jest dziwny.' },
-              { t: 'Obejrzyj dokumenty', o: 'Szukaj skreśleń, przeróbek i poprawek w dowodzie rejestracyjnym. Gdy właścicieli jest dwóch, umowę muszą podpisać obaj – pełnomocnictwo łatwo podrobić.' },
+              { t: 'Obejrzyj dokumenty', o: 'Szukaj skreśleń, przeróbek i poprawek w dowodzie rejestracyjnym. Gdy właścicieli jest dwóch, umowę podpisują obaj, bo pełnomocnictwo łatwo podrobić.' },
               { t: 'Policz kluczyki', o: 'Brak drugiego oryginalnego kluczyka nie musi oznaczać kradzieży, ale zapytaj, co się z nim stało, i uwzględnij to w cenie.' },
-              { t: 'Sprawdź historię auta za granicą', o: 'Auta sprowadzone mają historię w bazach innych krajów – płatny raport po VIN pokaże m.in. zgłoszenia kradzieży, szkody i przebiegi spoza Polski.' }
+              { t: 'Sprawdź historię auta za granicą', o: 'Auta sprowadzone mają historię w bazach innych krajów. Płatny raport po VIN pokaże m.in. zgłoszenia kradzieży, szkody i przebiegi spoza Polski.' }
             ]
           },
           {
@@ -1986,11 +1986,11 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'cena wyraźnie niższa niż za podobne auta – sprzedawcy zależy na szybkiej transakcji,',
+              'cena wyraźnie niższa niż za podobne auta, bo sprzedawcy zależy na szybkiej transakcji,',
               'sprzedawca nie chce pokazać dowodu osobistego albo dane w umowie nie zgadzają się z dowodem rejestracyjnym,',
               'spotkanie „na parkingu pod marketem”, a nie pod adresem sprzedawcy,',
-              'nowe lub nieoryginalne stacyjka, zamki, szyby – ślady wymiany po włamaniu,',
-              'brak karty pojazdu, gdy auto powinno ją mieć – wtórnik łatwo zdobyć.'
+              'nowe lub nieoryginalne stacyjka, zamki, szyby, czyli ślady wymiany po włamaniu,',
+              'brak karty pojazdu, gdy auto powinno ją mieć, bo wtórnik łatwo zdobyć.'
             ]
           }
         ]
@@ -2001,7 +2001,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Zgłoś to od razu na policji. Auto wraca do prawowitego właściciela – albo do ubezpieczyciela, jeśli ten wypłacił już odszkodowanie z AC. Pieniądze możesz próbować odzyskać od sprzedawcy, ale musisz wykazać, że kupiłeś auto w dobrej wierze. Dlatego zachowaj umowę, potwierdzenie przelewu i korespondencję ze sprzedawcą.'
+            t: 'Zgłoś to od razu na policji. Auto wraca do prawowitego właściciela albo do ubezpieczyciela, jeśli ten wypłacił już odszkodowanie z AC. Pieniądze możesz próbować odzyskać od sprzedawcy, ale musisz wykazać, że kupiłeś auto w dobrej wierze. Dlatego zachowaj umowę, potwierdzenie przelewu i korespondencję ze sprzedawcą.'
           }
         ]
       }
@@ -2009,7 +2009,7 @@ const STALE: Poradnik[] = [
     faq: [
       { q: 'Jak za darmo sprawdzić, czy auto nie jest kradzione?', a: 'Porównaj VIN na aucie i w dokumentach, sprawdź auto na historiapojazdu.gov.pl i OC na ufg.pl. W razie wątpliwości policja na komisariacie sprawdzi, czy pojazd nie jest poszukiwany.' },
       { q: 'Gdzie znaleźć numer VIN w samochodzie?', a: 'Zwykle pod przednią szybą od strony kierowcy, na tabliczce znamionowej (najczęściej na słupku drzwi) i na nadwoziu w komorze silnika. W dowodzie rejestracyjnym to pole E.' },
-      { q: 'Co się dzieje z kradzionym autem kupionym w dobrej wierze?', a: 'Wraca do właściciela lub ubezpieczyciela. Kupujący może dochodzić zwrotu pieniędzy od sprzedawcy – najlepiej z umową i potwierdzeniem przelewu.' }
+      { q: 'Co się dzieje z kradzionym autem kupionym w dobrej wierze?', a: 'Wraca do właściciela albo ubezpieczyciela. Ty możesz domagać się zwrotu pieniędzy od sprzedawcy, najlepiej z umową i potwierdzeniem przelewu.' }
     ],
     powiazane: ['numer-vin-co-oznacza', 'oszustwa-przy-zakupie-auta', 'umowa-kupna-sprzedazy-samochodu'],
     zrodla: [Z.kradzioneLink4, Z.historia, Z.ufgStrona]
@@ -2018,11 +2018,11 @@ const STALE: Poradnik[] = [
     slug: 'numer-vin-co-oznacza',
     kategoria: 'sprawdzenie',
     ikona: 'vin',
-    tytul: 'Numer VIN – co oznacza 17 znaków i jak go odczytać',
+    tytul: 'Numer VIN: co oznacza 17 znaków i jak go odczytać',
     krotko: 'Co kryje numer VIN',
     opis: 'VIN to „PESEL” auta: 17 znaków, z których odczytasz producenta, a często też model i rok. Wyjaśniamy budowę numeru, gdzie go szukać i dlaczego litery I, O i Q nigdy się w nim nie pojawiają.',
     liczby: [
-      { w: '17', o: 'znaków – litery i cyfry' },
+      { w: '17', o: 'znaków, litery i cyfry' },
       { w: '3 części', o: 'WMI, VDS i VIS' },
       { w: 'bez I, O, Q', o: 'żeby nie mylić ich z 1 i 0' }
     ],
@@ -2033,7 +2033,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'VIN (Vehicle Identification Number) ma 17 znaków. W Europie jego budowę opisuje norma ISO 3779. Numer dzieli się na trzy części – przykład poniżej to numer zmyślony, służący tylko do pokazania budowy.'
+            t: 'VIN (Vehicle Identification Number) ma 17 znaków. W Europie jego budowę opisuje norma ISO 3779. Numer dzieli się na trzy części. Przykład poniżej jest zmyślony i pokazuje tylko budowę.'
           },
           {
             typ: 'liczby',
@@ -2047,9 +2047,9 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'WMI – znaki 1–3', o: 'Kod producenta nadawany międzynarodowo. Pierwszy znak zwykle wskazuje region: W – Niemcy, V – Francja, Z – Włochy, T – m.in. Czechy, S – m.in. Wielka Brytania i Polska, Y – Szwecja.' },
-              { t: 'VDS – znaki 4–9', o: 'Opis pojazdu według tabel producenta: model, nadwozie, silnik. Każda marka koduje to po swojemu – dlatego darmowe dekodery bywają niedokładne.' },
-              { t: 'VIS – znaki 10–17', o: '10. znak to często rok modelowy, a dalej numer seryjny konkretnego egzemplarza. W autach z Europy 10. znak nie zawsze oznacza rok.' }
+              { t: 'WMI: znaki 1–3', o: 'Kod producenta nadawany międzynarodowo. Pierwszy znak zwykle wskazuje region: W to Niemcy, V Francja, Z Włochy, T m.in. Czechy, S m.in. Wielka Brytania i Polska, Y Szwecja.' },
+              { t: 'VDS: znaki 4–9', o: 'Opis pojazdu według tabel producenta: model, nadwozie, silnik. Każda marka koduje to po swojemu, dlatego darmowe dekodery bywają niedokładne.' },
+              { t: 'VIS: znaki 10–17', o: '10. znak to często rok modelowy, a dalej numer seryjny konkretnego egzemplarza. W autach z Europy 10. znak nie zawsze oznacza rok.' }
             ]
           }
         ]
@@ -2084,7 +2084,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Jeśli producent koduje rok na 10. pozycji, obowiązuje cykl: od 2001 do 2009 cyfry 1–9, od 2010 litery – A (2010), B (2011), C (2012), D (2013), E (2014), F (2015), G (2016), H (2017), J (2018), K (2019), L (2020), M (2021), N (2022), P (2023), R (2024), S (2025), T (2026). Litery U, Z i cyfra 0 nie są używane na tej pozycji. Kod powtarza się co 30 lat – T oznacza 1996 albo 2026 – więc rok zawsze potwierdź w dokumentach.'
+            t: 'Jeśli producent koduje rok na 10. pozycji, obowiązuje cykl: od 2001 do 2009 cyfry 1–9, od 2010 litery: A (2010), B (2011), C (2012), D (2013), E (2014), F (2015), G (2016), H (2017), J (2018), K (2019), L (2020), M (2021), N (2022), P (2023), R (2024), S (2025), T (2026). Liter U, Z i cyfry 0 nie używa się na tej pozycji. Kod powtarza się co 30 lat, T oznacza 1996 albo 2026, więc rok zawsze potwierdź w dokumentach.'
           }
         ]
       },
@@ -2096,23 +2096,23 @@ const STALE: Poradnik[] = [
             typ: 'lista',
             elementy: [
               'pod przednią szybą, od strony kierowcy,',
-              'na tabliczce znamionowej – najczęściej na słupku drzwi lub w komorze silnika,',
+              'na tabliczce znamionowej, najczęściej na słupku drzwi albo w komorze silnika,',
               'na nadwoziu (wybity w blasze),',
-              'w dowodzie rejestracyjnym – pole E, oraz w karcie pojazdu i polisie OC.'
+              'w dowodzie rejestracyjnym (pole E), w karcie pojazdu i na polisie OC.'
             ]
           },
           {
             typ: 'uwaga',
             ton: 'ostrzezenie',
-            t: 'VIN we wszystkich tych miejscach musi być identyczny. Różnice albo ślady przerabiania numeru to sygnał, że z autem może być coś nie tak – zobacz poradnik o sprawdzaniu, czy auto nie jest kradzione.'
+            t: 'VIN we wszystkich tych miejscach musi być identyczny. Różnice albo ślady przerabiania numeru to sygnał, że z autem może być coś nie tak. Zajrzyj wtedy do poradnika o sprawdzaniu, czy auto nie jest kradzione.'
           }
         ]
       }
     ],
     faq: [
-      { q: 'Ile znaków ma numer VIN?', a: '17 – wielkie litery i cyfry. Litery I, O i Q nie są używane, żeby nie mylić ich z cyframi 1 i 0.' },
-      { q: 'Jak sprawdzić rocznik auta po VIN?', a: 'U wielu producentów rok modelowy koduje 10. znak, np. L to 2020, R to 2024. Kod powtarza się co 30 lat, a część marek z Europy w ogóle go nie używa – rok potwierdź w dokumentach.' },
-      { q: 'Czy dekoder VIN pokaże historię auta?', a: 'Nie. Dekoder odczytuje tylko dane z budowy numeru (producent, czasem model i rok). Historię – przebiegi, szkody, kradzieże – pokazuje Historia Pojazdu w gov.pl i płatne raporty.' }
+      { q: 'Ile znaków ma numer VIN?', a: '17 wielkich liter i cyfr. Liter I, O i Q się nie używa, żeby nie myliły się z cyframi 1 i 0.' },
+      { q: 'Jak sprawdzić rocznik auta po VIN?', a: 'U wielu producentów rok modelowy koduje 10. znak, np. L to 2020, R to 2024. Kod powtarza się co 30 lat, a część marek z Europy w ogóle go nie używa. Rok potwierdź w dokumentach.' },
+      { q: 'Czy dekoder VIN pokaże historię auta?', a: 'Nie. Dekoder odczytuje tylko dane z budowy numeru (producent, czasem model i rok). Historię, czyli przebiegi, szkody i kradzieże, pokazuje Historia Pojazdu na gov.pl i płatne raporty.' }
     ],
     powiazane: ['jak-sprawdzic-czy-auto-jest-kradzione', 'cofniety-licznik-jak-sprawdzic-przebieg', 'sprowadzenie-auta-z-zagranicy'],
     zrodla: [Z.vinWiki, Z.vinRankomat, Z.historia]
@@ -2121,7 +2121,7 @@ const STALE: Poradnik[] = [
     slug: 'cofniety-licznik-jak-sprawdzic-przebieg',
     kategoria: 'sprawdzenie',
     ikona: 'licznik',
-    tytul: 'Cofnięty licznik – jak sprawdzić prawdziwy przebieg auta',
+    tytul: 'Cofnięty licznik: jak sprawdzić prawdziwy przebieg auta',
     krotko: 'Jak rozpoznać cofnięty licznik',
     opis: 'Cofanie licznika to w Polsce przestępstwo, ale nadal się zdarza. Gdzie sprawdzić historię przebiegu, po czym poznać, że coś się nie zgadza, i co zrobić, gdy wyjdzie to po zakupie.',
     liczby: [
@@ -2136,7 +2136,7 @@ const STALE: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Tak. Zmiana wskazań licznika to przestępstwo z art. 306a Kodeksu karnego – grozi za nie od 3 miesięcy do 5 lat więzienia. Tak samo odpowiada osoba, która to zleca. Licznik wolno wymienić tylko wtedy, gdy się zepsuł, i trzeba to zgłosić na stacji kontroli pojazdów.'
+            t: 'Tak. Zmiana wskazań licznika to przestępstwo z art. 306a Kodeksu karnego. Grozi za nie od 3 miesięcy do 5 lat więzienia, tak samo osobie, która to zleca. Licznik wolno wymienić tylko wtedy, gdy się zepsuł, i trzeba to zgłosić na stacji kontroli pojazdów.'
           }
         ]
       },
@@ -2147,10 +2147,10 @@ const STALE: Poradnik[] = [
           {
             typ: 'kroki',
             elementy: [
-              { t: 'Historia Pojazdu (gov.pl)', o: 'Stan licznika spisuje diagnosta przy każdym przeglądzie (i fotografuje licznik), a od 2020 r. także policja przy kontroli drogowej. Na historiapojazdu.gov.pl zobaczysz te odczyty – przebieg powinien tylko rosnąć.' },
-              { t: 'Książka serwisowa i faktury', o: 'Porównaj przebiegi z wpisów. Zadzwoń do serwisu z pieczątki i zapytaj, czy auto faktycznie tam było – pieczątki łatwo podrobić.' },
-              { t: 'Raport historii z zagranicy', o: 'Auto sprowadzone ma odczyty z innych krajów. Raport po VIN pokaże przebiegi zapisane np. w niemieckich bazach – tam najczęściej widać „zjazd” licznika przed sprzedażą do Polski.' },
-              { t: 'Diagnostyka komputerowa', o: 'Przy droższych i nowszych autach mechanik może odczytać przebieg zapisany w kilku sterownikach – nie zawsze da się go wszędzie „skorygować”.' }
+              { t: 'Historia Pojazdu (gov.pl)', o: 'Diagnosta spisuje i fotografuje stan licznika przy każdym przeglądzie, a od 2020 r. robi to także policja przy kontroli drogowej. Na historiapojazdu.gov.pl zobaczysz te odczyty. Przebieg powinien tylko rosnąć.' },
+              { t: 'Książka serwisowa i faktury', o: 'Porównaj przebiegi z wpisów. Zadzwoń do serwisu z pieczątki i zapytaj, czy auto naprawdę tam było, bo pieczątki łatwo podrobić.' },
+              { t: 'Raport historii z zagranicy', o: 'Auto sprowadzone ma odczyty z innych krajów. Raport po VIN pokaże przebiegi zapisane np. w niemieckich bazach. Tam najczęściej widać „zjazd” licznika przed sprzedażą do Polski.' },
+              { t: 'Diagnostyka komputerowa', o: 'W droższych i nowszych autach mechanik odczyta przebieg zapisany w kilku sterownikach. Nie zawsze da się go wszędzie „skorygować”.' }
             ]
           }
         ]
@@ -2163,28 +2163,28 @@ const STALE: Poradnik[] = [
             typ: 'lista',
             elementy: [
               'wytarta kierownica, gałka zmiany biegów i nakładki pedałów przy „niskim” przebiegu,',
-              'nowe elementy wnętrza w aucie, które ma rzekomo mało kilometrów – mogą zakrywać zużycie,',
+              'nowe elementy wnętrza w aucie, które ma rzekomo mało kilometrów, bo mogą zakrywać zużycie,',
               'zapadnięty fotel kierowcy i wytarte boczki,',
               'brak historii serwisowej albo książka „wypełniona jednym długopisem”,',
-              'przebieg w ogłoszeniu wyraźnie niższy niż średnia dla tego rocznika – kilka–kilkanaście tysięcy km rocznie to norma.'
+              'przebieg w ogłoszeniu wyraźnie niższy niż średnia dla rocznika. Normą jest od kilku do kilkunastu tysięcy km rocznie.'
             ]
           },
           {
             typ: 'uwaga',
-            t: 'Żaden z tych objawów osobno niczego nie przesądza – ale kilka naraz to mocny sygnał, żeby sprawdzić auto dokładniej albo zrezygnować.'
+            t: 'Żaden z tych objawów osobno niczego nie przesądza. Kilka naraz to jednak mocny sygnał, żeby sprawdzić auto dokładniej albo zrezygnować.'
           }
         ]
       },
       {
         id: 'po-zakupie',
-        t: 'Kupiłeś auto z cofniętym licznikiem – co teraz?',
+        t: 'Kupiłeś auto z cofniętym licznikiem? Co teraz',
         bloki: [
           {
             typ: 'kroki',
             elementy: [
               { t: 'Zbierz dowody', o: 'Wydruk z Historii Pojazdu, raport po VIN, zdjęcia licznika, ogłoszenie z deklarowanym przebiegiem i umowę.' },
               { t: 'Złóż oświadczenie sprzedawcy', o: 'Na piśmie: odstąpienie od umowy albo obniżenie ceny. Masz na to rok od wykrycia oszustwa, nie od zakupu.' },
-              { t: 'Zgłoś sprawę policji', o: 'Cofnięcie licznika to przestępstwo – zawiadomienie pomaga też w sporze cywilnym.' },
+              { t: 'Zgłoś sprawę policji', o: 'Cofnięcie licznika to przestępstwo. Zawiadomienie pomoże Ci też w sporze cywilnym.' },
               { t: 'Sąd', o: 'Gdy sprzedawca nie zwróci pieniędzy ani nie obniży ceny, możesz dochodzić roszczeń w sądzie.' }
             ]
           }
@@ -2193,8 +2193,8 @@ const STALE: Poradnik[] = [
     ],
     faq: [
       { q: 'Jaka jest kara za cofnięcie licznika?', a: 'Od 3 miesięcy do 5 lat więzienia (art. 306a Kodeksu karnego). Tak samo odpowiada zlecający. W wypadku mniejszej wagi sąd może orzec grzywnę lub łagodniejszą karę.' },
-      { q: 'Jak sprawdzić przebieg auta za darmo?', a: 'Na historiapojazdu.gov.pl – po numerze rejestracyjnym, VIN i dacie pierwszej rejestracji. Widać tam odczyty licznika z przeglądów i kontroli drogowych.' },
-      { q: 'Co zrobić, gdy po zakupie wyjdzie cofnięty licznik?', a: 'W ciągu roku od wykrycia złożyć sprzedawcy oświadczenie o odstąpieniu od umowy albo obniżeniu ceny, zgłosić sprawę policji, a w razie odmowy – iść do sądu.' }
+      { q: 'Jak sprawdzić przebieg auta za darmo?', a: 'Na historiapojazdu.gov.pl, po numerze rejestracyjnym, VIN i dacie pierwszej rejestracji. Zobaczysz tam odczyty licznika z przeglądów i kontroli drogowych.' },
+      { q: 'Co zrobić, gdy po zakupie wyjdzie cofnięty licznik?', a: 'W ciągu roku od wykrycia złóż sprzedawcy oświadczenie o odstąpieniu od umowy albo obniżeniu ceny i zgłoś sprawę policji. Gdy sprzedawca odmówi, idź do sądu.' }
     ],
     powiazane: ['numer-vin-co-oznacza', 'oszustwa-przy-zakupie-auta', 'ile-jest-warte-uzywane-auto'],
     zrodla: [Z.licznikMubi, Z.kk, Z.historia]
@@ -2203,7 +2203,7 @@ const STALE: Poradnik[] = [
     slug: 'oszustwa-przy-zakupie-auta',
     kategoria: 'sprawdzenie',
     ikona: 'oszustwo',
-    tytul: 'Oszustwa przy zakupie używanego auta – 10 trików i jak się nie dać',
+    tytul: 'Oszustwa przy zakupie używanego auta: 10 trików i jak się nie dać',
     krotko: 'Oszustwa przy zakupie auta',
     opis: 'Od fałszywych ogłoszeń z zaliczką, przez „kupno na Niemca”, po podmianę opon przed odbiorem. Najczęstsze triki sprzedawców i proste sposoby, żeby się przed nimi obronić.',
     liczby: [
@@ -2220,8 +2220,8 @@ const STALE: Poradnik[] = [
             typ: 'kroki',
             elementy: [
               { t: 'Auto widmo z zaliczką', o: 'Bardzo atrakcyjna cena, kontakt tylko mailowy, sprzedawca „za granicą” i prośba o kaucję albo opłatę dla „firmy transportowej”. Auto nie istnieje. Nigdy nie wpłacaj pieniędzy za auto, którego nie widziałeś.' },
-              { t: 'Handlarz udający osobę prywatną', o: 'Zdjęcia pod ładnym domem, opowieść o „aucie żony”. Zadzwoń i nie mów, o które auto chodzi – jeśli sprzedawca dopytuje, ma ich wiele. Wpisz numer telefonu w wyszukiwarkę.' },
-              { t: 'Fałszywe linki do płatności', o: 'Oszuści podsyłają linki do „bezpiecznej płatności” czy „kuriera”, które wyglądają jak strona serwisu ogłoszeniowego. Płać dopiero po obejrzeniu auta i podpisaniu umowy – najlepiej przelewem na konto sprzedawcy, którego dane są w umowie.' }
+              { t: 'Handlarz udający osobę prywatną', o: 'Zdjęcia pod ładnym domem, opowieść o „aucie żony”. Zadzwoń i nie mów, o które auto chodzi. Jeśli sprzedawca dopytuje, ma ich wiele. Wpisz numer telefonu w wyszukiwarkę.' },
+              { t: 'Fałszywe linki do płatności', o: 'Oszuści podsyłają linki do „bezpiecznej płatności” czy „kuriera”, które wyglądają jak strona serwisu z ogłoszeniami. Płać dopiero po obejrzeniu auta i podpisaniu umowy, najlepiej przelewem na konto sprzedawcy, którego dane są w umowie.' }
             ]
           }
         ]
@@ -2238,7 +2238,7 @@ const STALE: Poradnik[] = [
               { t: '„Kupno na Niemca”', o: 'Umowa z danymi poprzedniego właściciela, którego nigdy nie widziałeś. W razie problemów nie masz kogo pozwać. Podpisuj umowę tylko z osobą, która faktycznie sprzedaje.' },
               { t: 'Zaniżona cena w umowie', o: '„Wpiszmy mniej, zapłacisz mniejszy podatek”. Ryzykujesz kłopoty w urzędzie skarbowym, a przy szkodzie i sporze ze sprzedawcą liczy się kwota z umowy.' },
               { t: 'Podmiana części przed odbiorem', o: 'Nowe opony czy akumulator przy oglądaniu, zużyte przy odbiorze. Zrób zdjęcia przy oględzinach i porównaj je w dniu zakupu.' },
-              { t: 'Sztuczny tłok', o: '„Ktoś już dzwonił, jutro przyjeżdża”. Presja czasu ma wyłączyć ostrożność – nie decyduj w pośpiechu.' },
+              { t: 'Sztuczny tłok', o: '„Ktoś już dzwonił, jutro przyjeżdża”. Pośpiech ma uśpić Twoją ostrożność. Nie decyduj pod presją.' },
               { t: 'Nieopłacone OC', o: 'Polisa ważna, ale opłacona w jednej racie. Po zakupie zadzwoń do ubezpieczyciela i zapytaj o płatności.' }
             ]
           }
@@ -2251,10 +2251,10 @@ const STALE: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              '„bezwypadkowy” – nie widać śladów wypadku na pierwszy rzut oka, to nie gwarancja,',
-              '„garażowany” – ozdobnik, nic nie mówi o stanie auta,',
-              '„klima do nabicia” – klimatyzacja nie działa, a gaz zwykle ucieka przez nieszczelność,',
-              '„serwisowany w ASO” – dopytaj, czy tylko w okresie gwarancji.'
+              '„bezwypadkowy”: znaczy tylko, że nie widać śladów wypadku na pierwszy rzut oka. To nie gwarancja,',
+              '„garażowany”: ozdobnik, nic nie mówi o stanie auta,',
+              '„klima do nabicia”: klimatyzacja nie działa, a gaz zwykle ucieka przez nieszczelność,',
+              '„serwisowany w ASO”: dopytaj, czy tylko w okresie gwarancji.'
             ]
           }
         ]
@@ -2263,7 +2263,7 @@ const STALE: Poradnik[] = [
     faq: [
       { q: 'Czy wpłacać zaliczkę za używane auto?', a: 'Nie za auto, którego nie widziałeś. Fałszywe ogłoszenia z prośbą o zaliczkę lub opłatę za transport to jedno z najczęstszych oszustw.' },
       { q: 'Co to jest kupno „na Niemca”?', a: 'Umowa z danymi poprzedniego właściciela zamiast faktycznego sprzedawcy. Kupujący traci możliwość dochodzenia roszczeń wobec osoby, która naprawdę sprzedała auto.' },
-      { q: 'Jak sprawdzić, czy sprzedawca to handlarz?', a: 'Zadzwoń i nie podawaj, o które auto chodzi – handlarz dopyta. Wpisz numer telefonu w wyszukiwarkę i sprawdź inne ogłoszenia z tym numerem.' }
+      { q: 'Jak sprawdzić, czy sprzedawca to handlarz?', a: 'Zadzwoń i nie mów, o które auto chodzi. Handlarz dopyta. Wpisz numer telefonu w wyszukiwarkę i sprawdź inne ogłoszenia z tym numerem.' }
     ],
     powiazane: ['jak-sprawdzic-czy-auto-jest-kradzione', 'cofniety-licznik-jak-sprawdzic-przebieg', 'umowa-kupna-sprzedazy-samochodu'],
     zrodla: [Z.oszustwaAutoSwiat, Z.historia]
@@ -2274,9 +2274,9 @@ const STALE: Poradnik[] = [
     ikona: 'cena',
     tytul: 'Ile jest warte używane auto? Jak sprawdzić, czy cena jest uczciwa',
     krotko: 'Uczciwa cena używanego auta',
-    opis: 'Jak porównać ogłoszenia, kiedy warto zapłacić za wycenę z bazy Eurotax lub Info-Ekspert i które cechy auta najbardziej zmieniają jego wartość.',
+    opis: 'Jak porównać ogłoszenia, kiedy opłaca się płatna wycena z bazy Eurotax lub Info-Ekspert i które cechy auta najbardziej zmieniają jego wartość.',
     liczby: [
-      { w: '20–30', o: 'podobnych ogłoszeń warto porównać' },
+      { w: '20–30', o: 'podobnych ogłoszeń do porównania' },
       { w: '2 bazy', o: 'wycen używane przez ubezpieczycieli' },
       { w: 'płatne', o: 'wyceny z Eurotax i Info-Ekspert dla osób prywatnych' }
     ],
@@ -2289,20 +2289,20 @@ const STALE: Poradnik[] = [
             typ: 'kroki',
             elementy: [
               { t: 'Zawęź porównanie', o: 'Ten sam model, generacja, silnik, skrzynia i rocznik ±1 rok. Porównuj kilkanaście–kilkadziesiąt ogłoszeń, nie trzy.' },
-              { t: 'Odrzuć skrajności', o: 'Najtańsze oferty bywają rozbite lub „z niespodzianką”, najdroższe – życzeniowe. Patrz na środek stawki.' },
+              { t: 'Odrzuć skrajności', o: 'Najtańsze oferty bywają rozbite albo „z niespodzianką”, a najdroższe to pobożne życzenia. Patrz na środek stawki.' },
               { t: 'Pamiętaj, że ogłoszenie to nie cena sprzedaży', o: 'Ceny w ogłoszeniach zwykle zostawiają miejsce na negocjacje.' },
-              { t: 'Skoryguj o stan i historię', o: 'Wyższy przebieg, szkody, brak historii serwisowej i braki w wyposażeniu obniżają wartość. Udokumentowana historia i jeden właściciel w Polsce – podnoszą.' }
+              { t: 'Skoryguj o stan i historię', o: 'Wyższy przebieg, szkody, brak historii serwisowej i braki w wyposażeniu obniżają wartość. Udokumentowana historia i jeden właściciel w Polsce ją podnoszą.' }
             ]
           }
         ]
       },
       {
         id: 'bazy',
-        t: 'Eurotax i Info-Ekspert – czy warto?',
+        t: 'Eurotax i Info-Ekspert: opłaca się?',
         bloki: [
           {
             typ: 'p',
-            t: 'To bazy wartości aut, z których korzystają ubezpieczyciele i rzeczoznawcy – m.in. przy szkodzie całkowitej czy ustalaniu sumy ubezpieczenia AC. Osoba prywatna też może zamówić wycenę, ale jest płatna. Podajesz w niej m.in. VIN lub numer rejestracyjny, datę pierwszej rejestracji i przebieg. Przy droższym aucie albo sporze z ubezpieczycielem taka wycena bywa warta swojej ceny.'
+            t: 'To bazy wartości aut, z których korzystają ubezpieczyciele i rzeczoznawcy, m.in. przy szkodzie całkowitej czy ustalaniu sumy ubezpieczenia AC. Osoba prywatna też może zamówić wycenę, ale płatną. Podajesz w niej m.in. VIN lub numer rejestracyjny, datę pierwszej rejestracji i przebieg. Przy droższym aucie albo w sporze z ubezpieczycielem taka wycena często się zwraca.'
           }
         ]
       },
@@ -2314,16 +2314,16 @@ const STALE: Poradnik[] = [
             typ: 'lista',
             elementy: [
               'rocznik i data pierwszej rejestracji,',
-              'przebieg – zgodny z historią, nie tylko z licznikiem,',
+              'przebieg zgodny z historią, nie tylko z licznikiem,',
               'wersja silnika i wyposażenia,',
               'stan techniczny i lakieru,',
-              'historia szkód i napraw – sprawdzona w raporcie, nie tylko „na słowo”,',
-              'popularność modelu – im więcej aut na rynku, tym łatwiej o części i kupca.'
+              'historia szkód i napraw sprawdzona w raporcie, nie tylko „na słowo”,',
+              'popularność modelu: im więcej aut na rynku, tym łatwiej o części i kupca.'
             ]
           },
           {
             typ: 'uwaga',
-            t: 'W atlasie MotoRaport sprawdzisz, ile egzemplarzy danego modelu jeździ w Polsce według CEPiK – popularny model łatwiej później sprzedać.'
+            t: 'W atlasie MotoRaport sprawdzisz, ile egzemplarzy danego modelu jeździ w Polsce według CEPiK. Popularny model łatwiej później sprzedać.'
           }
         ]
       }
@@ -2381,155 +2381,155 @@ export function najnowszePoradniki(ile = 3): Poradnik[] {
 const DODATKI: Record<string, { seoTytul: string; seoOpis: string; skrot: string[] }> = {
   ...NOWE_DODATKI,
   'umowa-kupna-sprzedazy-samochodu': {
-    seoTytul: 'Umowa kupna-sprzedaży auta – wzór PDF do druku',
+    seoTytul: 'Umowa kupna-sprzedaży auta: wzór PDF do druku',
     seoOpis: 'Darmowy wzór umowy kupna-sprzedaży samochodu: wypełnij w przeglądarce, wydrukuj albo zapisz PDF. Co musi zawierać umowa, rękojmia i podatek PCC.',
     skrot: [
-      'Umowę spisujecie sami – notariusz nie jest potrzebny, wystarczą dwa podpisane egzemplarze.',
+      'Umowę spisujecie sami. Notariusz nie jest potrzebny, wystarczą dwa podpisane egzemplarze.',
       'Data na umowie uruchamia terminy: 14 dni na PCC-3 oraz 30 dni na rejestrację i zgłoszenie sprzedaży.',
       'Między osobami prywatnymi rękojmię można wyłączyć, ale nie chroni to sprzedawcy, który zataił wadę.'
     ]
   },
   'kupilem-auto-co-dalej': {
-    seoTytul: 'Kupiłem auto – PCC, rejestracja i OC: terminy',
+    seoTytul: 'Kupiłem auto: PCC, rejestracja i OC: terminy',
     seoOpis: 'Co zrobić po kupnie używanego auta: PCC-3 w 14 dni (2%), rejestracja w 30 dni pod karą 500 zł i co dalej z OC poprzedniego właściciela.',
     skrot: [
-      'W 14 dni: deklaracja PCC-3 i 2% od wartości rynkowej – nie płacisz przy zakupie na fakturę z VAT.',
+      'W 14 dni deklaracja PCC-3 i 2% od wartości rynkowej. Nie płacisz przy zakupie na fakturę z VAT.',
       'W 30 dni: wniosek o rejestrację. Spóźnienie kosztuje 500 zł, a po 180 dniach 1000 zł.',
-      'OC sprzedającego chroni Cię do końca okresu, ale samo się nie odnowi – zapisz sobie datę.'
+      'OC sprzedającego chroni Cię do końca okresu, ale samo się nie odnowi. Zapisz sobie datę.'
     ]
   },
   'sprzedalem-auto-co-dalej': {
-    seoTytul: 'Sprzedałem auto – co zgłosić i do kiedy',
+    seoTytul: 'Sprzedałem auto: co zgłosić i do kiedy',
     seoOpis: 'Po sprzedaży auta masz 30 dni na zgłoszenie w urzędzie (kara 250 zł) i 14 dni na powiadomienie ubezpieczyciela OC. Lista rzeczy do przekazania kupującemu.',
     skrot: [
       'Urząd: zawiadomienie o sprzedaży w ciągu 30 dni, inaczej 250 zł kary.',
-      'Ubezpieczyciel OC: powiadomienie w 14 dni – do tego czasu odpowiadasz za składki razem z kupującym.',
-      'Tablice, dowód rejestracyjny i polisa zostają z autem – oddajesz je kupującemu.'
+      'Ubezpieczyciela OC powiadamiasz w 14 dni. Do tego czasu odpowiadasz za składki razem z kupującym.',
+      'Tablice, dowód rejestracyjny i polisa zostają z autem. Oddajesz je kupującemu.'
     ]
   },
   'wypowiedzenie-oc': {
-    seoTytul: 'Wypowiedzenie OC – wzór pisma i terminy',
+    seoTytul: 'Wypowiedzenie OC: wzór pisma i terminy',
     seoOpis: 'Kiedy możesz wypowiedzieć OC: koniec okresu (art. 28), podwójne OC (art. 28a) albo po kupnie auta (art. 31). Wypełnij wzór i wydrukuj lub zapisz PDF.',
     skrot: [
       'Nie chcesz przedłużenia? Pismo musi trafić do ubezpieczyciela najpóźniej dzień przed końcem polisy.',
-      'Masz dwa OC na jedno auto? Wypowiedz to, które odnowiło się samo – dostaniesz zwrot za resztę okresu.',
-      'Kupiłeś auto z polisą sprzedawcy? Możesz ją wypowiedzieć w każdej chwili – ale najpierw kup nową.'
+      'Masz dwa OC na jedno auto? Wypowiedz to, które odnowiło się samo, a dostaniesz zwrot za resztę okresu.',
+      'Kupiłeś auto z polisą sprzedawcy? Możesz ją wypowiedzieć w każdej chwili, ale najpierw kup nową.'
     ]
   },
   'kolizja-bez-policji': {
-    seoTytul: 'Kolizja bez policji – wzór oświadczenia sprawcy',
+    seoTytul: 'Kolizja bez policji: wzór oświadczenia sprawcy',
     seoOpis: 'Stłuczka bez rannych? Sprawdź, kiedy nie musisz wzywać policji, co zrobić na miejscu, i wypełnij oświadczenie sprawcy kolizji do druku lub PDF.',
     skrot: [
       'Nikt nie jest ranny, sprawca jest trzeźwy, przyznaje się i ma OC? Policja nie jest potrzebna.',
-      'Zdjęcia zrób, zanim przestawicie auta – potem zjedźcie z jezdni, tego wymagają przepisy.',
+      'Zrób zdjęcia, zanim przestawicie auta. Potem zjedźcie z jezdni, bo tego wymagają przepisy.',
       'Oświadczenie w 2 egzemplarzach, podpisane przez obu kierowców, wystarczy do wypłaty z OC sprawcy.'
     ]
   },
   'wypadek-z-rannymi': {
-    seoTytul: 'Wypadek z rannymi – obowiązki kierowcy',
+    seoTytul: 'Wypadek z rannymi: obowiązki kierowcy',
     seoOpis: 'Co zrobić, gdy w wypadku są ranni: zabezpieczenie miejsca, gdzie postawić trójkąt, co powiedzieć dyspozytorowi 112, pierwsza pomoc i czego nie robić.',
     skrot: [
-      'Najpierw Twoje bezpieczeństwo: światła awaryjne, kamizelka, trójkąt – dopiero potem telefon na 112.',
+      'Najpierw Twoje bezpieczeństwo: światła awaryjne, kamizelka, trójkąt. Dopiero potem telefon na 112.',
       'Pomóż tak, jak potrafisz. Wezwanie służb i bycie przy rannym to już udzielenie pomocy.',
       'Nie przestawiaj aut i zostań na miejscu, dopóki nie przyjedzie policja.'
     ]
   },
   'sprawca-uciekl-brak-oc': {
-    seoTytul: 'Sprawca uciekł lub bez OC – odszkodowanie z UFG',
+    seoTytul: 'Sprawca uciekł lub bez OC: odszkodowanie z UFG',
     seoOpis: 'Gdy sprawca uciekł albo jeździł bez OC, odszkodowanie wypłaca UFG. Sprawdź warunki (14 dni leczenia, 300 euro), co zrobić na miejscu i gdzie zgłosić szkodę.',
     skrot: [
-      'Wezwij policję i zapisz każdy szczegół – nawet fragment tablicy rejestracyjnej się przyda.',
+      'Wezwij policję i zapisz każdy szczegół. Przyda się nawet fragment tablicy rejestracyjnej.',
       'Nieznany sprawca: za auto UFG płaci tylko wtedy, gdy ktoś leczył się ponad 14 dni, i odlicza 300 euro.',
-      'Szkodę zgłaszasz u dowolnego ubezpieczyciela OC – musi ją przyjąć i przekazać do UFG.'
+      'Szkodę zgłaszasz u dowolnego ubezpieczyciela OC. Musi ją przyjąć i przekazać do UFG.'
     ]
   },
   'zderzenie-ze-zwierzeciem': {
-    seoTytul: 'Zderzenie z sarną lub dzikiem – kto zapłaci',
+    seoTytul: 'Zderzenie z sarną lub dzikiem: kto zapłaci',
     seoOpis: 'Potrąciłeś dzikie zwierzę? Co zrobić na miejscu, po co wzywać policję i kiedy zapłaci AC, zarządca drogi albo koło łowieckie. Znaczenie znaku A-18b.',
     skrot: [
-      'Zatrzymaj się, zabezpiecz miejsce i wezwij policję – notatka to podstawa do odszkodowania.',
+      'Zatrzymaj się, zabezpiecz miejsce i wezwij policję. Notatka to podstawa do odszkodowania.',
       'Własne OC nie pomoże. Najpewniejsze jest AC, o ile obejmuje zderzenie ze zwierzęciem.',
       'Stał znak A-18b? Odszkodowanie od zarządcy drogi jest wtedy praktycznie wykluczone.'
     ]
   },
   'korytarz-zycia-jazda-na-suwak': {
-    seoTytul: 'Korytarz życia i jazda na suwak – zasady',
-    seoOpis: 'Jak poprawnie tworzyć korytarz życia na 2 i 3 pasach i jak jeździć na suwak przy zwężeniu. Obowiązkowe od 2019 r. – prosto wyjaśnione krok po kroku.',
+    seoTytul: 'Korytarz życia i jazda na suwak: zasady',
+    seoOpis: 'Jak poprawnie robić korytarz życia na 2 i 3 pasach i jak jeździć na suwak przy zwężeniu. Obowiązkowe od 2019 r., prosto wyjaśnione krok po kroku.',
     skrot: [
-      'Korytarz robisz, gdy ruch zwalnia i tworzy się zator – nie czekaj na syrenę.',
-      'Lewy pas zjeżdża w lewo, wszystkie pozostałe w prawo – także pas środkowy.',
+      'Korytarz robisz, gdy ruch zwalnia i tworzy się zator. Nie czekaj na syrenę.',
+      'Lewy pas zjeżdża w lewo, a wszystkie pozostałe w prawo, także środkowy.',
       'Na suwak: jedziesz kończącym się pasem do samego zwężenia i tam włączasz się naprzemiennie.'
     ]
   },
   'odstep-na-autostradzie': {
-    seoTytul: 'Odstęp na autostradzie – zasada pół licznika',
+    seoTytul: 'Odstęp na autostradzie: zasada pół licznika',
     seoOpis: 'Minimalny odstęp na autostradzie i ekspresówce to połowa prędkości w metrach. Tabela odległości, mandat 300–500 zł i 5 pkt oraz prosty sposób na pomiar.',
     skrot: [
-      'Odstęp w metrach to co najmniej połowa prędkości w km/h – przy 120 km/h to 60 m.',
+      'Odstęp w metrach to co najmniej połowa prędkości w km/h. Przy 120 km/h to 60 m.',
       'Zasada obowiązuje na autostradach i drogach ekspresowych, ale nie w trakcie wyprzedzania.',
       'Za jazdę na zderzaku grozi 300–500 zł i 5 punktów karnych.'
     ]
   },
   'fotelik-dla-dziecka-przepisy': {
-    seoTytul: 'Fotelik dla dziecka – przepisy, wzrost i kary',
+    seoTytul: 'Fotelik dla dziecka: przepisy, wzrost i kary',
     seoOpis: 'Do jakiego wzrostu dziecko musi jeździć w foteliku, kiedy wystarczą pasy (135 cm), fotelik z przodu a poduszka powietrzna i kary: 300 zł i 5 pkt za dziecko.',
     skrot: [
       'Liczy się wzrost, nie wiek: do 150 cm dziecko jedzie w foteliku albo na podstawce.',
-      'Fotelik tyłem do kierunku jazdy z przodu – tylko przy wyłączonej poduszce powietrznej.',
+      'Fotelik tyłem do kierunku jazdy z przodu tylko przy wyłączonej poduszce powietrznej.',
       'Kara jest liczona za każde dziecko osobno: 300 zł i 5 punktów.'
     ]
   },
   'awaria-na-autostradzie': {
-    seoTytul: 'Awaria na autostradzie – co zrobić po kolei',
+    seoTytul: 'Awaria na autostradzie: co zrobić po kolei',
     seoOpis: 'Auto stanęło na autostradzie lub ekspresówce? Gdzie czekać na pomoc, jak daleko postawić trójkąt, pod jaki numer dzwonić (19 111, 112) i czego nie robić.',
     skrot: [
-      'Wysiądź od strony bariery i czekaj za nią – nie przy aucie i nie na pasie awaryjnym.',
+      'Wysiądź od strony bariery i czekaj za nią, nie przy aucie i nie na pasie awaryjnym.',
       'Trójkąt stawiasz 100 m za autem. Słupki przy drodze pomogą odmierzyć odległość.',
       'Pomoc: 19 111 na drogach GDDKiA, w nagłej sytuacji 112. Holowanie na lince jest zakazane.'
     ]
   },
   'sprowadzenie-auta-z-zagranicy': {
-    seoTytul: 'Auto z Niemiec krok po kroku – koszty i akcyza',
+    seoTytul: 'Auto z Niemiec krok po kroku: koszty i akcyza',
     seoOpis: 'Jak sprowadzić auto z Niemiec: Brief i historia VIN, tablice wywozowe, akcyza 3,1% (deklaracja 14 dni, zapłata 30 dni), badanie 149 zł i rejestracja.',
     skrot: [
-      'Przed wyjazdem sprawdź VIN – w Niemczech średnio cofa się licznik o 54 tys. km, a ponad połowa aut ma zapis o szkodzie.',
-      'Wracaj na tablicach wywozowych z czerwonym paskiem albo na lawecie – żółte tablice obowiązują tylko w Niemczech.',
+      'Przed wyjazdem sprawdź VIN. W Niemczech licznik cofa się średnio o 54 tys. km, a ponad połowa aut ma zapis o szkodzie.',
+      'Wracaj na tablicach wywozowych z czerwonym paskiem albo na lawecie. Żółte tablice obowiązują tylko w Niemczech.',
       'Akcyza: deklaracja w 14 dni, zapłata w 30 dni od wjazdu do Polski. Rejestracja też w 30 dni.'
     ]
   },
   'darowizna-samochodu': {
-    seoTytul: 'Darowizna samochodu w rodzinie – umowa i SD-Z2',
+    seoTytul: 'Darowizna samochodu w rodzinie: umowa i SD-Z2',
     seoOpis: 'Darowizna auta dla dziecka, rodziców czy rodzeństwa bez podatku: zgłoszenie SD-Z2 w 6 miesięcy, wzór umowy darowizny samochodu do druku i rejestracja.',
     skrot: [
-      'Najbliższa rodzina nie płaci podatku – pod warunkiem zgłoszenia SD-Z2 w ciągu 6 miesięcy.',
+      'Najbliższa rodzina nie płaci podatku, jeśli zgłosi darowiznę na SD-Z2 w ciągu 6 miesięcy.',
       'Wystarczy pisemna umowa w dwóch egzemplarzach, bez notariusza i bez PCC.',
-      'Obdarowany rejestruje auto w 30 dni, a darczyńca zgłasza zbycie – też w 30 dni.'
+      'Obdarowany rejestruje auto w 30 dni, a darczyńca w 30 dni zgłasza zbycie.'
     ]
   },
   'odszkodowanie-z-oc-sprawcy': {
-    seoTytul: 'Odszkodowanie z OC sprawcy – terminy i porady',
-    seoOpis: 'Jak zgłosić szkodę z OC sprawcy, ile ubezpieczyciel ma czasu na wypłatę (30/90 dni), kiedy należy się auto zastępcze i co zrobić przy zaniżonej wycenie.',
+    seoTytul: 'Odszkodowanie z OC sprawcy: terminy i porady',
+    seoOpis: 'Jak zgłosić szkodę z OC sprawcy, ile ubezpieczyciel ma czasu na wypłatę (30/90 dni), kiedy dostaniesz auto zastępcze i co zrobić przy zaniżonej wycenie.',
     skrot: [
-      'Ubezpieczyciel ma 30 dni na wypłatę – dłużej tylko z pisemnym wyjaśnieniem, maksymalnie do 90 dni.',
-      'Auto zastępcze należy się także osobie prywatnej – na czas naprawy albo do wypłaty przy szkodzie całkowitej.',
+      'Ubezpieczyciel ma 30 dni na wypłatę. Dłużej tylko z pisemnym wyjaśnieniem, najwyżej do 90 dni.',
+      'Auto zastępcze przysługuje też osobie prywatnej: na czas naprawy albo do wypłaty przy szkodzie całkowitej.',
       'Zaniżona wycena? Reklamacja z własnym kosztorysem, potem Rzecznik Finansowy lub sąd.'
     ]
   },
   'odszkodowanie-za-dziure-w-drodze': {
-    seoTytul: 'Odszkodowanie za dziurę w drodze – wzór pisma',
-    seoOpis: 'Dziura uszkodziła oponę lub felgę? Jak udokumentować szkodę, kto jest zarządcą drogi i jak napisać wniosek o odszkodowanie – gotowy wzór do druku.',
+    seoTytul: 'Odszkodowanie za dziurę w drodze: wzór pisma',
+    seoOpis: 'Dziura uszkodziła oponę lub felgę? Jak udokumentować szkodę, kto jest zarządcą drogi i jak napisać wniosek o odszkodowanie. Gotowy wzór do druku.',
     skrot: [
       'Zrób zdjęcia dziury ze skalą, otoczenia i uszkodzeń, wezwij policję lub straż miejską.',
-      'Ustal zarządcę: gmina, powiat, województwo albo GDDKiA – to do niego piszesz wniosek.',
+      'Ustal zarządcę drogi: gminę, powiat, województwo albo GDDKiA. Do niego piszesz wniosek.',
       'Na zgłoszenie masz co do zasady 3 lata, ale szybkie zgłoszenie łatwiej udowodnić.'
     ]
   },
   'przeglad-techniczny-terminy-koszt': {
-    seoTytul: 'Przegląd techniczny 2026 – cena, terminy, kary',
+    seoTytul: 'Przegląd techniczny 2026: cena, terminy, kary',
     seoOpis: 'Ile kosztuje przegląd samochodu w 2026 r. (149 zł, z LPG 245 zł), kiedy robić badanie nowego auta, co przy negatywnym wyniku i czym grozi jazda bez przeglądu.',
     skrot: [
-      'Badanie auta osobowego kosztuje 149 zł, z instalacją LPG 245 zł – za spóźnienie nie ma dopłaty.',
-      'Nowe auto: pierwszy przegląd po 3 latach, drugi po 2, potem co rok. Auta z LPG – zawsze co roku.',
+      'Badanie auta osobowego kosztuje 149 zł, z instalacją LPG 245 zł. Za spóźnienie nie ma dopłaty.',
+      'Nowe auto: pierwszy przegląd po 3 latach, drugi po 2, potem co rok. Auta z LPG zawsze co roku.',
       'Bez ważnego przeglądu grozi mandat i zatrzymanie dowodu, a AC może odmówić wypłaty.'
     ]
   },
@@ -2543,82 +2543,82 @@ const DODATKI: Record<string, { seoTytul: string; seoOpis: string; skrot: string
     ]
   },
   'kontrola-drogowa-prawa-kierowcy': {
-    seoTytul: 'Kontrola drogowa – prawa i obowiązki kierowcy',
+    seoTytul: 'Kontrola drogowa: prawa i obowiązki kierowcy',
     seoOpis: 'Jak zachować się podczas kontroli drogowej, jakie dokumenty trzeba mieć, kiedy może zatrzymać policjant po cywilnemu i co się dzieje po odmowie przyjęcia mandatu.',
     skrot: [
       'Zostań w aucie, uchyl szybę i trzymaj ręce na kierownicy. Wysiadasz tylko na polecenie.',
-      'W Polsce wystarczy dokument tożsamości – resztę policja sprawdzi w systemie.',
-      'Możesz odmówić mandatu – wtedy decyduje sąd. Przyjęty mandat jest od razu prawomocny.'
+      'W Polsce wystarczy dokument tożsamości. Resztę policja sprawdzi w systemie.',
+      'Możesz odmówić mandatu i wtedy decyduje sąd. Przyjęty mandat od razu jest prawomocny.'
     ]
   },
   'wyjazd-autem-za-granice': {
-    seoTytul: 'Autem za granicę – Zielona Karta i winiety',
+    seoTytul: 'Autem za granicę: Zielona Karta i winiety',
     seoOpis: 'Gdzie potrzebna jest Zielona Karta, jakie dokumenty zabrać, które kraje mają winiety elektroniczne i jakie wyposażenie jest obowiązkowe w Czechach czy Austrii.',
     skrot: [
-      'Za granicę zabierz papierowe prawo jazdy i dowód rejestracyjny – mObywatel tam nie działa.',
+      'Za granicę zabierz papierowe prawo jazdy i dowód rejestracyjny, bo mObywatel tam nie działa.',
       'Zielona Karta jest potrzebna m.in. w Turcji, Albanii, Ukrainie i Maroku. W UE wystarczy polskie OC.',
-      'Czechy, Słowacja i Austria mają winiety elektroniczne – kupuj je na oficjalnych stronach.'
+      'Czechy, Słowacja i Austria mają winiety elektroniczne. Kupuj je na oficjalnych stronach.'
     ]
   },
   'zima-w-samochodzie': {
-    seoTytul: 'Mandat za nieodśnieżone auto – zima w aucie',
+    seoTytul: 'Mandat za nieodśnieżone auto: zima w aucie',
     seoOpis: 'Jaki mandat za nieodśnieżony samochód (nawet 3000 zł i punkty karne), co trzeba odśnieżyć, jak odpalić auto z kabli i co wozić zimą w bagażniku.',
     skrot: [
-      'Odśnieżasz szyby, dach, światła i tablice – za nieodśnieżone auto grozi nawet 3000 zł.',
+      'Odśnieżasz szyby, dach, światła i tablice. Za nieodśnieżone auto grozi nawet 3000 zł.',
       'Kable: czerwony plus–plus, czarny minus–masa. Odłączasz w odwrotnej kolejności.',
-      'W mieście silnik na postoju może pracować najwyżej minutę – auta nie grzejemy na postoju.'
+      'W mieście silnik na postoju może pracować najwyżej minutę, więc auta nie grzejesz na postoju.'
     ]
   },
   'jak-sprawdzic-czy-auto-jest-kradzione': {
     seoTytul: 'Jak sprawdzić, czy auto nie jest kradzione',
     seoOpis: 'Sprawdź auto przed zakupem: VIN w kilku miejscach, Historia Pojazdu i UFG za darmo, dokumenty, kluczyki. Sygnały ostrzegawcze i co zrobić, gdy auto jest kradzione.',
     skrot: [
-      'Numer VIN na szybie, tabliczce, nadwoziu i w dowodzie musi być identyczny – każda różnica to powód, żeby odpuścić.',
-      'Za darmo sprawdzisz auto na historiapojazdu.gov.pl i OC na ufg.pl. W razie wątpliwości – komisariat policji.',
+      'Numer VIN na szybie, tabliczce, nadwoziu i w dowodzie musi być identyczny. Każda różnica to powód, żeby odpuścić.',
+      'Za darmo sprawdzisz auto na historiapojazdu.gov.pl, a OC na ufg.pl. Gdy masz wątpliwości, idź na policję.',
       'Zbyt niska cena, spotkanie „pod marketem” i brak drugiego kluczyka to sygnały ostrzegawcze.'
     ]
   },
   'numer-vin-co-oznacza': {
-    seoTytul: 'Numer VIN – co oznacza i jak go odczytać',
+    seoTytul: 'Numer VIN: co oznacza i jak go odczytać',
     seoOpis: 'Budowa numeru VIN: 17 znaków, kod producenta (WMI), opis auta (VDS) i numer seryjny (VIS). Jak odczytać rok z 10. znaku, kody popularnych marek i gdzie szukać VIN.',
     skrot: [
       'VIN ma 17 znaków: kod producenta (1–3), opis auta (4–9) i numer egzemplarza (10–17).',
-      '10. znak często oznacza rok modelowy (np. L – 2020, R – 2024), ale kod powtarza się co 30 lat.',
-      'Litery I, O i Q nigdy nie występują w VIN – to częsty sposób, by wyłapać pomyłkę lub fałszerstwo.'
+      '10. znak często oznacza rok modelowy (np. L to 2020, R to 2024), ale kod powtarza się co 30 lat.',
+      'Liter I, O i Q nigdy nie ma w VIN. Po tym łatwo wyłapać pomyłkę albo fałszerstwo.'
     ]
   },
   'cofniety-licznik-jak-sprawdzic-przebieg': {
-    seoTytul: 'Cofnięty licznik – jak sprawdzić przebieg auta',
+    seoTytul: 'Cofnięty licznik: jak sprawdzić przebieg auta',
     seoOpis: 'Jak rozpoznać cofnięty licznik i sprawdzić prawdziwy przebieg: Historia Pojazdu, książka serwisowa, raport po VIN. Kara do 5 lat i co zrobić po zakupie takiego auta.',
     skrot: [
-      'Cofanie licznika to przestępstwo – grozi do 5 lat więzienia, także zlecającemu.',
+      'Cofanie licznika to przestępstwo. Grozi za nie do 5 lat więzienia, także zlecającemu.',
       'Odczyty licznika z przeglądów i kontroli drogowych sprawdzisz za darmo na historiapojazdu.gov.pl.',
       'Po zakupie masz rok od wykrycia oszustwa, by odstąpić od umowy albo żądać obniżenia ceny.'
     ]
   },
   'oszustwa-przy-zakupie-auta': {
-    seoTytul: 'Oszustwa przy zakupie auta – jak się nie dać',
+    seoTytul: 'Oszustwa przy zakupie auta: jak się nie dać',
     seoOpis: 'Najczęstsze oszustwa przy zakupie używanego auta: fałszywe ogłoszenia z zaliczką, kupno „na Niemca”, cofnięty licznik, podmiana części. Jak się bronić krok po kroku.',
     skrot: [
-      'Nie wpłacaj zaliczki za auto, którego nie widziałeś – „auta widmo” to częsta pułapka.',
-      'Umowę podpisuj tylko z osobą, która faktycznie sprzedaje – nie „na Niemca”.',
-      'Sfotografuj auto przy oględzinach i porównaj w dniu odbioru – opony i akumulator potrafią „zniknąć”.'
+      'Nie wpłacaj zaliczki za auto, którego nie widziałeś. „Auta widmo” to częsta pułapka.',
+      'Umowę podpisuj tylko z osobą, która naprawdę sprzedaje auto, a nie „na Niemca”.',
+      'Sfotografuj auto przy oględzinach i porównaj w dniu odbioru. Opony i akumulator potrafią „zniknąć”.'
     ]
   },
   'ile-jest-warte-uzywane-auto': {
-    seoTytul: 'Ile jest warte używane auto – uczciwa cena',
+    seoTytul: 'Ile jest warte używane auto: uczciwa cena',
     seoOpis: 'Czy cena używanego auta jest uczciwa? Porównanie ogłoszeń krok po kroku, wycena Eurotax i Info-Ekspert oraz cechy, które najbardziej zmieniają wartość auta.',
     skrot: [
-      'Porównaj kilkanaście–kilkadziesiąt ogłoszeń tego samego modelu, silnika i rocznika – i patrz na środek stawki.',
-      'Cena z ogłoszenia to nie cena sprzedaży – zwykle jest w niej miejsce na negocjacje.',
-      'Eurotax i Info-Ekspert to bazy ubezpieczycieli – wycena dla osoby prywatnej jest płatna.'
+      'Porównaj od kilkunastu do kilkudziesięciu ogłoszeń tego samego modelu, silnika i rocznika. Patrz na środek stawki.',
+      'Cena z ogłoszenia to nie cena sprzedaży. Zwykle jest w niej miejsce na negocjacje.',
+      'Eurotax i Info-Ekspert to bazy ubezpieczycieli. Wycena dla osoby prywatnej jest płatna.'
     ]
   },
   'jazda-we-mgle': {
-    seoTytul: 'Jazda we mgle – jakie światła włączyć',
+    seoTytul: 'Jazda we mgle: jakie światła włączyć',
     seoOpis: 'Kiedy włączyć tylne światło przeciwmgłowe (widoczność poniżej 50 m), czy wystarczą światła dzienne i za co grozi mandat 100 zł. Jak jechać bezpiecznie we mgle.',
     skrot: [
-      'We mgle musisz mieć włączone światła mijania lub przednie przeciwmgłowe – same dzienne nie wystarczą.',
+      'We mgle musisz mieć włączone światła mijania albo przednie przeciwmgłowe. Same dzienne nie wystarczą.',
       'Tylne przeciwmgłowe włączasz dopiero, gdy widać mniej niż 50 m, i wyłączasz, gdy mgła rzednie.',
       'Przednie przeciwmgłowe przy dobrej widoczności to 100 zł i 2 punkty karne.'
     ]

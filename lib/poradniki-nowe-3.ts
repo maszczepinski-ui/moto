@@ -44,8 +44,8 @@ export const NOWE_3: Poradnik[] = [
     slug: 'ogledziny-uzywanego-auta-lista',
     kategoria: 'sprawdzenie',
     ikona: 'lista',
-    tytul: 'Jak sprawdzić używane auto przed zakupem – lista kontrolna oględzin',
-    krotko: 'Oględziny auta – lista',
+    tytul: 'Jak sprawdzić używane auto przed zakupem: lista kontrolna oględzin',
+    krotko: 'Oględziny auta: lista',
     opis: 'Praktyczna lista rzeczy do sprawdzenia przy oględzinach używanego auta: dokumenty, nadwozie, wnętrze, silnik i jazda próbna. Zabierz ją na telefonie i odhaczaj punkt po punkcie.',
     liczby: [
       { w: '5 etapów', o: 'dokumenty, nadwozie, wnętrze, silnik, jazda' },
@@ -62,13 +62,13 @@ export const NOWE_3: Poradnik[] = [
             elementy: [
               { t: 'Poproś o VIN, numer rejestracyjny i datę pierwszej rejestracji', o: 'Z tymi danymi sprawdzisz auto za darmo w serwisie Historia Pojazdu (CEPiK): przebiegi z przeglądów, ważność OC, badania techniczne. Sprzedawca, który odmawia podania VIN, ma zwykle coś do ukrycia.' },
               { t: 'Sprawdź historię za granicą', o: 'Przy aucie sprowadzonym polska baza zna tylko okres od rejestracji w kraju. Raport historii pojazdu po VIN może pokazać szkody i przebiegi z innych krajów.' },
-              { t: 'Umów się w dzień, przy suchej pogodzie', o: 'W deszczu i po zmroku nie zobaczysz różnic w lakierze ani wycieków. Poproś, żeby silnik był zimny – wtedy łatwiej usłyszeć problemy przy rozruchu.' }
+              { t: 'Umów się w dzień, przy suchej pogodzie', o: 'W deszczu i po zmroku nie zobaczysz różnic w lakierze ani wycieków. Poproś, żeby silnik był zimny. Wtedy łatwiej usłyszysz problemy przy rozruchu.' }
             ]
           },
           {
             typ: 'link',
             t: 'Sprawdź auto po numerze VIN',
-            o: 'Przebieg, szkody i historia – zanim pojedziesz na oględziny.',
+            o: 'Przebieg, szkody i historia. Sprawdź je, zanim pojedziesz na oględziny.',
             href: '/sprawdz-vin/'
           }
         ]
@@ -80,11 +80,11 @@ export const NOWE_3: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'dowód rejestracyjny – czy dane sprzedającego zgadzają się z dowodem osobistym (albo czy ma umowę kupna, jeśli nie zdążył przerejestrować),',
-              'numer VIN w dowodzie, na tabliczce znamionowej, na szybie i na nadwoziu – wszystkie muszą być identyczne i nie mogą nosić śladów przeróbek,',
-              'książka serwisowa i faktury za naprawy – daty i przebiegi powinny układać się logicznie,',
+              'dowód rejestracyjny: czy dane sprzedającego zgadzają się z dowodem osobistym (albo czy ma umowę kupna, jeśli nie zdążył przerejestrować auta),',
+              'numer VIN w dowodzie, na tabliczce znamionowej, na szybie i na nadwoziu. Wszystkie muszą być identyczne i bez śladów przeróbek,',
+              'książka serwisowa i faktury za naprawy. Daty i przebiegi powinny układać się logicznie,',
               'karta pojazdu (jeśli była wydana) i ważne badanie techniczne,',
-              'liczba kluczyków – brak drugiego kluczyka to koszt dorobienia i sygnał, że warto dopytać.'
+              'liczba kluczyków. Brak drugiego to koszt dorobienia i powód, żeby dopytać.'
             ]
           }
         ]
@@ -96,11 +96,11 @@ export const NOWE_3: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'obejdź auto z odległości kilku metrów – czy kolory elementów są identyczne, a szczeliny między drzwiami, maską i błotnikami równe,',
-              'zmierz grubość lakieru miernikiem (kosztuje kilkadziesiąt złotych) – duże różnice między elementami to ślad po naprawie blacharskiej,',
-              'zajrzyj pod uszczelki drzwi i klapy – ślady innego lakieru lub szpachli zdradzają naprawy,',
+              'obejdź auto z odległości kilku metrów. Sprawdź, czy kolory elementów są identyczne, a szczeliny między drzwiami, maską i błotnikami równe,',
+              'zmierz grubość lakieru miernikiem (kosztuje kilkadziesiąt złotych). Duże różnice między elementami to ślad po naprawie blacharskiej,',
+              'zajrzyj pod uszczelki drzwi i klapy. Ślady innego lakieru albo szpachli zdradzają naprawy,',
               'sprawdź progi, nadkola i dół drzwi pod kątem rdzy,',
-              'obejrzyj szyby – oznaczenia z rokiem produkcji powinny być podobne; jedna nowsza szyba nie musi oznaczać wypadku, ale warto zapytać,',
+              'obejrzyj szyby. Oznaczenia roku produkcji powinny być podobne. Jedna nowsza szyba nie musi oznaczać wypadku, ale zapytaj o nią,',
               'opony: równy bieżnik na całej szerokości i ten sam model na jednej osi; nierówne zużycie może oznaczać złą geometrię po wypadku.'
             ]
           }
@@ -113,12 +113,12 @@ export const NOWE_3: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'zużycie kierownicy, gałki zmiany biegów i pedałów powinno pasować do przebiegu – mocno wytarta kierownica przy 90 000 km to sygnał ostrzegawczy,',
+              'zużycie kierownicy, gałki zmiany biegów i pedałów powinno pasować do przebiegu. Mocno wytarta kierownica przy 90 000 km to sygnał ostrzegawczy,',
               'zapach stęchlizny, wilgoć pod dywanikami lub osad w zakamarkach mogą oznaczać zalanie,',
               'sprawdź wszystkie przyciski: klimatyzację, szyby, lusterka, ogrzewanie, radio, czujniki parkowania,',
-              'po przekręceniu kluczyka wszystkie kontrolki powinny się zapalić, a po uruchomieniu – zgasnąć,',
+              'po przekręceniu kluczyka wszystkie kontrolki powinny się zapalić, a po uruchomieniu silnika zgasnąć,',
               'pod maską: wycieki oleju i płynów, stan i poziom oleju, kolor płynu chłodzącego (bez oleju i piany),',
-              'zimny rozruch: silnik powinien zapalić od razu i pracować równo; niebieski dym oznacza spalanie oleju, biały gęsty dym po rozgrzaniu – możliwy problem z uszczelką pod głowicą.'
+              'zimny rozruch: silnik powinien zapalić od razu i pracować równo. Niebieski dym oznacza spalanie oleju, a biały gęsty dym po rozgrzaniu możliwy problem z uszczelką pod głowicą.'
             ]
           },
           {
@@ -135,7 +135,7 @@ export const NOWE_3: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Jazda próbna to najważniejsza część oględzin – na postoju nie usłyszysz stuków zawieszenia ani nie poczujesz szarpania skrzyni biegów. Opisujemy ją w osobnym poradniku. Jeśli auto Ci się podoba, a nie znasz się na mechanice, zapłać za sprawdzenie w niezależnym warsztacie albo stacji diagnostycznej. To koszt rzędu kilkuset złotych, który może uchronić przed wydatkiem kilku tysięcy.'
+            t: 'Jazda próbna to najważniejsza część oględzin, bo na postoju nie usłyszysz stuków zawieszenia ani nie poczujesz szarpania skrzyni biegów. Opisujemy ją w osobnym poradniku. Jeśli auto Ci się podoba, a nie znasz się na mechanice, zapłać za sprawdzenie w niezależnym warsztacie albo stacji diagnostycznej. Wydasz kilkaset złotych, a możesz uniknąć wydatku kilku tysięcy.'
           },
           {
             typ: 'uwaga',
@@ -144,7 +144,7 @@ export const NOWE_3: Poradnik[] = [
           },
           {
             typ: 'link',
-            t: 'Umowa kupna-sprzedaży – wzór do druku',
+            t: 'Umowa kupna-sprzedaży: wzór do druku',
             o: 'Gotowa umowa z przebiegiem, VIN i oświadczeniem sprzedającego.',
             href: '/poradniki/umowa-kupna-sprzedazy-samochodu/'
           }
@@ -155,7 +155,7 @@ export const NOWE_3: Poradnik[] = [
       { q: 'Co sprawdzić przy oględzinach używanego auta?', a: 'Dokumenty i VIN, nadwozie (lakier, szczeliny, rdza), opony, wnętrze (zużycie a przebieg, wilgoć), silnik (wycieki, zimny rozruch, dym) i zachowanie auta w czasie jazdy próbnej.' },
       { q: 'Jak sprawdzić auto za darmo?', a: 'W serwisie Historia Pojazdu na gov.pl. Potrzebujesz numeru rejestracyjnego, VIN i daty pierwszej rejestracji. Zobaczysz przebiegi z badań technicznych, ważność OC i przeglądu.' },
       { q: 'Jaka grubość lakieru jest fabryczna?', a: 'To zależy od marki i modelu, dlatego ważniejsze od konkretnej liczby są różnice między elementami. Element wyraźnie grubszy od sąsiednich był najpewniej lakierowany.' },
-      { q: 'Czy warto płacić za sprawdzenie auta w warsztacie?', a: 'Tak, jeśli nie znasz się na mechanice. Kilkaset złotych za diagnostykę to niewiele w porównaniu z kosztem ukrytej usterki silnika lub skrzyni.' }
+      { q: 'Czy opłaca się płacić za sprawdzenie auta w warsztacie?', a: 'Tak, jeśli nie znasz się na mechanice. Kilkaset złotych za diagnostykę to niewiele w porównaniu z kosztem ukrytej usterki silnika lub skrzyni.' }
     ],
     powiazane: ['jazda-probna-na-co-zwrocic-uwage', 'cofniety-licznik-jak-sprawdzic-przebieg', 'oszustwa-przy-zakupie-auta'],
     zrodla: [Z.historia, Z.oszustwa, Z.licznik, Z.kc]
@@ -166,7 +166,7 @@ export const NOWE_3: Poradnik[] = [
     slug: 'jazda-probna-na-co-zwrocic-uwage',
     kategoria: 'sprawdzenie',
     ikona: 'jazda',
-    tytul: 'Jazda próbna używanym autem – na co zwrócić uwagę w 20 minut',
+    tytul: 'Jazda próbna używanym autem: na co zwrócić uwagę w 20 minut',
     krotko: 'Jazda próbna',
     opis: 'Dobrze zaplanowana jazda próbna pokaże więcej niż godzina oglądania auta na parkingu. Zobacz, jaką trasę wybrać, czego słuchać i jakie objawy powinny skłonić Cię do rezygnacji.',
     liczby: [
@@ -182,9 +182,9 @@ export const NOWE_3: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'sprawdź, czy auto ma ważne OC i badanie techniczne – jazda autem bez OC grozi karą, a za szkodę w czasie jazdy próbnej odpowiada polisa auta,',
-              'ustal ze sprzedającym trasę i to, kto prowadzi – najlepiej, żebyś prowadził Ty, a sprzedający siedział obok,',
-              'ruszaj z zimnym silnikiem, jeśli to możliwe – sprzedawca, który „przed chwilą rozgrzał auto”, mógł coś ukrywać,',
+              'sprawdź, czy auto ma ważne OC i badanie techniczne. Jazda autem bez OC grozi karą, a za szkodę w czasie jazdy próbnej odpowiada polisa auta,',
+              'ustal ze sprzedającym trasę i to, kto prowadzi. Najlepiej, żebyś prowadził Ty, a sprzedający siedział obok,',
+              'ruszaj z zimnym silnikiem, jeśli się da. Sprzedawca, który „przed chwilą rozgrzał auto”, mógł coś ukrywać,',
               'wyłącz radio i dmuchawę, żeby słyszeć pracę silnika i zawieszenia.'
             ]
           }
@@ -192,7 +192,7 @@ export const NOWE_3: Poradnik[] = [
       },
       {
         id: 'trasa',
-        t: 'Trasa jazdy próbnej – co sprawdzić po kolei',
+        t: 'Trasa jazdy próbnej: co sprawdzić po kolei',
         bloki: [
           {
             typ: 'kroki',
@@ -224,7 +224,7 @@ export const NOWE_3: Poradnik[] = [
           {
             typ: 'uwaga',
             ton: 'info',
-            t: 'Drobne usterki nie muszą przekreślać zakupu – mogą być argumentem w negocjacji ceny. Zapisz je i poproś mechanika o wycenę naprawy, zanim zaproponujesz kwotę.'
+            t: 'Drobne usterki nie muszą przekreślać zakupu. Mogą być argumentem w negocjacjach. Zapisz je i poproś mechanika o wycenę naprawy, zanim zaproponujesz kwotę.'
           },
           {
             typ: 'link',
@@ -250,7 +250,7 @@ export const NOWE_3: Poradnik[] = [
     slug: 'auto-po-powodzi-jak-rozpoznac',
     kategoria: 'sprawdzenie',
     ikona: 'powodz',
-    tytul: 'Auto po powodzi – jak rozpoznać zalany samochód przed zakupem',
+    tytul: 'Auto po powodzi: jak rozpoznać zalany samochód przed zakupem',
     krotko: 'Auto po powodzi',
     opis: 'Zalane auta po wysuszeniu i umyciu wracają do sprzedaży, często daleko od miejsca powodzi. Zobacz, jakie ślady zostawia woda, jak sprawdzić historię auta i dlaczego problemy z elektroniką mogą wyjść dopiero po miesiącach.',
     liczby: [
@@ -265,11 +265,11 @@ export const NOWE_3: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Woda – zwłaszcza brudna, z mułem – wnika w wiązki elektryczne, złącza, sterowniki, łożyska i tapicerkę. Auto po wysuszeniu może jeździć bez zarzutu, ale korozja styków postępuje powoli. Po kilku miesiącach zaczynają się kłopoty z elektroniką, czujnikami, poduszkami powietrznymi czy zamkiem centralnym, a naprawa bywa droższa niż wartość auta.'
+            t: 'Woda, zwłaszcza brudna i z mułem, wnika w wiązki elektryczne, złącza, sterowniki, łożyska i tapicerkę. Po wysuszeniu auto może jeździć bez zarzutu, ale styki powoli korodują. Po kilku miesiącach zaczynają się kłopoty z elektroniką, czujnikami, poduszkami powietrznymi czy zamkiem centralnym, a naprawa bywa droższa niż auto.'
           },
           {
             typ: 'p',
-            t: 'Po dużych powodziach, także w Polsce i krajach sąsiednich, część zalanych aut trafia na rynek przez aukcje powypadkowe. Nie każde takie auto jest złe – ale sprzedawca powinien uczciwie o tym powiedzieć, a cena powinna to uwzględniać.'
+            t: 'Po dużych powodziach, także w Polsce i krajach sąsiednich, część zalanych aut trafia na rynek przez aukcje powypadkowe. Nie każde takie auto jest złe. Sprzedawca powinien jednak uczciwie o tym powiedzieć, a cena powinna to uwzględniać.'
           }
         ]
       },
@@ -298,16 +298,16 @@ export const NOWE_3: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'w serwisie Historia Pojazdu (CEPiK) sprawdź, gdzie i kiedy auto było rejestrowane – rejestracja w rejonie niedawnej powodzi to powód, by dopytać,',
+              'w serwisie Historia Pojazdu (CEPiK) sprawdź, gdzie i kiedy auto było rejestrowane. Rejestracja w rejonie niedawnej powodzi to powód, żeby dopytać,',
               'raport historii po VIN może pokazać szkody, zdjęcia z aukcji powypadkowych i wpisy z innych krajów,',
-              'poproś o faktury z ostatnich napraw – wymiana wykładzin, foteli czy wielu sterowników naraz powinna budzić pytania,',
+              'poproś o faktury z ostatnich napraw. Wymiana wykładzin, foteli czy wielu sterowników naraz powinna budzić pytania,',
               'zapytaj wprost, czy auto było zalane, i poproś o wpisanie odpowiedzi do umowy.'
             ]
           },
           {
             typ: 'link',
             t: 'Sprawdź auto po VIN',
-            o: 'Szkody, aukcje, przebiegi i historia – także za granicą.',
+            o: 'Szkody, aukcje, przebiegi i historia, także za granicą.',
             href: '/sprawdz-vin/'
           }
         ]
@@ -318,11 +318,11 @@ export const NOWE_3: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Jeśli sprzedawca zataił zalanie, możesz skorzystać z rękojmi: żądać obniżenia ceny albo – przy istotnej wadzie – odstąpić od umowy. Między osobami prywatnymi rękojmię można wyłączyć w umowie, ale wyłączenie nie chroni sprzedawcy, który podstępnie zataił wadę. Zbieraj dowody: opinię mechanika, zdjęcia i korespondencję ze sprzedającym.'
+            t: 'Jeśli sprzedawca zataił zalanie, skorzystaj z rękojmi: żądaj obniżenia ceny albo, przy istotnej wadzie, odstąp od umowy. Między osobami prywatnymi rękojmię można wyłączyć w umowie, ale to nie chroni sprzedawcy, który podstępnie zataił wadę. Zbieraj dowody: opinię mechanika, zdjęcia i korespondencję ze sprzedającym.'
           },
           {
             typ: 'link',
-            t: 'Oszustwa przy zakupie auta – jak się bronić',
+            t: 'Oszustwa przy zakupie auta: jak się bronić',
             o: 'Najczęstsze triki sprzedawców i co zrobić, gdy dałeś się oszukać.',
             href: '/poradniki/oszustwa-przy-zakupie-auta/'
           }
@@ -344,7 +344,7 @@ export const NOWE_3: Poradnik[] = [
     slug: 'pierwsze-auto-jak-wybrac',
     kategoria: 'kupno',
     ikona: 'pierwsze',
-    tytul: 'Pierwsze auto – jak wybrać i ile pieniędzy przygotować na start',
+    tytul: 'Pierwsze auto: jak wybrać i ile pieniędzy przygotować na start',
     krotko: 'Pierwsze auto',
     opis: 'Cena w ogłoszeniu to nie wszystko. Przy pierwszym aucie trzeba doliczyć OC, podatek, rejestrację i pierwszy serwis. Zobacz, jak policzyć budżet, jakie auto wybrać na początek i jak nie przepłacić.',
     liczby: [
@@ -367,30 +367,30 @@ export const NOWE_3: Poradnik[] = [
               { t: 'Podatek PCC', o: '2% wartości rynkowej auta, płatny w ciągu 14 dni od zakupu od osoby prywatnej (deklaracja PCC-3, najprościej online). Przy zakupie z fakturą od firmy PCC zwykle nie płacisz.' },
               { t: 'Rejestracja', o: 'Wniosek trzeba złożyć w ciągu 30 dni od zakupu. Opłaty to zwykle ok. 180 zł przy nowych tablicach (mniej, jeśli zostawiasz stare). Za spóźnienie grozi kara 500 zł.' },
               { t: 'OC', o: 'Młodzi kierowcy płacili w 2026 r. średnio ok. 1500 zł rocznie. Sprawdź cenę OC dla konkretnego modelu jeszcze przed zakupem.' },
-              { t: 'Pierwszy serwis', o: 'Olej, filtry, często klocki, opony lub rozrząd – zależnie od historii auta. Zarezerwuj na to od kilkuset do kilku tysięcy złotych.' }
+              { t: 'Pierwszy serwis', o: 'Olej, filtry, często klocki, opony albo rozrząd, zależnie od historii auta. Odłóż na to od kilkuset do kilku tysięcy złotych.' }
             ]
           },
           {
             typ: 'link',
             t: 'Kupiłeś auto? Lista formalności krok po kroku',
-            o: 'Podatek, rejestracja, OC i terminy – wszystko w jednym miejscu.',
+            o: 'Podatek, rejestracja, OC i terminy w jednym miejscu.',
             href: '/poradniki/kupilem-auto-co-dalej/'
           }
         ]
       },
       {
         id: 'jakie-auto',
-        t: 'Jakie auto na pierwsze – praktyczne kryteria',
+        t: 'Jakie auto na pierwsze: praktyczne kryteria',
         bloki: [
           {
             typ: 'lista',
             elementy: [
-              'popularny model – tańsze i łatwiej dostępne części, więcej warsztatów, łatwiejsza późniejsza sprzedaż,',
+              'popularny model, czyli tańsze i łatwiej dostępne części, więcej warsztatów i łatwiejsza sprzedaż w przyszłości,',
               'prosty, sprawdzony silnik bez skomplikowanego doładowania i drogiego osprzętu,',
-              'umiarkowana moc – łatwiej się uczyć i taniej ubezpieczyć,',
+              'umiarkowana moc, bo łatwiej się uczyć i taniej ubezpieczyć,',
               'benzyna lub benzyna z LPG przy jeździe głównie po mieście; diesel ma sens przy dużych przebiegach w trasie,',
               'kompletna historia serwisowa i przebieg, który da się sprawdzić,',
-              'jeśli często jeździsz do Warszawy lub Krakowa – sprawdź normę Euro, żeby auto mogło wjechać do strefy czystego transportu.'
+              'jeśli często jeździsz do Warszawy lub Krakowa, sprawdź normę Euro, żeby auto mogło wjechać do strefy czystego transportu.'
             ]
           },
           {
@@ -409,7 +409,7 @@ export const NOWE_3: Poradnik[] = [
             typ: 'kroki',
             elementy: [
               { t: 'Wybierz 2–3 modele', o: 'Porównaj ceny ogłoszeń, typowe usterki i cenę OC. Popularność modelu w Polsce sprawdzisz w atlasie aut.' },
-              { t: 'Sprawdź auto przed oględzinami', o: 'VIN, historia w CEPiK i raport historii pojazdu – to eliminuje większość „okazji”.' },
+              { t: 'Sprawdź auto przed oględzinami', o: 'VIN, historia w CEPiK i raport historii pojazdu. To odsieje większość „okazji”.' },
               { t: 'Obejrzyj auto i jedź na jazdę próbną', o: 'Weź ze sobą listę kontrolną albo kogoś, kto zna się na autach.' },
               { t: 'Negocjuj na podstawie faktów', o: 'Usterki wycenione przez mechanika to najlepszy argument do obniżenia ceny.' },
               { t: 'Spisz umowę i dopilnuj terminów', o: '14 dni na PCC-3 i 30 dni na rejestrację liczą się od daty na umowie.' }
@@ -418,7 +418,7 @@ export const NOWE_3: Poradnik[] = [
           {
             typ: 'link',
             t: 'Lista kontrolna oględzin',
-            o: 'Dokumenty, nadwozie, wnętrze i silnik – punkt po punkcie.',
+            o: 'Dokumenty, nadwozie, wnętrze i silnik, punkt po punkcie.',
             href: '/poradniki/ogledziny-uzywanego-auta-lista/'
           }
         ]
@@ -439,7 +439,7 @@ export const NOWE_3: Poradnik[] = [
     slug: 'kredyt-leasing-czy-wynajem-auta',
     kategoria: 'kupno',
     ikona: 'kredyt',
-    tytul: 'Kredyt, leasing konsumencki czy wynajem długoterminowy – jak sfinansować auto',
+    tytul: 'Kredyt, leasing konsumencki czy wynajem długoterminowy: jak sfinansować auto',
     krotko: 'Kredyt, leasing czy wynajem',
     opis: 'Trzy popularne sposoby na auto bez płacenia całej kwoty od razu. Zobacz, czym się różnią, kto jest właścicielem auta, co wchodzi w ratę i na co uważać w umowie.',
     liczby: [
@@ -469,11 +469,11 @@ export const NOWE_3: Poradnik[] = [
           {
             typ: 'lista',
             elementy: [
-              'chcesz mieć auto na lata i sam decydować o serwisie – zwykle kredyt,',
-              'chcesz niższą ratę i nowsze auto co kilka lat – leasing konsumencki,',
-              'chcesz znać dokładny miesięczny koszt i nie zajmować się ubezpieczeniem ani serwisem – wynajem długoterminowy,',
-              'jeździsz bardzo dużo (np. ponad 30 000 km rocznie) – uważaj na limity kilometrów w leasingu i wynajmie,',
-              'kupujesz tanie, kilkunastoletnie auto – oferty leasingu i wynajmu zwykle Cię nie obejmą; zostaje kredyt gotówkowy lub oszczędności.'
+              'chcesz mieć auto na lata i sam decydować o serwisie: zwykle kredyt,',
+              'chcesz niższą ratę i nowsze auto co kilka lat: leasing konsumencki,',
+              'chcesz znać dokładny miesięczny koszt i nie zajmować się ubezpieczeniem ani serwisem: wynajem długoterminowy,',
+              'jeździsz bardzo dużo (np. ponad 30 000 km rocznie): uważaj na limity kilometrów w leasingu i wynajmie,',
+              'kupujesz tanie, kilkunastoletnie auto: oferty leasingu i wynajmu zwykle Cię nie obejmą. Zostaje kredyt gotówkowy albo oszczędności.'
             ]
           }
         ]
@@ -487,7 +487,7 @@ export const NOWE_3: Poradnik[] = [
             elementy: [
               { t: 'Porównuj RRSO, nie samą ratę', o: 'Rzeczywista roczna stopa oprocentowania zawiera odsetki, prowizje i obowiązkowe ubezpieczenia. Niska rata przy długim okresie i dużym wykupie może oznaczać wysoki łączny koszt.' },
               { t: 'Policz całkowity koszt', o: 'Dodaj wpłatę własną, wszystkie raty, wykup (w leasingu) i koszty, które ponosisz sam: OC, AC, serwis, opony.' },
-              { t: 'Sprawdź obowiązkowe AC', o: 'Przy kredycie samochodowym i leasingu AC jest zwykle wymagane – często w konkretnym zakresie. Zapytaj, czy możesz kupić je sam, czy musisz u wskazanego ubezpieczyciela.' },
+              { t: 'Sprawdź obowiązkowe AC', o: 'Przy kredycie samochodowym i leasingu AC jest zwykle wymagane, często w konkretnym zakresie. Zapytaj, czy możesz kupić je sam, czy musisz u wskazanego ubezpieczyciela.' },
               { t: 'Limity i zwrot auta', o: 'W leasingu i wynajmie przeczytaj zasady rozliczenia przy zwrocie: limit kilometrów, dopuszczalne zużycie, koszt przedterminowego zakończenia umowy.' }
             ]
           },
@@ -507,8 +507,8 @@ export const NOWE_3: Poradnik[] = [
     ],
     faq: [
       { q: 'Co jest tańsze: kredyt czy leasing konsumencki?', a: 'To zależy od oferty. Leasing ma zwykle niższą ratę, ale trzeba doliczyć wykup. Porównaj całkowity koszt: wpłatę, wszystkie raty, wykup i koszty, które ponosisz sam.' },
-      { q: 'Kto jest właścicielem auta w leasingu konsumenckim?', a: 'Firma leasingowa – do momentu wykupu. Ty jesteś użytkownikiem auta.' },
-      { q: 'Co zawiera rata wynajmu długoterminowego?', a: 'Zwykle korzystanie z auta, OC, AC, serwis, a często też opony i assistance. Szczegóły zależą od umowy – sprawdź też limit kilometrów.' },
+      { q: 'Kto jest właścicielem auta w leasingu konsumenckim?', a: 'Firma leasingowa, aż do wykupu. Ty jesteś użytkownikiem auta.' },
+      { q: 'Co zawiera rata wynajmu długoterminowego?', a: 'Zwykle korzystanie z auta, OC, AC, serwis, a często też opony i assistance. Szczegóły zależą od umowy. Sprawdź też limit kilometrów.' },
       { q: 'Czy mogę zrezygnować z kredytu na auto?', a: 'Od umowy kredytu konsumenckiego możesz odstąpić w ciągu 14 dni od jej zawarcia, bez podawania przyczyny.' }
     ],
     powiazane: ['czy-warto-miec-ac', 'pierwsze-auto-jak-wybrac', 'umowa-kupna-sprzedazy-samochodu'],
@@ -520,22 +520,22 @@ export const NOWE_3: Poradnik[] = [
     slug: 'benzyna-diesel-lpg-czy-hybryda',
     kategoria: 'eksploatacja',
     ikona: 'paliwo',
-    tytul: 'Benzyna, diesel, LPG czy hybryda – co się opłaca przy Twoim przebiegu',
+    tytul: 'Benzyna, diesel, LPG czy hybryda: co się opłaca przy Twoim przebiegu',
     krotko: 'Benzyna, diesel czy LPG',
     opis: `Porównanie kosztu przejechania 100 km benzyną, dieslem, LPG, hybrydą i elektrykiem przy aktualnych cenach paliw (${dataCen}). Zobacz, po ilu kilometrach zwraca się instalacja LPG i kiedy diesel nie ma sensu.`,
     liczby: [
-      { w: zl(KOSZT.pb), o: 'benzyna – 100 km w przykładowym aucie' },
-      { w: zl(KOSZT.lpg), o: 'LPG – te same 100 km' },
+      { w: zl(KOSZT.pb), o: 'benzyna, 100 km w przykładowym aucie' },
+      { w: zl(KOSZT.lpg), o: 'LPG, te same 100 km' },
       { w: `${(ZWROT_LPG_KM / 1000).toFixed(0)} tys. km`, o: 'po tylu zwraca się instalacja LPG za 4500 zł' }
     ],
     sekcje: [
       {
         id: 'porownanie',
-        t: 'Ile kosztuje 100 km – porównanie',
+        t: 'Ile kosztuje 100 km: porównanie',
         bloki: [
           {
             typ: 'p',
-            t: `Przykład dla kompaktowego auta przy cenach z ${dataCen}: benzyna ${zl(C.pb95)}/l, olej napędowy ${zl(C.on)}/l, LPG ${zl(C.lpg)}/l, prąd w domu ok. ${zl(C.prad)}/kWh. Średnie spalanie przyjęliśmy typowe dla jazdy mieszanej – Twoje auto może palić więcej lub mniej.`
+            t: `Przykład dla kompaktowego auta przy cenach z ${dataCen}: benzyna ${zl(C.pb95)}/l, olej napędowy ${zl(C.on)}/l, LPG ${zl(C.lpg)}/l, prąd w domu ok. ${zl(C.prad)}/kWh. Średnie spalanie przyjęliśmy typowe dla jazdy mieszanej. Twoje auto może palić więcej albo mniej.`
           },
           {
             typ: 'liczby',
@@ -555,26 +555,26 @@ export const NOWE_3: Poradnik[] = [
           {
             typ: 'link',
             t: 'Policz koszt swojej trasy',
-            o: 'Wpisz trasę i spalanie – pokażemy koszt paliwa i opłaty za autostrady.',
+            o: 'Wpisz trasę i spalanie, a pokażemy koszt paliwa i opłaty za autostrady.',
             href: '/koszt-trasy/'
           }
         ]
       },
       {
         id: 'lpg',
-        t: 'LPG – kiedy instalacja się zwraca',
+        t: 'LPG: kiedy instalacja się zwraca',
         bloki: [
           {
             typ: 'p',
-            t: `Sekwencyjna instalacja LPG do silnika z wtryskiem pośrednim kosztuje w 2026 r. zwykle 3800–5500 zł, a do silnika z wtryskiem bezpośrednim – 5500–8000 zł i więcej. W naszym przykładzie oszczędzasz ok. ${zl(OSZCZ_LPG)} na każdych 100 km, więc instalacja za 4500 zł zwraca się po ok. ${zl0(ZWROT_LPG_KM).replace(' zł', '')} km.`
+            t: `Sekwencyjna instalacja LPG do silnika z wtryskiem pośrednim kosztuje w 2026 r. zwykle 3800–5500 zł, a do silnika z wtryskiem bezpośrednim 5500–8000 zł i więcej. W naszym przykładzie oszczędzasz ok. ${zl(OSZCZ_LPG)} na każdych 100 km, więc instalacja za 4500 zł zwraca się po ok. ${zl0(ZWROT_LPG_KM).replace(' zł', '')} km.`
           },
           {
             typ: 'lista',
             elementy: [
-              'doliczaj droższy przegląd – auto z LPG płaci za badanie techniczne ok. 162 zł zamiast 99 zł,',
+              'doliczaj droższy przegląd, bo badanie techniczne auta z LPG kosztuje 245 zł zamiast 149 zł,',
               'instalacja wymaga przeglądu co 10–15 tys. km albo raz w roku (zwykle 150–250 zł),',
               'zbiornik LPG trzeba wymienić lub ponownie zatwierdzić po 10 latach,',
-              'nie każdy silnik dobrze znosi gaz – zapytaj mechanika o doświadczenia z Twoim modelem.'
+              'nie każdy silnik dobrze znosi gaz. Zapytaj mechanika o doświadczenia z Twoim modelem.'
             ]
           }
         ]
@@ -589,12 +589,12 @@ export const NOWE_3: Poradnik[] = [
               'diesel opłaca się głównie przy dużych przebiegach w trasie; przy krótkich miejskich odcinkach filtr cząstek stałych (DPF) nie ma warunków do wypalania i może się zapchać,',
               'pełna hybryda najwięcej oszczędza w mieście, gdzie często jedzie na prądzie z odzyskiwania energii hamowania; w trasie różnica w spalaniu jest mniejsza,',
               'elektryk jest najtańszy w jeździe przy ładowaniu w domu, ale na szybkich ładowarkach koszt 100 km może być zbliżony do benzyny,',
-              'starsze diesle mogą mieć problem z wjazdem do stref czystego transportu w Warszawie i Krakowie – sprawdź normę Euro.'
+              'starsze diesle mogą mieć problem z wjazdem do stref czystego transportu w Warszawie i Krakowie. Sprawdź normę Euro.'
             ]
           },
           {
             typ: 'link',
-            t: 'Auto elektryczne – ile kosztuje ładowanie',
+            t: 'Auto elektryczne: ile kosztuje ładowanie',
             o: 'Ceny w domu i na publicznych ładowarkach, przykład kosztu 100 km.',
             href: '/poradniki/auto-elektryczne-ladowanie-koszty/'
           }
@@ -603,7 +603,7 @@ export const NOWE_3: Poradnik[] = [
     ],
     faq: [
       { q: 'Co jest tańsze w jeździe: LPG czy diesel?', a: `Przy cenach z ${dataCen} w naszym przykładzie 100 km na LPG kosztuje ok. ${zl(KOSZT.lpg)}, a dieslem ok. ${zl(KOSZT.on)}. LPG zwykle wychodzi taniej, ale trzeba doliczyć koszt instalacji i jej serwisu.` },
-      { q: 'Po ilu kilometrach zwraca się instalacja LPG?', a: `Przy instalacji za 4500 zł i cenach z ${dataCen} – po ok. ${zl0(ZWROT_LPG_KM).replace(' zł', '')} km. Przy droższej instalacji do silnika z wtryskiem bezpośrednim odpowiednio później.` },
+      { q: 'Po ilu kilometrach zwraca się instalacja LPG?', a: `Przy instalacji za 4500 zł i cenach z ${dataCen} zwraca się po ok. ${zl0(ZWROT_LPG_KM).replace(' zł', '')} km. Przy droższej instalacji do silnika z wtryskiem bezpośrednim odpowiednio później.` },
       { q: 'Czy diesel opłaca się do jazdy po mieście?', a: 'Zwykle nie. Na krótkich odcinkach filtr DPF nie ma warunków do wypalania sadzy, co może prowadzić do kosztownych napraw.' },
       { q: 'Czy hybryda jest oszczędna w trasie?', a: 'Mniej niż w mieście. Najwięcej oszczędza w ruchu miejskim, gdzie często jedzie na prądzie. Na autostradzie spalanie zbliża się do zwykłego auta benzynowego.' }
     ],
@@ -616,7 +616,7 @@ export const NOWE_3: Poradnik[] = [
     slug: 'auto-elektryczne-ladowanie-koszty',
     kategoria: 'eksploatacja',
     ikona: 'elektryk',
-    tytul: 'Auto elektryczne – ile kosztuje ładowanie w domu i na stacji',
+    tytul: 'Auto elektryczne: ile kosztuje ładowanie w domu i na stacji',
     krotko: 'Ładowanie elektryka',
     opis: 'Ładowanie w domu kosztuje kilka razy mniej niż na szybkiej ładowarce przy autostradzie. Zobacz aktualne ceny za kWh, przykładowy koszt przejechania 100 km i co sprawdzić przed zakupem elektryka.',
     liczby: [
@@ -627,17 +627,17 @@ export const NOWE_3: Poradnik[] = [
     sekcje: [
       {
         id: 'w-domu',
-        t: 'Ładowanie w domu – najtańsza opcja',
+        t: 'Ładowanie w domu: najtańsza opcja',
         bloki: [
           {
             typ: 'p',
-            t: `Przy zwykłej taryfie domowej (G11) prąd razem z opłatami dystrybucyjnymi kosztuje ok. 1–1,20 zł za kWh. Auto, które zużywa ok. ${SPALANIE.ev} kWh na 100 km, przejedzie je za ok. ${zl(KOSZT.evDom)}. W taryfie dwustrefowej (G12) w nocy może być wyraźnie taniej. Z własną fotowoltaiką – jeszcze taniej.`
+            t: `Przy zwykłej taryfie domowej (G11) prąd razem z opłatami dystrybucyjnymi kosztuje ok. 1–1,20 zł za kWh. Auto, które zużywa ok. ${SPALANIE.ev} kWh na 100 km, przejedzie je za ok. ${zl(KOSZT.evDom)}. W taryfie dwustrefowej (G12) w nocy może być wyraźnie taniej. Z własną fotowoltaiką jeszcze taniej.`
           },
           {
             typ: 'lista',
             elementy: [
               'zwykłe gniazdko wystarczy do powolnego ładowania (ok. 10–20 km zasięgu na godzinę), ale instalacja musi być sprawna i dobrze zabezpieczona,',
-              'wallbox ładuje kilka razy szybciej i jest bezpieczniejszy przy codziennym używaniu – koszt zakupu i montażu to zwykle kilka tysięcy złotych,',
+              'wallbox ładuje kilka razy szybciej i jest bezpieczniejszy przy codziennym używaniu. Zakup i montaż to zwykle kilka tysięcy złotych,',
               'w bloku zapytaj zarządcę lub wspólnotę o możliwość montażu ładowarki w garażu.'
             ]
           }
@@ -645,18 +645,18 @@ export const NOWE_3: Poradnik[] = [
       },
       {
         id: 'publiczne',
-        t: 'Publiczne ładowarki – ceny w 2026 r.',
+        t: 'Publiczne ładowarki: ceny w 2026 r.',
         bloki: [
           {
             typ: 'p',
-            t: 'Na publicznych stacjach cena zależy od operatora i mocy ładowarki. Wolniejsze ładowarki prądu przemiennego (AC) kosztowały w 2026 r. ok. 1,49–2,49 zł za kWh, a szybkie ładowarki prądu stałego (DC) – ok. 1,89–3,39 zł za kWh. Część operatorów ma abonamenty, które obniżają cenę przy częstym ładowaniu.'
+            t: 'Na publicznych stacjach cena zależy od operatora i mocy ładowarki. Wolniejsze ładowarki prądu przemiennego (AC) kosztowały w 2026 r. ok. 1,49–2,49 zł za kWh, a szybkie ładowarki prądu stałego (DC) ok. 1,89–3,39 zł za kWh. Część operatorów ma abonamenty, które obniżają cenę przy częstym ładowaniu.'
           },
           {
             typ: 'liczby',
             elementy: [
-              { w: zl(KOSZT.evDom), o: '100 km – ładowanie w domu' },
-              { w: zl(SPALANIE.ev * 1.69), o: '100 km – ładowarka AC (1,69 zł/kWh)' },
-              { w: zl(KOSZT.evDc), o: '100 km – szybka ładowarka DC (2,49 zł/kWh)' }
+              { w: zl(KOSZT.evDom), o: '100 km, ładowanie w domu' },
+              { w: zl(SPALANIE.ev * 1.69), o: '100 km, ładowarka AC (1,69 zł/kWh)' },
+              { w: zl(KOSZT.evDc), o: '100 km, szybka ładowarka DC (2,49 zł/kWh)' }
             ]
           },
           {
@@ -673,14 +673,14 @@ export const NOWE_3: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Zimą zużycie energii rośnie, bo prąd idzie też na ogrzewanie wnętrza i baterii. Zasięg może spaść nawet o kilkadziesiąt procent. Na autostradzie zużycie też jest wyższe niż w mieście, bo przy dużej prędkości rośnie opór powietrza – odwrotnie niż w aucie spalinowym.'
+            t: 'Zimą auto zużywa więcej energii, bo prąd idzie też na ogrzewanie wnętrza i baterii. Zasięg może spaść nawet o kilkadziesiąt procent. Na autostradzie zużycie też jest wyższe niż w mieście, bo przy dużej prędkości rośnie opór powietrza. W aucie spalinowym jest odwrotnie.'
           },
           {
             typ: 'lista',
             elementy: [
               'jeśli auto ma pompę ciepła, zimowy spadek zasięgu jest zwykle mniejszy,',
-              'nagrzewaj auto, gdy jest jeszcze podłączone do ładowarki – energia pójdzie z sieci, a nie z baterii,',
-              'na szybkiej ładowarce ładuj zwykle do ok. 80% – dalej ładowanie mocno zwalnia,',
+              'nagrzewaj auto, gdy jest jeszcze podłączone do ładowarki. Energia pójdzie z sieci, a nie z baterii,',
+              'na szybkiej ładowarce ładuj zwykle do ok. 80%, bo potem ładowanie mocno zwalnia,',
               'planuj trasę z zapasem i sprawdź, czy ładowarki po drodze działają.'
             ]
           }
@@ -692,15 +692,15 @@ export const NOWE_3: Poradnik[] = [
         bloki: [
           {
             typ: 'p',
-            t: 'Rządowy program dopłat NaszEauto wyczerpał budżet na początku 2026 r., a nowe wnioski przyjmowano już tylko warunkowo. Przed zakupem sprawdź na stronie NFOŚiGW, czy działa jakiś nowy nabór – zasady dopłat zmieniają się często.'
+            t: 'Rządowy program dopłat NaszEauto wyczerpał budżet na początku 2026 r., a nowe wnioski przyjmowano już tylko warunkowo. Przed zakupem sprawdź na stronie NFOŚiGW, czy ruszył nowy nabór. Zasady dopłat często się zmieniają.'
           },
           {
             typ: 'lista',
             elementy: [
-              'czy masz gdzie ładować w domu lub w pracy – bez tego elektryk szybko traci przewagę kosztową,',
+              'czy masz gdzie ładować w domu albo w pracy, bo bez tego elektryk szybko traci przewagę kosztową,',
               'stan baterii w używanym aucie (raport z serwisu lub test pojemności),',
-              'maksymalna moc ładowania DC – ważna przy dłuższych trasach,',
-              'cena OC i AC – elektryki bywają droższe w ubezpieczeniu.'
+              'maksymalna moc ładowania DC, ważna na dłuższych trasach,',
+              'cena OC i AC, bo elektryki bywają droższe w ubezpieczeniu.'
             ]
           },
           {
@@ -728,22 +728,22 @@ export const DODATKI_3: Record<string, DodatekSeo> = {
     seoTytul: 'Jak sprawdzić używane auto? Lista oględzin',
     seoOpis: 'Lista kontrolna oględzin używanego auta: dokumenty i VIN, lakier i rdza, wnętrze, silnik i jazda próbna. Co sprawdzić przed zakupem, żeby nie kupić problemu.',
     skrot: [
-      'Zanim pojedziesz, sprawdź auto po VIN – w bazie CEPiK za darmo i w raporcie historii.',
+      'Zanim pojedziesz, sprawdź auto po VIN: za darmo w bazie CEPiK i w raporcie historii.',
       'Na miejscu przejdź 5 etapów: dokumenty, nadwozie, wnętrze, silnik i jazda próbna.',
       'Nie znasz się na mechanice? Diagnostyka w niezależnym warsztacie kosztuje mniej niż ukryta usterka.'
     ]
   },
   'jazda-probna-na-co-zwrocic-uwage': {
-    seoTytul: 'Jazda próbna – na co zwrócić uwagę',
+    seoTytul: 'Jazda próbna: na co zwrócić uwagę',
     seoOpis: 'Jak przeprowadzić jazdę próbną używanym autem: trasa w 6 krokach, czego słuchać w silniku, skrzyni i zawieszeniu oraz po jakich objawach lepiej zrezygnować z zakupu.',
     skrot: [
-      'Jazda próbna powinna trwać co najmniej 20 minut – w mieście, na nierównościach i na szybszej trasie.',
+      'Jazda próbna powinna trwać co najmniej 20 minut: w mieście, na nierównościach i na szybszej trasie.',
       'Prowadź sam, ruszaj z zimnym silnikiem i wyłącz radio, żeby słyszeć auto.',
       'Świecące kontrolki, dym po rozgrzaniu i szarpiąca skrzynia to powody do rezygnacji.'
     ]
   },
   'auto-po-powodzi-jak-rozpoznac': {
-    seoTytul: 'Auto po powodzi – jak rozpoznać zalane',
+    seoTytul: 'Auto po powodzi: jak rozpoznać zalane',
     seoOpis: 'Jak rozpoznać zalany samochód przed zakupem: 7 miejsc, w których woda zostawia ślady, jak sprawdzić historię po VIN i co zrobić, gdy sprzedawca zataił zalanie.',
     skrot: [
       'Zalane auto po wysuszeniu może jeździć dobrze, a usterki elektroniki wychodzą po miesiącach.',
@@ -752,7 +752,7 @@ export const DODATKI_3: Record<string, DodatekSeo> = {
     ]
   },
   'pierwsze-auto-jak-wybrac': {
-    seoTytul: 'Pierwsze auto – jak wybrać i ile wydać',
+    seoTytul: 'Pierwsze auto: jak wybrać i ile wydać',
     seoOpis: 'Jak kupić pierwsze auto: ile pieniędzy przygotować oprócz ceny (PCC 2%, rejestracja, OC, serwis), jakie auto wybrać na początek i jak przejść przez zakup krok po kroku.',
     skrot: [
       'Oprócz ceny auta zostaw ok. 15–20% na podatek, rejestrację, OC i pierwszy serwis.',
@@ -764,7 +764,7 @@ export const DODATKI_3: Record<string, DodatekSeo> = {
     seoTytul: 'Kredyt, leasing czy wynajem auta?',
     seoOpis: 'Kredyt samochodowy, leasing konsumencki czy wynajem długoterminowy: kto jest właścicielem auta, co zawiera rata, jak porównać RRSO i na co uważać w umowie.',
     skrot: [
-      'Kredyt daje auto na własność, leasing – niższą ratę z wykupem, a wynajem – stały koszt bez zajmowania się serwisem.',
+      'Kredyt daje auto na własność, leasing niższą ratę z wykupem, a wynajem stały koszt bez zajmowania się serwisem.',
       'Porównuj RRSO i całkowity koszt, a nie samą wysokość raty.',
       'Od umowy kredytu konsumenckiego możesz odstąpić w ciągu 14 dni.'
     ]
@@ -775,7 +775,7 @@ export const DODATKI_3: Record<string, DodatekSeo> = {
     skrot: [
       `Przy cenach z ${dataCen} 100 km na LPG kosztuje ok. ${zl(KOSZT.lpg)}, a benzyną ok. ${zl(KOSZT.pb)}.`,
       `Instalacja LPG za 4500 zł zwraca się w przykładzie po ok. ${zl0(ZWROT_LPG_KM).replace(' zł', '')} km.`,
-      'Diesel opłaca się przy dużych przebiegach w trasie, a hybryda – głównie w mieście.'
+      'Diesel opłaca się przy dużych przebiegach w trasie, a hybryda głównie w mieście.'
     ]
   },
   'auto-elektryczne-ladowanie-koszty': {
@@ -783,7 +783,7 @@ export const DODATKI_3: Record<string, DodatekSeo> = {
     seoOpis: 'Ile kosztuje ładowanie auta elektrycznego w domu i na stacji: ceny za kWh na ładowarkach AC i DC, koszt 100 km, zasięg zimą i dopłaty. Aktualne dane na 2026 r.',
     skrot: [
       `W domu 100 km kosztuje ok. ${zl(KOSZT.evDom)}, na szybkiej ładowarce DC nawet ponad dwa razy więcej.`,
-      'Publiczne ładowarki AC kosztowały w 2026 r. ok. 1,49–2,49 zł/kWh, a DC – 1,89–3,39 zł/kWh.',
+      'Publiczne ładowarki AC kosztowały w 2026 r. ok. 1,49–2,49 zł/kWh, a DC 1,89–3,39 zł/kWh.',
       'Zimą zasięg spada, a program NaszEauto wyczerpał budżet na początku 2026 r.'
     ]
   }
