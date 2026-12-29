@@ -64,7 +64,7 @@ export interface UstawieniaSocial {
 
 export interface Kolejka {
   posty: PostSocial[];
-  /** true = Claude planuje posty od razu do publikacji; brak/false = jako szkice do zatwierdzenia w Metricool */
+  /** nieużywane od 29.12.2026 – automatyczna publikacja na Instagramie wyłączona */
   autoPublikacja?: boolean;
   ustawienia?: UstawieniaSocial;
 }
@@ -127,7 +127,7 @@ function obraz(src: string): Promise<HTMLImageElement> {
   });
 }
 
-/** Automat na serwerze (scripts/social-z-newsow.mts) podaje czcionkę i logo sam – rysowanie zostaje identyczne jak w panelu */
+/** Pozwala podać czcionkę i logo z zewnątrz (używał tego automat „Newsy na Instagram”, usunięty 29.12.2026) */
 export function ustawZasoby(z: Promise<{ logoBiale: HTMLImageElement; logoCzarne: HTMLImageElement }>) {
   zasoby = z;
 }

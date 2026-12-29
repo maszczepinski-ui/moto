@@ -379,7 +379,7 @@ export default function AdminPanel({
       nazwa: 'Treści',
       pozycje: [
         { k: 'aktualnosci', nazwa: 'Aktualności', ikona: <Newspaper className={ik} />, opis: 'Inspiracje z RSS, własne wpisy i szkice z automatu – napisz, popraw i opublikuj.' },
-        { k: 'social', nazwa: 'Social – posty', ikona: <Share2 className={ik} />, opis: 'Posty MotoFormat na Instagram, TikTok i Facebook – nakładki, zdjęcia, rolki i planowanie w Metricool.' },
+        { k: 'social', nazwa: 'Social – posty', ikona: <Share2 className={ik} />, opis: 'Posty MotoFormat na Instagram, TikTok i Facebook – nakładki, zdjęcia, rolki i opisy do ręcznej publikacji.' },
         { k: 'artykuly', nazwa: 'Artykuły z filmów', ikona: <Clapperboard className={ik} />, opis: 'Wpisy na stronie powstające z Twoich filmów na YouTube.' },
         { k: 'filmy', nazwa: 'Filmy na kartach', ikona: <Film className={ik} />, opis: 'Przypnij film z YouTube do karty modelu i przygotuj opis pod film.' },
         { k: 'opisy', nazwa: 'Opisy modeli', ikona: <FileText className={ik} />, opis: 'Szkice opisów kart modeli czekające na Twoje zatwierdzenie.', licznik: szkice.length }
