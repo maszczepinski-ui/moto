@@ -1,4 +1,5 @@
 import { ImageResponse } from 'next/og';
+import { mniejszyObraz } from '@/lib/mniejszy-obraz';
 import { site } from '@/config/site';
 import { PORADNIKI, poradnik, KATEGORIE, czasCzytania } from '@/lib/poradniki';
 
@@ -18,7 +19,7 @@ export default async function Obrazek({ params }: { params: Promise<{ slug: stri
   const { slug } = await params;
   const p = poradnik(slug)!;
   const kolor = KOLOR[p.kategoria];
-  return new ImageResponse(
+  return mniejszyObraz(new ImageResponse(
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: '72px 80px', background: 'linear-gradient(135deg, #0f172a 0%, #020617 60%, #1e293b 100%)', color: 'white' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
@@ -45,5 +46,5 @@ export default async function Obrazek({ params }: { params: Promise<{ slug: stri
       </div>
     ),
     size
-  );
+  ), 'paleta');
 }

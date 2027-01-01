@@ -45,6 +45,8 @@ const nextConfig = {
   },
   trailingSlash: true,
   poweredByHeader: false,
+  // sharp zmniejsza obrazki tylko podczas budowania (lib/mniejszy-obraz.ts), więc nie dokładamy go do funkcji na serwerze
+  outputFileTracingExcludes: { '/**': ['node_modules/sharp/**', 'node_modules/@img/**'] },
   // Strona ma kilka układów głównych (polski oraz /uk/ i /en/), więc wspólna strona 404 jest w app/global-not-found.tsx
   experimental: { globalNotFound: true },
   ...(statyczna

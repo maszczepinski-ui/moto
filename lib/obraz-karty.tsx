@@ -1,4 +1,5 @@
 import { ImageResponse } from 'next/og';
+import { mniejszyObraz } from '@/lib/mniejszy-obraz';
 import mapa from '@/data/mapa-wojewodztw.json';
 import tlo from '@/data/cepik/tlo.json';
 import { CarModel } from '@/types/car-model';
@@ -46,7 +47,7 @@ export function obrazKarty(m: CarModel) {
       ? { etykieta: 'Średni rocznik', wartosc: String(Math.round(c.sredniRocznik)) }
       : { etykieta: 'Nowe od XI 2019', wartosc: fmt(c.noweOdPaczki ?? 0) };
 
-  return new ImageResponse(
+  return mniejszyObraz(new ImageResponse(
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', background: 'linear-gradient(135deg, #0f2438 0%, #1c3d5c 100%)', color: 'white' }}>
         <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: '52px 0 44px 60px', width: 690 }}>
@@ -79,5 +80,5 @@ export function obrazKarty(m: CarModel) {
       </div>
     ),
     rozmiarObrazka
-  );
+  ), 'paleta');
 }

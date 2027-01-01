@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { ImageResponse } from 'next/og';
+import { mniejszyObraz } from '@/lib/mniejszy-obraz';
 import { site } from '@/config/site';
 import { TYPY, jestTypem, aktualnoscPoSlugu, opublikowaneAktualnosci, type TypAktualnosci } from '@/lib/aktualnosci';
 import { formatDate } from '@/lib/format';
@@ -9,7 +10,7 @@ import { formatDate } from '@/lib/format';
 // Gdy wpis ma własne zdjęcie – zdjęcie w tle z tytułem; bez zdjęcia – jasna grafika (układ „Tablica”, 25.12.2026).
 export const alt = 'Aktualności MotoRaport';
 export const size = { width: 1200, height: 630 };
-export const contentType = 'image/png';
+export const contentType = 'image/jpeg';
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -36,7 +37,7 @@ export default async function Obrazek({ params }: { params: Promise<{ slug: stri
   const tlo = a?.zdjecie ? zdjecieBase64(a.zdjecie.duze) : '';
   // bez zdjęcia: jasne tło, granatowy tytuł, pomarańczowy pasek na dole
   const jasny = !tlo;
-  return new ImageResponse(
+  return mniejszyObraz(new ImageResponse(
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', position: 'relative', background: jasny ? '#f6f7f9' : 'linear-gradient(135deg, #0f172a 0%, #020617 60%, #1e293b 100%)', color: jasny ? '#1c3d5c' : 'white' }}>
         {jasny && <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 14, display: 'flex', background: '#ea580c' }} />}
@@ -68,5 +69,5 @@ export default async function Obrazek({ params }: { params: Promise<{ slug: stri
       </div>
     ),
     size
-  );
+  ), 'zdjecie');
 }
